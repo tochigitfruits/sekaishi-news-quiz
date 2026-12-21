@@ -1,9 +1,9 @@
 // オフラインでも遊べるようにするサービスワーカー
 // 通信できるときは常に最新を取り、つながらないときだけ保存分を使う
-const CACHE = 'snq-0.3.0';
+const CACHE = 'snq-0.3.1';
 const SHELL = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.svg', 'icons/favicon-32.png', 'favicon.ico',
   'data/sources.json', 'data/regions.json', 'data/events.json', 'data/links.json', 'data/land.json',
   'data/stages/index.json', 'data/stages/c08.json', 'data/stages/c13a.json', 'data/stages/c16a.json'
 ];
