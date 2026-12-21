@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.2.0';
+const APP_VERSION = '0.2.2';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -86,7 +86,7 @@ const sound = {
 /* ---------- データ ---------- */
 const DB = { sources: null, regions: null, events: null, links: null, index: null, stages: {}, land: null };
 async function getJSON(path) {
-  const r = await fetch(path, { cache: 'no-cache' });
+  const r = await fetch(`${path}?v=${APP_VERSION}`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`${path} を読み込めませんでした（${r.status}）`);
   return r.json();
 }
