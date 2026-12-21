@@ -15,55 +15,109 @@
    "name": "ヨーロッパ",
    "short": "欧",
    "color": "#2f5d8a",
-   "lane": "ヨーロッパ"
+   "lane": "ヨーロッパ",
+   "view": [
+    -15,
+    33,
+    45,
+    63
+   ]
   },
   "west-asia": {
    "name": "西アジア・北アフリカ",
    "short": "西",
    "color": "#8a5a1f",
-   "lane": "西アジア"
+   "lane": "西アジア",
+   "view": [
+    20,
+    10,
+    65,
+    45
+   ]
   },
   "central-asia": {
    "name": "中央アジア・草原",
    "short": "央",
    "color": "#6b6b2a",
-   "lane": "中央アジア"
+   "lane": "中央アジア",
+   "view": [
+    45,
+    30,
+    115,
+    55
+   ]
   },
   "south-asia": {
    "name": "南アジア",
    "short": "南",
    "color": "#8a3f5f",
-   "lane": "南アジア"
+   "lane": "南アジア",
+   "view": [
+    60,
+    5,
+    95,
+    35
+   ]
   },
   "east-asia": {
    "name": "中国・東アジア",
    "short": "東",
    "color": "#a23a2c",
-   "lane": "中国"
+   "lane": "中国",
+   "view": [
+    95,
+    18,
+    135,
+    48
+   ]
   },
   "japan": {
    "name": "日本",
    "short": "日",
    "color": "#3f6e4a",
-   "lane": "日本"
+   "lane": "日本",
+   "view": [
+    125,
+    28,
+    148,
+    44
+   ]
   },
   "southeast-asia": {
    "name": "東南アジア",
    "short": "東南",
    "color": "#2f7a78",
-   "lane": "東南アジア"
+   "lane": "東南アジア",
+   "view": [
+    90,
+    -10,
+    130,
+    22
+   ]
   },
   "africa": {
    "name": "アフリカ",
    "short": "ア",
    "color": "#7a4a2f",
-   "lane": "アフリカ"
+   "lane": "アフリカ",
+   "view": [
+    -20,
+    -35,
+    52,
+    37
+   ]
   },
   "americas": {
    "name": "アメリカ大陸",
    "short": "米",
    "color": "#5a4a8a",
-   "lane": "米大陸"
+   "lane": "米大陸",
+   "view": [
+    -125,
+    -40,
+    -30,
+    35
+   ]
   }
  }
 }

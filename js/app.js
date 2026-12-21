@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.2.2';
+const APP_VERSION = '0.3.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -230,12 +230,12 @@ function mapSVG({ view, markers = [], events = [], arcs = [], label }) {
   const evHtml = events.map((e, i) => {
     const p = pos[i];
     const lead = Math.hypot(p.x - p.x0, p.y - p.y0) > er * 0.6
-      ? `<line x1="${p.x0}" y1="${p.y0}" x2="${p.x}" y2="${p.y}" stroke="#13263f" stroke-width="${w / 700}"/><circle cx="${p.x0}" cy="${p.y0}" r="${er / 3}" fill="#13263f"/>` : '';
+      ? `<line x1="${p.x0}" y1="${p.y0}" x2="${p.x}" y2="${p.y}" stroke="#1e4a38" stroke-width="${w / 700}"/><circle cx="${p.x0}" cy="${p.y0}" r="${er / 3}" fill="#1e4a38"/>` : '';
     return `${lead}<circle class="ev" cx="${p.x}" cy="${p.y}" r="${er}" stroke-width="${r / 4}"/><text class="evn" x="${p.x}" y="${p.y}" font-size="${fs * 0.78}">${i + 1}</text>`;
   }).join('');
   return `<svg viewBox="${vb.join(' ')}" role="img" aria-label="${esc(label || '地図')}" preserveAspectRatio="xMidYMid meet">
     <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
-    <rect x="0" y="0" width="360" height="180" fill="#dfe6ea"/>
+    <rect x="0" y="0" width="360" height="180" fill="#d5e5da"/>
     ${graticule(vb)}
     <path class="land" d="${DB.land}" stroke-width="${w / 700}"/>
     ${arcHtml}${evHtml}${marks}
@@ -317,11 +317,13 @@ function buildFlow(st) {
   const flow = [];
   const mq = st.main.questions;
   mq.forEach((q, i) => {
-    flow.push({ kind: 'q', sec: 'main', label: `主問題 ${i + 1}/5`, q });
+    flow.push({ kind: 'q', sec: 'main', label: `主問題 ${i + 1}/5`, q, region: st.main.region, era: st.slice });
     const b = st.bulletins.find(b => b.after === i + 1);
-    if (b) { flow.push({ kind: 'bulletin', b }); flow.push({ kind: 'q', sec: 'bulletin', label: '速報問題', q: b.question }); }
+    if (b) { flow.push({ kind: 'bulletin', b }); flow.push({ kind: 'q', sec: 'bulletin', label: '速報問題', q: b.question, region: b.region, era: st.slice }); }
   });
-  st.connections.forEach((q, i) => flow.push({ kind: 'q', sec: 'link', label: `つながり問題 ${i + 1}/2`, q }));
+  const places = st.events.map(id => ev(id)?.place).filter(Boolean);
+  const all = places.length ? autoView(places, 2) : WORLD;
+  st.connections.forEach((q, i) => flow.push({ kind: 'q', sec: 'link', label: `つながり問題 ${i + 1}/2`, q, view: all, era: st.slice, tag: '世界' }));
   return flow;
 }
 
@@ -354,7 +356,7 @@ function playStage(st) {
     const f = flow[state.pos];
     if (f.kind === 'bulletin') {
       setClock(st.slice, ' 速報');
-      showBulletin({ ...f.b, kind: kindText(st, f.b.kind) }, progressBar(flow, state.pos), next);
+      showBulletin({ ...f.b, kind: kindText(st, f.b.kind) }, progressBar(flow, state.pos), next, st.slice);
     } else {
       setClock(st.slice, ` ${f.label}`);
       showQuestion(f, progressBar(flow, state.pos), (ok) => {
@@ -366,28 +368,100 @@ function playStage(st) {
   step();
 }
 
+/* ---------- テレビ画面 ---------- */
+const WORLD = [-180, -58, 180, 80];
+let GRAT = '';
+for (let lon = -180; lon <= 180; lon += 15) GRAT += `M${lon + 180} 0V180`;
+for (let lat = -75; lat <= 75; lat += 15) GRAT += `M0 ${90 - lat}H360`;
+// 経緯の範囲を16:9に広げる（画面の形に合わせ、地図が切れないようにする）
+function fit169(v, padTop = 0, padBottom = 0) {
+  let [lo1, la1, lo2, la2] = v;
+  const h0 = la2 - la1; la2 += h0 * padTop; la1 -= h0 * padBottom;
+  const w = lo2 - lo1, h = la2 - la1, R = 16 / 9;
+  if (w / h > R) { const a = (w / R - h) / 2; la1 -= a; la2 += a; } else { const a = (h * R - w) / 2; lo1 -= a; lo2 += a; }
+  return [lo1, la1, lo2, la2];
+}
+function tvMap(view, extra = '') {
+  return `<svg class="tv-map" viewBox="${viewBox(fit169(view)).join(' ')}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect class="sea" x="-360" y="-180" width="1080" height="540"/><path class="grat" d="${GRAT}"/><path class="land" d="${DB.land}"/>${extra}</svg>`;
+}
+function tvChrome(era, tag, label, news = false) {
+  return `<div class="tv-bug"><span class="tv-bug-mark"></span>世界史速報</div>
+    <div class="tv-era">${esc(era || '')}</div>
+    <div class="tv-lower${news ? ' tv-lower-news' : ''}"><span class="tv-tag">${esc(tag)}</span><span class="tv-label">${esc(label)}</span></div>`;
+}
+
 /* ---------- 速報 ---------- */
-function showBulletin(b, bar, onNext) {
+// 世界地図を映し、速報の現場へ寄っていく
+function showBulletin(b, bar, onNext, era) {
   const r = region(b.region);
   const e = ev(b.event);
+  const pl = e?.place;
+  const target = pl ? [pl.lon - 24, pl.lat - 13.5, pl.lon + 24, pl.lat + 13.5] : (r.view || WORLD);
   render(`${bar}
-    <article class="bulletin" aria-labelledby="bh">
-      <div class="bulletin-top"><span>ニュース速報</span><small>${esc(r.name)}</small></div>
-      <div class="bulletin-body">
-        <div class="bulletin-kind">${esc(b.kind)}</div>
+    <div class="bw" id="bw">
+      <figure class="tv tv-news">
+        <div class="tv-screen" id="tvs">
+          ${tvMap(WORLD)}
+          <div class="tv-reticle" aria-hidden="true"></div>
+          <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
+          ${tvChrome(era, '速報', b.headline, true)}
+          <button class="tv-skip" type="button" id="tvSkip">飛ばす</button>
+        </div>
+      </figure>
+      <article class="bcard" aria-labelledby="bh">
+        <div class="bcard-top"><span class="bcard-kind">${esc(b.kind)}</span><span class="bcard-region">${esc(r.name)}</span></div>
         <h2 class="bulletin-head" id="bh">${esc(b.headline)}</h2>
         <p class="bulletin-text">${esc(b.body)}</p>
-        <div class="bulletin-meta"><span>${esc(e?.yearLabel || '')}</span><span>${esc(e?.place?.name || '')}</span></div>
-      </div>
-    </article>
+        <div class="bulletin-meta"><span>${esc(e?.yearLabel || '')}</span><span>${esc(pl?.name || '')}</span></div>
+      </article>
+    </div>
     <div class="sticky-foot"><button class="btn btn-red" type="button" id="toQ">速報問題へ</button></div>`);
   sound.bulletin();
-  if (!motionReduced()) {
-    $telop.innerHTML = `<div class="telop"><div class="telop-bar"><div class="telop-tag">速報</div><div class="telop-head">${esc(b.headline)}</div></div></div>`;
-    setTimeout(() => { $telop.innerHTML = ''; }, 2600);
+  const bw = document.getElementById('bw');
+  const svg = bw.querySelector('.tv-map');
+  const from = viewBox(fit169(WORLD)), to = viewBox(fit169(target));
+  const setVB = v => svg.setAttribute('viewBox', v.map(n => n.toFixed(3)).join(' '));
+  let raf = 0, timer = 0, done = false;
+  const pin = () => {
+    if (!pl) return '';
+    const [x, y] = px(pl.lat, pl.lon), w = to[2];
+    const rr = w / 70, fs = w / 24;
+    return `<g class="tv-pin"><circle class="pulse" cx="${x}" cy="${y}" r="${rr * 2.4}"/>
+      <circle class="dot" cx="${x}" cy="${y}" r="${rr}"/>
+      <text x="${x}" y="${y - rr * 3}" font-size="${fs}" stroke-width="${fs / 4}">${esc(pl.name)}</text></g>`;
+  };
+  const end = () => {
+    if (done) return; done = true;
+    cancelAnimationFrame(raf); clearTimeout(timer);
+    setVB(to);
+    svg.insertAdjacentHTML('beforeend', pin());
+    bw.classList.remove('ph-flash', 'ph-zoom'); bw.classList.add('ph-on');
+    document.getElementById('tvSkip')?.remove();
+  };
+  if (motionReduced()) end();
+  else {
+    bw.classList.add('ph-flash');
+    timer = setTimeout(() => {
+      if (!svg.isConnected) return;
+      bw.classList.remove('ph-flash'); bw.classList.add('ph-zoom');
+      const D = 1800, t0 = performance.now();
+      const fc = [from[0] + from[2] / 2, from[1] + from[3] / 2], tc = [to[0] + to[2] / 2, to[1] + to[3] / 2];
+      const tick = (now) => {
+        if (!svg.isConnected || done) return;
+        const t = Math.min(1, (now - t0) / D);
+        const k = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        const w = from[2] * Math.pow(to[2] / from[2], k), h = w * 9 / 16;
+        const cx = fc[0] + (tc[0] - fc[0]) * k, cy = fc[1] + (tc[1] - fc[1]) * k;
+        setVB([cx - w / 2, cy - h / 2, w, h]);
+        if (t < 1) raf = requestAnimationFrame(tick); else end();
+      };
+      raf = requestAnimationFrame(tick);
+    }, 1100);
   }
-  const btn = document.getElementById('toQ');
-  btn.onclick = () => { $telop.innerHTML = ''; sound.tap(); onNext(); };
+  document.getElementById('tvSkip').onclick = end;
+  document.getElementById('tvs').addEventListener('click', end);
+  document.getElementById('toQ').onclick = () => { end(); sound.tap(); onNext(); };
 }
 
 /* ---------- 出題 ---------- */
@@ -395,10 +469,19 @@ function showQuestion(f, bar, onAnswer, onNext) {
   const q = f.q;
   const st = questionStatus(q);
   const secCls = f.sec === 'bulletin' ? 'sec-bulletin' : f.sec === 'link' ? 'sec-link' : '';
+  const reg = f.region ? region(f.region) : null;
+  const tvView = reg?.view || f.view || WORLD;
+  const tag = reg ? reg.name : (f.tag || '世界');
+  // 地図問題は地点の印を画面に映す（下の帯に隠れないよう余白をとる）
+  const mapView = q.type === 'map' ? fit169(q.view || autoView(q.options), 0.14, 0.3) : null;
+  const screen = mapView ? `<div class="map tv-q-map" id="qmap"></div>` : tvMap(tvView);
   const head = `${bar}
     <div class="q-head"><span class="q-sec ${secCls}">${esc(f.label)}</span>
       <span class="badge badge-level">${esc(q.level || '標準')}</span>${statusBadge(st)}</div>
-    <p class="q-prompt" id="qp">${esc(q.prompt)}</p>`;
+    <figure class="tv${mapView ? ' tv-mapq' : ' tv-drift'}">
+      <div class="tv-screen">${screen}${tvChrome(f.era, tag, mapView ? '地図の中から選んでください' : f.label)}</div>
+      <figcaption class="tv-caption"><p class="q-prompt" id="qp">${esc(q.prompt)}</p></figcaption>
+    </figure>`;
   let answered = false;
   const finish = (ok) => {
     if (answered) return; answered = true;
@@ -436,9 +519,10 @@ function showQuestion(f, bar, onAnswer, onNext) {
   } else if (q.type === 'map') {
     const order = shuffle(q.options.map((o, i) => i));
     const markers = order.map((oi, k) => ({ ...q.options[oi], key: MAPKEYS[k], aria: `${MAPKEYS[k]}の地点`, label: '' }));
-    const view = q.view || autoView(q.options);
-    render(`${head}<div class="map" id="qmap">${mapSVG({ view, markers, label: '選択肢の地点を示した地図' })}</div>
+    const view = mapView;
+    render(`${head}
       <div class="map-keys">${order.map((oi, k) => `<button class="choice" type="button" data-k="${k}" data-oi="${oi}">${MAPKEYS[k]}</button>`).join('')}</div>${fbBox}`);
+    document.getElementById('qmap').innerHTML = mapSVG({ view, markers, label: '選択肢の地点を示した地図' });
     const choose = (k) => {
       if (answered) return;
       const oi = order[k]; const ok = oi === q.answer;
@@ -572,10 +656,10 @@ function countSources(st) {
 const KIND_CLASS = { '原因と結果': 'k-cause', '影響': 'k-effect', '背景': 'k-bg' };
 function legendHtml() {
   return `<div class="legend tl-legend">
-    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#13263f" stroke-width="2"/></svg>原因と結果</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#1e4a38" stroke-width="2"/></svg>原因と結果</span>
     <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#b3261e" stroke-width="2"/></svg>影響</span>
     <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#7b828c" stroke-width="2"/></svg>背景</span>
-    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#13263f" stroke-width="2" stroke-dasharray="6 4"/></svg>諸説あり</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#1e4a38" stroke-width="2" stroke-dasharray="6 4"/></svg>諸説あり</span>
     <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#a4a9b0" stroke-width="2" stroke-dasharray="2 4"/></svg>確認中</span>
   </div>`;
 }
@@ -609,7 +693,7 @@ function renderTimeline(panel, st) {
       return [r.left - br.left + r.width / 2, r.top - br.top + r.height / 2];
     };
     svg.innerHTML = `<defs>
-      <marker id="tlah-k-cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#13263f"/></marker>
+      <marker id="tlah-k-cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e4a38"/></marker>
       <marker id="tlah-k-effect" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker>
       <marker id="tlah-k-bg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7b828c"/></marker></defs>` +
       st.links.map(id => {
@@ -694,7 +778,7 @@ function runRush(list) {
     const { st, b } = list[i];
     setClock('速報ラッシュ', ` ${i + 1}/${list.length}`);
     showBulletin({ ...b, kind: `${st.slice}　${kindText(st, b.kind)}` }, progressBar(flow, i * 2), () => {
-      showQuestion({ sec: 'bulletin', label: `速報問題 ${i + 1}/${list.length}`, q: b.question }, progressBar(flow, i * 2 + 1),
+      showQuestion({ sec: 'bulletin', label: `速報問題 ${i + 1}/${list.length}`, q: b.question, region: b.region, era: st.slice }, progressBar(flow, i * 2 + 1),
         ok => { if (ok) score++; st.events.includes(b.event) && (store.data.learned[b.event] = true); },
         () => { i++; step(); });
     });
