@@ -1,83 +1,684 @@
 {
-  "checked": "2026-12-21",
-  "policy": "年号・因果関係は2つ以上の資料で一致を確かめたものを「確認済み」とする。コトバンクは1ページに複数の辞典が載るため、辞典ごとに1件と数える。資料の文章は写さず、要点を自分の言葉でまとめている。",
-  "items": {
-    "kb-kaigen": {"title": "開元の治", "site": "コトバンク", "works": ["改訂新版 世界大百科事典", "百科事典マイペディア", "日本大百科全書", "山川 世界史小辞典"], "url": "https://kotobank.jp/word/%E9%96%8B%E5%85%83%E3%81%AE%E6%B2%BB-457164"},
-    "wm-kaigen": {"title": "開元の治", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0302-105.html"},
-    "kb-setsudoshi": {"title": "節度使", "site": "コトバンク", "works": ["日本大百科全書", "ブリタニカ国際大百科事典 小項目事典", "改訂新版 世界大百科事典", "山川 世界史小辞典"], "url": "https://kotobank.jp/word/%E7%AF%80%E5%BA%A6%E4%BD%BF-87393"},
-    "wm-setsudoshi": {"title": "節度使", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0302-108.html"},
-    "wp-ja-setsudoshi": {"title": "節度使", "site": "Wikipedia（日本語版）", "url": "https://ja.wikipedia.org/wiki/%E7%AF%80%E5%BA%A6%E4%BD%BF"},
-    "kb-abbasid": {"title": "アッバース朝", "site": "コトバンク", "works": ["日本大百科全書", "改訂新版 世界大百科事典", "山川 世界史小辞典"], "url": "https://kotobank.jp/word/%E3%81%82%E3%81%A4%E3%81%B0%E3%83%BC%E3%81%99%E6%9C%9D-3141123"},
-    "wm-abbasid": {"title": "アッバース朝", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0501-045.html"},
-    "wm-baghdad": {"title": "バグダード", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0501-047.html"},
-    "wp-en-roundcity": {"title": "Round City of Baghdad", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Round_City_of_Baghdad"},
-    "kb-talas1": {"title": "タラス川の戦い", "site": "コトバンク", "works": ["日本大百科全書", "ブリタニカ国際大百科事典 小項目事典"], "url": "https://kotobank.jp/word/%E3%81%9F%E3%82%89%E3%81%99%E5%B7%9D%E3%81%AE%E6%88%A6%E3%81%84-3158236"},
-    "kb-talas2": {"title": "タラス河畔の戦い", "site": "コトバンク", "works": ["旺文社世界史事典", "山川 世界史小辞典"], "url": "https://kotobank.jp/word/%E3%81%9F%E3%82%89%E3%81%99%E6%B2%B3%E7%95%94%E3%81%AE%E6%88%A6%E3%81%84-3240239"},
-    "wm-talas": {"title": "タラス河畔の戦い", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0302-109.html"},
-    "wp-en-talas": {"title": "Battle of Talas", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Battle_of_Talas"},
-    "ebsco-paper": {"title": "Papermaking Spreads to Korea, Japan, and Central Asia", "site": "EBSCO Research Starters", "url": "https://www.ebsco.com/research-starters/technology/papermaking-spreads-korea-japan-and-central-asia"},
-    "kb-anshi": {"title": "安史の乱", "site": "コトバンク", "works": ["日本大百科全書", "改訂新版 世界大百科事典", "ブリタニカ国際大百科事典 小項目事典", "旺文社世界史事典"], "url": "https://kotobank.jp/word/%E5%AE%89%E5%8F%B2%E3%81%AE%E4%B9%B1-29183"},
-    "wm-anshi": {"title": "安史の乱", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0302-111.html"},
-    "wp-en-anlushan": {"title": "An Lushan", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/An_Lushan"},
-    "kb-ryozei": {"title": "両税法", "site": "コトバンク", "works": ["日本大百科全書", "ブリタニカ国際大百科事典 小項目事典", "山川 世界史小辞典", "旺文社世界史事典"], "url": "https://kotobank.jp/word/%E4%B8%A1%E7%A8%8E%E6%B3%95-150021"},
-    "wm-ryozei": {"title": "両税法", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0302-117_0.html"},
-    "kb-ganjin": {"title": "鑑真", "site": "コトバンク", "works": ["改訂新版 世界大百科事典", "日本大百科全書"], "url": "https://kotobank.jp/word/%E9%91%91%E7%9C%9F-48974"},
-    "mlit-ganjin": {"title": "唐招提寺・鑑真の解説", "site": "観光庁 多言語解説文データベース", "url": "https://www.mlit.go.jp/tagengo-db/R1-00277.html"},
-    "kb-toshodaiji": {"title": "唐招提寺", "site": "コトバンク", "works": ["山川 日本史小辞典", "ブリタニカ国際大百科事典 小項目事典", "百科事典マイペディア"], "url": "https://kotobank.jp/word/%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA-103724"},
-    "todaiji": {"title": "東大寺 案内パンフレット", "site": "東大寺", "url": "https://www.todaiji.or.jp/pdf/panflet.pdf"},
-    "kb-daibutsu": {"title": "大仏開眼供養", "site": "コトバンク", "works": ["日本大百科全書", "山川 日本史小辞典"], "url": "https://kotobank.jp/word/%E5%A4%A7%E4%BB%8F%E9%96%8B%E7%9C%BC%E4%BE%9B%E9%A4%8A-317997"},
-
-    "kb-chinggis": {"title": "チンギス・ハーン", "site": "コトバンク", "works": ["百科事典マイペディア"], "url": "https://kotobank.jp/word/%E3%83%81%E3%83%B3%E3%82%AE%E3%82%B9%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%B3-852546"},
-    "wm-chinggis": {"title": "チンギス＝ハン", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-005.html"},
-    "cu-chinggis": {"title": "Genghis Khan: Unification of the Mongols", "site": "Columbia University, Asia for Educators", "url": "https://afe.easia.columbia.edu/mongols/figures/figu_geng_unity.htm"},
-    "wm-batu": {"title": "バトゥ", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-013.html"},
-    "wm-wahlstatt": {"title": "ワールシュタットの戦い", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-014.html"},
-    "wp-en-mongol-europe": {"title": "Mongol invasion of Europe", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe"},
-    "wp-en-carpini": {"title": "Giovanni da Pian del Carpine", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Piano-Carpini"},
-    "uw-carpini": {"title": "John of Plano Carpini（Rockhill訳）", "site": "Silk Road Seattle, University of Washington", "url": "https://depts.washington.edu/silkroad/texts/carpini.html"},
-    "wm-carpini": {"title": "プラノ＝カルピニ", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-057.html"},
-    "wm-rubruck": {"title": "ルブルック", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-058.html"},
-    "wp-en-rubruck": {"title": "William of Rubruck", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Rubruck"},
-    "wm-hulegu": {"title": "フラグ", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0403-018.html"},
-    "wm-ilkhan": {"title": "イル＝ハン国", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0403-021.html"},
-    "wp-en-baghdad1258": {"title": "Siege of Baghdad (1258)", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Sack_of_Baghdad"},
-    "wp-en-ainjalut": {"title": "Battle of Ain Jalut", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"},
-    "aramco-ainjalut": {"title": "The Hinge of Ain Jalut", "site": "AramcoWorld (2007)", "url": "https://archive.aramcoworld.com/issue/200704/history.s.hinge.ain.jalut.htm"},
-    "wm-ainjalut": {"title": "アイン＝ジャールートの戦い", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0502-027.html"},
-    "wm-kublai": {"title": "クビライ", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0403-025.html"},
-    "wp-en-yuan": {"title": "Yuan dynasty", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Yuan_era"},
-    "whe-kublai": {"title": "Kublai Khan", "site": "World History Encyclopedia", "url": "https://www.worldhistory.org/Kublai_Khan"},
-    "kb-genko": {"title": "元寇", "site": "コトバンク", "works": ["日本大百科全書", "ブリタニカ国際大百科事典 小項目事典", "山川 世界史小辞典", "山川 日本史小辞典"], "url": "https://kotobank.jp/word/%E5%85%83%E5%AF%87-60419"},
-    "nat-arch-genko": {"title": "日本とモンゴル 外交関係の歩み（第1章）", "site": "国立公文書館", "url": "https://www.archives.go.jp/about/activity/international/jp_mn50/ch01.html"},
-    "whe-polo": {"title": "Marco Polo", "site": "World History Encyclopedia", "url": "https://www.worldhistory.org/Marco_Polo/"},
-    "wp-en-polo": {"title": "Marco Polo", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Marco_Polo"},
-
-    "wm-aztec": {"title": "アステカ王国の滅亡", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0901-042.html"},
-    "wp-en-tenochtitlan": {"title": "Fall of Tenochtitlan", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"},
-    "whe-tenochtitlan": {"title": "The Fall of Tenochtitlan", "site": "World History Encyclopedia", "url": "https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/"},
-    "wm-potosi": {"title": "ポトシ銀山", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0901-061.html"},
-    "wp-en-potosi": {"title": "Potosí", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"},
-    "ebsco-silver": {"title": "Silver Is Discovered in Spanish America", "site": "EBSCO Research Starters", "url": "https://www.ebsco.com/research-starters/mining-and-mineral-resources/silver-discovered-spanish-america"},
-    "kagoshima-teppo": {"title": "かごしまの歴史（鉄砲伝来）", "site": "鹿児島県", "url": "https://www.pref.kagoshima.jp/kids/rekishi/zenkokuhe.html"},
-    "mlit-teppo": {"title": "鉄砲伝来の解説", "site": "観光庁 多言語解説文データベース", "url": "https://www.mlit.go.jp/tagengo-db/common/001653331.pdf"},
-    "kuas-teppo": {"title": "人文学会 紀要（2017）鉄砲伝来に関する論文", "site": "京都先端科学大学", "url": "https://lab.kuas.ac.jp/~jinbungakkai/pdf/2017/h2017_04.pdf"},
-    "icm-teppo": {"title": "Review of Culture（ポルトガル人の日本来航）", "site": "マカオ特別行政区政府文化局", "url": "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10083/2840"},
-    "wp-en-legazpi": {"title": "Miguel López de Legazpi", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Miguel_L%C3%B3pez_de_Legazpi"},
-    "loc-manila": {"title": "Negotiating Empire, Part I", "site": "Library of Congress Blogs", "url": "https://blogs.loc.gov/international-collections/2021/10/negotiating-empire-part-i-from-magellan-to-the-founding-of-manila-16th-18th-centuries/"},
-    "encyc-manila": {"title": "Manila（Europe, 1450 to 1789）", "site": "Encyclopedia.com", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/manila"},
-    "wm-lepanto": {"title": "レパントの海戦", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0904-040.html"},
-    "wp-en-lepanto": {"title": "Battle of Lepanto", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"},
-    "kb-ichijo": {"title": "一条鞭法", "site": "コトバンク", "works": ["日本大百科全書", "改訂新版 世界大百科事典", "ブリタニカ国際大百科事典 小項目事典", "山川 世界史小辞典", "旺文社世界史事典"], "url": "https://kotobank.jp/word/%E4%B8%80%E6%9D%A1%E9%9E%AD%E6%B3%95-31317"},
-    "wm-ichijo": {"title": "一条鞭法", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0801-080.html"},
-    "wp-en-singlewhip": {"title": "Single whip law", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Single_whip_law"},
-    "mit-perdue": {"title": "Peter Perdue 講義資料（16世紀の中国と銀）", "site": "MIT", "url": "https://web.mit.edu/21h.504/www/perdue_16.htm"},
-    "whe-ming-tax": {"title": "Ming Taxation & the Silver Economy", "site": "World History Encyclopedia", "url": "https://www.worldhistory.org/article/3004/ming-taxation--the-silver-economy/"},
-    "wm-armada": {"title": "無敵艦隊", "site": "世界史の窓", "url": "https://y-history.net/appendix/wh0904-055.html"},
-    "rmg-armada": {"title": "The Spanish Armada", "site": "Royal Museums Greenwich", "url": "https://nmm.ac.uk/stories/topics/spanish-armada-history-causes-timeline"},
-    "shimane-iwami": {"title": "石見銀山遺跡の概要", "site": "島根県", "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/ginzan/outline.html"},
-    "mlit-iwami": {"title": "Iwami Ginzan Silver Mine", "site": "観光庁 多言語解説文データベース", "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00247.html"},
-    "unesco-iwami": {"title": "Iwami Ginzan Silver Mine and its Cultural Landscape", "site": "UNESCO World Heritage Centre", "url": "https://whc.unesco.org/en/list/1246"},
-    "wm-iberian": {"title": "スペインのポルトガル併合", "site": "世界史の窓", "url": "https://www.y-history.net/appendix/wh0904-041.html"},
-    "wp-en-iberian": {"title": "Iberian Union", "site": "Wikipedia（英語版）", "url": "https://en.wikipedia.org/wiki/Iberian_Union"}
+ "checked": "2026-12-21",
+ "policy": "年号・因果関係は2つ以上の資料で一致を確かめたものを「確認済み」とする。コトバンクは1ページに複数の辞典が載るため、辞典ごとに1件と数える。資料の文章は写さず、要点を自分の言葉でまとめている。",
+ "items": {
+  "kb-kaigen": {
+   "title": "開元の治",
+   "site": "コトバンク",
+   "works": [
+    "改訂新版 世界大百科事典",
+    "百科事典マイペディア",
+    "日本大百科全書",
+    "山川 世界史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E9%96%8B%E5%85%83%E3%81%AE%E6%B2%BB-457164"
+  },
+  "wm-kaigen": {
+   "title": "開元の治",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0302-105.html"
+  },
+  "kb-setsudoshi": {
+   "title": "節度使",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "改訂新版 世界大百科事典",
+    "山川 世界史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E7%AF%80%E5%BA%A6%E4%BD%BF-87393"
+  },
+  "wm-setsudoshi": {
+   "title": "節度使",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0302-108.html"
+  },
+  "wp-ja-setsudoshi": {
+   "title": "節度使",
+   "site": "Wikipedia（日本語版）",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AF%80%E5%BA%A6%E4%BD%BF"
+  },
+  "kb-abbasid": {
+   "title": "アッバース朝",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "改訂新版 世界大百科事典",
+    "山川 世界史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E3%81%82%E3%81%A4%E3%81%B0%E3%83%BC%E3%81%99%E6%9C%9D-3141123"
+  },
+  "wm-abbasid": {
+   "title": "アッバース朝",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0501-045.html"
+  },
+  "wm-baghdad": {
+   "title": "バグダード",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0501-047.html"
+  },
+  "wp-en-roundcity": {
+   "title": "Round City of Baghdad",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Round_City_of_Baghdad"
+  },
+  "kb-talas1": {
+   "title": "タラス川の戦い",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典"
+   ],
+   "url": "https://kotobank.jp/word/%E3%81%9F%E3%82%89%E3%81%99%E5%B7%9D%E3%81%AE%E6%88%A6%E3%81%84-3158236"
+  },
+  "kb-talas2": {
+   "title": "タラス河畔の戦い",
+   "site": "コトバンク",
+   "works": [
+    "旺文社世界史事典",
+    "山川 世界史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E3%81%9F%E3%82%89%E3%81%99%E6%B2%B3%E7%95%94%E3%81%AE%E6%88%A6%E3%81%84-3240239"
+  },
+  "wm-talas": {
+   "title": "タラス河畔の戦い",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0302-109.html"
+  },
+  "wp-en-talas": {
+   "title": "Battle of Talas",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  },
+  "ebsco-paper": {
+   "title": "Papermaking Spreads to Korea, Japan, and Central Asia",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/technology/papermaking-spreads-korea-japan-and-central-asia"
+  },
+  "kb-anshi": {
+   "title": "安史の乱",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "改訂新版 世界大百科事典",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "旺文社世界史事典"
+   ],
+   "url": "https://kotobank.jp/word/%E5%AE%89%E5%8F%B2%E3%81%AE%E4%B9%B1-29183"
+  },
+  "wm-anshi": {
+   "title": "安史の乱",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0302-111.html"
+  },
+  "wp-en-anlushan": {
+   "title": "An Lushan",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/An_Lushan"
+  },
+  "kb-ryozei": {
+   "title": "両税法",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 世界史小辞典",
+    "旺文社世界史事典"
+   ],
+   "url": "https://kotobank.jp/word/%E4%B8%A1%E7%A8%8E%E6%B3%95-150021"
+  },
+  "wm-ryozei": {
+   "title": "両税法",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0302-117_0.html"
+  },
+  "kb-ganjin": {
+   "title": "鑑真",
+   "site": "コトバンク",
+   "works": [
+    "改訂新版 世界大百科事典",
+    "日本大百科全書"
+   ],
+   "url": "https://kotobank.jp/word/%E9%91%91%E7%9C%9F-48974"
+  },
+  "mlit-ganjin": {
+   "title": "唐招提寺・鑑真の解説",
+   "site": "観光庁 多言語解説文データベース",
+   "url": "https://www.mlit.go.jp/tagengo-db/R1-00277.html"
+  },
+  "kb-toshodaiji": {
+   "title": "唐招提寺",
+   "site": "コトバンク",
+   "works": [
+    "山川 日本史小辞典",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "百科事典マイペディア"
+   ],
+   "url": "https://kotobank.jp/word/%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA-103724"
+  },
+  "todaiji": {
+   "title": "東大寺 案内パンフレット",
+   "site": "東大寺",
+   "url": "https://www.todaiji.or.jp/pdf/panflet.pdf"
+  },
+  "kb-daibutsu": {
+   "title": "大仏開眼供養",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "山川 日本史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E5%A4%A7%E4%BB%8F%E9%96%8B%E7%9C%BC%E4%BE%9B%E9%A4%8A-317997"
+  },
+  "kb-chinggis": {
+   "title": "チンギス・ハーン",
+   "site": "コトバンク",
+   "works": [
+    "百科事典マイペディア"
+   ],
+   "url": "https://kotobank.jp/word/%E3%83%81%E3%83%B3%E3%82%AE%E3%82%B9%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%B3-852546"
+  },
+  "wm-chinggis": {
+   "title": "チンギス＝ハン",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-005.html"
+  },
+  "cu-chinggis": {
+   "title": "Genghis Khan: Unification of the Mongols",
+   "site": "Columbia University, Asia for Educators",
+   "url": "https://afe.easia.columbia.edu/mongols/figures/figu_geng_unity.htm"
+  },
+  "wm-batu": {
+   "title": "バトゥ",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-013.html"
+  },
+  "wm-wahlstatt": {
+   "title": "ワールシュタットの戦い",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-014.html"
+  },
+  "wp-en-mongol-europe": {
+   "title": "Mongol invasion of Europe",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe"
+  },
+  "wp-en-carpini": {
+   "title": "Giovanni da Pian del Carpine",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Piano-Carpini"
+  },
+  "uw-carpini": {
+   "title": "John of Plano Carpini（Rockhill訳）",
+   "site": "Silk Road Seattle, University of Washington",
+   "url": "https://depts.washington.edu/silkroad/texts/carpini.html"
+  },
+  "wm-carpini": {
+   "title": "プラノ＝カルピニ",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-057.html"
+  },
+  "wm-rubruck": {
+   "title": "ルブルック",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-058.html"
+  },
+  "wp-en-rubruck": {
+   "title": "William of Rubruck",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Rubruck"
+  },
+  "wm-hulegu": {
+   "title": "フラグ",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-018.html"
+  },
+  "wm-ilkhan": {
+   "title": "イル＝ハン国",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0403-021.html"
+  },
+  "wp-en-baghdad1258": {
+   "title": "Siege of Baghdad (1258)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Baghdad"
+  },
+  "wp-en-ainjalut": {
+   "title": "Battle of Ain Jalut",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+  },
+  "aramco-ainjalut": {
+   "title": "The Hinge of Ain Jalut",
+   "site": "AramcoWorld (2007)",
+   "url": "https://archive.aramcoworld.com/issue/200704/history.s.hinge.ain.jalut.htm"
+  },
+  "wm-ainjalut": {
+   "title": "アイン＝ジャールートの戦い",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0502-027.html"
+  },
+  "wm-kublai": {
+   "title": "クビライ",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0403-025.html"
+  },
+  "wp-en-yuan": {
+   "title": "Yuan dynasty",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Yuan_era"
+  },
+  "whe-kublai": {
+   "title": "Kublai Khan",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Kublai_Khan"
+  },
+  "kb-genko": {
+   "title": "元寇",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 世界史小辞典",
+    "山川 日本史小辞典"
+   ],
+   "url": "https://kotobank.jp/word/%E5%85%83%E5%AF%87-60419"
+  },
+  "nat-arch-genko": {
+   "title": "日本とモンゴル 外交関係の歩み（第1章）",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/about/activity/international/jp_mn50/ch01.html"
+  },
+  "whe-polo": {
+   "title": "Marco Polo",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Marco_Polo/"
+  },
+  "wp-en-polo": {
+   "title": "Marco Polo",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+  },
+  "wm-aztec": {
+   "title": "アステカ王国の滅亡",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0901-042.html"
+  },
+  "wp-en-tenochtitlan": {
+   "title": "Fall of Tenochtitlan",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+  },
+  "whe-tenochtitlan": {
+   "title": "The Fall of Tenochtitlan",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/"
+  },
+  "wm-potosi": {
+   "title": "ポトシ銀山",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0901-061.html"
+  },
+  "wp-en-potosi": {
+   "title": "Potosí",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+  },
+  "ebsco-silver": {
+   "title": "Silver Is Discovered in Spanish America",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/mining-and-mineral-resources/silver-discovered-spanish-america"
+  },
+  "kagoshima-teppo": {
+   "title": "かごしまの歴史（鉄砲伝来）",
+   "site": "鹿児島県",
+   "url": "https://www.pref.kagoshima.jp/kids/rekishi/zenkokuhe.html"
+  },
+  "mlit-teppo": {
+   "title": "鉄砲伝来の解説",
+   "site": "観光庁 多言語解説文データベース",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001653331.pdf"
+  },
+  "kuas-teppo": {
+   "title": "人文学会 紀要（2017）鉄砲伝来に関する論文",
+   "site": "京都先端科学大学",
+   "url": "https://lab.kuas.ac.jp/~jinbungakkai/pdf/2017/h2017_04.pdf"
+  },
+  "icm-teppo": {
+   "title": "Review of Culture（ポルトガル人の日本来航）",
+   "site": "マカオ特別行政区政府文化局",
+   "url": "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10083/2840"
+  },
+  "wp-en-legazpi": {
+   "title": "Miguel López de Legazpi",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Miguel_L%C3%B3pez_de_Legazpi"
+  },
+  "loc-manila": {
+   "title": "Negotiating Empire, Part I",
+   "site": "Library of Congress Blogs",
+   "url": "https://blogs.loc.gov/international-collections/2021/10/negotiating-empire-part-i-from-magellan-to-the-founding-of-manila-16th-18th-centuries/"
+  },
+  "encyc-manila": {
+   "title": "Manila（Europe, 1450 to 1789）",
+   "site": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/manila"
+  },
+  "wm-lepanto": {
+   "title": "レパントの海戦",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0904-040.html"
+  },
+  "wp-en-lepanto": {
+   "title": "Battle of Lepanto",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+  },
+  "kb-ichijo": {
+   "title": "一条鞭法",
+   "site": "コトバンク",
+   "works": [
+    "日本大百科全書",
+    "改訂新版 世界大百科事典",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 世界史小辞典",
+    "旺文社世界史事典"
+   ],
+   "url": "https://kotobank.jp/word/%E4%B8%80%E6%9D%A1%E9%9E%AD%E6%B3%95-31317"
+  },
+  "wm-ichijo": {
+   "title": "一条鞭法",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0801-080.html"
+  },
+  "wp-en-singlewhip": {
+   "title": "Single whip law",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Single_whip_law"
+  },
+  "mit-perdue": {
+   "title": "Peter Perdue 講義資料（16世紀の中国と銀）",
+   "site": "MIT",
+   "url": "https://web.mit.edu/21h.504/www/perdue_16.htm"
+  },
+  "whe-ming-tax": {
+   "title": "Ming Taxation & the Silver Economy",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/3004/ming-taxation--the-silver-economy/"
+  },
+  "wm-armada": {
+   "title": "無敵艦隊",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0904-055.html"
+  },
+  "rmg-armada": {
+   "title": "The Spanish Armada",
+   "site": "Royal Museums Greenwich",
+   "url": "https://nmm.ac.uk/stories/topics/spanish-armada-history-causes-timeline"
+  },
+  "shimane-iwami": {
+   "title": "石見銀山遺跡の概要",
+   "site": "島根県",
+   "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/ginzan/outline.html"
+  },
+  "mlit-iwami": {
+   "title": "Iwami Ginzan Silver Mine",
+   "site": "観光庁 多言語解説文データベース",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00247.html"
+  },
+  "unesco-iwami": {
+   "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+   "site": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1246"
+  },
+  "wm-iberian": {
+   "title": "スペインのポルトガル併合",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0904-041.html"
+  },
+  "wp-en-iberian": {
+   "title": "Iberian Union",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Iberian_Union"
+  },
+  "wm-delhi": {
+   "title": "奴隷王朝",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0503-006.html"
+  },
+  "wp-en-aibak": {
+   "title": "Qutb ud-Din Aibak",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Qutbuddin_Aibak"
+  },
+  "wm-magna": {
+   "title": "大憲章（マグナ＝カルタ）",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0603_2-007.html"
+  },
+  "kb-magna": {
+   "title": "マグナカルタ",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E3%83%9E%E3%82%B0%E3%83%8A%E3%82%AB%E3%83%AB%E3%82%BF-633707",
+   "works": [
+    "デジタル大辞泉",
+    "大辞林 第三版"
+   ]
+  },
+  "wm-khwarazm": {
+   "title": "ホラズム＝シャー朝の滅亡",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0403-008.html"
+  },
+  "kb-mongol": {
+   "title": "モンゴル帝国",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E3%82%82%E3%82%93%E3%81%94%E3%82%8B%E5%B8%9D%E5%9B%BD-3173464",
+   "works": [
+    "日本大百科全書",
+    "改訂新版 世界大百科事典"
+   ]
+  },
+  "wp-en-samarkand1220": {
+   "title": "Siege of Samarkand (1220)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Samarkand_(1220)"
+  },
+  "wp-en-otrar": {
+   "title": "Otrar Catastrophe",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Otrar_Catastrophe"
+  },
+  "kb-jokyu": {
+   "title": "承久の乱",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E6%89%BF%E4%B9%85%E3%81%AE%E4%B9%B1-79007",
+   "works": [
+    "日本大百科全書",
+    "改訂新版 世界大百科事典",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 日本史小辞典",
+    "旺文社日本史事典"
+   ]
+  },
+  "kb-goseibai": {
+   "title": "御成敗式目",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E5%BE%A1%E6%88%90%E6%95%97%E5%BC%8F%E7%9B%AE-64961",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 日本史小辞典",
+    "改訂新版 世界大百科事典"
+   ]
+  },
+  "wm-jin": {
+   "title": "金の滅亡",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0303-027.html"
+  },
+  "kb-jin": {
+   "title": "金",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E9%87%91-53951",
+   "works": [
+    "日本大百科全書",
+    "デジタル大辞泉"
+   ]
+  },
+  "wp-en-caizhou": {
+   "title": "Siege of Caizhou",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Caizhou"
+  },
+  "wm-karakorum": {
+   "title": "カラコルム",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0403-012.html"
+  },
+  "kb-karakorum": {
+   "title": "カラコルム",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E3%81%8B%E3%82%89%E3%81%93%E3%82%8B%E3%82%80-3147792",
+   "works": [
+    "百科事典マイペディア",
+    "改訂新版 世界大百科事典",
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典"
+   ]
+  },
+  "whe-karakorum": {
+   "title": "Karakorum",
+   "site": "World History Encyclopedia",
+   "url": "https://worldhistory.org/Karakorum"
+  },
+  "wm-mamluk": {
+   "title": "マムルーク朝",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0502-026.html"
+  },
+  "histtoday-mamluk": {
+   "title": "Who were the Mamluks?",
+   "site": "History Today",
+   "url": "https://www.historytoday.com/miscellanies/who-were-mamluks"
+  },
+  "wm-luther95": {
+   "title": "九十五カ条の論題",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0903-009.html"
+  },
+  "kb-95": {
+   "title": "九十五か条の論題",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E4%B9%9D%E5%8D%81%E4%BA%94%E3%81%8B%E6%9D%A1%E3%81%AE%E8%AB%96%E9%A1%8C-1524156",
+   "works": [
+    "日本大百科全書",
+    "山川 世界史小辞典",
+    "旺文社世界史事典"
+   ]
+  },
+  "wp-en-95": {
+   "title": "Ninety-five Theses",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/95_theses"
+  },
+  "wm-charles5": {
+   "title": "カール5世",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0903-015.html"
+  },
+  "ebsco-charles5": {
+   "title": "Charles V Is Elected Holy Roman Emperor",
+   "site": "EBSCO Research Starters",
+   "url": "https://ebsco.com/research-starters/history/charles-v-elected-holy-roman-emperor"
+  },
+  "wm-mughal": {
+   "title": "ムガル帝国の成立",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0804-002.html"
+  },
+  "ebsco-panipat": {
+   "title": "First Battle of Panipat",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/military-history-and-science/first-battle-panipat"
+  },
+  "wm-vienna1529": {
+   "title": "第1次ウィーン包囲",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0803-027.html"
+  },
+  "kb-vienna": {
+   "title": "ウィーン包囲",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%B3%E5%8C%85%E5%9B%B2-3178160",
+   "works": [
+    "旺文社世界史事典",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 世界史小辞典"
+   ]
+  },
+  "whe-vienna1529": {
+   "title": "The Siege of Vienna in 1529",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/3039/the-siege-of-vienna-in-1529/"
+  },
+  "wm-speyer": {
+   "title": "シュパイアー帝国議会",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0903-020_1.html"
+  },
+  "wp-en-speyer1526": {
+   "title": "Diet of Speyer (1526)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Diet_of_Speyer_(1526)"
+  },
+  "wp-en-speyer1529": {
+   "title": "Diet of Speyer (1529)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Diet_of_Speyer_1529"
+  },
+  "kb-xavier": {
+   "title": "ザビエル",
+   "site": "コトバンク",
+   "url": "https://kotobank.jp/word/%E3%82%B6%E3%83%93%E3%82%A8%E3%83%AB-69547",
+   "works": [
+    "日本大百科全書",
+    "ブリタニカ国際大百科事典 小項目事典",
+    "山川 日本史小辞典",
+    "山川 世界史小辞典"
+   ]
+  },
+  "wm-xavier": {
+   "title": "フランシスコ＝ザビエル",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh0801-107.html"
+  },
+  "wm-inca": {
+   "title": "インカ帝国の滅亡",
+   "site": "世界史の窓",
+   "url": "https://www.y-history.net/appendix/wh0901-044.html"
+  },
+  "wp-en-cajamarca": {
+   "title": "Battle of Cajamarca",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+  },
+  "whe-pizarro": {
+   "title": "Pizarro & the Fall of the Inca Empire",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/915/pizarro--the-fall-of-the-inca-empire/"
+  },
+  "wm-goa": {
+   "title": "ポルトガルのゴア・マラッカ占領",
+   "site": "世界史の窓",
+   "url": "https://y-history.net/appendix/wh1002-003_0.html"
+  },
+  "wp-en-malacca": {
+   "title": "Capture of Malacca (1511)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)"
   }
+ }
 }

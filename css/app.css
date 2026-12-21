@@ -26,6 +26,7 @@ a{color:var(--c-navy-2)}
 .band{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:var(--sp-2);
   background:var(--c-navy);color:var(--c-on-navy);padding:calc(var(--sp-2) + var(--safe-t)) var(--sp-3) var(--sp-2);
   border-bottom:3px solid var(--c-red)}
+.band-back[hidden]{display:none}
 .band-back{width:40px;height:40px;display:grid;place-items:center;background:none;border:0;color:inherit;border-radius:var(--r-sm);margin-left:-6px}
 .band-logo{display:flex;align-items:center;gap:var(--sp-2);color:inherit;text-decoration:none;min-height:40px}
 .logo-mark{width:22px;height:22px;border:2px solid var(--c-on-navy);display:grid;place-items:center}
@@ -34,6 +35,7 @@ a{color:var(--c-navy-2)}
 .band-clock{margin-left:auto;font-size:var(--fs-s);font-variant-numeric:tabular-nums;letter-spacing:.06em;text-align:right;line-height:1.3}
 .band-clock b{display:block;font-size:15px;font-weight:700}
 
+main:focus,main:focus-visible{outline:none}
 main{max-width:560px;margin:0 auto;padding:var(--sp-4) var(--sp-4) calc(var(--sp-8) + var(--safe-b));outline:none}
 
 /* 汎用 */

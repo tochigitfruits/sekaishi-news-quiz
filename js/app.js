@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.1.0';
+const APP_VERSION = '0.2.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -102,7 +102,13 @@ async function loadStage(id) {
   if (!DB.stages[id]) DB.stages[id] = await getJSON(`data/stages/${id}.json`);
   return DB.stages[id];
 }
-async function loadAllStages() { await Promise.all(DB.index.stages.map(s => loadStage(s.id))); }
+const readyStages = () => DB.index.stages.filter(s => s.ready);
+async function loadAllStages() { await Promise.all(readyStages().map(s => loadStage(s.id))); }
+// 幅が100年を超えるステージでは「同じころ」ではなく「同じ時代に」と言う
+function kindText(st, kind) {
+  const wide = st.range && (st.range[1] - st.range[0]) > 100;
+  return wide ? kind.replace('同じころ', '同じ時代に') : kind;
+}
 async function loadLand() { if (!DB.land) DB.land = (await getJSON('data/land.json')).d; return DB.land; }
 
 const region = id => DB.regions.items[id] || { name: id, color: '#666' };
@@ -233,7 +239,7 @@ async function viewHome() {
         <p>ひとつの地域の流れを追っていると、別の地域から速報が入ります。同じ時代に何が起き、どうつながったのかを確かめましょう。</p>
       </section>
       <nav class="menu" aria-label="メニュー">
-        <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>${DB.index.stages.length}ステージ公開中／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>全${DB.index.stages.length}ステージ中 ${readyStages().length}ステージ公開中／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
         <a class="btn" href="#/rush"><span class="menu-label">速報ラッシュ<small>速報問題だけを続けて復習</small></span><span aria-hidden="true">›</span></a>
         <a class="btn" href="#/table"><span class="menu-label">世界年表<small>学んだ出来事 ${learned}件</small></span><span aria-hidden="true">›</span></a>
         <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
@@ -249,14 +255,16 @@ async function viewStages() {
   await loadBase();
   const byEra = DB.index.eras.map(era => {
     const list = DB.index.stages.filter(s => s.era === era);
-    const items = list.length ? list.map(s => {
+    const items = list.map(s => {
+      if (!s.ready) return `<li><div class="stage-item soon"><span class="slice">${esc(s.slice)}</span><span>準備中</span><span></span></div></li>`;
       const rec = store.data.stages[s.id];
       const sc = rec ? `最高 ${rec.best}/9` : '未挑戦';
       return `<li><a class="stage-item" href="#/stage/${s.id}"><span class="slice">${esc(s.slice)}</span><span>${esc(s.title)}</span><span class="score">${sc}</span></a></li>`;
-    }).join('') : `<li><div class="stage-item soon"><span class="slice">—</span><span>準備中</span><span></span></div></li>`;
-    return `<section class="era"><h2>${esc(era)}<span>${list.length}ステージ</span></h2><ul class="stage-list">${items}</ul></section>`;
+    }).join('');
+    const nReady = list.filter(s => s.ready).length;
+    return `<section class="era"><h2>${esc(era)}<span>${list.length}ステージ${nReady ? `（公開 ${nReady}）` : ''}</span></h2><ul class="stage-list">${items}</ul></section>`;
   }).join('');
-  render(`<div><h1>ステージを選ぶ</h1><p class="muted small" style="margin-top:4px">試作版のため3ステージだけ公開しています。</p>${byEra}</div>`);
+  render(`<div><h1>ステージを選ぶ</h1><p class="muted small" style="margin-top:4px">全${DB.index.stages.length}ステージのうち、試作の${readyStages().length}ステージを公開しています。</p>${byEra}</div>`);
 }
 
 /* ---------- 画面：ステージ開始 ---------- */
@@ -328,7 +336,7 @@ function playStage(st) {
     const f = flow[state.pos];
     if (f.kind === 'bulletin') {
       setClock(st.slice, ' 速報');
-      showBulletin(f.b, progressBar(flow, state.pos), next);
+      showBulletin({ ...f.b, kind: kindText(st, f.b.kind) }, progressBar(flow, state.pos), next);
     } else {
       setClock(st.slice, ` ${f.label}`);
       showQuestion(f, progressBar(flow, state.pos), (ok) => {
@@ -642,7 +650,7 @@ async function viewRush() {
   setBack(() => go('#/')); setClock('速報ラッシュ'); setTicker('');
   await loadBase(); await loadAllStages(); await loadLand();
   const all = [];
-  DB.index.stages.forEach(s => DB.stages[s.id].bulletins.forEach(b => all.push({ st: DB.stages[s.id], b })));
+  readyStages().forEach(s => DB.stages[s.id].bulletins.forEach(b => all.push({ st: DB.stages[s.id], b })));
   const rec = store.data.rush;
   render(`<div class="stack">
     <h1>速報ラッシュ</h1>
@@ -666,7 +674,7 @@ function runRush(list) {
     }
     const { st, b } = list[i];
     setClock('速報ラッシュ', ` ${i + 1}/${list.length}`);
-    showBulletin({ ...b, kind: `${st.slice}　${b.kind}` }, progressBar(flow, i * 2), () => {
+    showBulletin({ ...b, kind: `${st.slice}　${kindText(st, b.kind)}` }, progressBar(flow, i * 2), () => {
       showQuestion({ sec: 'bulletin', label: `速報問題 ${i + 1}/${list.length}`, q: b.question }, progressBar(flow, i * 2 + 1),
         ok => { if (ok) score++; st.events.includes(b.event) && (store.data.learned[b.event] = true); },
         () => { i++; step(); });
@@ -680,7 +688,8 @@ async function viewTable() {
   setBack(() => go('#/')); setClock('世界年表'); setTicker('');
   await loadBase(); await loadAllStages();
   const learned = store.data.learned;
-  const allEv = Object.entries(DB.events);
+  const used = new Set(readyStages().flatMap(s => DB.stages[s.id].events));
+  const allEv = Object.entries(DB.events).filter(([id]) => used.has(id));
   const cents = [...new Set(allEv.map(([, e]) => century(e.year)))].sort((a, b) => a - b);
   const regs = DB.regions.order.filter(r => allEv.some(([, e]) => e.region === r));
   const got = allEv.filter(([id]) => learned[id]).length;

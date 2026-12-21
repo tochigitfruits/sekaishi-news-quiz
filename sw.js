@@ -1,10 +1,10 @@
 // オフラインでも遊べるようにするサービスワーカー
-const CACHE = 'snq-0.1.0';
+const CACHE = 'snq-0.2.0';
 const SHELL = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
   'data/sources.json', 'data/regions.json', 'data/events.json', 'data/links.json', 'data/land.json',
-  'data/stages/index.json', 'data/stages/c08.json', 'data/stages/c13.json', 'data/stages/c16.json'
+  'data/stages/index.json', 'data/stages/c08.json', 'data/stages/c13a.json', 'data/stages/c16a.json'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

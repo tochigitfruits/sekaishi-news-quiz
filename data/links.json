@@ -187,6 +187,102 @@
    "sources": [
     "wm-armada"
    ]
+  },
+  "l-chinggis-khwarazm": {
+   "from": "e-chinggis",
+   "to": "e-khwarazm",
+   "kind": "背景",
+   "text": "モンゴル高原を統一したチンギスは西へ兵を向けた。オトラルでの隊商殺害事件がきっかけとされる。",
+   "certainty": "定説",
+   "sources": [
+    "wm-khwarazm",
+    "wp-en-otrar"
+   ]
+  },
+  "l-jokyu-goseibai": {
+   "from": "e-jokyu",
+   "to": "e-goseibai",
+   "kind": "背景",
+   "text": "乱の後、幕府の地頭が西国に広がり、荘園領主との争いが増えたことが、式目を定めた背景の一つとされる。",
+   "certainty": "定説",
+   "sources": [
+    "kb-goseibai",
+    "kb-jokyu"
+   ]
+  },
+  "l-jinfall-karakorum": {
+   "from": "e-jinfall",
+   "to": "e-karakorum",
+   "kind": "背景",
+   "text": "金を滅ぼして中国北部を押さえたオゴデイは、モンゴル高原に帝国の都を整えた。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-karakorum"
+   ]
+  },
+  "l-luther-speyer": {
+   "from": "e-luther",
+   "to": "e-speyer",
+   "kind": "原因と結果",
+   "text": "ルター派がドイツの諸侯や都市に広がり、帝国議会はその扱いを決めなければならなくなった。",
+   "certainty": "定説",
+   "sources": [
+    "wm-speyer",
+    "wp-en-speyer1526"
+   ]
+  },
+  "l-charles-speyer": {
+   "from": "e-charles",
+   "to": "e-speyer",
+   "kind": "背景",
+   "text": "フランスとの戦争やオスマン帝国の進出で諸侯の協力を必要とした皇帝が、ルター派に強く出られなかったとする説明がある。要因は一つではない。",
+   "certainty": "説",
+   "sources": [
+    "wm-speyer",
+    "wp-en-speyer1526",
+    "whe-vienna1529"
+   ]
+  },
+  "l-vienna-charles": {
+   "from": "e-vienna",
+   "to": "e-charles",
+   "kind": "影響",
+   "text": "オスマン軍がハプスブルク家の都に迫り、皇帝は東からの脅威にも向き合うことになった。",
+   "certainty": "確認中",
+   "sources": [
+    "whe-vienna1529"
+   ]
+  },
+  "l-inca-potosi": {
+   "from": "e-inca",
+   "to": "e-potosi",
+   "kind": "背景",
+   "text": "インカ帝国を征服してアンデス高地を支配したスペインが、そこでポトシ銀山を開いた。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-potosi"
+   ]
+  },
+  "l-malacca-teppo": {
+   "from": "e-malacca",
+   "to": "e-teppo",
+   "kind": "背景",
+   "text": "アジアの海に進出したポルトガル人が、中国船に乗って種子島に来た。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-goa",
+    "kagoshima-teppo"
+   ]
+  },
+  "l-teppo-xavier": {
+   "from": "e-teppo",
+   "to": "e-xavier",
+   "kind": "背景",
+   "text": "ポルトガル人の来航が続くなかで、イエズス会の宣教師も日本に来た。",
+   "certainty": "確認中",
+   "sources": [
+    "kb-xavier"
+   ]
   }
  }
 }
