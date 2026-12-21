@@ -1,0 +1,192 @@
+{
+ "items": {
+  "l-setsudoshi-anshi": {
+   "from": "e-setsudoshi",
+   "to": "e-anshi",
+   "kind": "原因と結果",
+   "text": "大きな兵力を持つ節度使が生まれ、その一人の安禄山が反乱を起こした。",
+   "certainty": "定説",
+   "sources": [
+    "wm-anshi",
+    "wp-en-anlushan"
+   ]
+  },
+  "l-abbasid-talas": {
+   "from": "e-abbasid",
+   "to": "e-talas",
+   "kind": "背景",
+   "text": "成立直後のアッバース朝の軍が、西へ勢力を広げていた唐の軍と中央アジアでぶつかった。",
+   "certainty": "定説",
+   "sources": [
+    "wm-talas",
+    "kb-talas2"
+   ]
+  },
+  "l-talas-paper": {
+   "from": "e-talas",
+   "to": "e-paper",
+   "kind": "影響",
+   "text": "タラスで捕虜になった中国人が製紙法を伝えたと伝えられる。ただし、それ以前から中央アジアに紙があったとして疑う研究もある。",
+   "certainty": "説",
+   "sources": [
+    "kb-talas2",
+    "wp-en-talas",
+    "ebsco-paper"
+   ]
+  },
+  "l-anshi-uyghur": {
+   "from": "e-anshi",
+   "to": "e-uyghur",
+   "kind": "影響",
+   "text": "唐は反乱を自力で鎮められず、ウイグルの援軍に頼った。乱の後、唐は西域の支配を失い、ウイグルが強くなった。",
+   "certainty": "定説",
+   "sources": [
+    "kb-anshi",
+    "wm-anshi"
+   ]
+  },
+  "l-anshi-ryozei": {
+   "from": "e-anshi",
+   "to": "e-ryozei",
+   "kind": "原因と結果",
+   "text": "乱の後、それまでの租調庸の仕組みをやめ、資産に応じて課税する両税法に改めた。",
+   "certainty": "定説",
+   "sources": [
+    "wm-anshi",
+    "wm-ryozei",
+    "kb-ryozei"
+   ]
+  },
+  "l-kaigen-ganjin": {
+   "from": "e-kaigen",
+   "to": "e-ganjin",
+   "kind": "背景",
+   "text": "唐の文化と仏教が最も栄えたころ、日本は遣唐使を通じて僧を招き、鑑真が来日した。",
+   "certainty": "確認中",
+   "sources": [
+    "kb-ganjin"
+   ]
+  },
+  "l-wahlstatt-carpini": {
+   "from": "e-wahlstatt",
+   "to": "e-carpini",
+   "kind": "影響",
+   "text": "モンゴル軍の侵入でヨーロッパは大きな恐怖に包まれ、教皇はモンゴルの事情を探るために使節を送った。",
+   "certainty": "定説",
+   "sources": [
+    "wm-carpini",
+    "wp-en-carpini"
+   ]
+  },
+  "l-carpini-rubruck": {
+   "from": "e-carpini",
+   "to": "e-rubruck",
+   "kind": "影響",
+   "text": "モンゴルとの往来が続き、修道士たちの旅行記がヨーロッパにモンゴルの姿を伝えた。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-rubruck"
+   ]
+  },
+  "l-baghdad-ainjalut": {
+   "from": "e-baghdad1258",
+   "to": "e-ainjalut",
+   "kind": "原因と結果",
+   "text": "バグダードを落としてシリアに進んだモンゴル軍を、マムルーク朝が破り、西への進出はここで止まった。",
+   "certainty": "定説",
+   "sources": [
+    "wp-en-ainjalut",
+    "aramco-ainjalut",
+    "wm-ainjalut"
+   ]
+  },
+  "l-yuan-bunei": {
+   "from": "e-yuan",
+   "to": "e-bunei",
+   "kind": "原因と結果",
+   "text": "フビライは高麗を通じて日本に通好を求め、返書がなかったため、元・高麗の軍を送った。",
+   "certainty": "定説",
+   "sources": [
+    "nat-arch-genko",
+    "kb-genko"
+   ]
+  },
+  "l-yuan-polo": {
+   "from": "e-yuan",
+   "to": "e-polo",
+   "kind": "影響",
+   "text": "モンゴルがユーラシアの東西を一つの支配の下に置いたことで、ヨーロッパの商人が元の都まで旅できた。",
+   "certainty": "確認中",
+   "sources": [
+    "whe-polo"
+   ]
+  },
+  "l-yuan-songfall": {
+   "from": "e-yuan",
+   "to": "e-songfall",
+   "kind": "原因と結果",
+   "text": "元は南へ攻め進み、臨安を落として南宋を滅ぼした。",
+   "certainty": "定説",
+   "sources": [
+    "wm-kublai",
+    "wp-en-yuan"
+   ]
+  },
+  "l-potosi-manila": {
+   "from": "e-potosi",
+   "to": "e-manila",
+   "kind": "影響",
+   "text": "アメリカ大陸の銀はアカプルコからマニラを経て中国にも流れ込んだ。",
+   "certainty": "定説",
+   "sources": [
+    "wm-potosi",
+    "loc-manila",
+    "encyc-manila"
+   ]
+  },
+  "l-manila-ichijo": {
+   "from": "e-manila",
+   "to": "e-ichijo",
+   "kind": "背景",
+   "text": "外国の銀の流入が、明で税を銀で納める仕組みが広まった背景の一つとされる。ただし、銀納化が先で銀の輸入を増やしたとする見方や、国内の事情を重く見る見方もある。",
+   "certainty": "説",
+   "sources": [
+    "kb-ichijo",
+    "wp-en-singlewhip",
+    "mit-perdue",
+    "whe-ming-tax"
+   ]
+  },
+  "l-haibuki-ichijo": {
+   "from": "e-haibuki",
+   "to": "e-ichijo",
+   "kind": "背景",
+   "text": "増産された日本の銀も、ポルトガル商人などを通じて中国の商品と交換された。",
+   "certainty": "定説",
+   "sources": [
+    "mlit-iwami",
+    "unesco-iwami"
+   ]
+  },
+  "l-tenochtitlan-potosi": {
+   "from": "e-tenochtitlan",
+   "to": "e-potosi",
+   "kind": "背景",
+   "text": "アステカやインカの征服で広い植民地を得たスペインは、その地で大きな銀山を開いた。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-potosi"
+   ]
+  },
+  "l-lepanto-armada": {
+   "from": "e-lepanto",
+   "to": "e-armada",
+   "kind": "背景",
+   "text": "地中海でオスマン帝国と争ったスペインは、大西洋ではイギリスとも争うようになった。",
+   "certainty": "確認中",
+   "sources": [
+    "wm-armada"
+   ]
+  }
+ }
+}

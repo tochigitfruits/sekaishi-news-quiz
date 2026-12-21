@@ -1,0 +1,785 @@
+// クイズ！世界史ニュース速報
+// ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
+
+const APP_VERSION = '0.1.0';
+const STORE_KEY = 'snq-v1';
+const $app = document.getElementById('app');
+const $clock = document.getElementById('bandClock');
+const $back = document.getElementById('bandBack');
+const $telop = document.getElementById('telopLayer');
+
+/* ---------- 記録 ---------- */
+const store = {
+  data: null,
+  load() {
+    try { this.data = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { this.data = {}; }
+    this.data.settings ??= { sound: true, reduceMotion: false };
+    this.data.stages ??= {};
+    this.data.learned ??= {};
+    this.data.rush ??= { best: 0, plays: 0 };
+    return this.data;
+  },
+  save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(this.data)); return true; } catch { return false; }
+  },
+  reset() { localStorage.removeItem(STORE_KEY); this.load(); }
+};
+store.load();
+applyMotionSetting();
+
+function applyMotionSetting() {
+  document.documentElement.classList.toggle('reduce-motion', !!store.data.settings.reduceMotion);
+}
+function motionReduced() {
+  return store.data.settings.reduceMotion || matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+/* ---------- 効果音（コードで生成） ---------- */
+const sound = {
+  ctx: null,
+  ensure() {
+    if (!store.data.settings.sound) return null;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!this.ctx) this.ctx = new AC();
+    if (this.ctx.state === 'suspended') this.ctx.resume();
+    return this.ctx;
+  },
+  tone(freq, start, dur, { type = 'sine', gain = 0.18, attack = 0.01 } = {}) {
+    const c = this.ctx; if (!c) return;
+    const t0 = c.currentTime + start;
+    const o = c.createOscillator(); const g = c.createGain();
+    o.type = type; o.frequency.setValueAtTime(freq, t0);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(gain, t0 + attack);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g).connect(c.destination);
+    o.start(t0); o.stop(t0 + dur + 0.05);
+  },
+  // 柔らかいベル風の音（基音＋倍音）
+  bell(freq, start, dur, gain = 0.16) {
+    this.tone(freq, start, dur, { gain });
+    this.tone(freq * 2.01, start, dur * 0.6, { gain: gain * 0.35 });
+  },
+  bulletin() {
+    if (!this.ensure()) return;
+    // 3音の上行＋余韻。既存の放送で使われる音型は避け、間隔の広い素朴な音型にしている
+    this.bell(659.25, 0.00, 0.9);
+    this.bell(987.77, 0.22, 0.9);
+    this.bell(1318.5, 0.44, 1.4, 0.13);
+  },
+  correct() {
+    if (!this.ensure()) return;
+    this.bell(784, 0, 0.35, 0.14); this.bell(1046.5, 0.11, 0.55, 0.14);
+  },
+  wrong() {
+    if (!this.ensure()) return;
+    this.tone(196, 0, 0.32, { type: 'triangle', gain: 0.16 });
+    this.tone(174.6, 0.14, 0.4, { type: 'triangle', gain: 0.14 });
+  },
+  tap() {
+    if (!this.ensure()) return;
+    this.tone(1200, 0, 0.05, { gain: 0.05 });
+  }
+};
+
+/* ---------- データ ---------- */
+const DB = { sources: null, regions: null, events: null, links: null, index: null, stages: {}, land: null };
+async function getJSON(path) {
+  const r = await fetch(path, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(`${path} を読み込めませんでした（${r.status}）`);
+  return r.json();
+}
+async function loadBase() {
+  if (DB.index) return;
+  const [sources, regions, events, links, index] = await Promise.all([
+    getJSON('data/sources.json'), getJSON('data/regions.json'), getJSON('data/events.json'),
+    getJSON('data/links.json'), getJSON('data/stages/index.json')
+  ]);
+  Object.assign(DB, { sources, regions, events: events.items, links: links.items, index });
+}
+async function loadStage(id) {
+  if (!DB.stages[id]) DB.stages[id] = await getJSON(`data/stages/${id}.json`);
+  return DB.stages[id];
+}
+async function loadAllStages() { await Promise.all(DB.index.stages.map(s => loadStage(s.id))); }
+async function loadLand() { if (!DB.land) DB.land = (await getJSON('data/land.json')).d; return DB.land; }
+
+const region = id => DB.regions.items[id] || { name: id, color: '#666' };
+const ev = id => DB.events[id];
+const lk = id => DB.links[id];
+
+/* ---------- 小道具 ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const KEYS = ['ア', 'イ', 'ウ', 'エ'];
+const MAPKEYS = ['A', 'B', 'C', 'D'];
+function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+function yearText(y) { return y < 0 ? `前${-y}年` : `${y}年`; }
+function century(y) { return y < 0 ? -Math.ceil(-y / 100) : Math.ceil(y / 100); }
+function centuryText(c) { return c < 0 ? `前${-c}世紀` : `${c}世紀`; }
+function setClock(main, sub = '') { $clock.innerHTML = main ? `<b>${esc(main)}</b>${esc(sub)}` : ''; }
+function setBack(handler) {
+  $back.hidden = !handler;
+  $back.onclick = handler || null;
+}
+function render(html) {
+  $app.innerHTML = html;
+  window.scrollTo(0, 0);
+  $app.focus({ preventScroll: true });
+}
+function setTicker(text) {
+  document.querySelector('.ticker')?.remove();
+  document.body.classList.toggle('has-ticker', !!text);
+  if (!text) return;
+  const t = document.createElement('div');
+  t.className = 'ticker'; t.setAttribute('aria-hidden', 'true');
+  t.innerHTML = `<span>${esc(text)}</span>`;
+  document.body.appendChild(t);
+}
+
+// 問題の確認状況：根拠の出来事・つながりから決める
+function questionStatus(q) {
+  if (q.status) return q.status;
+  const evs = (q.events || []).map(ev).filter(Boolean);
+  const lks = (q.links || []).map(lk).filter(Boolean);
+  if (evs.some(e => e.status !== '確認済み') || lks.some(l => l.certainty === '確認中')) return '確認中';
+  if (lks.some(l => l.certainty === '説')) return '諸説あり';
+  return '確認済み';
+}
+function statusBadge(st) {
+  if (st === '確認中') return '<span class="badge badge-wait">確認中</span>';
+  if (st === '諸説あり') return '<span class="badge badge-theory">諸説あり</span>';
+  return '';
+}
+
+function sourceItems(ids) {
+  return ids.map(id => {
+    const s = DB.sources.items[id]; if (!s) return '';
+    const works = s.works ? `（${s.works.join('、')}）` : '';
+    return `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.site)}「${esc(s.title)}」</a>${esc(works)}</li>`;
+  }).join('');
+}
+function evidenceBlock(q) {
+  const evs = (q.events || []).map(id => [id, ev(id)]).filter(x => x[1]);
+  const lks = (q.links || []).map(id => lk(id)).filter(Boolean);
+  const evHtml = evs.map(([, e]) => `
+    <div class="src-ev">
+      <div><span class="yr">${esc(e.yearLabel || yearText(e.year))}</span>${esc(e.headline)} ${e.status !== '確認済み' ? statusBadge('確認中') : ''}</div>
+      ${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}
+      <ul class="src-list">${sourceItems(e.sources)}</ul>
+    </div>`).join('');
+  const lkHtml = lks.map(l => `
+    <div class="src-ev">
+      <div><span class="yr">${esc(l.kind)}</span>${esc(ev(l.from)?.headline)} → ${esc(ev(l.to)?.headline)} ${l.certainty === '説' ? statusBadge('諸説あり') : l.certainty === '確認中' ? statusBadge('確認中') : ''}</div>
+      <div class="small">${esc(l.text)}</div>
+      <ul class="src-list">${sourceItems(l.sources)}</ul>
+    </div>`).join('');
+  return `<details class="src"><summary>根拠と出典</summary>${evHtml}${lkHtml}</details>`;
+}
+
+/* ---------- 地図 ---------- */
+function viewBox(view) {
+  const [lo1, la1, lo2, la2] = view;
+  return [lo1 + 180, 90 - la2, lo2 - lo1, la2 - la1];
+}
+const px = (lat, lon) => [lon + 180, 90 - lat];
+function graticule(vb) {
+  let s = '';
+  for (let lon = -180; lon <= 180; lon += 30) s += `M${lon + 180} 0V180`;
+  for (let lat = -60; lat <= 60; lat += 30) s += `M0 ${90 - lat}H360`;
+  return `<path class="grat" d="${s}" stroke-width="${vb[2] / 900}"/>`;
+}
+function mapSVG({ view, markers = [], events = [], arcs = [], label }) {
+  const vb = viewBox(view); const w = vb[2];
+  const r = w / 55, hit = w / 18, fs = w / 34;
+  const marks = markers.map((m, i) => {
+    const [x, y] = px(m.lat, m.lon);
+    return `<g class="mk" data-i="${i}" role="button" tabindex="0" aria-label="${esc(m.aria || MAPKEYS[i])}">
+      <circle class="hit" cx="${x}" cy="${y}" r="${hit}"/>
+      <circle class="dot" cx="${x}" cy="${y}" r="${r * 1.35}" stroke-width="${r / 4}"/>
+      <text x="${x}" y="${y}" font-size="${fs}">${esc(m.key)}</text>
+      ${m.label ? `<text class="lbl" x="${x}" y="${y - r * 2.6}" font-size="${fs * 0.95}" stroke-width="${fs / 5}" style="fill:var(--c-text)">${esc(m.label)}</text>` : ''}
+    </g>`;
+  }).join('');
+  const arcHtml = arcs.map(a => {
+    const [x1, y1] = px(a.from.lat, a.from.lon), [x2, y2] = px(a.to.lat, a.to.lon);
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - Math.hypot(x2 - x1, y2 - y1) * 0.25;
+    return `<path class="arc ${a.cls || ''}" d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" stroke-width="${w / 220}" marker-end="url(#ah)"/>`;
+  }).join('');
+  const evHtml = events.map((e, i) => {
+    const [x, y] = px(e.lat, e.lon);
+    return `<circle class="ev" cx="${x}" cy="${y}" r="${r * 1.2}" stroke-width="${r / 4}"/><text class="evn" x="${x}" y="${y}" font-size="${fs * 0.8}">${i + 1}</text>`;
+  }).join('');
+  return `<svg viewBox="${vb.join(' ')}" role="img" aria-label="${esc(label || '地図')}" preserveAspectRatio="xMidYMid meet">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+    <rect x="0" y="0" width="360" height="180" fill="#dfe6ea"/>
+    ${graticule(vb)}
+    <path class="land" d="${DB.land}" stroke-width="${w / 700}"/>
+    ${arcHtml}${evHtml}${marks}
+  </svg>`;
+}
+
+/* ---------- 画面：ホーム ---------- */
+async function viewHome() {
+  setBack(null); setClock(''); setTicker('');
+  await loadBase();
+  const done = Object.keys(store.data.stages).length;
+  const learned = Object.keys(store.data.learned).length;
+  render(`
+    <div class="stack">
+      <section class="home-title">
+        <div class="kicker">同じ時代、世界のどこかで</div>
+        <h1>クイズ！<br>世界史ニュース速報</h1>
+        <p>ひとつの地域の流れを追っていると、別の地域から速報が入ります。同じ時代に何が起き、どうつながったのかを確かめましょう。</p>
+      </section>
+      <nav class="menu" aria-label="メニュー">
+        <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>${DB.index.stages.length}ステージ公開中／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn" href="#/rush"><span class="menu-label">速報ラッシュ<small>速報問題だけを続けて復習</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn" href="#/table"><span class="menu-label">世界年表<small>学んだ出来事 ${learned}件</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
+        <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
+      </nav>
+      <p class="small muted">試作版 ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
+    </div>`);
+}
+
+/* ---------- 画面：ステージ一覧 ---------- */
+async function viewStages() {
+  setBack(() => go('#/')); setClock('ステージ'); setTicker('');
+  await loadBase();
+  const byEra = DB.index.eras.map(era => {
+    const list = DB.index.stages.filter(s => s.era === era);
+    const items = list.length ? list.map(s => {
+      const rec = store.data.stages[s.id];
+      const sc = rec ? `最高 ${rec.best}/9` : '未挑戦';
+      return `<li><a class="stage-item" href="#/stage/${s.id}"><span class="slice">${esc(s.slice)}</span><span>${esc(s.title)}</span><span class="score">${sc}</span></a></li>`;
+    }).join('') : `<li><div class="stage-item soon"><span class="slice">—</span><span>準備中</span><span></span></div></li>`;
+    return `<section class="era"><h2>${esc(era)}<span>${list.length}ステージ</span></h2><ul class="stage-list">${items}</ul></section>`;
+  }).join('');
+  render(`<div><h1>ステージを選ぶ</h1><p class="muted small" style="margin-top:4px">試作版のため3ステージだけ公開しています。</p>${byEra}</div>`);
+}
+
+/* ---------- 画面：ステージ開始 ---------- */
+async function viewStageIntro(id) {
+  await loadBase();
+  const [st] = await Promise.all([loadStage(id), loadLand()]);
+  setBack(() => go('#/stages')); setClock(st.slice, ' の世界'); setTicker('');
+  const chips = st.lanes.map(r => `<li class="chip" style="--rc:${region(r).color}"><i></i>${esc(region(r).name)}</li>`).join('');
+  render(`
+    <div class="stack">
+      <div class="kicker">${esc(st.era)}</div>
+      <div class="intro-slice">${esc(st.slice)}</div>
+      <h1>${esc(st.title)}</h1>
+      <p>${esc(st.lead)}</p>
+      <div><div class="kicker" style="margin-bottom:6px">登場する地域</div><ul class="chips">${chips}</ul></div>
+      <div>
+        <div class="kicker">番組の流れ</div>
+        <ol class="steps">
+          <li>${esc(region(st.main.region).name)}の流れを追う主問題（5問）</li>
+          <li>途中で2回、別の地域からニュース速報（各1問）</li>
+          <li>主問題と速報のつながりを問う問題（2問）</li>
+          <li>年表と地図で、同時に起きたことと、その後を確かめる</li>
+        </ol>
+      </div>
+      <div class="sticky-foot"><button class="btn btn-primary" id="start" type="button">放送開始</button></div>
+    </div>`);
+  document.getElementById('start').onclick = () => { sound.ensure(); sound.tap(); playStage(st); };
+}
+
+/* ---------- 出題の流れ ---------- */
+function buildFlow(st) {
+  const flow = [];
+  const mq = st.main.questions;
+  mq.forEach((q, i) => {
+    flow.push({ kind: 'q', sec: 'main', label: `主問題 ${i + 1}/5`, q });
+    const b = st.bulletins.find(b => b.after === i + 1);
+    if (b) { flow.push({ kind: 'bulletin', b }); flow.push({ kind: 'q', sec: 'bulletin', label: '速報問題', q: b.question }); }
+  });
+  st.connections.forEach((q, i) => flow.push({ kind: 'q', sec: 'link', label: `つながり問題 ${i + 1}/2`, q }));
+  return flow;
+}
+
+function progressBar(flow, pos) {
+  return `<div class="progress" aria-hidden="true">${flow.map((f, i) =>
+    `<span class="${f.kind === 'bulletin' ? 'bul ' : ''}${i < pos ? 'done' : i === pos ? 'now' : ''}"></span>`).join('')}</div>`;
+}
+
+function playStage(st) {
+  const flow = buildFlow(st);
+  const state = { pos: 0, score: 0, total: flow.filter(f => f.kind === 'q').length, results: [] };
+  setTicker(`${st.slice}の世界　${st.lanes.map(r => region(r).name).join('／')}　${st.lead}`);
+  const quit = () => {
+    const bar = document.getElementById('quitBar');
+    if (bar) { bar.remove(); return; }
+    $app.insertAdjacentHTML('afterbegin', `<div class="confirm-bar stack-s" id="quitBar" role="alertdialog" aria-label="中断の確認">
+      <p>このステージを中断して一覧に戻りますか。途中の結果は保存されません。</p>
+      <div class="btn-row"><button class="btn btn-quiet" type="button" id="qNo">続ける</button><button class="btn btn-primary" type="button" id="qYes">中断する</button></div></div>`);
+    document.getElementById('qNo').onclick = () => document.getElementById('quitBar').remove();
+    document.getElementById('qYes').onclick = () => go('#/stages');
+    document.getElementById('qNo').focus();
+  };
+  setBack(quit);
+  const next = () => {
+    state.pos++;
+    if (state.pos >= flow.length) return finishStage(st, state);
+    step();
+  };
+  const step = () => {
+    const f = flow[state.pos];
+    if (f.kind === 'bulletin') {
+      setClock(st.slice, ' 速報');
+      showBulletin(f.b, progressBar(flow, state.pos), next);
+    } else {
+      setClock(st.slice, ` ${f.label}`);
+      showQuestion(f, progressBar(flow, state.pos), (ok) => {
+        if (ok) state.score++;
+        state.results.push({ id: f.q.id, ok });
+      }, next);
+    }
+  };
+  step();
+}
+
+/* ---------- 速報 ---------- */
+function showBulletin(b, bar, onNext) {
+  const r = region(b.region);
+  const e = ev(b.event);
+  render(`${bar}
+    <article class="bulletin" aria-labelledby="bh">
+      <div class="bulletin-top"><span>ニュース速報</span><small>${esc(r.name)}</small></div>
+      <div class="bulletin-body">
+        <div class="bulletin-kind">${esc(b.kind)}</div>
+        <h2 class="bulletin-head" id="bh">${esc(b.headline)}</h2>
+        <p class="bulletin-text">${esc(b.body)}</p>
+        <div class="bulletin-meta"><span>${esc(e?.yearLabel || '')}</span><span>${esc(e?.place?.name || '')}</span></div>
+      </div>
+    </article>
+    <div class="sticky-foot"><button class="btn btn-red" type="button" id="toQ">速報問題へ</button></div>`);
+  sound.bulletin();
+  if (!motionReduced()) {
+    $telop.innerHTML = `<div class="telop"><div class="telop-bar"><div class="telop-tag">速報</div><div class="telop-head">${esc(b.headline)}</div></div></div>`;
+    setTimeout(() => { $telop.innerHTML = ''; }, 2600);
+  }
+  const btn = document.getElementById('toQ');
+  btn.onclick = () => { $telop.innerHTML = ''; sound.tap(); onNext(); };
+}
+
+/* ---------- 出題 ---------- */
+function showQuestion(f, bar, onAnswer, onNext) {
+  const q = f.q;
+  const st = questionStatus(q);
+  const secCls = f.sec === 'bulletin' ? 'sec-bulletin' : f.sec === 'link' ? 'sec-link' : '';
+  const head = `${bar}
+    <div class="q-head"><span class="q-sec ${secCls}">${esc(f.label)}</span>
+      <span class="badge badge-level">${esc(q.level || '標準')}</span>${statusBadge(st)}</div>
+    <p class="q-prompt" id="qp">${esc(q.prompt)}</p>`;
+  let answered = false;
+  const finish = (ok) => {
+    if (answered) return; answered = true;
+    ok ? sound.correct() : sound.wrong();
+    onAnswer(ok);
+    const fb = document.getElementById('fb');
+    fb.className = `feedback ${ok ? 'ok' : 'ng'}`;
+    fb.innerHTML = `<p class="verdict">${ok ? '正解' : '不正解'}</p>
+      <p style="margin-top:6px">${esc(q.explain)}</p>
+      ${st === '確認中' ? '<p class="small" style="margin-top:6px;color:var(--c-warn)">この問題の根拠には、まだ複数の資料で確かめられていない内容が含まれます。</p>' : ''}
+      ${st === '諸説あり' ? '<p class="small muted" style="margin-top:6px">この問題に関わる因果関係は、研究者の間で見方が分かれています。</p>' : ''}
+      ${evidenceBlock(q)}
+      <div style="margin-top:var(--sp-4)"><button class="btn btn-primary" type="button" id="nx">次へ</button></div>`;
+    fb.hidden = false;
+    const nx = document.getElementById('nx');
+    nx.onclick = () => { sound.tap(); onNext(); };
+    fb.scrollIntoView({ behavior: motionReduced() ? 'auto' : 'smooth', block: 'nearest' });
+    nx.focus({ preventScroll: true });
+  };
+  const fbBox = `<section id="fb" hidden aria-live="polite"></section>`;
+
+  if (q.type === 'choice') {
+    const order = shuffle(q.choices.map((c, i) => i));
+    render(`${head}<ul class="choices" role="list">${order.map((ci, k) =>
+      `<li><button class="choice" type="button" data-ci="${ci}"><span class="key">${KEYS[k]}</span><span>${esc(q.choices[ci])}</span></button></li>`).join('')}</ul>${fbBox}`);
+    $app.querySelectorAll('.choice').forEach(btn => btn.onclick = () => {
+      const ci = +btn.dataset.ci; const ok = ci === q.answer;
+      $app.querySelectorAll('.choice').forEach(b => {
+        b.disabled = true;
+        if (+b.dataset.ci === q.answer) b.classList.add('is-correct');
+      });
+      if (!ok) btn.classList.add('is-wrong');
+      finish(ok);
+    });
+  } else if (q.type === 'map') {
+    const order = shuffle(q.options.map((o, i) => i));
+    const markers = order.map((oi, k) => ({ ...q.options[oi], key: MAPKEYS[k], aria: `${MAPKEYS[k]}の地点`, label: '' }));
+    const view = q.view || autoView(q.options);
+    render(`${head}<div class="map" id="qmap">${mapSVG({ view, markers, label: '選択肢の地点を示した地図' })}</div>
+      <div class="map-keys">${order.map((oi, k) => `<button class="choice" type="button" data-k="${k}" data-oi="${oi}">${MAPKEYS[k]}</button>`).join('')}</div>${fbBox}`);
+    const choose = (k) => {
+      if (answered) return;
+      const oi = order[k]; const ok = oi === q.answer;
+      const ck = order.indexOf(q.answer);
+      // 正解・不正解を地図に表示し、地名を出す
+      const done = markers.map((m, i) => ({ ...m, label: q.options[order[i]].label }));
+      document.getElementById('qmap').innerHTML = mapSVG({ view, markers: done, label: '答えを示した地図' });
+      document.querySelectorAll('#qmap .mk').forEach((g, i) => {
+        if (i === ck) g.classList.add('is-correct');
+        else if (i === k && !ok) g.classList.add('is-wrong');
+        g.removeAttribute('tabindex');
+      });
+      $app.querySelectorAll('.map-keys .choice').forEach((b, i) => {
+        b.disabled = true;
+        b.textContent = `${MAPKEYS[i]} ${q.options[order[i]].label}`;
+        if (i === ck) b.classList.add('is-correct'); else if (i === k && !ok) b.classList.add('is-wrong');
+      });
+      finish(ok);
+    };
+    $app.querySelectorAll('.map-keys .choice').forEach(b => b.onclick = () => choose(+b.dataset.k));
+    $app.querySelectorAll('#qmap .mk').forEach(g => {
+      g.onclick = () => choose(+g.dataset.i);
+      g.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(+g.dataset.i); } };
+    });
+  } else if (q.type === 'order') {
+    const correct = q.items.map((it, i) => i); // データは古い順で持つ
+    const pool = shuffle(correct);
+    let picked = [];
+    const draw = () => {
+      const slots = q.items.map((_, i) => {
+        const it = picked[i] != null ? q.items[picked[i]] : null;
+        return `<li class="order-slot ${it ? 'filled' : ''}"><span class="num">${i + 1}</span>${it ? `<button type="button" data-rm="${i}" aria-label="${esc(it.label)}を外す">${esc(it.label)}</button>` : '<span>ここに入る出来事を下から選ぶ</span>'}</li>`;
+      }).join('');
+      const rest = pool.filter(i => !picked.includes(i));
+      const html = `${head}<ol class="order-slots" aria-label="選んだ順">${slots}</ol>
+        <ul class="choices order-pool" role="list">${rest.map(i => `<li><button class="choice" type="button" data-pk="${i}">${esc(q.items[i].label)}</button></li>`).join('')}</ul>
+        <div class="btn-row" style="margin-top:var(--sp-3)"><button class="btn btn-quiet" type="button" id="oReset" ${picked.length ? '' : 'disabled'}>やり直す</button>
+        <button class="btn btn-primary" type="button" id="oCheck" ${picked.length === q.items.length ? '' : 'disabled'}>答え合わせ</button></div>${fbBox}`;
+      render(html);
+      $app.querySelectorAll('[data-pk]').forEach(b => b.onclick = () => { sound.tap(); picked.push(+b.dataset.pk); draw(); });
+      $app.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { picked.splice(+b.dataset.rm, 1); draw(); });
+      document.getElementById('oReset').onclick = () => { picked = []; draw(); };
+      document.getElementById('oCheck').onclick = () => {
+        const ok = picked.every((v, i) => v === correct[i]);
+        const slotsEl = $app.querySelectorAll('.order-slot');
+        slotsEl.forEach((li, i) => {
+          const it = q.items[picked[i]];
+          li.classList.add(picked[i] === correct[i] ? 'ok' : 'ng');
+          li.innerHTML = `<span class="num">${i + 1}</span><span>${esc(it.label)}<span class="yr">${esc(yearText(it.year))}</span></span>`;
+        });
+        document.getElementById('oReset').disabled = true;
+        document.getElementById('oCheck').disabled = true;
+        const right = q.items.map(it => `${it.label}（${yearText(it.year)}）`).join(' → ');
+        finish(ok);
+        if (!ok) document.querySelector('#fb .verdict').insertAdjacentHTML('afterend', `<p class="small" style="margin-top:4px">正しい順：${esc(right)}</p>`);
+      };
+    };
+    draw();
+  }
+}
+
+function autoView(points) {
+  const lats = points.map(p => p.lat), lons = points.map(p => p.lon);
+  let [lo1, lo2, la1, la2] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
+  const padX = Math.max(12, (lo2 - lo1) * 0.25), padY = Math.max(10, (la2 - la1) * 0.3);
+  lo1 -= padX; lo2 += padX; la1 -= padY; la2 += padY;
+  // 縦横比が横長になりすぎないようにする（縦画面向け）
+  const w = lo2 - lo1, h = la2 - la1;
+  if (w / h > 1.6) { const add = (w / 1.6 - h) / 2; la1 -= add; la2 += add; }
+  return [Math.max(-180, lo1), Math.max(-85, la1), Math.min(180, lo2), Math.min(85, la2)];
+}
+
+/* ---------- まとめ ---------- */
+function finishStage(st, state) {
+  const rec = store.data.stages[st.id] || { plays: 0, best: 0 };
+  rec.plays++; rec.best = Math.max(rec.best, state.score); rec.last = state.score; rec.date = new Date().toISOString().slice(0, 10);
+  store.data.stages[st.id] = rec;
+  st.events.forEach(id => { store.data.learned[id] = true; });
+  const saved = store.save();
+  setBack(() => go('#/stages')); setTicker('');
+  viewSummary(st, state, saved);
+}
+
+async function viewSummary(st, state, saved = true) {
+  await loadLand();
+  setClock(st.slice, ' まとめ');
+  const scoreHtml = state ? `<div class="score-box"><b>${state.score}</b><span>/ ${state.total} 問正解</span></div>` : '';
+  const evs = st.events.map(id => ({ id, ...ev(id) }));
+  const links = st.links.map(id => ({ id, ...lk(id) }));
+  render(`
+    <div class="stack">
+      ${scoreHtml}
+      ${saved ? '' : '<p class="confirm-bar small">記録を端末に保存できませんでした。プライベートブラウズでは保存されないことがあります。</p>'}
+      <div><div class="kicker">${esc(st.slice)}　まとめ</div><h1>${esc(st.title)}</h1></div>
+      <p>${esc(st.summary.together)}</p>
+      <div class="tabs" role="tablist">
+        <button role="tab" type="button" id="tabTl" aria-selected="true" aria-controls="panel">年表</button>
+        <button role="tab" type="button" id="tabMap" aria-selected="false" aria-controls="panel">地図</button>
+      </div>
+      <div id="panel" role="tabpanel"></div>
+      <section class="stack-s">
+        <h2>つながり</h2>
+        <ul class="links-list">${links.map(l => `<li>
+          <div class="link-ends">${esc(ev(l.from).headline)}<span class="arr" aria-label="から">→</span>${esc(ev(l.to).headline)}</div>
+          <div style="margin:4px 0"><span class="badge badge-kind">${esc(l.kind)}</span> ${l.certainty === '説' ? statusBadge('諸説あり') : l.certainty === '確認中' ? statusBadge('確認中') : ''}</div>
+          <p>${esc(l.text)}</p></li>`).join('')}</ul>
+      </section>
+      <section class="stack-s"><h2>その後</h2><p>${esc(st.summary.after)}</p></section>
+      <details class="src"><summary>このステージの出典（${countSources(st)}件）</summary>
+        ${evs.map(e => `<div class="src-ev"><div><span class="yr">${esc(e.yearLabel)}</span>${esc(e.headline)}</div>${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}<ul class="src-list">${sourceItems(e.sources)}</ul></div>`).join('')}
+        <p class="small muted" style="margin-top:8px">確認日：${esc(DB.sources.checked)}</p>
+      </details>
+      <div class="btn-row"><a class="btn btn-quiet" href="#/stage/${st.id}">もう一度</a><a class="btn btn-primary" href="#/stages">ステージ一覧</a></div>
+    </div>`);
+  const panel = document.getElementById('panel');
+  const tabs = { tl: document.getElementById('tabTl'), map: document.getElementById('tabMap') };
+  const show = (which) => {
+    tabs.tl.setAttribute('aria-selected', which === 'tl'); tabs.map.setAttribute('aria-selected', which === 'map');
+    if (which === 'tl') renderTimeline(panel, st); else renderSummaryMap(panel, st);
+  };
+  tabs.tl.onclick = () => show('tl'); tabs.map.onclick = () => show('map');
+  show('tl');
+}
+function countSources(st) {
+  const s = new Set();
+  st.events.forEach(id => ev(id).sources.forEach(x => s.add(x)));
+  st.links.forEach(id => lk(id).sources.forEach(x => s.add(x)));
+  return s.size;
+}
+
+const KIND_CLASS = { '原因と結果': 'k-cause', '影響': 'k-effect', '背景': 'k-bg' };
+function legendHtml() {
+  return `<div class="legend tl-legend">
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#13263f" stroke-width="2"/></svg>原因と結果</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#b3261e" stroke-width="2"/></svg>影響</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#7b828c" stroke-width="2"/></svg>背景</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#13263f" stroke-width="2" stroke-dasharray="6 4"/></svg>諸説あり</span>
+    <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4H29" stroke="#a4a9b0" stroke-width="2" stroke-dasharray="2 4"/></svg>確認中</span>
+  </div>`;
+}
+
+function renderTimeline(panel, st) {
+  const lanes = st.lanes;
+  const evs = st.events.map(id => ({ id, ...ev(id) })).sort((a, b) => a.year - b.year);
+  const years = [...new Set(evs.map(e => e.year))];
+  const rows = years.map(y => `<div class="tl-row"><div class="tl-year">${esc(y)}</div>${lanes.map(r => {
+    const here = evs.filter(e => e.year === y && e.region === r);
+    return `<div class="tl-cell">${here.map(e => `<button class="tl-ev" type="button" data-ev="${e.id}" aria-pressed="false" style="--rc:${region(e.region).color}"><span class="dot"></span><span>${esc(e.headline)}</span></button>`).join('')}</div>`;
+  }).join('')}</div>`).join('');
+  const lanesMissing = evs.filter(e => !lanes.includes(e.region));
+  panel.innerHTML = `
+    <div class="tl" id="tl" style="--lanes:${lanes.length}">
+      <div class="tl-head"><div></div>${lanes.map(r => `<div style="--rc:${region(r).color}">${esc(region(r).name)}</div>`).join('')}</div>
+      <div class="tl-body" style="position:relative">${rows}<svg class="tl-links" id="tlLinks" aria-hidden="true"></svg></div>
+    </div>
+    ${legendHtml()}
+    ${lanesMissing.length ? `<p class="small muted">年表の列にない地域：${lanesMissing.map(e => esc(e.headline)).join('、')}</p>` : ''}
+    <div id="evDetail" class="ev-detail" style="margin-top:var(--sp-3)"><p class="small muted">出来事を押すと、ここに解説と出典が出ます。</p></div>`;
+  const draw = () => {
+    const body = panel.querySelector('.tl-body'); const svg = document.getElementById('tlLinks');
+    if (!body || !svg) return;
+    const br = body.getBoundingClientRect();
+    svg.setAttribute('width', br.width); svg.setAttribute('height', br.height);
+    svg.setAttribute('viewBox', `0 0 ${br.width} ${br.height}`);
+    const pos = id => {
+      const d = body.querySelector(`[data-ev="${id}"] .dot`); if (!d) return null;
+      const r = d.getBoundingClientRect();
+      return [r.left - br.left + r.width / 2, r.top - br.top + r.height / 2];
+    };
+    svg.innerHTML = `<defs>
+      <marker id="tlah-k-cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#13263f"/></marker>
+      <marker id="tlah-k-effect" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker>
+      <marker id="tlah-k-bg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7b828c"/></marker></defs>` +
+      st.links.map(id => {
+        const l = lk(id); const a = pos(l.from), b = pos(l.to); if (!a || !b) return '';
+        const kc = KIND_CLASS[l.kind] || 'k-bg';
+        const cls = `${kc} ${l.certainty === '説' ? 'theory' : l.certainty === '確認中' ? 'wait' : ''}`;
+        // 点の縁から出て縁で止まるように少し縮める
+        const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy) || 1, s = 10;
+        const a2 = [a[0] + dx / len * s, a[1] + dy / len * s], b2 = [b[0] - dx / len * s, b[1] - dy / len * s];
+        const cy = (a2[1] + b2[1]) / 2;
+        const d = Math.abs(dx) < 4 ? `M${a2[0]} ${a2[1]}C${a2[0] + 28} ${a2[1]} ${b2[0] + 28} ${b2[1]} ${b2[0]} ${b2[1]}`
+          : `M${a2[0]} ${a2[1]}C${a2[0]} ${cy} ${b2[0]} ${cy} ${b2[0]} ${b2[1]}`;
+        return `<path class="${cls}" d="${d}" marker-end="url(#tlah-${kc})"/>`;
+      }).join('');
+  };
+  requestAnimationFrame(draw);
+  if (panel._ro) panel._ro.disconnect();
+  panel._ro = new ResizeObserver(() => draw());
+  panel._ro.observe(panel);
+  panel.querySelectorAll('.tl-ev').forEach(b => b.onclick = () => {
+    panel.querySelectorAll('.tl-ev').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    const e = ev(b.dataset.ev);
+    const rel = st.links.map(lk).filter(l => l.from === b.dataset.ev || l.to === b.dataset.ev);
+    document.getElementById('evDetail').innerHTML = `
+      <div class="kicker">${esc(region(e.region).name)}　${esc(e.yearLabel)}</div>
+      <h3>${esc(e.headline)}</h3><p style="margin-top:4px">${esc(e.text)}</p>
+      ${e.note ? `<p class="small" style="margin-top:4px;color:var(--c-warn)">${esc(e.note)}</p>` : ''}
+      ${rel.length ? `<p class="small" style="margin-top:6px">${rel.map(l => `${esc(l.kind)}：${esc(ev(l.from).headline)} → ${esc(ev(l.to).headline)}`).join('<br>')}</p>` : ''}
+      <ul class="src-list">${sourceItems(e.sources)}</ul>`;
+  });
+}
+
+function renderSummaryMap(panel, st) {
+  const evs = st.events.map(id => ({ id, ...ev(id) }));
+  // 同じ地点の出来事は番号を一つにまとめる
+  const places = [];
+  evs.forEach(e => {
+    let p = places.find(p => Math.abs(p.lat - e.place.lat) < 0.5 && Math.abs(p.lon - e.place.lon) < 0.5);
+    if (!p) { p = { lat: e.place.lat, lon: e.place.lon, name: e.place.name, evs: [] }; places.push(p); }
+    p.evs.push(e);
+  });
+  const placeOf = id => places.find(p => p.evs.some(e => e.id === id));
+  const arcs = st.links.map(id => lk(id)).map(l => {
+    const a = placeOf(l.from), b = placeOf(l.to);
+    if (!a || !b || a === b) return null;
+    return { from: a, to: b, cls: l.certainty === '説' ? 'theory' : l.certainty === '確認中' ? 'wait' : '' };
+  }).filter(Boolean);
+  panel.innerHTML = `<div class="map">${mapSVG({ view: st.map.view, events: places, arcs, label: `${st.slice}の出来事の地図` })}</div>
+    <p class="small muted" style="margin-top:4px">赤い矢印は、出来事どうしのつながり（地点が同じものは省略）。点線は諸説あり・確認中。</p>
+    <ol class="map-legend">${places.map((p, i) => `<li><span class="n">${i + 1}</span><span><b>${esc(p.name)}</b><br>${p.evs.map(e => `${esc(e.yearLabel)} ${esc(e.headline)}`).join('<br>')}</span></li>`).join('')}</ol>`;
+}
+
+/* ---------- 速報ラッシュ ---------- */
+async function viewRush() {
+  setBack(() => go('#/')); setClock('速報ラッシュ'); setTicker('');
+  await loadBase(); await loadAllStages(); await loadLand();
+  const all = [];
+  DB.index.stages.forEach(s => DB.stages[s.id].bulletins.forEach(b => all.push({ st: DB.stages[s.id], b })));
+  const rec = store.data.rush;
+  render(`<div class="stack">
+    <h1>速報ラッシュ</h1>
+    <p>各ステージのニュース速報だけを、時代を混ぜて続けて出します。速報を読んで、すぐに答えましょう。</p>
+    <p class="small muted">全${all.length}問／最高 ${rec.best}問正解／挑戦 ${rec.plays}回</p>
+    <div class="sticky-foot"><button class="btn btn-red" type="button" id="go">速報ラッシュを始める</button></div></div>`);
+  document.getElementById('go').onclick = () => { sound.ensure(); runRush(shuffle(all)); };
+}
+function runRush(list) {
+  let i = 0, score = 0;
+  const flow = list.flatMap(x => [{ kind: 'bulletin' }, { kind: 'q' }]);
+  setBack(() => go('#/rush'));
+  const step = () => {
+    if (i >= list.length) {
+      const rec = store.data.rush; rec.plays++; rec.best = Math.max(rec.best, score); store.save();
+      setClock('速報ラッシュ', ' 結果');
+      render(`<div class="stack"><div class="score-box"><b>${score}</b><span>/ ${list.length} 問正解</span></div>
+        <p>速報の出来事は、各ステージのまとめの年表で前後関係を確かめられます。</p>
+        <div class="btn-row"><a class="btn btn-quiet" href="#/rush">もう一度</a><a class="btn btn-primary" href="#/table">世界年表を見る</a></div></div>`);
+      return;
+    }
+    const { st, b } = list[i];
+    setClock('速報ラッシュ', ` ${i + 1}/${list.length}`);
+    showBulletin({ ...b, kind: `${st.slice}　${b.kind}` }, progressBar(flow, i * 2), () => {
+      showQuestion({ sec: 'bulletin', label: `速報問題 ${i + 1}/${list.length}`, q: b.question }, progressBar(flow, i * 2 + 1),
+        ok => { if (ok) score++; st.events.includes(b.event) && (store.data.learned[b.event] = true); },
+        () => { i++; step(); });
+    });
+  };
+  step();
+}
+
+/* ---------- 世界年表 ---------- */
+async function viewTable() {
+  setBack(() => go('#/')); setClock('世界年表'); setTicker('');
+  await loadBase(); await loadAllStages();
+  const learned = store.data.learned;
+  const allEv = Object.entries(DB.events);
+  const cents = [...new Set(allEv.map(([, e]) => century(e.year)))].sort((a, b) => a - b);
+  const regs = DB.regions.order.filter(r => allEv.some(([, e]) => e.region === r));
+  const got = allEv.filter(([id]) => learned[id]).length;
+  const cell = (c, r) => {
+    const all = allEv.filter(([, e]) => century(e.year) === c && e.region === r);
+    if (!all.length) return '<td class="wt-empty" aria-label="出来事なし">・</td>';
+    const mine = all.filter(([id]) => learned[id]);
+    if (!mine.length) return `<td><span class="muted small">？ ${all.length}件</span></td>`;
+    return `<td><button class="wt-cell" type="button" data-c="${c}" data-r="${r}" style="--rc:${region(r).color}">
+      <span class="n">${mine.length}/${all.length}</span>${mine.slice(0, 2).map(([, e]) => `<span class="h">${esc(e.headline)}</span>`).join('')}${mine.length > 2 ? '<span class="h muted">ほか</span>' : ''}</button></td>`;
+  };
+  render(`<div class="stack">
+    <h1>世界年表</h1>
+    <p>ステージをクリアすると、その時代の出来事がここに埋まっていきます。縦が世紀、横が地域です。</p>
+    <div><div class="meter" aria-hidden="true"><i style="width:${allEv.length ? got / allEv.length * 100 : 0}%"></i></div>
+      <p class="small muted">学んだ出来事 ${got} / ${allEv.length}件</p></div>
+    <div class="wt-wrap"><table class="wt"><thead><tr><th scope="col">世紀</th>${regs.map(r => `<th scope="col">${esc(region(r).name)}</th>`).join('')}</tr></thead>
+      <tbody>${cents.map(c => `<tr><th scope="row">${esc(centuryText(c))}</th>${regs.map(r => cell(c, r)).join('')}</tr>`).join('')}</tbody></table></div>
+    <div id="wtDetail" class="ev-detail"><p class="small muted">埋まったマスを押すと、出来事の一覧が出ます。</p></div>
+  </div>`);
+  $app.querySelectorAll('.wt-cell').forEach(b => b.onclick = () => {
+    const c = +b.dataset.c, r = b.dataset.r;
+    const mine = allEv.filter(([id, e]) => learned[id] && century(e.year) === c && e.region === r).sort((a, b) => a[1].year - b[1].year);
+    const d = document.getElementById('wtDetail');
+    d.innerHTML = `<div class="kicker">${esc(centuryText(c))}　${esc(region(r).name)}</div>` +
+      mine.map(([, e]) => `<div class="src-ev"><div><span class="yr">${esc(e.yearLabel)}</span><b>${esc(e.headline)}</b></div><p class="small">${esc(e.text)}</p>${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}</div>`).join('');
+    d.scrollIntoView({ behavior: motionReduced() ? 'auto' : 'smooth', block: 'nearest' });
+  });
+}
+
+/* ---------- 設定・方針 ---------- */
+function viewSettings() {
+  setBack(() => go('#/')); setClock('設定'); setTicker('');
+  const s = store.data.settings;
+  render(`<div class="stack">
+    <h1>設定</h1>
+    <div>
+      <label class="setting"><span>効果音<br><span class="small muted">iPhoneの消音モード中は鳴りません。</span></span>
+        <span class="switch"><input type="checkbox" id="sSound" ${s.sound ? 'checked' : ''}><span></span></span></label>
+      <label class="setting"><span>動きを減らす<br><span class="small muted">速報テロップや文字の流れを止めます。</span></span>
+        <span class="switch"><input type="checkbox" id="sMotion" ${s.reduceMotion ? 'checked' : ''}><span></span></span></label>
+    </div>
+    <button class="btn btn-quiet" type="button" id="sTest">効果音を試す</button>
+    <hr class="rule">
+    <div class="stack-s"><h2>記録</h2><p class="small muted">記録はこの端末のブラウザ内だけに保存されます。</p>
+      <div id="resetArea"><button class="btn btn-quiet" type="button" id="sReset">記録を消す</button></div></div>
+    <p class="small muted">版：${APP_VERSION}</p>
+  </div>`);
+  document.getElementById('sSound').onchange = e => { s.sound = e.target.checked; store.save(); if (s.sound) sound.correct(); };
+  document.getElementById('sMotion').onchange = e => { s.reduceMotion = e.target.checked; store.save(); applyMotionSetting(); };
+  document.getElementById('sTest').onclick = () => sound.bulletin();
+  document.getElementById('sReset').onclick = () => {
+    document.getElementById('resetArea').innerHTML = `<div class="confirm-bar stack-s" role="alertdialog"><p>ステージの成績と世界年表の記録をすべて消します。元に戻せません。</p>
+      <div class="btn-row"><button class="btn btn-quiet" type="button" id="rNo">やめる</button><button class="btn btn-primary" type="button" id="rYes">消す</button></div></div>`;
+    document.getElementById('rNo').onclick = viewSettings;
+    document.getElementById('rYes').onclick = () => { const keep = store.data.settings; store.reset(); store.data.settings = keep; store.save(); viewSettings(); };
+    document.getElementById('rNo').focus();
+  };
+}
+async function viewAbout() {
+  setBack(() => go('#/')); setClock('出典と方針'); setTicker('');
+  await loadBase();
+  render(`<div class="stack">
+    <h1>出典と確認の方針</h1>
+    <p>${esc(DB.sources.policy)}</p>
+    <ul class="small" style="padding-left:1.2em">
+      <li>出来事（年・地域・見出し・解説・出典）と、出来事どうしのつながり（原因と結果・影響・背景）を別々に記録しています。</li>
+      <li>資料によって年が分かれるものは、解説に注記しています。</li>
+      <li>研究者の間で見方が分かれる因果関係は「諸説あり」とし、断定しません。</li>
+      <li>確認が済んでいないつながりや問題には「確認中」と表示します。</li>
+      <li>教科書・用語集の文章は写していません。</li>
+    </ul>
+    <p class="small muted">資料の確認日：${esc(DB.sources.checked)}／登録している資料：${Object.keys(DB.sources.items).length}件</p>
+    <p class="small muted">地図の陸地データ：Natural Earth（パブリックドメイン）を簡略化して使用。</p>
+  </div>`);
+}
+
+/* ---------- 画面の切り替え ---------- */
+function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
+async function route() {
+  $telop.innerHTML = '';
+  const h = location.hash || '#/';
+  const m = h.match(/^#\/stage\/([\w-]+)$/);
+  try {
+    if (m) await viewStageIntro(m[1]);
+    else if (h === '#/stages') await viewStages();
+    else if (h === '#/rush') await viewRush();
+    else if (h === '#/table') await viewTable();
+    else if (h === '#/settings') viewSettings();
+    else if (h === '#/about') await viewAbout();
+    else await viewHome();
+  } catch (err) {
+    render(`<div class="stack"><h1>読み込めませんでした</h1><p>${esc(err.message)}</p><p class="small muted">通信状態を確かめて、もう一度開いてください。</p><a class="btn btn-primary" href="#/">ホームへ</a></div>`);
+  }
+}
+window.addEventListener('hashchange', route);
+loadLand().catch(() => {});
+route();
+
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}

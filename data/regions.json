@@ -1,0 +1,14 @@
+{
+  "order": ["europe", "west-asia", "central-asia", "south-asia", "east-asia", "japan", "southeast-asia", "africa", "americas"],
+  "items": {
+    "europe":         {"name": "ヨーロッパ", "short": "欧", "color": "#2f5d8a"},
+    "west-asia":      {"name": "西アジア・北アフリカ", "short": "西", "color": "#8a5a1f"},
+    "central-asia":   {"name": "中央アジア・草原", "short": "央", "color": "#6b6b2a"},
+    "south-asia":     {"name": "南アジア", "short": "南", "color": "#8a3f5f"},
+    "east-asia":      {"name": "中国・東アジア", "short": "東", "color": "#a23a2c"},
+    "japan":          {"name": "日本", "short": "日", "color": "#3f6e4a"},
+    "southeast-asia": {"name": "東南アジア", "short": "東南", "color": "#2f7a78"},
+    "africa":         {"name": "アフリカ", "short": "ア", "color": "#7a4a2f"},
+    "americas":       {"name": "アメリカ大陸", "short": "米", "color": "#5a4a8a"}
+  }
+}
