@@ -17,7 +17,8 @@
     "wm-setsudoshi",
     "wp-ja-setsudoshi"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "節度使を置く"
   },
   "e-kaigen": {
    "year": 712,
@@ -34,7 +35,8 @@
     "kb-kaigen",
     "wm-kaigen"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "玄宗即位"
   },
   "e-abbasid": {
    "year": 750,
@@ -51,7 +53,8 @@
     "kb-abbasid",
     "wm-abbasid"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "アッバース朝成立"
   },
   "e-talas": {
    "year": 751,
@@ -70,7 +73,8 @@
     "wm-talas",
     "wp-en-talas"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "タラス河畔の戦い"
   },
   "e-paper": {
    "year": 751,
@@ -90,7 +94,8 @@
     "wp-en-talas",
     "ebsco-paper"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "製紙法が西へ"
   },
   "e-daibutsu": {
    "year": 752,
@@ -107,7 +112,8 @@
     "todaiji",
     "kb-daibutsu"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "大仏開眼"
   },
   "e-ganjin": {
    "year": 753,
@@ -126,7 +132,8 @@
     "mlit-ganjin",
     "kb-toshodaiji"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "鑑真が来日"
   },
   "e-anshi": {
    "year": 755,
@@ -144,7 +151,8 @@
     "wm-anshi",
     "wp-en-anlushan"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "安史の乱"
   },
   "e-uyghur": {
    "year": 757,
@@ -161,7 +169,8 @@
     "kb-anshi",
     "wm-anshi"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ウイグルの援軍"
   },
   "e-baghdad": {
    "year": 762,
@@ -178,7 +187,8 @@
     "wm-baghdad",
     "wp-en-roundcity"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "バグダード建設"
   },
   "e-ryozei": {
    "year": 780,
@@ -196,7 +206,8 @@
     "wm-ryozei",
     "wm-anshi"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "両税法"
   },
   "e-chinggis": {
    "year": 1206,
@@ -214,7 +225,8 @@
     "wm-chinggis",
     "cu-chinggis"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "チンギス=ハン即位"
   },
   "e-wahlstatt": {
    "year": 1241,
@@ -233,7 +245,8 @@
     "wm-wahlstatt",
     "wp-en-mongol-europe"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ワールシュタットの戦い"
   },
   "e-carpini": {
    "year": 1245,
@@ -251,7 +264,8 @@
     "wp-en-carpini",
     "uw-carpini"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "カルピニ派遣"
   },
   "e-rubruck": {
    "year": 1253,
@@ -268,7 +282,8 @@
     "wm-rubruck",
     "wp-en-rubruck"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ルブルックの旅"
   },
   "e-baghdad1258": {
    "year": 1258,
@@ -287,7 +302,8 @@
     "wm-ilkhan",
     "wp-en-baghdad1258"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "アッバース朝滅亡"
   },
   "e-ainjalut": {
    "year": 1260,
@@ -306,7 +322,8 @@
     "aramco-ainjalut",
     "wm-ainjalut"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "アイン=ジャールート"
   },
   "e-yuan": {
    "year": 1271,
@@ -324,7 +341,8 @@
     "wp-en-yuan",
     "whe-kublai"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "国号を元に"
   },
   "e-bunei": {
    "year": 1274,
@@ -341,7 +359,8 @@
     "kb-genko",
     "nat-arch-genko"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "元寇"
   },
   "e-polo": {
    "year": 1275,
@@ -359,7 +378,8 @@
     "whe-polo",
     "wp-en-polo"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "マルコ=ポーロ"
   },
   "e-songfall": {
    "year": 1276,
@@ -377,7 +397,8 @@
     "wp-en-yuan",
     "whe-kublai"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "南宋滅亡"
   },
   "e-tenochtitlan": {
    "year": 1521,
@@ -395,7 +416,8 @@
     "wp-en-tenochtitlan",
     "whe-tenochtitlan"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "アステカ滅亡"
   },
   "e-haibuki": {
    "year": 1533,
@@ -412,7 +434,8 @@
     "shimane-iwami",
     "mlit-iwami"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "灰吹法伝来"
   },
   "e-teppo": {
    "year": 1543,
@@ -432,7 +455,8 @@
     "kuas-teppo",
     "icm-teppo"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "鉄砲伝来"
   },
   "e-potosi": {
    "year": 1545,
@@ -450,7 +474,8 @@
     "wp-en-potosi",
     "ebsco-silver"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ポトシ銀山"
   },
   "e-manila": {
    "year": 1571,
@@ -469,7 +494,8 @@
     "encyc-manila",
     "wm-potosi"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "マニラ建設"
   },
   "e-lepanto": {
    "year": 1571,
@@ -486,7 +512,8 @@
     "wm-lepanto",
     "wp-en-lepanto"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "レパントの海戦"
   },
   "e-portugal": {
    "year": 1580,
@@ -503,7 +530,8 @@
     "wm-iberian",
     "wp-en-iberian"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "スペインがポルトガル併合"
   },
   "e-ichijo": {
    "year": 1580,
@@ -523,7 +551,8 @@
     "wp-en-singlewhip",
     "mit-perdue"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "一条鞭法"
   },
   "e-armada": {
    "year": 1588,
@@ -540,7 +569,8 @@
     "wm-armada",
     "rmg-armada"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "無敵艦隊の敗北"
   },
   "e-delhi": {
    "year": 1206,
@@ -558,7 +588,8 @@
     "wp-en-aibak"
    ],
    "status": "確認済み",
-   "note": "スルタンとして正式に認められたのは数年後とする資料もある。"
+   "note": "スルタンとして正式に認められたのは数年後とする資料もある。",
+   "short": "奴隷王朝"
   },
   "e-magna": {
    "year": 1215,
@@ -575,7 +606,8 @@
     "wm-magna",
     "kb-magna"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "大憲章"
   },
   "e-khwarazm": {
    "year": 1219,
@@ -594,7 +626,8 @@
     "wp-en-samarkand1220"
    ],
    "status": "確認済み",
-   "note": "オトラルでモンゴルの隊商が殺された事件がきっかけとされるが、チンギスはもともと遠征を考えていたとする見方もある。"
+   "note": "オトラルでモンゴルの隊商が殺された事件がきっかけとされるが、チンギスはもともと遠征を考えていたとする見方もある。",
+   "short": "ホラズム遠征"
   },
   "e-jokyu": {
    "year": 1221,
@@ -610,7 +643,8 @@
    "sources": [
     "kb-jokyu"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "承久の乱"
   },
   "e-goseibai": {
    "year": 1232,
@@ -626,7 +660,8 @@
    "sources": [
     "kb-goseibai"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "御成敗式目"
   },
   "e-jinfall": {
    "year": 1234,
@@ -645,7 +680,8 @@
     "wp-en-caizhou"
    ],
    "status": "確認済み",
-   "note": "南宋も金を攻めたが、モンゴルと同盟していたかどうかは資料によって書き方が分かれる。"
+   "note": "南宋も金を攻めたが、モンゴルと同盟していたかどうかは資料によって書き方が分かれる。",
+   "short": "金の滅亡"
   },
   "e-karakorum": {
    "year": 1235,
@@ -664,7 +700,8 @@
     "whe-karakorum"
    ],
    "status": "確認済み",
-   "note": "チンギスの時代にすでに拠点があったとする資料もある。"
+   "note": "チンギスの時代にすでに拠点があったとする資料もある。",
+   "short": "カラコルム建設"
   },
   "e-mamluk": {
    "year": 1250,
@@ -681,7 +718,8 @@
     "wm-mamluk",
     "histtoday-mamluk"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "マムルーク朝成立"
   },
   "e-malacca": {
    "year": 1511,
@@ -698,7 +736,8 @@
     "wm-goa",
     "wp-en-malacca"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ゴア・マラッカ占領"
   },
   "e-luther": {
    "year": 1517,
@@ -717,7 +756,8 @@
     "wp-en-95"
    ],
    "status": "確認済み",
-   "note": "教会の扉に貼り出したという話は、疑う研究者が多い。"
+   "note": "教会の扉に貼り出したという話は、疑う研究者が多い。",
+   "short": "九十五か条の論題"
   },
   "e-charles": {
    "year": 1519,
@@ -734,7 +774,8 @@
     "wm-charles5",
     "ebsco-charles5"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "カール5世即位"
   },
   "e-mughal": {
    "year": 1526,
@@ -751,7 +792,8 @@
     "wm-mughal",
     "ebsco-panipat"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ムガル帝国成立"
   },
   "e-speyer": {
    "year": 1526,
@@ -769,7 +811,8 @@
     "wp-en-speyer1526",
     "wp-en-speyer1529"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ルター派を一時容認"
   },
   "e-vienna": {
    "year": 1529,
@@ -787,7 +830,8 @@
     "kb-vienna",
     "whe-vienna1529"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ウィーン包囲"
   },
   "e-inca": {
    "year": 1533,
@@ -806,7 +850,8 @@
     "whe-pizarro"
    ],
    "status": "確認済み",
-   "note": "抵抗はその後も続き、最後の勢力が倒れたのは1572年とされる。"
+   "note": "抵抗はその後も続き、最後の勢力が倒れたのは1572年とされる。",
+   "short": "インカ征服"
   },
   "e-xavier": {
    "year": 1549,
@@ -823,7 +868,8 @@
     "kb-xavier",
     "wm-xavier"
    ],
-   "status": "確認済み"
+   "status": "確認済み",
+   "short": "ザビエル来日"
   }
  }
 }

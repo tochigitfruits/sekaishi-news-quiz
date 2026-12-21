@@ -289,7 +289,8 @@ async function viewStageIntro(id) {
           <li>年表と地図で、同時に起きたことと、その後を確かめる</li>
         </ol>
       </div>
-      <div class="sticky-foot"><button class="btn btn-primary" id="start" type="button">放送開始</button></div>
+      <div class="sticky-foot stack-s"><button class="btn btn-primary" id="start" type="button">放送開始</button>
+        ${store.data.stages[st.id] ? `<a class="btn btn-quiet" href="#/review/${st.id}">年表と地図だけを見る</a>` : ''}</div>
     </div>`);
   document.getElementById('start').onclick = () => { sound.ensure(); sound.tap(); playStage(st); };
 }
@@ -482,14 +483,14 @@ function showQuestion(f, bar, onAnswer, onNext) {
   }
 }
 
-function autoView(points) {
+function autoView(points, maxRatio = 1.6) {
   const lats = points.map(p => p.lat), lons = points.map(p => p.lon);
   let [lo1, lo2, la1, la2] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
   const padX = Math.max(12, (lo2 - lo1) * 0.25), padY = Math.max(10, (la2 - la1) * 0.3);
   lo1 -= padX; lo2 += padX; la1 -= padY; la2 += padY;
   // 縦横比が横長になりすぎないようにする（縦画面向け）
   const w = lo2 - lo1, h = la2 - la1;
-  if (w / h > 1.6) { const add = (w / 1.6 - h) / 2; la1 -= add; la2 += add; }
+  if (w / h > maxRatio) { const add = (w / maxRatio - h) / 2; la1 -= add; la2 += add; }
   return [Math.max(-180, lo1), Math.max(-85, la1), Math.min(180, lo2), Math.min(85, la2)];
 }
 
@@ -568,14 +569,14 @@ function renderTimeline(panel, st) {
   const years = [...new Set(evs.map(e => e.year))];
   const rows = years.map(y => `<div class="tl-row"><div class="tl-year">${esc(y)}</div>${lanes.map(r => {
     const here = evs.filter(e => e.year === y && e.region === r);
-    return `<div class="tl-cell">${here.map(e => `<button class="tl-ev" type="button" data-ev="${e.id}" aria-pressed="false" style="--rc:${region(e.region).color}"><span class="dot"></span><span>${esc(e.headline)}</span></button>`).join('')}</div>`;
+    return `<div class="tl-cell">${here.map(e => `<button class="tl-ev" type="button" data-ev="${e.id}" aria-pressed="false" aria-label="${esc(e.yearLabel)} ${esc(e.headline)}" style="--rc:${region(e.region).color}"><span class="dot"></span><span class="lbl">${esc(e.short || e.headline)}</span></button>`).join('')}</div>`;
   }).join('')}</div>`).join('');
   const lanesMissing = evs.filter(e => !lanes.includes(e.region));
   panel.innerHTML = `
-    <div class="tl" id="tl" style="--lanes:${lanes.length}">
-      <div class="tl-head"><div></div>${lanes.map(r => `<div style="--rc:${region(r).color}">${esc(region(r).name)}</div>`).join('')}</div>
+    <div class="tl-scroll"><div class="tl" id="tl" style="--lanes:${lanes.length}">
+      <div class="tl-head"><div></div>${lanes.map(r => `<div style="--rc:${region(r).color}">${esc(region(r).lane || region(r).name)}</div>`).join('')}</div>
       <div class="tl-body" style="position:relative">${rows}<svg class="tl-links" id="tlLinks" aria-hidden="true"></svg></div>
-    </div>
+    </div></div>
     ${legendHtml()}
     ${lanesMissing.length ? `<p class="small muted">年表の列にない地域：${lanesMissing.map(e => esc(e.headline)).join('、')}</p>` : ''}
     <div id="evDetail" class="ev-detail" style="margin-top:var(--sp-3)"><p class="small muted">出来事を押すと、ここに解説と出典が出ます。</p></div>`;
@@ -640,7 +641,8 @@ function renderSummaryMap(panel, st) {
     if (!a || !b || a === b) return null;
     return { from: a, to: b, cls: l.certainty === '説' ? 'theory' : l.certainty === '確認中' ? 'wait' : '' };
   }).filter(Boolean);
-  panel.innerHTML = `<div class="map">${mapSVG({ view: st.map.view, events: places, arcs, label: `${st.slice}の出来事の地図` })}</div>
+  const view = autoView(places, 1.35);
+  panel.innerHTML = `<div class="map">${mapSVG({ view, events: places, arcs, label: `${st.slice}の出来事の地図` })}</div>
     <p class="small muted" style="margin-top:4px">赤い矢印は、出来事どうしのつながり（地点が同じものは省略）。点線は諸説あり・確認中。</p>
     <ol class="map-legend">${places.map((p, i) => `<li><span class="n">${i + 1}</span><span><b>${esc(p.name)}</b><br>${p.evs.map(e => `${esc(e.yearLabel)} ${esc(e.headline)}`).join('<br>')}</span></li>`).join('')}</ol>`;
 }
@@ -773,8 +775,10 @@ async function route() {
   $telop.innerHTML = '';
   const h = location.hash || '#/';
   const m = h.match(/^#\/stage\/([\w-]+)$/);
+  const rv = h.match(/^#\/review\/([\w-]+)$/);
   try {
     if (m) await viewStageIntro(m[1]);
+    else if (rv) { await loadBase(); const st = await loadStage(rv[1]); setBack(() => go(`#/stage/${st.id}`)); setTicker(''); await viewSummary(st, null); }
     else if (h === '#/stages') await viewStages();
     else if (h === '#/rush') await viewRush();
     else if (h === '#/table') await viewTable();
