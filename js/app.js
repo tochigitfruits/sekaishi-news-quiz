@@ -197,7 +197,7 @@ function graticule(vb) {
 }
 function mapSVG({ view, markers = [], events = [], arcs = [], label }) {
   const vb = viewBox(view); const w = vb[2];
-  const r = w / 55, hit = w / 18, fs = w / 34;
+  const r = events.length ? Math.max(w / 80, 1.1) : w / 55, hit = w / 18, fs = events.length ? r * 1.7 : w / 34;
   const marks = markers.map((m, i) => {
     const [x, y] = px(m.lat, m.lon);
     return `<g class="mk" data-i="${i}" role="button" tabindex="0" aria-label="${esc(m.aria || MAPKEYS[i])}">
@@ -212,9 +212,26 @@ function mapSVG({ view, markers = [], events = [], arcs = [], label }) {
     const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - Math.hypot(x2 - x1, y2 - y1) * 0.25;
     return `<path class="arc ${a.cls || ''}" d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" stroke-width="${w / 220}" marker-end="url(#ah)"/>`;
   }).join('');
+  // 近い地点の番号が重ならないよう、印を少しずつ押し離し、元の地点へ細い線を引く
+  const er = r * 1.15;
+  const pos = events.map(e => { const [x, y] = px(e.lat, e.lon); return { x0: x, y0: y, x, y }; });
+  for (let it = 0; it < 60; it++) {
+    for (let i = 0; i < pos.length; i++) for (let j = i + 1; j < pos.length; j++) {
+      const a = pos[i], b = pos[j];
+      let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+      const min = er * 2.3;
+      if (d < min) {
+        if (d < 1e-6) { dx = 1; dy = 0.3; d = Math.hypot(dx, dy); }
+        const push = (min - d) / 2;
+        a.x -= dx / d * push; a.y -= dy / d * push; b.x += dx / d * push; b.y += dy / d * push;
+      }
+    }
+  }
   const evHtml = events.map((e, i) => {
-    const [x, y] = px(e.lat, e.lon);
-    return `<circle class="ev" cx="${x}" cy="${y}" r="${r * 1.2}" stroke-width="${r / 4}"/><text class="evn" x="${x}" y="${y}" font-size="${fs * 0.8}">${i + 1}</text>`;
+    const p = pos[i];
+    const lead = Math.hypot(p.x - p.x0, p.y - p.y0) > er * 0.6
+      ? `<line x1="${p.x0}" y1="${p.y0}" x2="${p.x}" y2="${p.y}" stroke="#13263f" stroke-width="${w / 700}"/><circle cx="${p.x0}" cy="${p.y0}" r="${er / 3}" fill="#13263f"/>` : '';
+    return `${lead}<circle class="ev" cx="${p.x}" cy="${p.y}" r="${er}" stroke-width="${r / 4}"/><text class="evn" x="${p.x}" y="${p.y}" font-size="${fs * 0.78}">${i + 1}</text>`;
   }).join('');
   return `<svg viewBox="${vb.join(' ')}" role="img" aria-label="${esc(label || '地図')}" preserveAspectRatio="xMidYMid meet">
     <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
