@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.4.0';
+const APP_VERSION = '0.4.1';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -262,7 +262,7 @@ async function viewHome() {
         <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
         <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
       </nav>
-      <p class="small muted">試作版 ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
+      <p class="small muted">版 ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
     </div>`);
 }
 
@@ -281,7 +281,7 @@ async function viewStages() {
     const nReady = list.filter(s => s.ready).length;
     return `<section class="era"><h2>${esc(era)}<span>${list.length}ステージ${nReady ? `（公開 ${nReady}）` : ''}</span></h2><ul class="stage-list">${items}</ul></section>`;
   }).join('');
-  render(`<div><h1>ステージを選ぶ</h1><p class="muted small" style="margin-top:4px">全${DB.index.stages.length}ステージのうち、試作の${readyStages().length}ステージを公開しています。</p>${byEra}</div>`);
+  render(`<div><h1>ステージを選ぶ</h1><p class="muted small" style="margin-top:4px">${readyStages().length === DB.index.stages.length ? `全${DB.index.stages.length}ステージを公開しています。` : `全${DB.index.stages.length}ステージのうち、${readyStages().length}ステージを公開しています。`}</p>${byEra}</div>`);
 }
 
 /* ---------- 画面：ステージ開始 ---------- */
