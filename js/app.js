@@ -262,7 +262,7 @@ async function viewHome() {
         <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
         <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
       </nav>
-      <p class="small muted">版 ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
+      <p class="small muted">バージョン ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
     </div>`);
 }
 
