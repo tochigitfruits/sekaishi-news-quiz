@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.3.1';
+const APP_VERSION = '0.4.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -749,6 +749,7 @@ function renderSummaryMap(panel, st) {
 }
 
 /* ---------- 速報ラッシュ ---------- */
+const RUSH_N = 10;
 async function viewRush() {
   setBack(() => go('#/')); setClock('速報ラッシュ'); setTicker('');
   await loadBase(); await loadAllStages(); await loadLand();
@@ -758,9 +759,9 @@ async function viewRush() {
   render(`<div class="stack">
     <h1>速報ラッシュ</h1>
     <p>各ステージのニュース速報だけを、時代を混ぜて続けて出します。速報を読んで、すぐに答えましょう。</p>
-    <p class="small muted">全${all.length}問／最高 ${rec.best}問正解／挑戦 ${rec.plays}回</p>
+    <p class="small muted">全${all.length}問から${Math.min(RUSH_N, all.length)}問を出題／最高 ${rec.best}問正解／挑戦 ${rec.plays}回</p>
     <div class="sticky-foot"><button class="btn btn-red" type="button" id="go">速報ラッシュを始める</button></div></div>`);
-  document.getElementById('go').onclick = () => { sound.ensure(); runRush(shuffle(all)); };
+  document.getElementById('go').onclick = () => { sound.ensure(); runRush(shuffle(all).slice(0, RUSH_N)); };
 }
 function runRush(list) {
   let i = 0, score = 0;

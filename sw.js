@@ -1,14 +1,20 @@
 // オフラインでも遊べるようにするサービスワーカー
 // 通信できるときは常に最新を取り、つながらないときだけ保存分を使う
-const CACHE = 'snq-0.3.1';
+const CACHE = 'snq-0.4.0';
 const SHELL = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.svg', 'icons/favicon-32.png', 'favicon.ico',
   'data/sources.json', 'data/regions.json', 'data/events.json', 'data/links.json', 'data/land.json',
-  'data/stages/index.json', 'data/stages/c08.json', 'data/stages/c13a.json', 'data/stages/c16a.json'
+  'data/stages/index.json'
 ];
+// 公開中のステージのデータも、はじめに保存しておく
+async function cacheAll(c) {
+  await c.addAll(SHELL);
+  const idx = await (await fetch('data/stages/index.json')).json();
+  await c.addAll(idx.stages.filter(s => s.ready).map(s => `data/stages/${s.id}.json`));
+}
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(cacheAll).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

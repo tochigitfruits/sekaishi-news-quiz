@@ -283,6 +283,1822 @@
    "sources": [
     "kb-xavier"
    ]
+  },
+  "l-a1-a": {
+   "from": "e-a1-b",
+   "to": "e-a1-d",
+   "kind": "背景",
+   "text": "インダスとメソポタミアの間には交易があった。サルゴン1世の碑文には、インダス地方とされるメルッハの船がアッカドの港に来たと記されている。",
+   "certainty": "定説",
+   "sources": [
+    "a1-i",
+    "a1-d"
+   ]
+  },
+  "l-a1-b": {
+   "from": "e-a1-e",
+   "to": "e-a1-h",
+   "kind": "影響",
+   "text": "ハンムラビ法典は、ウル=ナンム法典などシュメール人の古い法を受け継いでまとめたものとされる。",
+   "certainty": "定説",
+   "sources": [
+    "a1-r",
+    "a1-e"
+   ]
+  },
+  "l-a1-c": {
+   "from": "e-a1-h",
+   "to": "e-a1-k",
+   "kind": "背景",
+   "text": "ハンムラビ王の死後、バビロン第1王朝はしだいに力を失い、前1595年ごろヒッタイトに滅ぼされた。",
+   "certainty": "定説",
+   "sources": [
+    "a1-e",
+    "a1-f"
+   ]
+  },
+  "l-a1-d": {
+   "from": "e-a1-i",
+   "to": "e-a1-l",
+   "kind": "原因と結果",
+   "text": "ヒクソスの支配に対してテーベの王家が戦い、ヒクソスを追い出して国を再統一したことで、新王国が始まった。",
+   "certainty": "定説",
+   "sources": [
+    "a1-p",
+    "a1-q"
+   ]
+  },
+  "l-a1-e": {
+   "from": "e-a1-b",
+   "to": "e-a1-g",
+   "kind": "背景",
+   "text": "栄えたインダスの都市は前1900年ごろから放棄されていった。気候の変化や川の流れの変化などが原因として挙げられるが、決め手はないとされる。",
+   "certainty": "説",
+   "sources": [
+    "a1-g",
+    "a1-h"
+   ]
+  },
+  "l-a1-f": {
+   "from": "e-a1-d",
+   "to": "e-a1-e",
+   "kind": "背景",
+   "text": "アッカド王国が衰えた後、シュメール人の都市ウルが力を取り戻し、ウル第3王朝を開いた。",
+   "certainty": "定説",
+   "sources": [
+    "a1-r",
+    "a1-c"
+   ]
+  },
+  "l-a2-a": {
+   "from": "e-a2-c",
+   "to": "e-a2-g",
+   "kind": "背景",
+   "text": "ミケーネ文明が崩れた後、文字の記録が少ない時代が続いたが、前8世紀にはポリスがつくられ、ポリスをこえた祭典としてオリンピアの競技会が開かれた。",
+   "certainty": "定説",
+   "sources": [
+    "a2-e",
+    "a2-n"
+   ]
+  },
+  "l-a2-b": {
+   "from": "e-a2-d",
+   "to": "e-a2-h",
+   "kind": "背景",
+   "text": "殷を倒して鎬京を都とした周は、前8世紀に内紛と外敵の侵入にあい、都を東の洛邑に移した。",
+   "certainty": "定説",
+   "sources": [
+    "a2-i",
+    "a2-p"
+   ]
+  },
+  "l-a2-c": {
+   "from": "e-a2-j",
+   "to": "e-a2-k",
+   "kind": "背景",
+   "text": "アッシリアの力による厳しい支配は征服された人々の反発を招き、広すぎる領土を守る負担も重なって、ニネヴェの陥落につながった。",
+   "certainty": "定説",
+   "sources": [
+    "a2-s",
+    "a2-t"
+   ]
+  },
+  "l-a2-d": {
+   "from": "e-a2-i",
+   "to": "e-a2-j",
+   "kind": "原因と結果",
+   "text": "エジプトを治めていたクシュの王は、アッシリアの侵入でメンフィスを奪われ、南へ退いた。",
+   "certainty": "定説",
+   "sources": [
+    "a2-q",
+    "a2-r"
+   ]
+  },
+  "l-a3-a": {
+   "from": "e-a3-a",
+   "to": "e-a3-b",
+   "kind": "背景",
+   "text": "バビロンに連れ去られていたユダヤ人は、キュロス2世が新バビロニアを滅ぼしたことで故郷に帰ることを許された。",
+   "certainty": "定説",
+   "sources": [
+    "a3-a",
+    "a3-b"
+   ]
+  },
+  "l-a3-b": {
+   "from": "e-a3-k",
+   "to": "e-a3-e",
+   "kind": "原因と結果",
+   "text": "イオニアの反乱をアテネが助けたため、反乱をしずめたダレイオス1世はギリシア本土に軍を送り、マラトンの戦いが起きた。",
+   "certainty": "定説",
+   "sources": [
+    "a3-e",
+    "a3-d"
+   ]
+  },
+  "l-a3-c": {
+   "from": "e-a3-c",
+   "to": "e-a3-k",
+   "kind": "背景",
+   "text": "ダレイオス1世の時代、ペルシアの支配下にあったイオニアのギリシア人都市がその支配に反発して立ち上がった。",
+   "certainty": "定説",
+   "sources": [
+    "a3-c",
+    "a3-d"
+   ]
+  },
+  "l-a3-d": {
+   "from": "e-a3-f",
+   "to": "e-a3-g",
+   "kind": "背景",
+   "text": "ペルシア戦争の後、アテネはデロス同盟の盟主として他のポリスへの支配を強めた。その力を警戒したスパルタとの対立が、ペロポネソス戦争につながった。",
+   "certainty": "定説",
+   "sources": [
+    "a3-e",
+    "a3-j"
+   ]
+  },
+  "l-a4-a": {
+   "from": "e-a4-a",
+   "to": "e-a4-f",
+   "kind": "背景",
+   "text": "商鞅の改革で君主が民を直接治める体制が整い、秦は国力を強めた。これがのちに六国を滅ぼして統一する土台になった。",
+   "certainty": "定説",
+   "sources": [
+    "a4-a",
+    "a4-b"
+   ]
+  },
+  "l-a4-b": {
+   "from": "e-a4-h",
+   "to": "e-a4-j",
+   "kind": "背景",
+   "text": "陳勝・呉広の反乱に続いて劉邦や項羽が兵を挙げ、秦が倒れた後、劉邦が項羽を破って漢を開いた。",
+   "certainty": "定説",
+   "sources": [
+    "a4-n",
+    "a4-o"
+   ]
+  },
+  "l-a4-c": {
+   "from": "e-a4-c",
+   "to": "e-a4-d",
+   "kind": "背景",
+   "text": "アレクサンドロスの軍が去った後、西北インドは混乱した。チャンドラグプタはこの機会に勢力を広げ、ギリシア人勢力を退けて北インドを統一した。",
+   "certainty": "定説",
+   "sources": [
+    "a4-g",
+    "a4-h"
+   ]
+  },
+  "l-a4-d": {
+   "from": "e-a4-g",
+   "to": "e-a4-i",
+   "kind": "背景",
+   "text": "カンネーで大敗した後もローマは戦いを続け、スキピオがアフリカに渡ってカルタゴを直接攻め、ザマでハンニバルを破った。",
+   "certainty": "定説",
+   "sources": [
+    "a4-l",
+    "a4-m"
+   ]
+  },
+  "l-a5-a": {
+   "from": "e-a5-a",
+   "to": "e-a5-d",
+   "kind": "背景",
+   "text": "高祖が匈奴に敗れて以来、漢は匈奴と和を保つ道をとってきた。武帝はこの関係を改めようとし、匈奴を挟み撃ちにする相手を西方に求めた。",
+   "certainty": "定説",
+   "sources": [
+    "a5-f",
+    "a5-b"
+   ]
+  },
+  "l-a5-b": {
+   "from": "e-a5-c",
+   "to": "e-a5-d",
+   "kind": "原因と結果",
+   "text": "即位した武帝は、匈奴に対抗するため、西方の大月氏との同盟を求めて張騫を派遣した。",
+   "certainty": "定説",
+   "sources": [
+    "a5-f",
+    "a5-a"
+   ]
+  },
+  "l-a5-c": {
+   "from": "e-a5-f",
+   "to": "e-a5-g",
+   "kind": "背景",
+   "text": "漢が朝鮮半島に楽浪郡を置いたことで、海を隔てた倭人の国々は楽浪郡を通じて漢と行き来するようになった。",
+   "certainty": "定説",
+   "sources": [
+    "a5-i",
+    "a5-j"
+   ]
+  },
+  "l-a5-d": {
+   "from": "e-a5-b",
+   "to": "e-a5-e",
+   "kind": "背景",
+   "text": "カルタゴとの戦いなど征服戦争が長く続き、奴隷や安い穀物が流れ込んだことで、兵士でもあった中小の農民が没落した。これがグラックス兄弟の改革の背景となった。",
+   "certainty": "定説",
+   "sources": [
+    "a5-g",
+    "a5-h"
+   ]
+  },
+  "l-a5-e": {
+   "from": "e-a5-i",
+   "to": "e-a5-j",
+   "kind": "原因と結果",
+   "text": "アクティウムで勝ったオクタウィアヌスは翌年エジプトに進み、アレクサンドリアを攻め落として、プトレマイオス朝を滅ぼした。",
+   "certainty": "定説",
+   "sources": [
+    "a5-n",
+    "a5-m"
+   ]
+  },
+  "l-a5-f": {
+   "from": "e-a5-i",
+   "to": "e-a5-k",
+   "kind": "背景",
+   "text": "アクティウムの勝利で対立相手がいなくなったオクタウィアヌスは、前27年にアウグストゥスの称号を受け、ただ一人の支配者となった。",
+   "certainty": "定説",
+   "sources": [
+    "a5-n",
+    "a5-l"
+   ]
+  },
+  "l-a5-g": {
+   "from": "e-a5-h",
+   "to": "e-a5-i",
+   "kind": "背景",
+   "text": "カエサルの死後、部下のアントニウスと養子のオクタウィアヌスが権力を争い、アクティウムの海戦で決着がついた。",
+   "certainty": "定説",
+   "sources": [
+    "a5-l",
+    "a5-m"
+   ]
+  },
+  "l-b1-a": {
+   "from": "e-b1-a",
+   "to": "e-b1-b",
+   "kind": "背景",
+   "text": "後漢を建てた光武帝が、その晩年の57年に、朝貢してきた奴国の使いに印を与えた。",
+   "certainty": "定説",
+   "sources": [
+    "b1-a",
+    "b1-d"
+   ]
+  },
+  "l-b1-b": {
+   "from": "e-b1-e",
+   "to": "e-b1-h",
+   "kind": "背景",
+   "text": "五賢帝の2人目のトラヤヌスが、ダキアやパルティアへの遠征を続け、帝国の領土を最も広げた。",
+   "certainty": "定説",
+   "sources": [
+    "b1-i",
+    "b1-k"
+   ]
+  },
+  "l-b1-c": {
+   "from": "e-b1-h",
+   "to": "e-b1-i",
+   "kind": "原因と結果",
+   "text": "トラヤヌスの次のハドリアヌスは、東方の征服地を手放して国境を守りやすい形に改め、ブリタニア北部には長城を築かせた。",
+   "certainty": "定説",
+   "sources": [
+    "b1-m",
+    "b1-o"
+   ]
+  },
+  "l-b1-d": {
+   "from": "e-b1-k",
+   "to": "e-b1-l",
+   "kind": "背景",
+   "text": "宦官が反対派の官僚を退けて政治が乱れるなか、黄巾の乱が起きた。乱が起きると、朝廷は官僚たちが反乱側につくのを恐れて禁を解いた。",
+   "certainty": "定説",
+   "sources": [
+    "b1-x",
+    "b1-v",
+    "b1-w"
+   ]
+  },
+  "l-b2-a": {
+   "from": "e-b2-a",
+   "to": "e-b2-c",
+   "kind": "背景",
+   "text": "赤壁で曹操の南下が止められ、中国は曹操・孫権・劉備の三つの勢力に分かれた。220年の魏の成立で、三国の時代が始まる。",
+   "certainty": "定説",
+   "sources": [
+    "b2-a",
+    "b2-b"
+   ]
+  },
+  "l-b2-b": {
+   "from": "e-b2-c",
+   "to": "e-b2-f",
+   "kind": "背景",
+   "text": "魏は238年に遼東の公孫氏を滅ぼして朝鮮半島北部まで支配を広げた。その翌年、卑弥呼の使いが魏に来た。",
+   "certainty": "定説",
+   "sources": [
+    "b2-l",
+    "b2-e"
+   ]
+  },
+  "l-b2-c": {
+   "from": "e-b2-d",
+   "to": "e-b2-g",
+   "kind": "背景",
+   "text": "パルティアに代わったササン朝は西のローマと争いを続け、260年にはローマ皇帝を捕らえるまでになった。",
+   "certainty": "定説",
+   "sources": [
+    "b2-h",
+    "b2-n",
+    "b2-o"
+   ]
+  },
+  "l-b2-d": {
+   "from": "e-b2-h",
+   "to": "e-b2-i",
+   "kind": "背景",
+   "text": "蜀を滅ぼした司馬昭は魏の朝廷で晋王となり、その子の司馬炎が魏の皇帝から位を譲られた。",
+   "certainty": "定説",
+   "sources": [
+    "b2-e",
+    "b2-g"
+   ]
+  },
+  "l-b2-e": {
+   "from": "e-b2-i",
+   "to": "e-b2-j",
+   "kind": "原因と結果",
+   "text": "魏に代わった晋が呉を攻めて滅ぼし、三国の分立を終わらせた。",
+   "certainty": "定説",
+   "sources": [
+    "b2-q",
+    "b2-r"
+   ]
+  },
+  "l-b2-f": {
+   "from": "e-b2-e",
+   "to": "e-b2-k",
+   "kind": "背景",
+   "text": "軍人皇帝の時代の混乱を収めたのが、284年に即位したディオクレティアヌスだった。",
+   "certainty": "定説",
+   "sources": [
+    "b2-k",
+    "b2-s"
+   ]
+  },
+  "l-c09-a": {
+   "from": "e-c09-a",
+   "to": "e-c09-b",
+   "kind": "背景",
+   "text": "ヴェルダン条約でできた中部フランクのうち、北部を治めた王が子のないまま亡くなり、その領地を東西のフランク王が分け合った。",
+   "certainty": "定説",
+   "sources": [
+    "c09-a",
+    "c09-c"
+   ]
+  },
+  "l-c09-b": {
+   "from": "e-c09-a",
+   "to": "e-c09-j",
+   "kind": "背景",
+   "text": "ヴェルダン条約で分かれた東フランク王国の王として国内をまとめたオットー1世が、のちにローマで皇帝の冠を受けた。",
+   "certainty": "定説",
+   "sources": [
+    "c09-q",
+    "c09-b"
+   ]
+  },
+  "l-c09-c": {
+   "from": "e-c09-a",
+   "to": "e-c09-k",
+   "kind": "背景",
+   "text": "ヴェルダン条約で生まれた西フランク王国でカロリング家の王統が途絶え、諸侯がユーグ=カペーを王に選んだ。",
+   "certainty": "定説",
+   "sources": [
+    "c09-t",
+    "c09-u",
+    "c09-b"
+   ]
+  },
+  "l-c09-d": {
+   "from": "e-c09-c",
+   "to": "e-c09-e",
+   "kind": "原因と結果",
+   "text": "反乱で唐の力は大きく衰えた。黄巣軍から唐に寝返った朱全忠がやがて実権を握り、907年に唐を滅ぼした。",
+   "certainty": "定説",
+   "sources": [
+    "c09-d",
+    "c09-e",
+    "c09-f"
+   ]
+  },
+  "l-c09-e": {
+   "from": "e-c09-c",
+   "to": "e-c09-d",
+   "kind": "背景",
+   "text": "黄巣の乱などで唐が乱れていたことが、菅原道真が遣唐使の停止を求めた理由の一つとされる。航海の危険や、商人の船による往来が増えたことも挙げられる。",
+   "certainty": "定説",
+   "sources": [
+    "c09-g",
+    "c09-v"
+   ]
+  },
+  "l-c09-f": {
+   "from": "e-c09-g",
+   "to": "e-c09-h",
+   "kind": "原因と結果",
+   "text": "力をのばした契丹は、後晋の建国を助けた見返りとして燕雲十六州を手に入れ、中国の北部に領土を広げた。",
+   "certainty": "定説",
+   "sources": [
+    "c09-m",
+    "c09-n"
+   ]
+  },
+  "l-c11-a": {
+   "from": "e-c11-c",
+   "to": "e-c11-g",
+   "kind": "背景",
+   "text": "バグダードに入ったセルジューク朝はさらに西へ勢力を広げ、アナトリアでビザンツ帝国の軍とぶつかった。",
+   "certainty": "定説",
+   "sources": [
+    "c11-m",
+    "c11-n"
+   ]
+  },
+  "l-c11-b": {
+   "from": "e-c11-g",
+   "to": "e-c11-j",
+   "kind": "背景",
+   "text": "マンジケルトの敗戦の後、アナトリアの多くを失ったビザンツ皇帝が教皇に救援を求め、それが十字軍の呼びかけにつながった。",
+   "certainty": "定説",
+   "sources": [
+    "c11-m",
+    "c11-s",
+    "c11-t"
+   ]
+  },
+  "l-c11-c": {
+   "from": "e-c11-j",
+   "to": "e-c11-k",
+   "kind": "原因と結果",
+   "text": "教皇の呼びかけに応じた諸侯や騎士が東へ向かい、1099年にイェルサレムを攻め落とした。",
+   "certainty": "定説",
+   "sources": [
+    "c11-t",
+    "c11-s",
+    "c11-u"
+   ]
+  },
+  "l-c11-d": {
+   "from": "e-c11-c",
+   "to": "e-c11-e",
+   "kind": "背景",
+   "text": "バグダードを押さえたセルジューク朝のもとで、宰相ニザーム=アルムルクがスンナ派の学問を育てる学院を各地に建てた。",
+   "certainty": "定説",
+   "sources": [
+    "c11-i",
+    "c11-e"
+   ]
+  },
+  "l-c12-a": {
+   "from": "e-c12-a",
+   "to": "e-c12-b",
+   "kind": "原因と結果",
+   "text": "金は宋と結んで遼を滅ぼした後、宋が約束を守らなかったとして南に攻め込み、開封を落とした。",
+   "certainty": "定説",
+   "sources": [
+    "c12-a",
+    "c12-c",
+    "c12-d"
+   ]
+  },
+  "l-c12-b": {
+   "from": "e-c12-a",
+   "to": "e-c12-c",
+   "kind": "原因と結果",
+   "text": "金に攻められて遼が滅ぶなか、遼の王族耶律大石は西へ逃れ、中央アジアに新しい国を建てた。",
+   "certainty": "定説",
+   "sources": [
+    "c12-e",
+    "c12-f"
+   ]
+  },
+  "l-c12-c": {
+   "from": "e-c12-b",
+   "to": "e-c12-d",
+   "kind": "背景",
+   "text": "江南に逃れた高宗が南宋を立て、金との戦いを続けた末に和議を結んだ。",
+   "certainty": "定説",
+   "sources": [
+    "c12-d",
+    "c12-g"
+   ]
+  },
+  "l-c12-d": {
+   "from": "e-c12-h",
+   "to": "e-c12-i",
+   "kind": "原因と結果",
+   "text": "サラディンがイェルサレムを奪い返したことを受けて、教皇が新しい十字軍を呼びかけた。",
+   "certainty": "定説",
+   "sources": [
+    "c12-m",
+    "c12-l"
+   ]
+  },
+  "l-c13b-a": {
+   "from": "e-songfall",
+   "to": "e-bunei",
+   "kind": "背景",
+   "text": "南宋を滅ぼした元は、旧南宋の兵や船も加えて、1281年に再び大軍を日本に送った。",
+   "certainty": "定説",
+   "sources": [
+    "kb-genko",
+    "c13b-g"
+   ]
+  },
+  "l-c13b-b": {
+   "from": "e-bunei",
+   "to": "e-c13b-d",
+   "kind": "背景",
+   "text": "元軍を退けても新しい領地は得られず、恩賞の不足と防衛の負担が御家人を苦しめた。困窮した御家人を救うことが徳政令のねらいとされる。分割相続や貨幣経済の広がりも背景に挙げられる。",
+   "certainty": "定説",
+   "sources": [
+    "kb-genko",
+    "c13b-f",
+    "c13b-g"
+   ]
+  },
+  "l-c13b-c": {
+   "from": "e-yuan",
+   "to": "e-c13b-b",
+   "kind": "原因と結果",
+   "text": "フビライはジャワに軍を送ったが、組んだはずのヴィジャヤに攻められて撤退し、その後マジャパヒト王国が力を持った。",
+   "certainty": "定説",
+   "sources": [
+    "c13b-c",
+    "c13b-d"
+   ]
+  },
+  "l-c13b-d": {
+   "from": "e-ainjalut",
+   "to": "e-c13b-a",
+   "kind": "背景",
+   "text": "アイン=ジャールートでモンゴル軍を退けたマムルーク朝は、その後シリアの十字軍の城を次々に攻め、1291年にアッコンを落とした。",
+   "certainty": "定説",
+   "sources": [
+    "c13b-b",
+    "c13b-a"
+   ]
+  },
+  "l-c14-a": {
+   "from": "e-c14-e",
+   "to": "e-c14-f",
+   "kind": "原因と結果",
+   "text": "紅巾の乱で元の支配が揺らぐなか、反乱軍の中から力をつけた朱元璋が江南を押さえ、明を建てて元を北へ追った。",
+   "certainty": "定説",
+   "sources": [
+    "c14-a",
+    "c14-b"
+   ]
+  },
+  "l-c14-b": {
+   "from": "e-c14-f",
+   "to": "e-c14-i",
+   "kind": "背景",
+   "text": "明が建つと、高麗では元と明のどちらにつくかで争いが起きた。明の拠点への出兵を命じられた李成桂が軍を引き返して実権を握り、朝鮮を建てた。",
+   "certainty": "定説",
+   "sources": [
+    "c14-e",
+    "c14-f"
+   ]
+  },
+  "l-c14-c": {
+   "from": "e-c14-d",
+   "to": "e-c14-h",
+   "kind": "背景",
+   "text": "黒死病で人口が大きく減って働き手が足りなくなり、社会の不安が高まるなかで、各地で農民の反乱が起きた。",
+   "certainty": "定説",
+   "sources": [
+    "c14-k",
+    "c14-i"
+   ]
+  },
+  "l-c14-d": {
+   "from": "e-c14-d",
+   "to": "e-c14-c",
+   "kind": "影響",
+   "text": "黒死病は英仏の両国に大きな打撃を与え、しばらくの間、大きな遠征ができなくなった。",
+   "certainty": "定説",
+   "sources": [
+    "c14-j",
+    "c14-i"
+   ]
+  },
+  "l-c15a-a": {
+   "from": "e-c15a-yongle",
+   "to": "e-c15a-zhenghe",
+   "kind": "原因と結果",
+   "text": "帝位についた永楽帝が鄭和に命じて、大艦隊を南の海に送り出した。",
+   "certainty": "定説",
+   "sources": [
+    "c15a-wm-zhenghe",
+    "c15a-wp-treasure",
+    "c15a-whe-yongle"
+   ]
+  },
+  "l-c15a-b": {
+   "from": "e-c15a-yongle",
+   "to": "e-c15a-beijing",
+   "kind": "背景",
+   "text": "モンゴルへの備えを重んじた永楽帝が、都を北の北京に移した。",
+   "certainty": "定説",
+   "sources": [
+    "c15a-wm-yongle",
+    "c15a-whe-yongle"
+   ]
+  },
+  "l-c15a-c": {
+   "from": "e-c15a-yongle",
+   "to": "e-c15a-kango",
+   "kind": "背景",
+   "text": "永楽帝が朝貢の形での貿易を認め、日本との勘合貿易が始まった。",
+   "certainty": "定説",
+   "sources": [
+    "c15a-wm-kango",
+    "c15a-wm-yongle",
+    "c15a-wp-missions"
+   ]
+  },
+  "l-c15a-d": {
+   "from": "e-c15a-ankara",
+   "to": "e-c15a-timur",
+   "kind": "背景",
+   "text": "アンカラでオスマン軍を破ったあと、ティムールは東に向きを変えて明への遠征に出たが、その途中で亡くなった。",
+   "certainty": "定説",
+   "sources": [
+    "c15a-wm-ankara",
+    "c15a-whe-timur",
+    "c15a-ht-timur"
+   ]
+  },
+  "l-c15b-a": {
+   "from": "e-c15b-granada",
+   "to": "e-c15b-columbus",
+   "kind": "背景",
+   "text": "グラナダを開城させた1492年、カトリック両王はグラナダ郊外の陣営でコロンブスと協約を結び、西回りの航海を援助した。",
+   "certainty": "定説",
+   "sources": [
+    "c15b-wp-santafe",
+    "c15b-wm-spain",
+    "c15b-ebsco-catholic"
+   ]
+  },
+  "l-c15b-b": {
+   "from": "e-c15b-columbus",
+   "to": "e-c15b-tordesillas",
+   "kind": "原因と結果",
+   "text": "コロンブスの航海で見つかった土地をめぐってスペインとポルトガルが争い、その調整としてトルデシリャス条約が結ばれた。",
+   "certainty": "定説",
+   "sources": [
+    "c15b-wm-tordesillas",
+    "c15b-rug-tordesillas"
+   ]
+  },
+  "l-c15b-c": {
+   "from": "e-c15b-dias",
+   "to": "e-c15b-gama",
+   "kind": "背景",
+   "text": "ディアスが喜望峰を回ったことで、ヴァスコ=ダ=ガマのインド航路が開ける道筋ができた。",
+   "certainty": "定説",
+   "sources": [
+    "c15b-wm-dias",
+    "c15b-joh-dias"
+   ]
+  },
+  "l-c15b-d": {
+   "from": "e-c15b-constantinople",
+   "to": "e-c15b-moscow",
+   "kind": "影響",
+   "text": "ビザンツ帝国が滅んだのち、イヴァン3世は最後の皇帝の姪を妃に迎え、のちにツァーリを名乗った。",
+   "certainty": "確認中",
+   "sources": [
+    "c15b-wm-ivan3"
+   ]
+  },
+  "l-c16b-a": {
+   "from": "e-c16b-dutch",
+   "to": "e-armada",
+   "kind": "背景",
+   "text": "独立を目指すネーデルラントをイギリスが兵と資金で助けたことが、スペインとイギリスの対立を深め、無敵艦隊の派遣につながった。",
+   "certainty": "定説",
+   "sources": [
+    "c16b-wm-dutch",
+    "c16b-whe-armada"
+   ]
+  },
+  "l-c16b-b": {
+   "from": "e-portugal",
+   "to": "e-c16b-tensho",
+   "kind": "背景",
+   "text": "スペイン王がポルトガル王を兼ねていたため、リスボンに着いた天正遣欧使節は、両国の王であるフェリペ2世に会った。",
+   "certainty": "定説",
+   "sources": [
+    "c16b-wm-tensho",
+    "c16b-mlit-tensho",
+    "wm-iberian"
+   ]
+  },
+  "l-c16b-c": {
+   "from": "e-c16b-hideyoshi",
+   "to": "e-c16b-imjin",
+   "kind": "背景",
+   "text": "国内の統一を終えた豊臣秀吉は、その2年後に大軍を朝鮮へ送った。",
+   "certainty": "定説",
+   "sources": [
+    "c16b-wm-imjin",
+    "c16b-kb-odawara",
+    "c16b-whe-imjin"
+   ]
+  },
+  "l-c17a-a": {
+   "from": "e-c17a-voc",
+   "to": "e-c17a-batavia",
+   "kind": "原因と結果",
+   "text": "アジアとの貿易のためにつくられたオランダ東インド会社が、ジャワ島にバタヴィアを築いて本拠地とした。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-whe-voc",
+    "c17a-wm-voc"
+   ]
+  },
+  "l-c17a-b": {
+   "from": "e-c17a-shimabara",
+   "to": "e-c17a-sakoku",
+   "kind": "原因と結果",
+   "text": "一揆をキリスト教徒の反乱とみた幕府は取り締まりを強め、2年後にポルトガル船の来航を禁じた。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-kb-shimabara",
+    "c17a-mlit-shimabara"
+   ]
+  },
+  "l-c17a-c": {
+   "from": "e-c17a-voc",
+   "to": "e-c17a-sakoku",
+   "kind": "背景",
+   "text": "オランダは布教をしないと申し立て、ポルトガル船が来られなくなったあとも日本との貿易を許された。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-ndl-nichiran",
+    "c17a-mlit-shimabara",
+    "c17a-wm-voc"
+   ]
+  },
+  "l-c17a-d": {
+   "from": "e-c17a-nurhaci",
+   "to": "e-c17a-qing",
+   "kind": "背景",
+   "text": "ヌルハチが建てた後金を、子のホンタイジが受け継いで清と改めた。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-wm-nurhaci",
+    "c17a-wp-mingqing"
+   ]
+  },
+  "l-c17a-e": {
+   "from": "e-c17a-qing",
+   "to": "e-c17a-mingfall",
+   "kind": "影響",
+   "text": "李自成が北京を落とすと、山海関の呉三桂が清に降り、清軍は長城を越えて北京に入った。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-wm-mingfall",
+    "c17a-wp-mingqing"
+   ]
+  },
+  "l-c17a-f": {
+   "from": "e-c17a-thirty",
+   "to": "e-c17a-westphalia",
+   "kind": "原因と結果",
+   "text": "30年に及んだ戦争を終わらせるため、ウェストファリアで講和が結ばれた。",
+   "certainty": "定説",
+   "sources": [
+    "c17a-wm-thirty",
+    "c17a-habs-thirty"
+   ]
+  },
+  "l-c17b-a": {
+   "from": "e-c17b-zheng",
+   "to": "e-c17b-taiwan",
+   "kind": "背景",
+   "text": "鄭成功が台湾に開いた鄭氏の政権は清への抵抗を続けたが、1683年に清に降った。",
+   "certainty": "定説",
+   "sources": [
+    "c17b-wp-tungning",
+    "c17b-wm-taiwan"
+   ]
+  },
+  "l-c17b-b": {
+   "from": "e-c17b-taiwan",
+   "to": "e-c17b-toujin",
+   "kind": "影響",
+   "text": "鄭氏が降ったあと清が海上の交易の制限をゆるめ、長崎に来る中国船が大きく増えたことが、密貿易の増加と唐人屋敷の建設の背景にあったとされる。",
+   "certainty": "確認中",
+   "sources": [
+    "c17b-sa-tojin"
+   ]
+  },
+  "l-c17b-c": {
+   "from": "e-c17b-vienna2",
+   "to": "e-c17b-karlowitz",
+   "kind": "原因と結果",
+   "text": "ウィーン包囲に失敗したオスマン帝国は、続く神聖同盟との戦争に敗れ、カルロヴィッツ条約でハンガリーを失った。",
+   "certainty": "定説",
+   "sources": [
+    "c17b-wm-vienna2",
+    "c17b-ebsco-holyleague"
+   ]
+  },
+  "l-c17b-d": {
+   "from": "e-c17b-glorious",
+   "to": "e-c17b-williamwar",
+   "kind": "背景",
+   "text": "名誉革命で王となったウィリアム3世がフランスと戦う同盟に加わり、その戦いが北アメリカの植民地にも広がった。",
+   "certainty": "定説",
+   "sources": [
+    "c17b-whe-williamwar",
+    "c17b-ency-williamwar"
+   ]
+  },
+  "l-c17b-e": {
+   "from": "e-c17b-louis",
+   "to": "e-c17b-williamwar",
+   "kind": "背景",
+   "text": "勢力を広げようとするルイ14世のフランスに対し、ヨーロッパの国々が同盟して戦い、北アメリカでも英仏の植民地が争った。",
+   "certainty": "定説",
+   "sources": [
+    "c17b-whe-williamwar",
+    "c17b-whe-louis"
+   ]
+  },
+  "l-c18a-utrecht": {
+   "from": "e-c18a-spain",
+   "to": "e-c18a-utrecht",
+   "kind": "原因と結果",
+   "text": "10年以上続いた戦争は、フェリペ5世の王位を認めるかわりにフランスとスペインの合同を禁じる条約で終わった。",
+   "certainty": "定説",
+   "sources": [
+    "c18a-wm-spain",
+    "c18a-wp-en-spain"
+   ]
+  },
+  "l-c18a-crown": {
+   "from": "e-c18a-spain",
+   "to": "e-c18a-prussia",
+   "kind": "背景",
+   "text": "スペイン王位をめぐる戦争が迫るなか、皇帝はブランデンブルク選帝侯から兵の提供の約束を取りつけ、そのかわりに王の称号を認めた。",
+   "certainty": "定説",
+   "sources": [
+    "c18a-wp-en-crown",
+    "c18a-wm-spain",
+    "c18a-ht-prussia"
+   ]
+  },
+  "l-c18a-silesia": {
+   "from": "e-c18a-prussia",
+   "to": "e-c18a-austria",
+   "kind": "背景",
+   "text": "王国となったプロイセンは父王の時代に強い軍隊を整え、それを受け継いだフリードリヒ2世が、ハプスブルク家の継承問題に乗じてシュレジエンに攻め込んだ。",
+   "certainty": "定説",
+   "sources": [
+    "c18a-wp-en-silesia",
+    "c18a-wm-austria"
+   ]
+  },
+  "l-c18a-mughal": {
+   "from": "e-c18a-aurang",
+   "to": "e-c18a-nader",
+   "kind": "背景",
+   "text": "アウラングゼーブの死後にばらばらになりかけていたムガル帝国は、ナーディル=シャーの侵入を防げず、デリーの略奪で皇帝の権威はさらに落ちた。",
+   "certainty": "定説",
+   "sources": [
+    "c18a-wp-en-nader",
+    "c18a-wm-nader",
+    "c18a-ebsco-aurang"
+   ]
+  },
+  "l-c18b-paris63": {
+   "from": "e-c18b-sevenyears",
+   "to": "e-c18b-paris63",
+   "kind": "原因と結果",
+   "text": "七年戦争と、それにつながる北アメリカでの英仏の戦争が、1763年の講和で終わった。イギリスはフランスから広い植民地を得た。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-wm-seven",
+    "c18b-wp-en-seven"
+   ]
+  },
+  "l-c18b-plassey": {
+   "from": "e-c18b-sevenyears",
+   "to": "e-c18b-plassey",
+   "kind": "背景",
+   "text": "ヨーロッパで七年戦争が起こると、インドでもイギリスとフランスの争いが強まり、フランスはベンガル太守の側についた。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-wm-plassey",
+    "c18b-nam-plassey"
+   ]
+  },
+  "l-c18b-debt": {
+   "from": "e-c18b-paris63",
+   "to": "e-c18b-stamp",
+   "kind": "背景",
+   "text": "戦争で大きな借金を抱えたイギリスは、北アメリカに置く軍の費用を植民地にも負担させようとして、印紙法を定めた。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-whe-stamp",
+    "c18b-ht-stamp"
+   ]
+  },
+  "l-c18b-tea": {
+   "from": "e-c18b-teaparty",
+   "to": "e-c18b-declaration",
+   "kind": "影響",
+   "text": "本国がボストン港を閉ざすなどの厳しい法で応じると、植民地は大陸会議を開いて団結し、1775年には武力の衝突が始まった。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-wp-en-tea",
+    "c18b-whe-tea",
+    "c18b-wm-tea"
+   ]
+  },
+  "l-c18b-indep": {
+   "from": "e-c18b-declaration",
+   "to": "e-c18b-paris83",
+   "kind": "原因と結果",
+   "text": "独立を宣言した植民地とイギリスの戦争は、1783年の条約で終わり、イギリスは合衆国の独立を認めた。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-nara-paris83",
+    "c18b-whe-paris83"
+   ]
+  },
+  "l-c18b-const": {
+   "from": "e-c18b-paris83",
+   "to": "e-c18b-constitution",
+   "kind": "背景",
+   "text": "独立後の連合規約のもとでは中央政府が弱く、借金や州どうしの対立に対応できなかったため、より強い政府をつくる憲法が求められた。",
+   "certainty": "定説",
+   "sources": [
+    "c18b-rug-const",
+    "c18b-wm-const"
+   ]
+  },
+  "l-c18c-haiti": {
+   "from": "e-c18c-bastille",
+   "to": "e-c18c-haiti",
+   "kind": "影響",
+   "text": "革命がかかげた自由と平等の考えは植民地にも伝わり、サン=ドマングの奴隷の蜂起を後押しした。のちにナポレオンが奴隷制を戻そうとしたことが、完全な独立への動きを強めた。",
+   "certainty": "定説",
+   "sources": [
+    "c18c-wm-haiti",
+    "c18c-wp-en-haiti",
+    "c18c-uky-haiti"
+   ]
+  },
+  "l-c18c-blockade": {
+   "from": "e-c18c-blockade",
+   "to": "e-c18c-russia",
+   "kind": "原因と結果",
+   "text": "大陸封鎖で穀物の輸出先を失ったロシアがイギリスとの貿易を再開すると、ナポレオンは封鎖を守らせるためにロシアに攻め込んだ。",
+   "certainty": "定説",
+   "sources": [
+    "c18c-wm-blockade",
+    "c18c-whe-blockade",
+    "c18c-wp-en-russia"
+   ]
+  },
+  "l-c18c-vienna": {
+   "from": "e-c18c-russia",
+   "to": "e-c18c-vienna",
+   "kind": "背景",
+   "text": "遠征の失敗でナポレオンの軍が壊滅すると、オーストリアやプロイセンもロシア・イギリスの側について反撃し、ナポレオンの支配は崩れた。その後の秩序を決めるためにウィーン会議が開かれた。",
+   "certainty": "定説",
+   "sources": [
+    "c18c-wp-en-russia",
+    "c18c-wm-russia",
+    "c18c-wm-vienna"
+   ]
+  },
+  "l-c18c-phaeton": {
+   "from": "e-c18c-bastille",
+   "to": "e-c18c-phaeton",
+   "kind": "背景",
+   "text": "革命戦争の中でオランダはフランスの影響下に入り、イギリスと敵対する側に置かれた。そのためイギリス軍艦がオランダ船を探して長崎に入った。",
+   "certainty": "定説",
+   "sources": [
+    "c18c-ndl-phaeton",
+    "c18c-waraku-phaeton"
+   ]
+  },
+  "l-d1-nanjing": {
+   "from": "e-d1-opium",
+   "to": "e-d1-nanjing",
+   "kind": "原因と結果",
+   "text": "戦争に敗れた清は南京条約を結び、香港島の割譲や5港の開港を受け入れた。",
+   "certainty": "定説",
+   "sources": [
+    "d1-wm-opium",
+    "d1-hugkum-opium"
+   ]
+  },
+  "l-d1-shinsui": {
+   "from": "e-d1-opium",
+   "to": "e-d1-shinsui",
+   "kind": "影響",
+   "text": "大国の清がイギリスに敗れたという知らせが幕府に衝撃を与え、外国船への強硬な方針を改めさせた。",
+   "certainty": "定説",
+   "sources": [
+    "d1-wm-opium",
+    "d1-puff-japan",
+    "d1-hugkum-opium"
+   ]
+  },
+  "l-d1-uchiharai": {
+   "from": "e-d1-uchiharai",
+   "to": "e-d1-shinsui",
+   "kind": "背景",
+   "text": "1825年からの打ち払いの方針は、1842年の薪水給与令で取り消され、外国船に燃料や水を与える方針に変わった。",
+   "certainty": "定説",
+   "sources": [
+    "d1-puff-japan",
+    "d1-wm-opium"
+   ]
+  },
+  "l-d1-cornlaw": {
+   "from": "e-d1-reform",
+   "to": "e-d1-cornlaw",
+   "kind": "背景",
+   "text": "選挙法改正で中産階級が政治に加わるようになったことが、自由貿易を求める産業資本家の声を強め、穀物法の廃止につながったとする見方もある。廃止には、アイルランドの凶作も大きく関わったとされる。",
+   "certainty": "説",
+   "sources": [
+    "d1-wm-reform",
+    "d1-ebsco-cornlaw"
+   ]
+  },
+  "l-d2-tianjing": {
+   "from": "e-d2-taiping",
+   "to": "e-d2-tianjing",
+   "kind": "原因と結果",
+   "text": "広西で挙兵した太平天国の軍は北へ進み、長江下流の南京を落として都にした。",
+   "certainty": "定説",
+   "sources": [
+    "d2-wm-taiping",
+    "d2-wp-en-taiping"
+   ]
+  },
+  "l-d2-tianjin": {
+   "from": "e-d2-arrow",
+   "to": "e-d2-tianjin",
+   "kind": "原因と結果",
+   "text": "英仏の軍に攻められた清は、1858年に天津で条約を結び、公使の北京駐在や開港の拡大を認めた。",
+   "certainty": "定説",
+   "sources": [
+    "d2-wm-arrow",
+    "d2-state-tianjin",
+    "d2-honc-arrow"
+   ]
+  },
+  "l-d2-harris": {
+   "from": "e-d2-arrow",
+   "to": "e-d2-harris",
+   "kind": "影響",
+   "text": "ハリスは、清が英仏に敗れたように日本も攻められかねないと説き、先にアメリカと条約を結ぶよう幕府に迫った。清の敗北は幕府の役人たちに条約を受け入れさせる理由にもなった。",
+   "certainty": "定説",
+   "sources": [
+    "d2-wp-en-harris",
+    "d2-honc-arrow"
+   ]
+  },
+  "l-d2-kanagawa": {
+   "from": "e-d2-perry",
+   "to": "e-d2-kanagawa",
+   "kind": "原因と結果",
+   "text": "1853年に国書を渡したペリーは翌年ふたたび来航し、幕府と日米和親条約を結んだ。",
+   "certainty": "定説",
+   "sources": [
+    "d2-ndl-perry",
+    "d2-puff-perry"
+   ]
+  },
+  "l-d2-aigun": {
+   "from": "e-d2-taiping",
+   "to": "e-d2-aigun",
+   "kind": "背景",
+   "text": "清は太平天国の鎮圧に力をとられ、英仏との戦争にも苦しんでいたため、ロシアの圧力に抵抗できず黒竜江以北をゆずった。",
+   "certainty": "定説",
+   "sources": [
+    "d2-wp-en-aigun",
+    "d2-enc-aigun"
+   ]
+  },
+  "l-d3-a": {
+   "from": "e-d3-g",
+   "to": "e-d3-i",
+   "kind": "背景",
+   "text": "ビスマルクが首相となったプロイセンは、軍備を拡張しながら、ドイツ統一の主導権をめぐってオーストリアと戦った。",
+   "certainty": "定説",
+   "sources": [
+    "d3-wm-bismarck",
+    "d3-wm-fuo",
+    "d3-ebsco-bismarck"
+   ]
+  },
+  "l-d3-b": {
+   "from": "e-d3-i",
+   "to": "e-d3-j",
+   "kind": "原因と結果",
+   "text": "ドイツから締め出されたオーストリアは国内の立て直しに向かい、ハンガリーと妥協して二重帝国となった。",
+   "certainty": "定説",
+   "sources": [
+    "d3-wm-fuo",
+    "d3-ebsco-fuo"
+   ]
+  },
+  "l-d3-c": {
+   "from": "e-d3-e",
+   "to": "e-d3-f",
+   "kind": "背景",
+   "text": "内戦のさなか、リンカンは奴隷の解放を戦争の目的に加え、北部への国際的な支持も広げた。",
+   "certainty": "定説",
+   "sources": [
+    "d3-wm-emancipation",
+    "d3-rug-1863"
+   ]
+  },
+  "l-d3-d": {
+   "from": "e-d3-a",
+   "to": "e-d3-b",
+   "kind": "原因と結果",
+   "text": "北京条約などで外国使節の北京駐在を認めたため、清は外国との交渉を受け持つ役所を新しく設けた。",
+   "certainty": "定説",
+   "sources": [
+    "d3-wm-peking",
+    "d3-wm-zongli",
+    "d3-wp-en-zongli"
+   ]
+  },
+  "l-d3-e": {
+   "from": "e-d3-h",
+   "to": "e-d3-k",
+   "kind": "背景",
+   "text": "列強の軍事力を目の当たりにした薩摩・長州は、外国を打ち払う方針から強い統一国家づくりへと重点を移し、倒幕へ向かった。",
+   "certainty": "定説",
+   "sources": [
+    "d3-yamaguchi-shimonoseki",
+    "d3-wp-en-meiji",
+    "d3-wp-en-satsuei"
+   ]
+  },
+  "l-d4-a": {
+   "from": "e-d4-f",
+   "to": "e-d4-g",
+   "kind": "原因と結果",
+   "text": "ロシアの勝利でブルガリアが大きく広がることにイギリスとオーストリアが反対し、条約を見直す国際会議が開かれた。",
+   "certainty": "定説",
+   "sources": [
+    "d4-wm-sanstefano",
+    "d4-ebsco-berlin"
+   ]
+  },
+  "l-d4-b": {
+   "from": "e-d4-f",
+   "to": "e-d4-h",
+   "kind": "原因と結果",
+   "text": "露土戦争に敗れて国内が混乱するなか、スルタンは議会を閉じて憲法を停止した。",
+   "certainty": "定説",
+   "sources": [
+    "d4-wm-midhat",
+    "d4-wp-en-kanun"
+   ]
+  },
+  "l-d4-c": {
+   "from": "e-d4-b",
+   "to": "e-d4-i",
+   "kind": "背景",
+   "text": "借金が返せなくなったエジプトの財政はイギリスとフランスの管理のもとに置かれ、これへの反発がウラービーの運動につながった。",
+   "certainty": "定説",
+   "sources": [
+    "d4-wm-egypt",
+    "d4-wp-en-urabi"
+   ]
+  },
+  "l-d4-d": {
+   "from": "e-d4-a",
+   "to": "e-d4-g",
+   "kind": "背景",
+   "text": "ドイツ統一を果たしたビスマルクは、列強の利害を取りまとめる仲介役として会議を主催した。",
+   "certainty": "定説",
+   "sources": [
+    "d4-wm-sanstefano",
+    "d4-ebsco-berlin"
+   ]
+  },
+  "l-d4-e": {
+   "from": "e-d4-a",
+   "to": "e-d4-j",
+   "kind": "背景",
+   "text": "統一後のドイツの首相ビスマルクが、アフリカをめぐる列強の利害を調整するため、ふたたびベルリンに各国を招いた。",
+   "certainty": "定説",
+   "sources": [
+    "d4-wm-congo",
+    "d4-whe-congo"
+   ]
+  },
+  "l-d5-a": {
+   "from": "e-d5-a",
+   "to": "e-d5-b",
+   "kind": "原因と結果",
+   "text": "農民反乱を抑えるために清と日本がともに朝鮮へ兵を送り、両国の対立が日清戦争につながった。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-donghak",
+    "d5-archives-nisshin"
+   ]
+  },
+  "l-d5-b": {
+   "from": "e-d5-b",
+   "to": "e-d5-c",
+   "kind": "原因と結果",
+   "text": "日本が下関条約で遼東半島を得たことに、ロシア・ドイツ・フランスが反対して返還を勧告した。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-sankan",
+    "d5-archives-nisshin"
+   ]
+  },
+  "l-d5-c": {
+   "from": "e-d5-b",
+   "to": "e-d5-e",
+   "kind": "背景",
+   "text": "日清戦争の敗北で清の弱さが明らかになり、列強は借款や租借を通じて清での勢力圏づくりを進めた。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-partition",
+    "d5-ebsco-scramble"
+   ]
+  },
+  "l-d5-d": {
+   "from": "e-d5-e",
+   "to": "e-d5-h",
+   "kind": "原因と結果",
+   "text": "列強が清に勢力圏を設けたため、出遅れたアメリカは勢力圏の中でも通商の機会を等しくするよう求めた。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-partition",
+    "d5-ebsco-scramble"
+   ]
+  },
+  "l-d5-e": {
+   "from": "e-d5-j",
+   "to": "e-d5-k",
+   "kind": "背景",
+   "text": "義和団事件のときに満州へ送ったロシア軍がその後も残ったことが、日本とイギリスを同盟へ向かわせた。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-boxer",
+    "d5-wm-alliance",
+    "d5-wp-en-russojap"
+   ]
+  },
+  "l-d5-f": {
+   "from": "e-d5-k",
+   "to": "e-d5-l",
+   "kind": "背景",
+   "text": "イギリスとの同盟によってロシアがほかの国の助けを得にくくなり、日本はこれを背景にロシアとの戦争に踏み切った。",
+   "certainty": "定説",
+   "sources": [
+    "d5-wm-alliance",
+    "d5-wp-en-russojap"
+   ]
+  },
+  "l-d6-a": {
+   "from": "e-d6-a",
+   "to": "e-d6-h",
+   "kind": "原因と結果",
+   "text": "ポーツマス条約でロシアに韓国への優越を認めさせた日本は、同じ年に韓国の外交権を奪い、1910年に併合した。",
+   "certainty": "定説",
+   "sources": [
+    "d6-wm-russojap",
+    "d6-wm-annex",
+    "d6-wp-en-russojap"
+   ]
+  },
+  "l-d6-b": {
+   "from": "e-d6-a",
+   "to": "e-d6-f",
+   "kind": "背景",
+   "text": "日本に敗れて東アジアでの進出をはばまれたロシアは、長く対立してきたイギリスと歩み寄った。",
+   "certainty": "定説",
+   "sources": [
+    "d6-wm-angloruss",
+    "d6-govuk-angloruss"
+   ]
+  },
+  "l-d6-c": {
+   "from": "e-d6-c",
+   "to": "e-d6-j",
+   "kind": "影響",
+   "text": "ベンガル分割への反対運動は数年にわたって続き、1911年に分割は取り消された。",
+   "certainty": "定説",
+   "sources": [
+    "d6-wm-bengal",
+    "d6-nwe-bengal"
+   ]
+  },
+  "l-d6-d": {
+   "from": "e-d6-d",
+   "to": "e-d6-i",
+   "kind": "背景",
+   "text": "中国同盟会などの革命派が各地で蜂起をくり返すなかで、武昌の新軍の革命派が立ち上がった。ただし武昌の蜂起そのものは同盟会の指導によるものではなかった。",
+   "certainty": "定説",
+   "sources": [
+    "d6-wm-dongmeng",
+    "d6-wiki-xinhai"
+   ]
+  },
+  "l-d6-e": {
+   "from": "e-d6-i",
+   "to": "e-d6-k",
+   "kind": "原因と結果",
+   "text": "独立を宣言した各省の代表が南京に集まり、共和国である中華民国の成立を宣言した。",
+   "certainty": "定説",
+   "sources": [
+    "d6-wm-xinhai",
+    "d6-wiki-xinhai"
+   ]
+  },
+  "l-e1-a": {
+   "from": "e-e1-a",
+   "to": "e-e1-b",
+   "kind": "原因と結果",
+   "text": "サライェヴォ事件をきっかけに大国が次々に参戦し、ドイツはまずフランスを短期間で破ろうとしてベルギーを通って攻め込んだ。",
+   "certainty": "定説",
+   "sources": [
+    "e1-ebsco-sarajevo",
+    "e1-iwm-schlieffen"
+   ]
+  },
+  "l-e1-b": {
+   "from": "e-e1-c",
+   "to": "e-e1-d",
+   "kind": "背景",
+   "text": "青島など山東のドイツの拠点を占領した日本は、その権益を引き継ぐことなどを中国に求めた。",
+   "certainty": "定説",
+   "sources": [
+    "e1-wm-japanentry",
+    "e1-wp-en-21"
+   ]
+  },
+  "l-e1-c": {
+   "from": "e-e1-h",
+   "to": "e-e1-i",
+   "kind": "原因と結果",
+   "text": "警告なしの潜水艦攻撃でアメリカの船の被害が増え、アメリカは国交を断ってドイツに宣戦した。",
+   "certainty": "定説",
+   "sources": [
+    "e1-wm-uboat",
+    "e1-state-wwi"
+   ]
+  },
+  "l-e1-d": {
+   "from": "e-e1-g",
+   "to": "e-e1-k",
+   "kind": "原因と結果",
+   "text": "戦争の終結を掲げて政権を握ったボリシェヴィキは、領土を大きく失ってもドイツとの講和を急いだ。",
+   "certainty": "定説",
+   "sources": [
+    "e1-wm-brest",
+    "e1-wp-en-brest"
+   ]
+  },
+  "l-e2-a": {
+   "from": "e-e2-versailles",
+   "to": "e-e2-goshi",
+   "kind": "原因と結果",
+   "text": "講和会議で山東省の旧ドイツ権益を日本が引き継ぐことが認められ、これに抗議して五・四運動が起きた。",
+   "certainty": "定説",
+   "sources": [
+    "e2-wm-goshi",
+    "e2-wp-ja-goshi",
+    "e2-wm-versailles"
+   ]
+  },
+  "l-e2-b": {
+   "from": "e-e2-versailles",
+   "to": "e-e2-sanichi",
+   "kind": "背景",
+   "text": "講和に向けてウィルソンの唱えた民族自決の考えが広まり、それへの期待が三・一独立運動の背景となった。",
+   "certainty": "定説",
+   "sources": [
+    "e2-wm-sanichi",
+    "e2-wp-en-march1"
+   ]
+  },
+  "l-e2-c": {
+   "from": "e-e2-versailles",
+   "to": "e-e2-league",
+   "kind": "原因と結果",
+   "text": "国際連盟の規約はヴェルサイユ条約の第1編に置かれ、条約の発効とともに連盟が発足した。",
+   "certainty": "定説",
+   "sources": [
+    "e2-wm-league",
+    "e2-wm-versailles",
+    "e2-wp-ja-versailles"
+   ]
+  },
+  "l-e2-d": {
+   "from": "e-e2-versailles",
+   "to": "e-e2-washington",
+   "kind": "背景",
+   "text": "講和会議で中国が受け入れなかった山東問題はワシントン会議のときに話し合われ、日本は旧ドイツ権益を中国に返した。",
+   "certainty": "定説",
+   "sources": [
+    "e2-wm-washington",
+    "e2-wp-ja-washington"
+   ]
+  },
+  "l-e2-e": {
+   "from": "e-e2-locarno",
+   "to": "e-e2-league",
+   "kind": "影響",
+   "text": "ロカルノ条約はドイツの国際連盟加盟を発効の条件としており、1926年にドイツは連盟に加わり常任理事国となった。",
+   "certainty": "定説",
+   "sources": [
+    "e2-wm-locarno",
+    "e2-wp-en-locarno",
+    "e2-wm-league"
+   ]
+  },
+  "l-e3-a": {
+   "from": "e-e3-crash",
+   "to": "e-e3-hitler",
+   "kind": "影響",
+   "text": "恐慌で大きな打撃を受けたドイツでは議会政治が行き詰まり、ナチ党が議席を伸ばして、1933年にヒトラーが首相となった。",
+   "certainty": "定説",
+   "sources": [
+    "e3-wm-crash",
+    "e3-wp-ja-crash",
+    "e3-wm-hitler"
+   ]
+  },
+  "l-e3-b": {
+   "from": "e-e3-manchuria",
+   "to": "e-e3-manchukuo",
+   "kind": "原因と結果",
+   "text": "満州事変で中国東北部を占領した関東軍が、翌年に満州国の建国を進めた。",
+   "certainty": "定説",
+   "sources": [
+    "e3-wp-ja-manchuria",
+    "e3-wm-note"
+   ]
+  },
+  "l-e3-c": {
+   "from": "e-e3-manchukuo",
+   "to": "e-e3-leave",
+   "kind": "原因と結果",
+   "text": "リットン調査団の報告にもとづく勧告が連盟総会で採択され、受け入れなかった日本は脱退を通告した。",
+   "certainty": "定説",
+   "sources": [
+    "e3-wm-lytton",
+    "e3-wp-ja-manchuria"
+   ]
+  },
+  "l-e3-d": {
+   "from": "e-e3-xian",
+   "to": "e-e3-nicchu",
+   "kind": "背景",
+   "text": "西安事件をきっかけに国共の内戦が止まる方向へ進み、日中戦争が始まると第2次国共合作が成立した。",
+   "certainty": "定説",
+   "sources": [
+    "e3-wm-xian",
+    "e3-wp-ja-xian"
+   ]
+  },
+  "l-e3-e": {
+   "from": "e-e3-hitler",
+   "to": "e-e3-munich",
+   "kind": "背景",
+   "text": "ヒトラーの政権がズデーテン地方の割譲を求め、その要求を話し合うためにミュンヘン会談が開かれた。",
+   "certainty": "定説",
+   "sources": [
+    "e3-wm-munich",
+    "e3-wp-ja-munich"
+   ]
+  },
+  "l-e4-a": {
+   "from": "e-e4-dokuso",
+   "to": "e-e4-poland",
+   "kind": "背景",
+   "text": "独ソ不可侵条約で東のソ連との衝突の心配をなくしたドイツは、その9日後にポーランドに侵攻した。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wm-dokuso",
+    "e4-wp-ja-dokuso"
+   ]
+  },
+  "l-e4-b": {
+   "from": "e-e4-france",
+   "to": "e-e4-tripartite",
+   "kind": "影響",
+   "text": "フランスがドイツに敗れたことに乗じて、日本は北部仏印に進駐し、ドイツ・イタリアとの同盟に踏み切った。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wm-tripartite",
+    "e4-wp-ja-futsuin"
+   ]
+  },
+  "l-e4-c": {
+   "from": "e-e4-dokuso",
+   "to": "e-e4-barbarossa",
+   "kind": "背景",
+   "text": "ドイツは1941年6月に不可侵条約を一方的に破り、ソ連に侵攻した。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wm-dokuso",
+    "e4-wp-ja-dokuso"
+   ]
+  },
+  "l-e4-d": {
+   "from": "e-e4-pacific",
+   "to": "e-e4-singapore",
+   "kind": "原因と結果",
+   "text": "開戦と同時にマレー半島に上陸した日本軍は南へ進み、1942年2月にシンガポールを占領した。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wp-ja-singapore",
+    "e4-wp-ja-pearl"
+   ]
+  },
+  "l-e4-e": {
+   "from": "e-e4-yalta",
+   "to": "e-e4-surrender",
+   "kind": "影響",
+   "text": "ヤルタでの秘密の協定にもとづいて、ソ連は1945年8月8日に日本に宣戦した。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wm-yalta",
+    "e4-wp-ja-yalta",
+    "e4-wp-ja-potsdam"
+   ]
+  },
+  "l-e4-f": {
+   "from": "e-e4-cairo",
+   "to": "e-e4-surrender",
+   "kind": "背景",
+   "text": "ポツダム宣言は、カイロ宣言に書かれた条項を守ることを日本に求めていた。",
+   "certainty": "定説",
+   "sources": [
+    "e4-wp-ja-potsdam",
+    "e4-wp-ja-cairo"
+   ]
+  },
+  "l-e5-a": {
+   "from": "e-e5-un",
+   "to": "e-e5-israel",
+   "kind": "背景",
+   "text": "1947年に国連総会がパレスチナを分ける案を採択し、翌年イスラエルが建国を宣言した。",
+   "certainty": "定説",
+   "sources": [
+    "e5-wp-ja-1stwar",
+    "e5-wm-note"
+   ]
+  },
+  "l-e5-b": {
+   "from": "e-e5-berlin",
+   "to": "e-e5-germany",
+   "kind": "影響",
+   "text": "通貨改革とベルリン封鎖で4か国による共同管理が行き詰まり、ドイツの分裂は決定的になって、1949年に東西に別々の国家が生まれた。",
+   "certainty": "定説",
+   "sources": [
+    "e5-wp-ja-berlin",
+    "e5-wm-germany"
+   ]
+  },
+  "l-e5-c": {
+   "from": "e-e5-prc",
+   "to": "e-e5-korea",
+   "kind": "影響",
+   "text": "成立したばかりの中華人民共和国は、国連軍が北へ進むと義勇軍を送って朝鮮戦争に参戦した。",
+   "certainty": "定説",
+   "sources": [
+    "e5-wm-prc",
+    "e5-wp-ja-korea"
+   ]
+  },
+  "l-e5-d": {
+   "from": "e-e5-korea",
+   "to": "e-e5-sf",
+   "kind": "影響",
+   "text": "朝鮮戦争で東アジアの緊張が高まると、アメリカは対日講和を実現する意思を固め、講和の準備が進んだ。",
+   "certainty": "定説",
+   "sources": [
+    "e5-mofa-kowa",
+    "e5-wp-ja-sf"
+   ]
+  },
+  "l-e6-a": {
+   "from": "e-e6-b",
+   "to": "e-e6-c",
+   "kind": "影響",
+   "text": "スターリン批判をきっかけに東欧で自由化を求める空気が強まり、ハンガリーの反ソ暴動につながった。",
+   "certainty": "定説",
+   "sources": [
+    "e6-c",
+    "e6-b",
+    "e6-a"
+   ]
+  },
+  "l-e6-b": {
+   "from": "e-e6-d",
+   "to": "e-e6-e",
+   "kind": "原因と結果",
+   "text": "共同宣言でソ連が日本の加盟を支持すると約束し、それまでの反対がなくなったことで、日本の国連加盟が実現した。",
+   "certainty": "定説",
+   "sources": [
+    "e6-h",
+    "e6-e",
+    "e6-f"
+   ]
+  },
+  "l-e6-c": {
+   "from": "e-e6-i",
+   "to": "e-e6-j",
+   "kind": "影響",
+   "text": "キューバ危機で核戦争の危険を思い知った米ソは緊張をやわらげる道を探り、翌年の部分的核実験禁止条約につながった。",
+   "certainty": "定説",
+   "sources": [
+    "e6-q",
+    "e6-t",
+    "e6-s"
+   ]
+  },
+  "l-e6-d": {
+   "from": "e-e6-a",
+   "to": "e-e6-g",
+   "kind": "影響",
+   "text": "アジア=アフリカ会議でまとまった新興国の結びつきが、のちの非同盟諸国首脳会議へと受け継がれた。",
+   "certainty": "定説",
+   "sources": [
+    "e6-j",
+    "e6-m"
+   ]
+  },
+  "l-e7-a": {
+   "from": "e-e7-b",
+   "to": "e-e7-c",
+   "kind": "原因と結果",
+   "text": "第4次中東戦争のさなかに、アラブ産油国はイスラエルを支持する国々に圧力をかけるため、石油の輸出を止めたり減らしたりした。",
+   "certainty": "定説",
+   "sources": [
+    "e7-a",
+    "e7-b",
+    "e7-c"
+   ]
+  },
+  "l-e7-b": {
+   "from": "e-e7-c",
+   "to": "e-e7-d",
+   "kind": "影響",
+   "text": "原油の値上がりで物価が急に上がり、景気も落ちこんで、日本の高度経済成長は終わった。",
+   "certainty": "定説",
+   "sources": [
+    "e7-e",
+    "e7-f"
+   ]
+  },
+  "l-e7-c": {
+   "from": "e-e7-c",
+   "to": "e-e7-e",
+   "kind": "背景",
+   "text": "石油危機の後の不況やインフレなど、世界経済が抱える問題を首脳どうしで話し合う場として、サミットが始まった。",
+   "certainty": "定説",
+   "sources": [
+    "e7-g",
+    "e7-h"
+   ]
+  },
+  "l-e7-d": {
+   "from": "e-e7-f",
+   "to": "e-e7-h",
+   "kind": "背景",
+   "text": "イラクのフセイン政権は、イラン革命の影響が国内のシーア派に及ぶことを警戒していた。国境のシャトル=アラブ川をめぐる対立も以前からあった。",
+   "certainty": "定説",
+   "sources": [
+    "e7-k",
+    "e7-j"
+   ]
+  },
+  "l-e8-a": {
+   "from": "e-e8-a",
+   "to": "e-e8-d",
+   "kind": "影響",
+   "text": "ベルリンの壁が開かれたことで東西ドイツの統一への道が開け、翌年には統一が実現した。",
+   "certainty": "定説",
+   "sources": [
+    "e8-a",
+    "e8-b"
+   ]
+  },
+  "l-e8-b": {
+   "from": "e-e8-a",
+   "to": "e-e8-b",
+   "kind": "背景",
+   "text": "東欧で体制が大きく揺れ、ベルリンの壁も開かれた直後に、米ソの首脳がマルタで会談した。",
+   "certainty": "定説",
+   "sources": [
+    "e8-b",
+    "e8-d"
+   ]
+  },
+  "l-e8-c": {
+   "from": "e-e8-c",
+   "to": "e-e8-e",
+   "kind": "原因と結果",
+   "text": "イラクがクウェートから撤退しなかったため、アメリカを中心とする多国籍軍が攻撃を始めた。",
+   "certainty": "定説",
+   "sources": [
+    "e8-e",
+    "e8-f"
+   ]
+  },
+  "l-e8-d": {
+   "from": "e-e8-e",
+   "to": "e-e8-g",
+   "kind": "影響",
+   "text": "湾岸戦争で日本は資金面の協力にとどまり、人を出す協力のあり方が議論となった。これが国連の平和維持活動に協力する法律づくりにつながった。",
+   "certainty": "定説",
+   "sources": [
+    "e8-f",
+    "e8-e"
+   ]
+  },
+  "l-e9-a": {
+   "from": "e-e9-a",
+   "to": "e-e9-b",
+   "kind": "原因と結果",
+   "text": "アメリカは、テロを指示したとするビン=ラーディンらをアフガニスタンのターリバーン政権がかくまっているとして、引き渡しを求めたうえで攻撃に踏み切った。",
+   "certainty": "定説",
+   "sources": [
+    "e9-d",
+    "e9-c"
+   ]
+  },
+  "l-e9-b": {
+   "from": "e-e9-d",
+   "to": "e-e9-e",
+   "kind": "影響",
+   "text": "アメリカから広がった金融危機に対応するため、新興国を含む主要国の首脳が集まる場がつくられた。",
+   "certainty": "定説",
+   "sources": [
+    "e9-j",
+    "e9-i"
+   ]
+  },
+  "l-e9-c": {
+   "from": "e-e9-a",
+   "to": "e-e9-c",
+   "kind": "背景",
+   "text": "同時多発テロの後、アメリカはテロへの対策を外交の中心にすえた。イラク戦争では大量破壊兵器のほか、テロ組織との関係も開戦の理由に挙げられたが、その結びつきの評価は分かれている。",
+   "certainty": "説",
+   "sources": [
+    "e9-e"
+   ]
   }
  }
 }
