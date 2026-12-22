@@ -771,3 +771,13 @@ html.reduce-motion .tv-card .tc-rk li.on{transform:none}
 .seg-sponsor .seg-h,.seg-traffic .seg-h,.seg-market .seg-h{color:#5a4a1e;border-color:#b79a52}
 .seg-sponsor .sl-t{color:#555}
 .tvp-screen.is-quiz .tv-live,.tvp-screen.is-quiz .tv-band{display:none!important}
+/* 0.7.4 運勢ランキングを画面の中に収める：理由の文は読んでいる順位だけ */
+.tvp-screen .tv-card.fortune.rk{overflow:hidden}
+.tv-card .tc-rk{flex:0 0 auto}
+.tv-card .tc-rk li{overflow:hidden}
+.tv-card .tc-rk li small,.tv-card .tc-lk .tc-f small{display:none}
+.tv-card .tc-rk li.on small,.tv-card .tc-lk.on .tc-f small{display:block}
+.tv-card .tc-lk{margin-top:auto}
+.tv-card .tc-lk .tc-f{display:flex;flex-direction:column;align-items:center;min-width:0}
+.tv-card .tc-lk .tc-f em{font-size:.68em;font-style:normal;opacity:.8}
+.tv-card .tc-lk .tc-f b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}

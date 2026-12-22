@@ -3,7 +3,7 @@
 
 import { studioSvg } from './studio.js';
 
-const APP_VERSION = '0.7.3';
+const APP_VERSION = '0.7.4';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
