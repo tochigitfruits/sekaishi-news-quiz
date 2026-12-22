@@ -1178,7 +1178,7 @@
    "dateLabel": "西暦884年ごろの世界",
    "title": "黄巣の乱しずまる",
    "ready": true,
-   "status": "確認済み",
+   "status": "諸説あり",
    "lines": 34
   },
   {
@@ -1429,10 +1429,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1204年ごろの世界",
-   "title": "第4回十字軍、コンスタンティノープルを占領",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "十字軍、ビザンツの都占領",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 128,
@@ -1440,10 +1440,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1211年ごろの世界",
-   "title": "チンギス=ハン、金への遠征を始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "モンゴル、金へ遠征",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 129,
@@ -1451,10 +1451,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1219年ごろの世界",
-   "title": "チンギス=ハン、ホラズム=シャー朝に遠征",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "モンゴル、ホラズムへ遠征",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 130,
@@ -1462,10 +1462,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1229年ごろの世界",
-   "title": "オゴデイ、第2代の大ハンに選ばれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オゴデイが大ハンに",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 131,
@@ -1474,9 +1474,9 @@
    "stage": "c13a",
    "dateLabel": "西暦1234年ごろの世界",
    "title": "金が滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認中",
+   "lines": 34
   },
   {
    "no": 132,
@@ -1484,10 +1484,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1235年ごろの世界",
-   "title": "オゴデイ、カラコルムに都城を築く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カラコルムに都城",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 133,
@@ -1496,9 +1496,9 @@
    "stage": "c13a",
    "dateLabel": "西暦1235年ごろの世界",
    "title": "草原の道：モンゴルがつないだ東西",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 19
   },
   {
    "no": 134,
@@ -1506,10 +1506,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1236年ごろの世界",
-   "title": "高麗、大蔵経の版木を彫り始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "高麗、大蔵経を彫る",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 135,
@@ -1517,10 +1517,10 @@
    "era": "c13-15",
    "stage": "c13a",
    "dateLabel": "西暦1245年ごろの世界",
-   "title": "教皇、モンゴルへ使節プラノ=カルピニを送る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "教皇、モンゴルへ使節",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 136,
@@ -1528,10 +1528,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1251年ごろの世界",
-   "title": "モンケ、大ハンに即位",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "モンケが大ハンに即位",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 137,
@@ -1539,10 +1539,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1255年ごろの世界",
-   "title": "修道士ルブルック、カラコルムに着く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ルブルックがカラコルムへ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 138,
@@ -1550,10 +1550,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1260年ごろの世界",
-   "title": "マムルーク朝、アイン=ジャールートでモンゴル撃退",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "モンゴル軍、シリアで敗れる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 139,
@@ -1561,10 +1561,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1269年ごろの世界",
-   "title": "ハイドゥら、タラスに集まりフビライに対抗",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハイドゥらがフビライに対抗",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 140,
@@ -1573,9 +1573,9 @@
    "stage": "c13b",
    "dateLabel": "西暦1269年ごろの世界",
    "title": "モンゴルがつないだユーラシア",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 19
   },
   {
    "no": 141,
@@ -1583,10 +1583,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1271年ごろの世界",
-   "title": "フビライ、国号を元とする",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "フビライ、国号を元に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 142,
@@ -1594,10 +1594,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1275年ごろの世界",
-   "title": "マルコ=ポーロ、フビライの宮廷へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マルコ=ポーロが元の宮廷へ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 143,
@@ -1605,10 +1605,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1277年ごろの世界",
-   "title": "元、泉州などに市舶司を置き海の交易を管理",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "元、海の交易を管理",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 144,
@@ -1616,10 +1616,10 @@
    "era": "c13-15",
    "stage": "c13b",
    "dateLabel": "西暦1295年ごろの世界",
-   "title": "イル=ハン国のガザン=ハン、イスラームに改宗",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ガザン=ハンがイスラームに",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 145,
@@ -1627,10 +1627,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1310年ごろの世界",
-   "title": "教皇庁、南フランスのアヴィニョンへ移る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "教皇庁がアヴィニョンへ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 146,
@@ -1638,10 +1638,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1325年ごろの世界",
-   "title": "マリ王国のマンサ=ムーサ、メッカへ巡礼",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マリ王がメッカ巡礼",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 147,
@@ -1650,9 +1650,9 @@
    "stage": "c14",
    "dateLabel": "西暦1325年ごろの世界",
    "title": "黒死病　ユーラシアを襲った疫病",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 21
   },
   {
    "no": 148,
@@ -1660,10 +1660,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1340年ごろの世界",
-   "title": "南インドにヴィジャヤナガル王国が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ヴィジャヤナガル王国成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 149,
@@ -1671,10 +1671,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1350年ごろの世界",
-   "title": "黒死病、カイロでも大流行",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "黒死病、カイロでも流行",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 150,
@@ -1682,10 +1682,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1368年ごろの世界",
-   "title": "朱元璋が明を建て、元は北へ退く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "朱元璋が明を建てる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 151,
@@ -1693,10 +1693,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1378年ごろの世界",
-   "title": "教会大分裂、ローマとアヴィニョンに教皇並び立つ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "教会大分裂が始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 152,
@@ -1704,10 +1704,10 @@
    "era": "c13-15",
    "stage": "c14",
    "dateLabel": "西暦1392年ごろの世界",
-   "title": "李成桂が高麗に代わり朝鮮を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "李成桂が朝鮮を建てる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 153,
@@ -1715,10 +1715,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1402年ごろの世界",
-   "title": "燕王が帝位を奪い、永楽帝となる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "燕王が即位、永楽帝に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 154,
@@ -1727,9 +1727,9 @@
    "stage": "c15a",
    "dateLabel": "西暦1402年ごろの世界",
    "title": "鄭和の大航海と朝貢の海",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 155,
@@ -1737,10 +1737,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1405年ごろの世界",
-   "title": "ティムール、明への遠征の途中で死去",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ティムールが遠征中に死去",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 156,
@@ -1748,10 +1748,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1411年ごろの世界",
-   "title": "マラッカ王、明を訪れ港市として発展",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マラッカ王が明を訪問",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 157,
@@ -1759,10 +1759,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1421年ごろの世界",
-   "title": "永楽帝、都を北京に移す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "明が都を北京に移す",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 158,
@@ -1770,10 +1770,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1429年ごろの世界",
-   "title": "ジャンヌ=ダルク、オルレアンを解放",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オルレアンが解放される",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 159,
@@ -1781,10 +1781,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1446年ごろの世界",
-   "title": "朝鮮の世宗、訓民正音を公布",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "世宗が訓民正音を公布",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 160,
@@ -1792,10 +1792,10 @@
    "era": "c13-15",
    "stage": "c15a",
    "dateLabel": "西暦1449年ごろの世界",
-   "title": "土木の変、明の皇帝がオイラトに捕らわれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "土木の変、皇帝捕らわる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 161,
@@ -1804,9 +1804,9 @@
    "stage": "c15a",
    "dateLabel": "西暦1449年ごろの世界",
    "title": "ポルトガル、アフリカの海へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 22
   },
   {
    "no": 162,
@@ -1814,10 +1814,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1453年ごろの世界",
-   "title": "百年戦争が終わる、イギリスにはカレーだけが残る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "百年戦争が終わる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 163,
@@ -1825,10 +1825,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1461年ごろの世界",
-   "title": "メフメト2世、イスタンブルに大市場を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "イスタンブルに大市場",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 164,
@@ -1836,10 +1836,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1470年ごろの世界",
-   "title": "インカ帝国、海岸のチムー王国を従える",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "インカがチムー王国を従える",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 165,
@@ -1847,10 +1847,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1474年ごろの世界",
-   "title": "明、北の守りに長城を築き直す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "明が長城を築き直す",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 166,
@@ -1858,10 +1858,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1480年ごろの世界",
-   "title": "モスクワ大公国、タタールの支配から抜け出す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "モスクワが支配から独立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 167,
@@ -1869,10 +1869,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1488年ごろの世界",
-   "title": "バルトロメウ=ディアス、アフリカ南端に達する",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ディアスがアフリカ南端へ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 168,
@@ -1881,9 +1881,9 @@
    "stage": "c15b",
    "dateLabel": "西暦1488年ごろの世界",
    "title": "大航海時代の幕開け",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 22
   },
   {
    "no": 169,
@@ -1891,10 +1891,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1491年ごろの世界",
-   "title": "コンゴ王国の王、キリスト教の洗礼を受ける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "コンゴ王が洗礼を受ける",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 170,
@@ -1902,10 +1902,10 @@
    "era": "c13-15",
    "stage": "c15b",
    "dateLabel": "西暦1494年ごろの世界",
-   "title": "トルデシリャス条約で海外の勢力範囲を分ける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "トルデシリャス条約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 171,

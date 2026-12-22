@@ -3734,6 +3734,96 @@
    "title": "Richard the Lionheart Makes Peace with Saladin (1192)",
    "site": "Jewish Virtual Library（AICE）",
    "url": "https://www.jewishvirtuallibrary.org/richard-the-lionheart-makes-peace-with-saladin-1192"
+  },
+  "c07-12-r-wp-qadisiyyah": {
+   "title": "Battle of al-Qadisiyyah",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah"
+  },
+  "c07-12-r-iranica-qadisiyya": {
+   "title": "QĀDESIYA, BATTLE OF",
+   "site": "Encyclopaedia Iranica",
+   "url": "https://iranicaonline.org/articles/qadesiya-battle"
+  },
+  "c07-12-r-wp-anshirebellion": {
+   "title": "An Lushan rebellion",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/An_Lushan_rebellion"
+  },
+  "c07-12-r-whe-heian-tl": {
+   "title": "Heian Period Timeline",
+   "site": "World History Encyclopedia",
+   "url": "https://worldhistory.org/timeline/Heian_Period"
+  },
+  "c07-12-r-whe-heian": {
+   "title": "Heian Period",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Heian_Period/"
+  },
+  "c07-12-r-wp-kiyomori": {
+   "title": "Taira no Kiyomori",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Taira_no_Kiyomori"
+  },
+  "c07-12-r-wb-hogenheiji": {
+   "title": "高等学校日本史B/保元・平治の乱",
+   "site": "ウィキブックス（日本語版）",
+   "url": "https://ja.wikibooks.org/wiki/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%97%A5%E6%9C%AC%E5%8F%B2B/%E4%BF%9D%E5%85%83%E3%83%BB%E5%B9%B3%E6%B2%BB%E3%81%AE%E4%B9%B1"
+  },
+  "c07-12-r-whe-asuka-tl": {
+   "title": "Asuka Period Timeline",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/timeline/Asuka_Period/"
+  },
+  "c07-12-r-wp-huichang": {
+   "title": "Huichang persecution of Buddhism",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Huichang_persecution_of_Buddhism"
+  },
+  "c07-12-r-ebsco-zanj": {
+   "title": "Zanj Revolt (African slaves)",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/zanj-revolt-african-slaves"
+  },
+  "c07-12-r-wp-nasr1": {
+   "title": "Nasr I",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Nasr_I"
+  },
+  "c07-12-r-ebsco-fatimid": {
+   "title": "Fatimid Caliphate",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/politics-and-government/fatimid-caliphate"
+  },
+  "c07-12-r-wb-fujiwara": {
+   "title": "高等学校日本史B/藤原氏の台頭",
+   "site": "ウィキブックス（日本語版）",
+   "url": "https://ja.wikibooks.org/wiki/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%97%A5%E6%9C%AC%E5%8F%B2B/%E8%97%A4%E5%8E%9F%E6%B0%8F%E3%81%AE%E5%8F%B0%E9%A0%AD"
+  },
+  "c07-12-r-serai-anna": {
+   "title": "源高明と安和の変（2ページ目）",
+   "site": "サライ.jp（小学館）",
+   "url": "https://serai.jp/hobby/1171266/2"
+  },
+  "c07-12-r-yamaguchi-ojo": {
+   "title": "往生要集と浄土信仰（展示資料）",
+   "site": "山口県文書館",
+   "url": "https://archives.pref.yamaguchi.lg.jp/cms/wp-content/uploads/2025/07/1-2-7-020.pdf"
+  },
+  "c07-12-r-wp-ojoyoshu": {
+   "title": "Ōjōyōshū",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cj%C5%8Dy%C5%8Dsh%C5%AB"
+  },
+  "c07-12-r-wp-konjaku": {
+   "title": "Konjaku Monogatarishū",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Konjaku_Monogatarish%C5%AB"
+  },
+  "c07-12-r-wp-changhenge": {
+   "title": "Chang Hen Ge (poem)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Chang_Hen_Ge_(poem)"
   }
  },
  "episodes": {
@@ -4179,7 +4269,8 @@
       ]
      },
      "sources": [
-      "c07-12-c07-kb-17"
+      "c07-12-c07-kb-17",
+      "c07-12-r-whe-asuka-tl"
      ],
      "note": "604年は『日本書紀』による。日本大百科全書は605年・602年とする異説を紹介し、世界大百科事典は後世の作とする説（根拠は有力でないとする）にふれている（コトバンク）。",
      "lines": [
@@ -5702,7 +5793,8 @@
      },
      "sources": [
       "c07-12-c07-jta-horyuji",
-      "c07-12-c07-unesco-horyuji"
+      "c07-12-c07-unesco-horyuji",
+      "c07-12-r-whe-asuka-tl"
      ],
      "note": "法隆寺の建立は、観光庁の解説文で607年ごろとされる。670年の焼失と再建も同じ資料による。世界最古級の木造建築とする点はユネスコによる。",
      "lines": [
@@ -6772,7 +6864,9 @@
      "sources": [
       "c07-d",
       "c07-a",
-      "c07-e"
+      "c07-e",
+      "c07-12-r-wp-qadisiyyah",
+      "c07-12-r-iranica-qadisiyya"
      ],
      "map": {
       "view": [
@@ -6801,7 +6895,7 @@
          44.6,
          31.4
         ],
-        "label": "637年 カーディシーヤ"
+        "label": "636年ごろ カーディシーヤ"
        },
        {
         "from": [
@@ -6828,11 +6922,12 @@
        "n": 25
       },
       {
-       "text": "第2代カリフのウマルのもとで、637年にはカーディシーヤで、そして642年にはニハーヴァンドで、ササン朝の軍を破ったのです。",
-       "yomi": "だいにだい かりふの うまるの もとで、ろっぴゃくさんじゅうななねんには かーでぃしーやで、そして ろっぴゃくよんじゅうにねんには にはーゔぁんどで、ささんちょうの ぐんを やぶったのです。",
+       "text": "第2代カリフのウマルのもとで、636年ごろにはカーディシーヤで、そして642年にはニハーヴァンドで、ササン朝の軍を破ったのです。",
+       "yomi": "だいにだい かりふの うまるの もとで、ろっぴゃくさんじゅうろくねんごろには かーでぃしーやで、そして ろっぴゃくよんじゅうにねんには にはーゔぁんどで、ささんちょうの ぐんを やぶったのです。",
        "n": 26
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：カーディシーヤの戦いの年を637年としていたが、Wikipedia 英語版は636年11月とし、イラン百科事典（Encyclopaedia Iranica）は資料では年がはっきりせず、636年または637年とする研究が多いとするため、「636年ごろ」に直した。"
     },
     {
      "kind": "japan",
@@ -6864,7 +6959,8 @@
      },
      "sources": [
       "c07-o",
-      "c07-k"
+      "c07-k",
+      "c07-12-r-whe-asuka-tl"
      ],
      "lines": [
       {
@@ -7981,9 +8077,10 @@
       ]
      },
      "sources": [
-      "c07-12-c07-kb-jinshin"
+      "c07-12-c07-kb-jinshin",
+      "c07-12-r-whe-asuka-tl"
      ],
-     "note": "大海人皇子が吉野を出て美濃へ移ったこと、大友皇子が敗れて自害したことは、コトバンクの各辞典による。",
+     "note": "大海人皇子が吉野を出て美濃へ移ったこと、大友皇子が敗れて自害したことは、コトバンクの各辞典による。確かめ直し（2026-12-22）：World History Encyclopedia の飛鳥時代の年表は、壬申の乱を671〜672年、天武天皇の在位を672〜686年とする（即位の儀を673年とする日本の数え方との違い）。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -8555,7 +8652,8 @@
       ]
      },
      "sources": [
-      "c07-12-c07-kb-fujiwarakyo"
+      "c07-12-c07-kb-fujiwarakyo",
+      "c07-12-r-whe-asuka-tl"
      ],
      "note": "広さは南北約3.1キロ、東西約2.1キロとする説がある（世界大百科事典、日本大百科全書など）。",
      "lines": [
@@ -9519,7 +9617,8 @@
      },
      "sources": [
       "c07-12-c08-imidas-heijo",
-      "c07-12-c08-kb-heijo"
+      "c07-12-c08-kb-heijo",
+      "c07-12-r-whe-asuka-tl"
      ],
      "note": "平城京は784年の長岡京への遷都まで都だった（デジタル大辞泉など）。",
      "lines": [
@@ -12132,7 +12231,8 @@
      "status": "確認済み",
      "sources": [
       "kb-anshi",
-      "wm-anshi"
+      "wm-anshi",
+      "c07-12-r-wp-anshirebellion"
      ],
      "links": [
       "l-anshi-uyghur"
@@ -12180,11 +12280,12 @@
        "n": 22
       },
       {
-       "text": "このため乱の後、唐は西域の支配を失い、反対にウイグルが強い立場に立つことになります。",
-       "yomi": "この ため らんの あと、とうは せいいきの しはいを うしない、はんたいに ういぐるが つよい たちばに たつ ことに なります。",
+       "text": "乱の間に、西域を守る兵も呼び戻され、唐は西域の支配を失っていきます。一方、援軍を出したウイグルは、唐に対して強い立場に立つことになります。",
+       "yomi": "らんの あいだに、せいいきを まもる へいも よびもどされ、とうは せいいきの しはいを うしなっていきます。いっぽう、えんぐんを だした ういぐるは、とうに たいして つよい たちばに たつ ことに なります。",
        "n": 23
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：「ウイグルに頼ったため、唐は西域の支配を失った」という因果の言い方を直した。Wikipedia 英語版（An Lushan rebellion）は、西域の支配を失ったのは反乱を鎮めるために兵を中国の中心へ引き上げたためで、その後、吐蕃が西の領土を奪ったとする。"
     },
     {
      "kind": "japan",
@@ -13582,7 +13683,8 @@
       ]
      },
      "sources": [
-      "c07-12-c08-kb-heian"
+      "c07-12-c08-kb-heian",
+      "c07-12-r-whe-heian-tl"
      ],
      "note": "コトバンクに載る発行元の違う辞典（デジタル大辞泉、共同通信ニュース用語解説、世界大百科事典、山川日本史小辞典、防府市歴史用語集）で確かめた。",
      "lines": [
@@ -13935,7 +14037,7 @@
     {
      "kind": "cm",
      "title": "CM",
-     "telop": "愛と別れの120句",
+     "telop": "愛と別れの長い詩",
      "voice": "cm",
      "region": "east-asia",
      "yearLabel": "806年",
@@ -13963,12 +14065,13 @@
      "card": {
       "title": "白居易「長恨歌」",
       "sub": "唐の詩人・白居易の長編の詩（806年）",
-      "body": "玄宗皇帝と楊貴妃の愛と別れを、七言120句でうたう"
+      "body": "玄宗皇帝と楊貴妃の愛と別れを、七言の長い詩でうたう"
      },
      "sources": [
-      "c07-12-c09-kb-chogonka"
+      "c07-12-c09-kb-chogonka",
+      "c07-12-r-wp-changhenge"
      ],
-     "note": "作られた年（806年）は、コトバンクのうち日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典の3つが記す。",
+     "note": "作られた年（806年）は、コトバンクのうち日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典の3つが記す。確かめ直し（2026-12-22）：806年の作であること、玄宗と楊貴妃を題材とし、平安時代の日本の文学に大きな影響を与えたことは Wikipedia 英語版でも確かめた。「120句」という長さはコトバンクの辞典だけで、別の運営元の資料で確かめられなかったため、言わないことにした。",
      "imagePrompt": "Moonlit Chinese palace garden in the Tang style with a willow tree, a quiet lotus pond and a lone pavilion, soft blue and gold tones, no people, no text, 16:9.",
      "lines": [
       {
@@ -13977,8 +14080,8 @@
        "n": 20
       },
       {
-       "text": "唐の詩人、白居易の新しい詩、「長恨歌」。玄宗皇帝と楊貴妃の愛と別れを、120句の長い詩でうたいあげます。",
-       "yomi": "とうの しじん、はくきょいの あたらしい し、「ちょうごんか」。げんそうこうていと ようきひの あいと わかれを、ひゃくにじっくの ながい しで うたいあげます。",
+       "text": "唐の詩人、白居易の新しい詩、「長恨歌」。玄宗皇帝と楊貴妃の愛と別れを、長い詩でうたいあげます。",
+       "yomi": "とうの しじん、はくきょいの あたらしい し、「ちょうごんか」。げんそうこうていと ようきひの あいと わかれを、ながい しで うたいあげます。",
        "n": 21
       },
       {
@@ -14508,7 +14611,8 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-kaisho"
+      "c07-12-c09-kb-kaisho",
+      "c07-12-r-wp-huichang"
      ],
      "note": "取りしまりは841年ごろから始まり、845年に最も激しくなり、846年の武宗の死で終わった（日本大百科全書）。寺と僧尼の数は日本大百科全書・ブリタニカ国際大百科事典による（旺文社世界史事典は寺院4万余とし、小さな仏堂を含めた数とみられる）。",
      "lines": [
@@ -14637,7 +14741,8 @@
      },
      "sources": [
       "c07-12-c09-kb-nitto",
-      "c07-12-c09-kb-kaisho"
+      "c07-12-c09-kb-kaisho",
+      "c07-12-r-wp-huichang"
      ],
      "lines": [
       {
@@ -14702,7 +14807,8 @@
       "c09-h",
       "c09-g",
       "c07-12-c09-mlit-kentoshi",
-      "c07-12-c09-kb-nitto"
+      "c07-12-c09-kb-nitto",
+      "c07-12-r-whe-heian-tl"
      ],
      "note": "大使が藤原常嗣であることはWikipedia（英語版）とコトバンク（日本大百科全書の入唐求法巡礼行記の項）による。これ以後に遣唐使が唐へ渡らなかったことは、コトバンク（日本大百科全書の遣唐使の項）と観光庁の解説文（630〜838年）による。コトバンクの世界大百科事典は、最後の遣唐使を任命の年の834年（承和元年）で示している。",
      "lines": [
@@ -14993,7 +15099,8 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-zanj"
+      "c07-12-c09-kb-zanj",
+      "c07-12-r-ebsco-zanj"
      ],
      "note": "コトバンクの日本大百科全書と世界大百科事典第2版による。指導者名やバスラ占領の年は、確かめた資料の間で照らし合わせきれなかったため、台本に入れなかった。",
      "lines": [
@@ -15245,7 +15352,9 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-yoshifusa"
+      "c07-12-c09-kb-yoshifusa",
+      "c07-12-r-wb-fujiwara",
+      "c07-12-r-whe-heian-tl"
      ],
      "note": "866年の応天門の変の後に摂政の詔を受けたことは各辞典が一致する。一方、858年の清和天皇の即位のときから事実上の摂政だったとする辞典（旺文社日本史事典、世界大百科事典）もあり、山川日本史小辞典は即位のときに後世と同じ意味の摂政だったかは分からないとする。",
      "lines": [
@@ -15506,8 +15615,8 @@
      "telop": "サーマーン朝が自立",
      "region": "central-asia",
      "event": "n-c09-h",
-     "status": "確認済み",
-     "yearLabel": "875年",
+     "status": "諸説あり",
+     "yearLabel": "875年ごろ",
      "place": {
       "name": "ブハラ",
       "lat": 39.77,
@@ -15536,9 +15645,10 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-saman"
+      "c07-12-c09-kb-saman",
+      "c07-12-r-wp-nasr1"
      ],
-     "note": "875年にナスルがアッバース朝のカリフからマー・ワラー・アンナフルの支配を認められたこと（世界大百科事典・山川世界史小辞典）。ブハラを都とした時期（892年ごろとする説がある）は確かめきれなかったため言わなかった。",
+     "note": "875年にナスルがアッバース朝のカリフからマー・ワラー・アンナフルの支配を認められたこと（世界大百科事典・山川世界史小辞典）。ブハラを都とした時期（892年ごろとする説がある）は確かめきれなかったため言わなかった。確かめ直し（2026-12-22）：Wikipedia 英語版（Nasr I）は、カリフのムウタミドが支配を認めた年を874年とする。資料で874年と875年に分かれるため「875年ごろ」とし、諸説ありにした。",
      "lines": [
       {
        "text": "一方そのころ、中央アジアでは、イラン系のサーマーン朝が力をつけています。",
@@ -15546,8 +15656,8 @@
        "n": 12
       },
       {
-       "text": "875年、ナスルが、アッバース朝のカリフから、マー・ワラー・アンナフルと呼ばれる地方の支配を認められ、事実上独立しました。",
-       "yomi": "はっぴゃくななじゅうごねん、なするが、あっばーすちょうの かりふから、まー わらー あんなふると よばれる ちほうの しはいを みとめられ、じじつじょう どくりつしました。",
+       "text": "875年ごろ、ナスルが、アッバース朝のカリフから、マー・ワラー・アンナフルと呼ばれる地方の支配を認められ、事実上独立しました。",
+       "yomi": "はっぴゃくななじゅうごねんごろ、なするが、あっばーすちょうの かりふから、まー わらー あんなふると よばれる ちほうの しはいを みとめられ、じじつじょう どくりつしました。",
        "n": 13
       },
       {
@@ -15840,8 +15950,8 @@
        "n": 30
       },
       {
-       "text": "第2問。今日の番組で取り上げた、875年に中央アジアで事実上独立し、ブハラを中心に栄えたイラン系の王朝は何だったでしょうか。",
-       "yomi": "だいにもん。きょうの ばんぐみで とりあげた、はっぴゃくななじゅうごねんに ちゅうおうあじあで じじつじょう どくりつし、ぶはらを ちゅうしんに さかえた いらんけいの おうちょうは なんだったでしょうか。",
+       "text": "第2問。今日の番組で取り上げた、875年ごろに中央アジアで事実上独立し、ブハラを中心に栄えたイラン系の王朝は何だったでしょうか。",
+       "yomi": "だいにもん。きょうの ばんぐみで とりあげた、はっぴゃくななじゅうごねんごろに ちゅうおうあじあで じじつじょう どくりつし、ぶはらを ちゅうしんに さかえた いらんけいの おうちょうは なんだったでしょうか。",
        "n": 31
       },
       {
@@ -16629,7 +16739,8 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-fatimid"
+      "c07-12-c09-kb-fatimid",
+      "c07-12-r-ebsco-fatimid"
      ],
      "note": "コトバンクの各辞典は成立の地をチュニジア・北アフリカ（イフリーキーヤ）とし、都の名は記さないため、場所は「チュニジア」とした。黄色はのちに建設されるカイロ。",
      "lines": [
@@ -16875,7 +16986,9 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-kokin"
+      "c07-12-c09-kb-kokin",
+      "c07-12-r-whe-heian-tl",
+      "c07-12-r-whe-heian"
      ],
      "note": "905年（延喜5年）を、天皇が命じた年とする説（世界大百科事典・デジタル大辞泉など）と、一応できあがって奏上された年とする説（ブリタニカ国際大百科事典など）がある。完成を913〜914年ごろとする辞典もある。歌の数は約1100首（1111首とする辞典もある）。",
      "lines": [
@@ -17946,9 +18059,10 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-anna"
+      "c07-12-c09-kb-anna",
+      "c07-12-r-serai-anna"
      ],
-     "note": "ブリタニカ国際大百科事典は、密告したのを藤原氏の側とする。黄色は大宰府。",
+     "note": "ブリタニカ国際大百科事典は、密告したのを藤原氏の側とする。黄色は大宰府。確かめ直し（2026-12-22）：969年の密告、左大臣源高明の大宰権帥への左遷、源氏・橘氏など他氏の排斥、摂関の常置は、サライ.jp（小学館）で確かめた。「藤原氏による他氏排斥の最後の事件」という評価は、別の資料で確かめられなかったため言わないことにした。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -17961,8 +18075,8 @@
        "n": 27
       },
       {
-       "text": "のちに安和の変と呼ばれる事件で、藤原氏がほかの氏族を退けた最後の事件といわれます。",
-       "yomi": "のちに あんなの へんと よばれる じけんで、ふじわらしが ほかの しぞくを しりぞけた さいごの じけんと いわれます。",
+       "text": "のちに安和の変と呼ばれる事件で、源氏など、藤原氏以外の有力な氏族が退けられました。",
+       "yomi": "のちに あんなの へんと よばれる じけんで、げんじなど、ふじわらし いがいの ゆうりょくな しぞくが しりぞけられました。",
        "n": 28
       },
       {
@@ -18463,7 +18577,9 @@
       ]
      },
      "sources": [
-      "c07-12-c09-kb-ojoyoshu"
+      "c07-12-c09-kb-ojoyoshu",
+      "c07-12-r-wp-ojoyoshu",
+      "c07-12-r-yamaguchi-ojo"
      ],
      "note": "書き始めは984年、完成は985年（日本大百科全書）。完成の翌年に宋へ送られたこと（世界大百科事典・日本大百科全書）は台本では言わなかった。",
      "lines": [
@@ -22582,7 +22698,8 @@
       ]
      },
      "sources": [
-      "c11-q"
+      "c11-q",
+      "c07-12-r-whe-heian"
      ],
      "lines": [
       {
@@ -22605,7 +22722,8 @@
        "yomi": "これが、のちに いんせいと よばれる せいじの はじまりと されます。",
        "n": 30
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：白河天皇が堀河天皇に位を譲り、上皇として政治を動かしたことは World History Encyclopedia でも確かめた。同資料は譲位を1087年とする（応徳3年の年末の出来事で、西暦への換算の違いとみられる）。"
     },
     {
      "kind": "quiz",
@@ -23149,7 +23267,8 @@
       ]
      },
      "sources": [
-      "c07-12-c12-kb-konjaku"
+      "c07-12-c12-kb-konjaku",
+      "c07-12-r-wp-konjaku"
      ],
      "note": "成立をデジタル大辞泉・世界大百科事典は12世紀初め、日本国語大辞典は1120年ごろか、日本大百科全書は1120年以降まもなく、山川日本史小辞典は1130〜40年ごろか、とする。編者は分かっていない。話数は1000余り〜1059話と数え方で差がある。",
      "lines": [
@@ -24619,7 +24738,9 @@
       ]
      },
      "sources": [
-      "c12-i"
+      "c12-i",
+      "c07-12-r-wb-hogenheiji",
+      "c07-12-r-whe-heian-tl"
      ],
      "note": "回の年代（1142年ごろ）より少し後の出来事。",
      "lines": [
@@ -25125,7 +25246,8 @@
      },
      "sources": [
       "c07-12-c12-kb-heiji",
-      "c12-i"
+      "c12-i",
+      "c07-12-r-wb-hogenheiji"
      ],
      "lines": [
       {
@@ -25148,7 +25270,8 @@
        "yomi": "よしともは やぶれて いのちを おとし、きよもりを ちゅうしんと する へいしの ちからが おおきく なっていきます。",
        "n": 30
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：清盛の留守中に藤原信頼と源義朝が兵を挙げ、清盛に鎮められて二人とも殺されたことは、ウィキブックスの高校日本史で確かめた。World History Encyclopedia は平治の乱を1160年とする（平治元年の年末の出来事で、西暦への換算の違いとみられる）。"
     },
     {
      "kind": "quiz",
@@ -25646,7 +25769,8 @@
       ]
      },
      "sources": [
-      "c12-i"
+      "c12-i",
+      "c07-12-r-wp-kiyomori"
      ],
      "lines": [
       {
@@ -26170,7 +26294,8 @@
       ]
      },
      "sources": [
-      "c12-k"
+      "c12-k",
+      "c07-12-r-whe-heian-tl"
      ],
      "note": "回の年代（1175年ごろ）より後の出来事。",
      "lines": [
