@@ -3,7 +3,7 @@
 
 ## g-japan-c20　20世紀以降の日本
 ファイル名：g-japan-c20-bullet-train-tower.webp
-使う回：第288〜304回のうち15回
+使う回：第288〜323回のうち31回
 見分ける特徴：bullet-train-tower
 A high-speed train passing rice fields with a tall city tower in the distance; a transistor radio on a veranda in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
@@ -45,7 +45,7 @@ A grand railway station with Gothic arches in a tropical city; bales of raw cott
 
 ## g-south-asia-c20　20世紀以降の南アジア
 ファイル名：g-south-asia-c20-spinning-wheel-crowd.webp
-使う回：第288〜297回のうち2回
+使う回：第288〜320回のうち5回
 見分ける特徴：spinning-wheel-crowd
 A busy South Asian city street with buses and colorful markets; a wooden spinning wheel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
@@ -87,7 +87,7 @@ A colonial river town with a steamboat and plantation rows of young trees; a rat
 
 ## g-southeast-asia-c20　20世紀以降の東南アジア
 ファイル名：g-southeast-asia-c20-container-port-palms.webp
-使う回：第291〜300回のうち2回
+使う回：第291〜323回のうち6回
 見分ける特徴：container-port-palms
 A container port with cranes and ships under tropical skies; palm trees and a motor scooter in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 

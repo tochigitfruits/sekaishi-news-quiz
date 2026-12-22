@@ -1458,7 +1458,20 @@
     300,
     302,
     303,
-    304
+    304,
+    305,
+    307,
+    310,
+    311,
+    312,
+    313,
+    314,
+    316,
+    317,
+    319,
+    320,
+    321,
+    323
    ]
   },
   "g-west-asia-c20": {
@@ -1475,7 +1488,10 @@
     300,
     302,
     303,
-    304
+    304,
+    309,
+    312,
+    321
    ]
   },
   "g-east-asia-c20": {
@@ -1491,7 +1507,13 @@
     297,
     298,
     299,
-    303
+    303,
+    307,
+    311,
+    312,
+    313,
+    316,
+    318
    ]
   },
   "g-south-asia-c20": {
@@ -1502,7 +1524,10 @@
    "prompt": "A busy South Asian city street with buses and colorful markets; a wooden spinning wheel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     288,
-    297
+    297,
+    306,
+    317,
+    320
    ]
   },
   "g-southeast-asia-c20": {
@@ -1513,7 +1538,11 @@
    "prompt": "A container port with cranes and ships under tropical skies; palm trees and a motor scooter in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     291,
-    300
+    300,
+    309,
+    310,
+    319,
+    323
    ]
   },
   "g-central-asia-c20": {
@@ -1523,7 +1552,11 @@
    "file": "images/g-central-asia-c20-rocket-steppe-pipeline.webp",
    "prompt": "A rocket launch tower on the empty steppe with a long pipeline; a horse grazing in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
-    292
+    292,
+    305,
+    314,
+    319,
+    321
    ]
   },
   "g-africa-c20": {
@@ -1533,7 +1566,8 @@
    "file": "images/g-africa-c20-independence-city-radio.webp",
    "prompt": "A growing African capital with new buildings and a big open square; a transistor radio on a market stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
-    295
+    295,
+    311
    ]
   },
   "g-americas-c20": {
@@ -1551,7 +1585,19 @@
     298,
     299,
     302,
-    304
+    304,
+    305,
+    306,
+    307,
+    309,
+    310,
+    313,
+    314,
+    316,
+    317,
+    318,
+    320,
+    323
    ]
   },
   "g-japan-c20": {
@@ -1575,7 +1621,23 @@
     300,
     302,
     303,
-    304
+    304,
+    305,
+    306,
+    307,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    323
    ]
   },
   "b-003": {
@@ -2346,6 +2408,56 @@
    "prompt": "",
    "episodes": [
     301
+   ]
+  },
+  "b-306": {
+   "kind": "bulletin",
+   "label": "第306回の速報",
+   "feature": "bulletin-306",
+   "file": "images/b-306-bulletin-306.webp",
+   "prompt": "",
+   "episodes": [
+    306
+   ]
+  },
+  "s-308": {
+   "kind": "special",
+   "label": "特集「世界恐慌とブロック経済」",
+   "feature": "special-308",
+   "file": "images/s-308-special-308.webp",
+   "prompt": "",
+   "episodes": [
+    308
+   ]
+  },
+  "s-315": {
+   "kind": "special",
+   "label": "特集「戦争と物の流れ」",
+   "feature": "special-315",
+   "file": "images/s-315-special-315.webp",
+   "prompt": "",
+   "episodes": [
+    315
+   ]
+  },
+  "b-318": {
+   "kind": "bulletin",
+   "label": "第318回の速報",
+   "feature": "bulletin-318",
+   "file": "images/b-318-bulletin-318.webp",
+   "prompt": "",
+   "episodes": [
+    318
+   ]
+  },
+  "s-322": {
+   "kind": "special",
+   "label": "特集「原子の力、発見から兵器へ」",
+   "feature": "special-322",
+   "file": "images/s-322-special-322.webp",
+   "prompt": "",
+   "episodes": [
+    322
    ]
   }
  }
