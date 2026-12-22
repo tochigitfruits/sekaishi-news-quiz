@@ -61,63 +61,63 @@ A great crowd gathered in an open field outside a medieval hill town in central 
 見分ける特徴：jerusalem-gate-ayyubid-riders
 Ayyubid horsemen with plain banners ride up to an opened gate of Jerusalem's golden stone walls in autumn light, a golden dome visible over the walls. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-134　第134回の速報「ワールシュタットの戦い、モンゴル軍が勝利」
-ファイル名：b-134-silesian-plain-horse-archers.webp
-使う回：第134回
-見分ける特徴：silesian-plain-horse-archers
-Mongol horse archers stand on a low ridge looking over a green Silesian plain, with a small walled town and church spires in the distance. Dust clouds rise where armored knights gather far away. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-220　第220回の速報「ボストン茶会事件」
+ファイル名：b-220-tea-chests-harbor-night.webp
+使う回：第220回
+見分ける特徴：tea-chests-harbor-night
+Night at Boston harbor: small figures on the deck of a merchant ship tip wooden tea chests into the dark water, by lantern light. Onlookers stand quietly on the wharf. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-137　第137回の速報「フラグ、バグダードを攻略　アッバース朝滅亡」
-ファイル名：b-137-baghdad-tigris-siege-camp.webp
-使う回：第137回
-見分ける特徴：baghdad-tigris-siege-camp
-Mongol siege engines and felt tents line the bank of the Tigris facing a walled city of domes and minarets. Smoke rises from beyond the walls. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-232　第232回の速報「ナポレオン、ロシア遠征に失敗」
+ファイル名：b-232-snow-retreat-birch-road.webp
+使う回：第232回
+見分ける特徴：snow-retreat-birch-road
+A long column of soldiers in greatcoats trudges west through deep snow on a birch-lined road, with abandoned wagons. The distant glow of a burning city on the horizon. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-148　第148回の速報「黒死病（ペスト）、ヨーロッパに広がる」
-ファイル名：b-148-messina-galley-dusk.webp
-使う回：第148回
-見分ける特徴：messina-galley-dusk
-A merchant galley moored at a Sicilian harbor quay at dusk, Mount Etna faint behind. Harbor workers step back from the ship, and the windows of the houses are shuttered. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-241　第241回の速報「アヘン戦争が始まる」
+ファイル名：b-241-steam-warship-china-coast.webp
+使う回：第241回
+見分ける特徴：steam-warship-china-coast
+A British steam warship and sailing frigates off the Chinese coast near a stone fortress, Chinese war junks spread across the bay. Grey sea and low hills. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-155　第155回の速報「鄭和の艦隊、南海遠征に出発」
-ファイル名：b-155-red-sails-fleet-dawn.webp
-使う回：第155回
-見分ける特徴：red-sails-fleet-dawn
-A vast fleet of huge many-masted Chinese ships leaving a river mouth on the coast at dawn, red sails unfurling one after another. Tiny crowds watch from the shore. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-248　第248回の速報「インド大反乱が起こる」
+ファイル名：b-248-sepoy-riders-red-fort.webp
+使う回：第248回
+見分ける特徴：sepoy-riders-red-fort
+Sepoy cavalry in red coats ride along a dusty road toward the red sandstone walls of Delhi's fort at dawn. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-162　第162回の速報「オスマン帝国、コンスタンティノープルを攻め落とす」
-ファイル名：b-162-constantinople-walls-breach.webp
-使う回：第162回
-見分ける特徴：constantinople-walls-breach
-The massive triple land walls of Constantinople with damaged towers under morning haze, Ottoman tents covering the plain outside. A giant bronze cannon on a wooden cradle in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-253　第253回の速報「アメリカで南北戦争が始まる」
+ファイル名：b-253-sea-fort-harbor-dawn.webp
+使う回：第253回
+見分ける特徴：sea-fort-harbor-dawn
+A brick sea fort on a small island in Charleston Harbor at dawn, puffs of cannon smoke from shore batteries, spectators standing on rooftops far away. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-173　第173回の速報「ルター、九十五か条の論題を示す」
-ファイル名：b-173-wittenberg-church-door.webp
-使う回：第173回
-見分ける特徴：wittenberg-church-door
-The wooden door of a Gothic castle church in a small German town, with a single blank sheet of paper nailed to it and a hammer resting on the step. Townspeople pass in the square beyond. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-261　第261回の速報「普仏戦争が始まる」
+ファイル名：b-261-sedan-valley-white-flag.webp
+使う回：第261回
+見分ける特徴：sedan-valley-white-flag
+A small walled French town by the Meuse in a river valley, surrounded by hills lined with Prussian artillery. A plain white flag is raised over the town's fortress. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-184　第184回の速報「アルカセル=キビールの戦い、ポルトガル王戦死」
-ファイル名：b-184-moroccan-plain-empty-camp.webp
-使う回：第184回
-見分ける特徴：moroccan-plain-empty-camp
-A hot, dry plain beside a river in northern Morocco: an abandoned European royal camp of tents and dropped plain standards after the battle. Moroccan horsemen watch from a hill. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-277　第277回の速報「義和団事件、8か国の軍が北京を占領」
+ファイル名：b-277-allied-column-beijing-walls.webp
+使う回：第277回
+見分ける特徴：allied-column-beijing-walls
+Allied soldiers in many different uniforms march along a dusty road toward the tall walls and gate towers of Beijing in summer heat. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-197　第197回の速報「李自成が北京を占領、明が滅ぶ」
-ファイル名：b-197-beijing-gate-rebel-army.webp
-使う回：第197回
-見分ける特徴：beijing-gate-rebel-army
-A rebel army streams through a massive gate in the walls of Beijing at dawn. Smoke rises above the yellow-tiled palace roofs beyond. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-285　第285回の速報「武昌で蜂起、辛亥革命が始まる」
+ファイル名：b-285-wuchang-barracks-night.webp
+使う回：第285回
+見分ける特徴：wuchang-barracks-night
+Night in Wuchang on the Yangtze: soldiers of a new-style army in modern uniforms gather with rifles at a barracks gate under lanterns. The river and city lights lie beyond. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-205　第205回の速報「イギリスで名誉革命」
-ファイル名：b-205-torbay-fleet-landing.webp
-使う回：第205回
-見分ける特徴：torbay-fleet-landing
-A large Dutch fleet anchored in a bay on the English coast under an east wind, small boats landing soldiers and horses on the beach. Green cliffs and a small fishing village. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-292　第292回の速報「ドイツ、無制限潜水艦作戦を始める」
+ファイル名：b-292-atlantic-uboat-steamship.webp
+使う回：第292回
+見分ける特徴：atlantic-uboat-steamship
+A merchant steamship sails on a grey Atlantic swell, while far away the conning tower of a submarine barely breaks the surface. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## b-213　第213回の速報「ナーディル=シャー、デリーを略奪」
-ファイル名：b-213-delhi-treasure-caravan.webp
-使う回：第213回
-見分ける特徴：delhi-treasure-caravan
-A long line of camels and ox carts loaded with chests leaves a red sandstone fort gate in Delhi. On one cart, a jeweled golden throne glints in the dusty sunlight. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## b-297　第297回の速報「パリ講和会議、ヴェルサイユ条約調印」
+ファイル名：b-297-hall-of-mirrors-signing.webp
+使う回：第297回
+見分ける特徴：hall-of-mirrors-signing
+A long palace hall of mirrors with crystal chandeliers, delegates seen from behind crowded around a table, a pen resting beside a document. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 

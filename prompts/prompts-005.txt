@@ -1,66 +1,6 @@
 # 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-## b-220　第220回の速報「ボストン茶会事件」
-ファイル名：b-220-tea-chests-harbor-night.webp
-使う回：第220回
-見分ける特徴：tea-chests-harbor-night
-Night at Boston harbor: small figures on the deck of a merchant ship tip wooden tea chests into the dark water, by lantern light. Onlookers stand quietly on the wharf. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## b-232　第232回の速報「ナポレオン、ロシア遠征に失敗」
-ファイル名：b-232-snow-retreat-birch-road.webp
-使う回：第232回
-見分ける特徴：snow-retreat-birch-road
-A long column of soldiers in greatcoats trudges west through deep snow on a birch-lined road, with abandoned wagons. The distant glow of a burning city on the horizon. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## b-241　第241回の速報「アヘン戦争が始まる」
-ファイル名：b-241-steam-warship-china-coast.webp
-使う回：第241回
-見分ける特徴：steam-warship-china-coast
-A British steam warship and sailing frigates off the Chinese coast near a stone fortress, Chinese war junks spread across the bay. Grey sea and low hills. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-248　第248回の速報「インド大反乱が起こる」
-ファイル名：b-248-sepoy-riders-red-fort.webp
-使う回：第248回
-見分ける特徴：sepoy-riders-red-fort
-Sepoy cavalry in red coats ride along a dusty road toward the red sandstone walls of Delhi's fort at dawn. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-253　第253回の速報「アメリカで南北戦争が始まる」
-ファイル名：b-253-sea-fort-harbor-dawn.webp
-使う回：第253回
-見分ける特徴：sea-fort-harbor-dawn
-A brick sea fort on a small island in Charleston Harbor at dawn, puffs of cannon smoke from shore batteries, spectators standing on rooftops far away. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-261　第261回の速報「普仏戦争が始まる」
-ファイル名：b-261-sedan-valley-white-flag.webp
-使う回：第261回
-見分ける特徴：sedan-valley-white-flag
-A small walled French town by the Meuse in a river valley, surrounded by hills lined with Prussian artillery. A plain white flag is raised over the town's fortress. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-277　第277回の速報「義和団事件、8か国の軍が北京を占領」
-ファイル名：b-277-allied-column-beijing-walls.webp
-使う回：第277回
-見分ける特徴：allied-column-beijing-walls
-Allied soldiers in many different uniforms march along a dusty road toward the tall walls and gate towers of Beijing in summer heat. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-285　第285回の速報「武昌で蜂起、辛亥革命が始まる」
-ファイル名：b-285-wuchang-barracks-night.webp
-使う回：第285回
-見分ける特徴：wuchang-barracks-night
-Night in Wuchang on the Yangtze: soldiers of a new-style army in modern uniforms gather with rifles at a barracks gate under lanterns. The river and city lights lie beyond. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-292　第292回の速報「ドイツ、無制限潜水艦作戦を始める」
-ファイル名：b-292-atlantic-uboat-steamship.webp
-使う回：第292回
-見分ける特徴：atlantic-uboat-steamship
-A merchant steamship sails on a grey Atlantic swell, while far away the conning tower of a submarine barely breaks the surface. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## b-297　第297回の速報「パリ講和会議、ヴェルサイユ条約調印」
-ファイル名：b-297-hall-of-mirrors-signing.webp
-使う回：第297回
-見分ける特徴：hall-of-mirrors-signing
-A long palace hall of mirrors with crystal chandeliers, delegates seen from behind crowded around a table, a pen resting beside a document. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
 ## b-306　第306回の速報「柳条湖事件、満州事変始まる」
 ファイル名：b-306-mukden-railway-night.webp
 使う回：第306回
