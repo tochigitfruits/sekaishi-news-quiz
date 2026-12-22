@@ -2,122 +2,122 @@
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
 ## s-266　特集「スエズ運河とエジプトの借金」
-ファイル名：s-266-special-266.webp
+ファイル名：s-266-cairo-opera-ledgers.webp
 使う回：第266回
-見分ける特徴：special-266
-（プロンプト準備中）
+見分ける特徴：cairo-opera-ledgers
+A new European-style opera house in Cairo lit at night with carriages arriving. In the foreground, a moneylender's desk with open ledgers, stacks of coins and a sealed share certificate. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-273　特集「列強の中国分割」
-ファイル名：s-273-special-273.webp
+ファイル名：s-273-leased-bays-warships.webp
 使う回：第273回
-見分ける特徴：special-273
-（プロンプト準備中）
+見分ける特徴：leased-bays-warships
+The Chinese coast seen from high above, with foreign warships of several kinds anchored in different bays, new railway lines and harbor forts being built inland. Old walled towns and junks remain between them. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-280　特集「日露戦争の後、アジアで広がる立憲と民族運動」
-ファイル名：s-280-special-280.webp
+ファイル名：s-280-tehran-garden-assembly-press.webp
 使う回：第280回
-見分ける特徴：special-280
-（プロンプト準備中）
+見分ける特徴：tehran-garden-assembly-press
+A large crowd gathered in a walled garden in Tehran in front of a palace building with an ornate tiled gateway. In the foreground, a small printing press with freshly printed newspaper sheets. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-287　特集「石油と自動車の時代」
-ファイル名：s-287-special-287.webp
+ファイル名：s-287-rubber-tap-oil-gusher.webp
 使う回：第287回
-見分ける特徴：special-287
-（プロンプト準備中）
+見分ける特徴：rubber-tap-oil-gusher
+A row of tapped rubber trees with latex cups on a Malayan plantation, an oil well derrick spouting black oil in the far Persian hills. In the foreground, a black early motor car on a dirt road. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-294　特集「総力戦、植民地も巻き込んで」
-ファイル名：s-294-special-294.webp
+ファイル名：s-294-munitions-factory-women.webp
 使う回：第294回
-見分ける特徴：special-294
-（プロンプト準備中）
+見分ける特徴：munitions-factory-women
+A huge munitions factory where women workers in caps and overalls, seen from behind, fill rows of brass shells. Through tall windows, a troopship is docking at a busy harbor. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-301　特集「大戦後のアジア、広がる民族運動」
-ファイル名：s-301-special-301.webp
+ファイル名：s-301-student-march-gate-tower.webp
 使う回：第301回
-見分ける特徴：special-301
-（プロンプト準備中）
+見分ける特徴：student-march-gate-tower
+Students and citizens holding plain white banners march across a wide square in front of an old gate tower of a Chinese city. Bundles of newspapers lie on a street stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-308　特集「世界恐慌とブロック経済」
-ファイル名：s-308-special-308.webp
+ファイル名：s-308-closed-bank-idle-ships.webp
 使う回：第308回
-見分ける特徴：special-308
-（プロンプト準備中）
+見分ける特徴：closed-bank-idle-ships
+A crowd in winter coats waits outside a closed bank with tall stone columns on a cold New York street. Beyond, freighters lie idle in the harbor, and scraps of paper blow on the pavement. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-315　特集「戦争と物の流れ」
-ファイル名：s-315-special-315.webp
+ファイル名：s-315-tanker-dock-tropical-hills.webp
 使う回：第315回
-見分ける特徴：special-315
-（プロンプト準備中）
+見分ける特徴：tanker-dock-tropical-hills
+An oil tanker docked at a coastal port with storage tanks and freight trains, oil derricks on green tropical hills behind. Grey warships patrol on the horizon. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-322　特集「原子の力、発見から兵器へ」
-ファイル名：s-322-special-322.webp
+ファイル名：s-322-desert-test-tower-lab.webp
 使う回：第322回
-見分ける特徴：special-322
-（プロンプト準備中）
+見分ける特徴：desert-test-tower-lab
+A lone steel test tower stands in a wide New Mexico desert basin at pre-dawn, with mountains behind and small bunkers far away. In the foreground, a wooden laboratory table with glass flasks and a simple counter device. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-329　特集「冷戦の始まり、分かれる世界」
-ファイル名：s-329-special-329.webp
+ファイル名：s-329-border-barrier-two-villages.webp
 使う回：第329回
-見分ける特徴：special-329
-（プロンプト準備中）
+見分ける特徴：border-barrier-two-villages
+A striped wooden barrier and a watchtower on a country road cutting through German farmland, with a village on each side of a fence line. Grey sky, a lonely signpost without writing in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-336　特集「宇宙開発競争の始まり」
-ファイル名：s-336-special-336.webp
+ファイル名：s-336-sputnik-sphere-moon.webp
 使う回：第336回
-見分ける特徴：special-336
-（プロンプト準備中）
+見分ける特徴：sputnik-sphere-moon
+A small polished metal sphere with four long antennas orbiting above the blue curve of the Earth, the Moon large and bright in the dark sky behind it. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-003　第3回の速報
-ファイル名：b-003-bulletin-003.webp
+## s-343　特集「石油がゆさぶった世界経済」
+ファイル名：s-343-gas-station-queue-tanker.webp
+使う回：第343回
+見分ける特徴：gas-station-queue-tanker
+A long queue of 1970s cars waiting at a gas station with dark pumps on a grey morning. A large oil tanker rides at anchor on the sea horizon behind the town. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## s-350　特集「冷戦の終わりと世界の再編」
+ファイル名：s-350-wall-opening-night-crowd.webp
+使う回：第350回
+見分ける特徴：wall-opening-night-crowd
+At night under floodlights, crowds seen from behind pour through an opened gap in a long concrete wall, some standing on top of it. Plain smooth wall surfaces, no writing. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## s-357　特集「広がる自由貿易と地域統合」
+ファイル名：s-357-trading-floor-screens.webp
+使う回：第357回
+見分ける特徴：trading-floor-screens
+A trading floor with rows of computer screens showing falling lines and blank charts, traders seen from behind. Through the window, a harbor with container cranes and a dense skyline of tall towers. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## s-364　特集「感染症と人類：SARSから新型コロナへ」
+ファイル名：s-364-airport-masks-quiet.webp
+使う回：第364回
+見分ける特徴：airport-masks-quiet
+A large, nearly empty airport departure hall with a few masked travelers seen from behind pulling suitcases. In the foreground, a disposable face mask and a thermometer on a bench. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## b-003　第3回の速報「サルゴン1世、メソポタミアを統一」
+ファイル名：b-003-akkad-onager-wagons.webp
 使う回：第3回
-見分ける特徴：bulletin-003
-（プロンプト準備中）
+見分ける特徴：akkad-onager-wagons
+A royal army column with bronze spears and four-wheeled battle wagons drawn by donkeys passes through the gate of a Sumerian walled city. Plain bronze standards are raised above the soldiers, and the canals and fields stretch beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-012　第12回の速報
-ファイル名：b-012-bulletin-012.webp
+## b-012　第12回の速報「ヒッタイトの都ハットゥシャ陥落」
+ファイル名：b-012-hattusa-walls-smoke.webp
 使う回：第12回
-見分ける特徴：bulletin-012
-（プロンプト準備中）
+見分ける特徴：hattusa-walls-smoke
+The massive stone walls and a lion-guarded gate of a Hittite capital on a rocky Anatolian hillside, abandoned and silent. Smoke rises from burned storerooms on dry yellow grass. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-024　第24回の速報
-ファイル名：b-024-bulletin-024.webp
+## b-024　第24回の速報「イオニアのギリシア人都市が反乱」
+ファイル名：b-024-ionian-harbor-triremes.webp
 使う回：第24回
-見分ける特徴：bulletin-024
-（プロンプト準備中）
+見分ける特徴：ionian-harbor-triremes
+Greek triremes arrive at an Ionian harbor city with a white temple on the hill, citizens gathered on the quay. Smoke rises inland from a hilltop city in the distance. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-030　第30回の速報
-ファイル名：b-030-bulletin-030.webp
+## b-030　第30回の速報「アレクサンドロス、東方遠征に出発」
+ファイル名：b-030-hellespont-crossing-fleet.webp
 使う回：第30回
-見分ける特徴：bulletin-030
-（プロンプト準備中）
+見分ける特徴：hellespont-crossing-fleet
+A fleet of ancient ships crosses a narrow strait in the morning, cavalry horses splashing ashore on the Asian side. Spears glint in the sun, and a low grassy plain with a river lies ahead. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-045　第45回の速報
-ファイル名：b-045-bulletin-045.webp
+## b-045　第45回の速報「アクティウムの海戦、オクタウィアヌス勝利」
+ファイル名：b-045-actium-galleys-purple-sail.webp
 使う回：第45回
-見分ける特徴：bulletin-045
-（プロンプト準備中）
-
-## b-054　第54回の速報
-ファイル名：b-054-bulletin-054.webp
-使う回：第54回
-見分ける特徴：bulletin-054
-（プロンプト準備中）
-
-## b-057　第57回の速報
-ファイル名：b-057-bulletin-057.webp
-使う回：第57回
-見分ける特徴：bulletin-057
-（プロンプト準備中）
-
-## b-067　第67回の速報
-ファイル名：b-067-bulletin-067.webp
-使う回：第67回
-見分ける特徴：bulletin-067
-（プロンプト準備中）
-
-## b-080　第80回の速報
-ファイル名：b-080-bulletin-080.webp
-使う回：第80回
-見分ける特徴：bulletin-080
-（プロンプト準備中）
+見分ける特徴：actium-galleys-purple-sail
+Two fleets of oared warships face each other off a rocky Greek headland. A large royal galley with purple sails turns away toward the open sea, followed by a few ships. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 

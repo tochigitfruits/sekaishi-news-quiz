@@ -2208,6 +2208,226 @@
     "精選版 日本国語大辞典",
     "デジタル大辞泉"
    ]
+  },
+  "c19-r-oup-gordon": {
+   "title": "Timeline (Andrew Gordon, A Modern History of Japan, 4th ed., student resources)",
+   "site": "Oxford University Press（ゴードン『日本の200年』英語版の年表）",
+   "url": "https://learninglink.oup.com/access/content/gordon-4e-student-resources/gordon-4e-timeline"
+  },
+  "c19-r-gac-burial": {
+   "title": "A Burial at Ornans（オルセー美術館）",
+   "site": "Google Arts & Culture（オルセー美術館の解説）",
+   "url": "https://artsandculture.google.com/asset/a-burial-at-ornans/jwESwQ4qvb87oQ"
+  },
+  "c19-r-nara-homestead": {
+   "title": "Homestead Act (1862)（Milestone Documents）",
+   "site": "National Archives（アメリカ国立公文書館）",
+   "url": "https://www.archives.gov/milestone-documents/homestead-act"
+  },
+  "c19-r-branch-1857": {
+   "title": "The 1857 Financial Crisis and the Suspension of the 1844 Bank Act",
+   "site": "BRANCH（Britain, Representation and Nineteenth-Century History）",
+   "url": "https://branchcollective.org/?p=2457"
+  },
+  "c19-r-dnb-viehmann": {
+   "title": "Dorothea Viehmann（Worlds of Reading）",
+   "site": "ドイツ国立図書館（DNB）ドイツ書籍文字博物館",
+   "url": "https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/WorldsOfReading/07-viehmann-dorothea-en.html"
+  },
+  "c19-r-wiki-kinmon": {
+   "title": "Kinmon incident",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kinmon_incident"
+  },
+  "c19-r-ndl-kazan": {
+   "title": "Enlightened artist who committed suicide over suppression of government（渡辺崋山）",
+   "site": "国立国会図書館（蔵書印の世界）",
+   "url": "https://ndl.go.jp/zoshoin/e/collection/30.html"
+  },
+  "c19-r-wiki-hakodate": {
+   "title": "Battle of Hakodate",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hakodate"
+  },
+  "c19-r-cup-goldstd": {
+   "title": "An exception that proves the rule: Japanese monetary policy under the classical gold standard, 1897–1914",
+   "site": "Cambridge University Press（Financial History Review）",
+   "url": "https://www.cambridge.org/core/journals/financial-history-review/article/an-exception-that-proves-the-rule-japanese-monetary-policy-under-the-classical-gold-standard-18971914/5E0891CFD6CE4BE96805D7F83934C794"
+  },
+  "c19-r-kokugakuin-okage": {
+   "title": "Okagemairi（Encyclopedia of Shinto）",
+   "site": "國學院大學デジタルミュージアム",
+   "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8686"
+  },
+  "c19-r-nippon-okage": {
+   "title": "Ise Jingū and Its Raucous Past Pilgrimages",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/en/nipponblog/m00089/ise-shrine-and-its-raucous-past-pilgrimages.html"
+  },
+  "c19-r-moa-fugaku": {
+   "title": "Hokusai's Thirty-Six Views of Mt. Fuji",
+   "site": "MOA美術館",
+   "url": "https://www.moaart.or.jp/en/?p=37151"
+  },
+  "c19-r-house-removal": {
+   "title": "The Indian Removal Act（Historical Highlights）",
+   "site": "アメリカ下院 歴史・記録室（History, Art & Archives）",
+   "url": "https://history.house.gov/Historical-Highlights/1800-1850/1830_05_26_Indian_Removal_Act/"
+  },
+  "c19-r-gmu-gulhane": {
+   "title": "The Gulhane Proclamation (1839)",
+   "site": "World History Sources（ジョージ・メイソン大学）",
+   "url": "https://chnm.gmu.edu/worldhistorysources/analyzing/documents/gulhane.html"
+  },
+  "c19-r-encyc-gulhane": {
+   "title": "Gülhane Imperial Edict (1839)",
+   "site": "Encyclopedia.com（Encyclopedia of the Modern Middle East and North Africa）",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gulhane-imperial-edict-1839"
+  },
+  "c19-r-npr-lesmis": {
+   "title": "Let Them Eat Bread: The Theft That Helped Inspire Les Misérables",
+   "site": "NPR",
+   "url": "https://www.npr.org/sections/thesalt/2017/03/20/520459332/let-them-eat-bread-the-theft-that-helped-inspire-les-miserables"
+  },
+  "c19-r-gac-manet": {
+   "title": "Luncheon on the Grass（オルセー美術館）",
+   "site": "Google Arts & Culture（オルセー美術館の解説）",
+   "url": "https://artsandculture.google.com/asset/luncheon-on-the-grass/twELHYoc3ID_VA?hl=en"
+  },
+  "c19-r-smg-boneshaker": {
+   "title": "'Boneshaker' bicycle",
+   "site": "Science Museum Group Collection",
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25831/boneshaker-bicycle"
+  },
+  "c19-r-pasteur": {
+   "title": "The middle years 1862-1877",
+   "site": "パスツール研究所",
+   "url": "https://www.pasteur.fr/en/about-us/middle-years-1862-1877?language=fr"
+  },
+  "c19-r-ebsco-selfstr": {
+   "title": "China's Self-Strengthening Movement",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/chinas-self-strengthening-movement"
+  },
+  "c19-r-wiki-tashkent": {
+   "title": "Siege of Tashkent",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Tashkent"
+  },
+  "c19-r-umich-alice": {
+   "title": "Publishing the First Edition（Curiouser and Curiouser）",
+   "site": "ミシガン大学図書館",
+   "url": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/curiouser-and-curiouser/publishing-the-first-edition"
+  },
+  "c19-r-rki-koch": {
+   "title": "Robert Koch: One of the founders of microbiology",
+   "site": "ロベルト・コッホ研究所（RKI）",
+   "url": "https://rki.de/EN/Content/Institute/History/rk_node_en.html"
+  },
+  "c19-r-poets-tagore": {
+   "title": "Rabindranath Tagore",
+   "site": "アメリカ詩人アカデミー（poets.org）",
+   "url": "https://poets.org/poet/rabindranath-tagore"
+  },
+  "c19-r-wiki-fuzhou": {
+   "title": "Battle of Fuzhou",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Fuzhou"
+  },
+  "c19-r-ebsco-inc": {
+   "title": "Indian National Congress Is Founded",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/indian-national-congress-founded"
+  },
+  "c19-r-artic-seurat": {
+   "title": "A Sunday on La Grande Jatte — 1884",
+   "site": "シカゴ美術館",
+   "url": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884"
+  },
+  "c19-r-gac-renoir": {
+   "title": "Dance at Le Moulin de la Galette（オルセー美術館）",
+   "site": "Google Arts & Culture（オルセー美術館の解説）",
+   "url": "https://artsandculture.google.com/asset/dance-at-le-moulin-de-la-galette/rQEx7CtGiKE3yg?hl=en"
+  },
+  "c19-r-shi-nobel": {
+   "title": "Alfred Nobel（Scientific Biographies）",
+   "site": "Science History Institute",
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/alfred-nobel/"
+  },
+  "c19-r-ebsco-danube": {
+   "title": "Johann Strauss's “Blue Danube” Premieres in Vienna",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/johann-strausss-blue-danube-premieres-vienna"
+  },
+  "c19-r-aip-mendeleev": {
+   "title": "A Look at the First Published Periodic Table",
+   "site": "アメリカ物理学協会（AIP）",
+   "url": "https://www.aip.org/history-programs/niels-bohr-library/ex-libris-universum/look-first-published-periodic-table"
+  },
+  "c19-r-dpma-lumiere": {
+   "title": "Patent for the Lumière brothers' cinematograph",
+   "site": "ドイツ特許商標庁（DPMA）",
+   "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/lumieres-cinematograph"
+  },
+  "c19-r-tna-entente": {
+   "title": "You are cordially invited…（Entente Cordiale）",
+   "site": "イギリス国立公文書館（The National Archives）",
+   "url": "https://blog.nationalarchives.gov.uk/blog/entente-cordiale"
+  },
+  "c19-r-ebsco-cherry": {
+   "title": "The Cherry Orchard by Anton Chekhov",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/cherry-orchard-anton-chekhov"
+  },
+  "c19-r-wiki-keju": {
+   "title": "Imperial examination",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Imperial_examination"
+  },
+  "c19-r-ebsco-bleriot": {
+   "title": "First Airplane Flight Across the English Channel",
+   "site": "EBSCO Research Starters",
+   "url": "https://ebsco.com/research-starters/history/first-airplane-flight-across-english-channel"
+  },
+  "c19-r-wiki-sarekat": {
+   "title": "Sarekat Islam",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Sarekat_Islam"
+  },
+  "c19-r-ht-rite": {
+   "title": "A Musical Riot",
+   "site": "History Today",
+   "url": "https://www.historytoday.com/archive/months-past/musical-riot"
+  },
+  "c19-r-pluralism-bab": {
+   "title": "Báb",
+   "site": "ハーバード大学 Pluralism Project",
+   "url": "https://pluralism.org/b%C3%A1b"
+  },
+  "c19-r-cornell-uncletom": {
+   "title": "Uncle Tom's Cabin（Abolitionism exhibit）",
+   "site": "コーネル大学図書館",
+   "url": "https://exhibits.library.cornell.edu/abolitionism/feature/uncle-tom-s-cabin"
+  },
+  "c19-r-wiki-oshio": {
+   "title": "Ōshio Heihachirō",
+   "site": "Wikipedia（英語版、Wikiwand 経由）",
+   "url": "https://www.wikiwand.com/en/articles/%C5%8Cshio_Heihachir%C5%8D"
+  },
+  "c19-r-whe-fashoda": {
+   "title": "Fashoda Incident",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Fashoda_Incident/"
+  },
+  "c19-r-ebsco-verne": {
+   "title": "Twenty Thousand Leagues Under the Sea by Jules Verne",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/twenty-thousand-leagues-under-sea-jules-verne"
+  },
+  "c19-r-ebsco-warpeace": {
+   "title": "War and Peace by Leo Tolstoy",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/war-and-peace-leo-tolstoy"
   }
  },
  "episodes": {
@@ -2564,9 +2784,10 @@
      },
      "sources": [
       "c19-d1-grimmwelt-khm",
-      "c19-d1-de-grimm"
+      "c19-d1-de-grimm",
+      "c19-r-dnb-viehmann"
      ],
-     "note": "第1巻は1812年（GRIMMWELT、deutschland.de）。第2巻の1815年は GRIMMWELT による。兄弟の手書きの書き込みがある本は、2005年にユネスコの「世界の記憶」に登録された（両資料）。",
+     "note": "第1巻は1812年（GRIMMWELT、deutschland.de）。第2巻の1815年は GRIMMWELT による。兄弟の手書きの書き込みがある本は、2005年にユネスコの「世界の記憶」に登録された（両資料）。 確かめ直し（2026-12-22）：フィーマンの語った40をこえるお話が入ったのは1815年の第2巻（ドイツ国立図書館）。1812年の第1巻の紹介に続けて言うと第1巻に入ったように聞こえるため、第2巻と分かる言い方に直した。",
      "lines": [
       {
        "text": "むかしむかし、あるところに。ドイツの人々が語り継いできたお話が、一冊の本になりました。",
@@ -2579,8 +2800,8 @@
        "n": 27
       },
       {
-       "text": "カッセルの語り手、ドロテーア・フィーマンさんたちから聞き集めた、とっておきのお話を、どうぞ。",
-       "yomi": "かっせるの かたりて、どろてーあ ふぃーまんさんたちから ききあつめた、とっておきの おはなしを、どうぞ。",
+       "text": "1815年の第2巻には、語り手のドロテーア・フィーマンさんから聞き集めたお話も。とっておきのお話を、どうぞ。",
+       "yomi": "せんはっぴゃくじゅうごねんの だいにかんには、かたりての どろてーあ ふぃーまんさんから ききあつめた おはなしも。とっておきの おはなしを、どうぞ。",
        "n": 28
       }
      ]
@@ -3030,7 +3251,8 @@
      },
      "sources": [
       "d1-wm-monroe",
-      "d1-state-monroe"
+      "d1-state-monroe",
+      "c19-r-oup-gordon"
      ],
      "note": "議会への教書は1823年12月2日（米国国務省歴史局）。世界史の窓も1823年12月とする。",
      "lines": [
@@ -3950,7 +4172,8 @@
      "sources": [
       "d1-nac-bakumatsu",
       "d1-puff-japan",
-      "d1-wm-opium"
+      "d1-wm-opium",
+      "c19-r-oup-gordon"
      ],
      "region": "japan",
      "lines": [
@@ -4383,7 +4606,8 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-removal"
+      "c19-d1-kb-removal",
+      "c19-r-house-removal"
      ],
      "note": "資料はコトバンクの2つの辞典（日本大百科全書、世界大百科事典 第2版）。ジャクソン政権のもとで定められたことは日本大百科全書による。世界大百科事典は、移住が多くの犠牲を出す「涙の旅路」になったとする。犠牲の中身は台本では言わなかった。時代ごとの確かめ直しで、コトバンク以外の資料を足してほしい。",
      "lines": [
@@ -4502,7 +4726,8 @@
       "body": "「神奈川沖浪裏」「凱風快晴」など、追加の10図とあわせて全46図"
      },
      "sources": [
-      "c19-d1-kb-fugaku"
+      "c19-d1-kb-fugaku",
+      "c19-r-moa-fugaku"
      ],
      "note": "資料はコトバンクの2つの辞典（日本大百科全書、デジタル大辞泉プラス）。刊行の時期は、日本大百科全書が1822〜23年ごろから1831年をさほど下らない時期まで、署名からは1834年以前に完結とし、デジタル大辞泉プラスは1822年ごろから1831年ごろまでとする。番組表どおり yearLabel は「1831年ごろ」とし、台本では刊行の年を言わなかった。",
      "lines": [
@@ -4598,7 +4823,9 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-okage"
+      "c19-d1-kb-okage",
+      "c19-r-kokugakuin-okage",
+      "c19-r-nippon-okage"
      ],
      "region": "japan",
      "note": "資料はコトバンクの4つの辞典。60年ごとの周期は世界大百科事典・山川日本史小辞典・ブリタニカ国際大百科事典、約430万人は百科事典マイペディア、世界大百科事典は宮川の渡しを渡った人を約427万6500人とする。抜け参りはマイペディアとブリタニカ、沿道の施しは世界大百科事典・マイペディア・山川。コトバンク以外の資料は確かめ直しで足してほしい。",
@@ -5746,7 +5973,8 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-tenpo"
+      "c19-d1-kb-tenpo",
+      "c19-r-oup-gordon"
      ],
      "region": "japan",
      "note": "期間は1833〜1836年とする辞典が多く、日本大百科全書は1837年まで、世界大百科事典は約7年続いたとする。原因は冷害のほか、長雨・洪水・大風を挙げる辞典がある。資料はコトバンクの7つの辞典で、確かめ直しでコトバンク以外の資料を足してほしい。",
@@ -6287,7 +6515,8 @@
      "status": "確認済み",
      "sources": [
       "c19-d1-kb-tenpo",
-      "c19-d1-kb-oshio"
+      "c19-d1-kb-oshio",
+      "c19-r-wiki-oshio"
      ],
      "map": {
       "view": [
@@ -6374,10 +6603,12 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-oshio"
+      "c19-d1-kb-oshio",
+      "c19-r-oup-gordon",
+      "c19-r-wiki-oshio"
      ],
      "region": "japan",
-     "note": "資料はコトバンクの3つの辞典。2月19日（日本大百科全書、ブリタニカ）。大塩はもと大坂町奉行所の与力（日本大百科全書）、旺文社日本史事典は「元幕臣」とする。蔵書を売った金を配ったこと（日本大百科全書、ブリタニカ。ブリタニカは620両、約1万軒とする）。市街の多くが焼けたことは、場面を強めないよう台本では言わなかった。確かめ直しでコトバンク以外の資料を足してほしい。",
+     "note": "資料はコトバンクの3つの辞典。2月19日（日本大百科全書、ブリタニカ）。大塩はもと大坂町奉行所の与力（日本大百科全書）、旺文社日本史事典は「元幕臣」とする。蔵書を売った金を配ったこと（日本大百科全書、ブリタニカ。ブリタニカは620両、約1万軒とする）。市街の多くが焼けたことは、場面を強めないよう台本では言わなかった。確かめ直しでコトバンク以外の資料を足してほしい。 確かめ直し（2026-12-22）：おさえられるまでの時間（およそ1日）は、note の辞典にも Wikipedia 英語版（大塩平八郎）にも書かれておらず確かめられないため「まもなく」とした。1837年の乱と天保の飢饉はオックスフォード大学出版局の年表と一致。",
      "lines": [
       {
        "text": "そのころ日本では、大坂で、陽明学者の大塩平八郎が、仲間とともに兵を挙げました。",
@@ -6395,8 +6626,8 @@
        "n": 34
       },
       {
-       "text": "乱はおよそ1日でおさえられましたが、このあと各地で、同じような騒ぎが続くとみられます。",
-       "yomi": "らんは およそ いちにちで おさえられましたが、このあと かくちで、おなじような さわぎが つづくと みられます。",
+       "text": "乱はまもなくおさえられましたが、このあと各地で、同じような騒ぎが続くとみられます。",
+       "yomi": "らんは まもなく おさえられましたが、このあと かくちで、おなじような さわぎが つづくと みられます。",
        "n": 35
       }
      ],
@@ -6628,7 +6859,9 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-gulhane"
+      "c19-d1-kb-gulhane",
+      "c19-r-gmu-gulhane",
+      "c19-r-encyc-gulhane"
      ],
      "note": "資料はコトバンクの3つの辞典（世界大百科事典、ブリタニカ国際大百科事典、山川世界史小辞典）。11月（世界大百科事典は11月3日）。ムスタファ・レシト・パシャの役職は、世界大百科事典が大宰相、山川世界史小辞典が外相として分かれるので、台本では「政治家」とした。山川世界史小辞典は、ムハンマド・アリーをめぐる列強の干渉が背景にあったとする。確かめ直しでコトバンク以外の資料を足してほしい。",
      "lines": [
@@ -6892,7 +7125,8 @@
      "sources": [
       "c19-d1-kb-bansha",
       "d1-nac-bakumatsu",
-      "d1-puff-japan"
+      "d1-puff-japan",
+      "c19-r-ndl-kazan"
      ],
      "map": {
       "view": [
@@ -6960,7 +7194,8 @@
      },
      "sources": [
       "c19-d1-kb-bansha",
-      "d1-puff-japan"
+      "d1-puff-japan",
+      "c19-r-ndl-kazan"
      ],
      "region": "japan",
      "note": "資料はコトバンクの8つの辞典。処罰の中身は、デジタル大辞泉・精選版日本国語大辞典・日本大百科全書・マイペディア・ブリタニカ・山川日本史小辞典で一致。目付の鳥居耀蔵が告発に関わったとする辞典が多い。確かめ直しでコトバンク以外の資料を足してほしい。",
@@ -7177,7 +7412,9 @@
      "telop": "前回：タンジマート始まる",
      "status": "確認済み",
      "sources": [
-      "c19-d1-kb-gulhane"
+      "c19-d1-kb-gulhane",
+      "c19-r-gmu-gulhane",
+      "c19-r-encyc-gulhane"
      ],
      "lines": [
       {
@@ -7326,7 +7563,9 @@
       ]
      },
      "sources": [
-      "c19-d1-kb-bab"
+      "c19-d1-kb-bab",
+      "c19-r-pluralism-bab",
+      "c19-d2-bahai-babi"
      ],
      "note": "資料はコトバンクの3つの辞典。名前の表記は辞典で分かれる（セイエド・アリー・モハンマド、サイイド・アリー・ムハンマド、ミルザー・アリー・ムハンマド）。世界大百科事典は、教えに男女の平等も含まれたとし、バーブは1850年に処刑されたとする（ブリタニカも1850年）。信徒の多くはのちにバハーイー教へ移った（世界大百科事典、ブリタニカ、日本大百科全書）。確かめ直しでコトバンク以外の資料を足してほしい。",
      "lines": [
@@ -7902,7 +8141,8 @@
      },
      "sources": [
       "c19-d2-wm-goldrush",
-      "c19-d2-wp-en-marshall"
+      "c19-d2-wp-en-marshall",
+      "c19-r-oup-gordon"
      ],
      "note": "世界史の窓は、金鉱発見の翌年1849年の1年だけで約10万人が移り住み、「49年の人たち（フォーティナイナーズ）」と呼ばれたとする（この数は1資料のみのため台本では言っていない）。発見の場所は、Wikipedia（英語版）がアメリカン川沿いのコロマとする。",
      "lines": [
@@ -8043,9 +8283,10 @@
      },
      "sources": [
       "c19-d2-wp-en-ornans",
-      "c19-d2-smarthistory-ornans"
+      "c19-d2-smarthistory-ornans",
+      "c19-r-gac-burial"
      ],
-     "note": "大きさは315×660センチ（Wikipedia英語版）。Smarthistoryは、これほど大きな画面はそれまで王や英雄などを描くためのものだったとする。1850〜51年のサロンに出され、大きな反響を呼んだ。亡くなった人を、Wikipedia英語版は画家の祖父、Smarthistoryは大おじとしており、台本では言っていない。現在はパリのオルセー美術館にある（Wikipedia英語版）。",
+     "note": "大きさは315×660センチ（Wikipedia英語版）。Smarthistoryは、これほど大きな画面はそれまで王や英雄などを描くためのものだったとする。1850〜51年のサロンに出され、大きな反響を呼んだ。亡くなった人を、Wikipedia英語版は画家の祖父、Smarthistoryは大おじとしており、台本では言っていない。現在はパリのオルセー美術館にある（Wikipedia英語版）。 確かめ直し（2026-12-22）：オルセー美術館の解説（Google Arts & Culture）では幅6680ミリ・高さ3150ミリ、Wikipedia 英語版も約668センチ。「およそ6メートル」は小さすぎるため「およそ6.7メートル」に直した。",
      "lines": [
       {
        "text": "絵の好きなみなさんに、話題の大作のご案内です。",
@@ -8058,8 +8299,8 @@
        "n": 27
       },
       {
-       "text": "横幅はおよそ6メートル。飾らない暮らしの一場面を、堂々とお見せします。",
-       "yomi": "よこはばは およそ ろくめーとる。かざらない くらしの ひとばめんを、どうどうと おみせします。",
+       "text": "横幅はおよそ6.7メートル。飾らない暮らしの一場面を、堂々とお見せします。",
+       "yomi": "よこはばは およそ ろくてんななめーとる。かざらない くらしの ひとばめんを、どうどうと おみせします。",
        "n": 28
       }
      ]
@@ -8587,7 +8828,8 @@
      },
      "sources": [
       "c19-d2-wm-uncletom",
-      "c19-d2-hugkum-uncletom"
+      "c19-d2-hugkum-uncletom",
+      "c19-r-cornell-uncletom"
      ],
      "note": "連載先を、世界史の窓は雑誌『ナショナル・イーラ』（1851〜52年）、HugKumはワシントンの奴隷制廃止主義の新聞とする。単行本は1852年3月（世界史の窓）。番組表の場所はボストンだが、出版地は確かめていないため、地図はアメリカ北東部のおおよその位置にした。南北戦争のきっかけの一つとも言われる（世界史の窓・HugKum）。",
      "lines": [
@@ -8766,7 +9008,8 @@
      },
      "sources": [
       "c19-d2-nac-manjiro",
-      "c19-d2-serai-manjiro"
+      "c19-d2-serai-manjiro",
+      "c19-r-oup-gordon"
      ],
      "note": "漂流は1841年（国立公文書館）。最初に上陸した所を、国立公文書館は琉球、サライ.jpは鹿児島としており、台本では言っていない（地図の赤い印は琉球、黄色は鹿児島・長崎・土佐の中浜）。サライ.jpによると、薩摩藩と長崎奉行所で取り調べを受けた。1860年には咸臨丸でアメリカへ渡った（国立公文書館・サライ.jp）。",
      "lines": [
@@ -9843,7 +10086,8 @@
      },
      "sources": [
       "d2-ndl-perry",
-      "d2-puff-perry"
+      "d2-puff-perry",
+      "c19-r-oup-gordon"
      ],
      "lines": [
       {
@@ -10432,7 +10676,8 @@
      },
      "sources": [
       "d2-ndl-perry",
-      "d2-puff-perry"
+      "d2-puff-perry",
+      "c19-r-oup-gordon"
      ],
      "note": "赤い印は、ペリーとの交渉が行われた横浜（神奈川）付近。黄色の印は下田と箱館。",
      "lines": [
@@ -10739,7 +10984,7 @@
      "telop": "ニューヨーク発の恐慌が広がる",
      "region": "americas",
      "event": "n-d2-i",
-     "status": "確認中",
+     "status": "確認済み",
      "yearLabel": "1857年",
      "place": {
       "name": "ニューヨーク",
@@ -10783,9 +11028,10 @@
      },
      "sources": [
       "c19-d2-ebsco-panic",
-      "c19-d2-wp-en-panic"
+      "c19-d2-wp-en-panic",
+      "c19-r-branch-1857"
      ],
-     "note": "ニューヨーク支店が支払いを止めたのは8月24日（EBSCO・Wikipedia英語版）。EBSCOによると、1年のうちに5000をこえる会社が倒れた。イギリスなどへの広がりと「初めての世界的な経済危機」という見方は Wikipedia英語版だけで確かめたため、台本では「伝えられています」とした（確認中）。",
+     "note": "ニューヨーク支店が支払いを止めたのは8月24日（EBSCO・Wikipedia英語版）。EBSCOによると、1年のうちに5000をこえる会社が倒れた。イギリスなどへの広がりと「初めての世界的な経済危機」という見方は Wikipedia英語版だけで確かめたため、台本では「伝えられています」とした（確認中）。 確かめ直し（2026-12-22）：BRANCH の論文で、1857年8月24日のオハイオ生命の破綻から始まり、10月にリヴァプール・バラ銀行が倒れてイギリスに及んだこと、一般に初めての世界的な金融危機とされることを確かめた（Wikipedia 英語版と一致）。2資料で一致したため status を確認済みにし、「伝えられ」を外した。",
      "lines": [
       {
        "text": "一方そのころ、アメリカのニューヨークで、金融の会社が支払いを止め、銀行や会社がつぎつぎに行きづまりました。",
@@ -10812,8 +11058,8 @@
        "n": 18
       },
       {
-       "text": "不景気の波は、海をこえてイギリスにも及んでいると伝えられ、どこまで広がるのか注目されます。",
-       "yomi": "ふけいきの なみは、うみを こえて いぎりすにも およんでいると つたえられ、どこまで ひろがるのか ちゅうもく されます。",
+       "text": "不景気の波は、海をこえてイギリスにも及んでおり、どこまで広がるのか注目されます。",
+       "yomi": "ふけいきの なみは、うみを こえて いぎりすにも およんでおり、どこまで ひろがるのか ちゅうもく されます。",
        "n": 19
       }
      ],
@@ -11104,7 +11350,8 @@
      "sources": [
       "c19-d2-wp-en-harris-p",
       "c19-d2-jnto-gyokusenji",
-      "d2-wp-en-harris"
+      "d2-wp-en-harris",
+      "c19-r-oup-gordon"
      ],
      "note": "ハリスは玉泉寺で3年近く仕事をした（日本政府観光局）。長い交渉ののち、江戸城で将軍に会った（Wikipedia英語版）。",
      "lines": [
@@ -11364,7 +11611,8 @@
      },
      "sources": [
       "d2-wm-india",
-      "d2-whe-india"
+      "d2-whe-india",
+      "c19-r-oup-gordon"
      ],
      "note": "東インド会社によるインドの統治は1858年に終わったが、会社そのものが法的に解散したのは1874年とする資料もある。",
      "lines": [
@@ -11679,7 +11927,8 @@
       "d2-yamaguchi-harris",
       "d2-puff-harris",
       "c19-d2-yokohama-kaiko",
-      "c19-d2-puff-kaiko"
+      "c19-d2-puff-kaiko",
+      "c19-r-oup-gordon"
      ],
      "lines": [
       {
@@ -12102,7 +12351,8 @@
      },
      "sources": [
       "c19-d2-wm-suez",
-      "c19-d2-history-suez"
+      "c19-d2-history-suez",
+      "c19-r-oup-gordon"
      ],
      "note": "工事を始めた月はHISTORYによる（世界史の窓は1859年とだけ書く）。運河を造る許しは1854年に得た（世界史の窓・HISTORY）。運河を運営する会社の設立を、世界史の窓は1858年、HISTORYは1856年とする。運河は1869年11月17日に開通した（世界史の窓・HISTORY）。地中海側の新しい港は、エジプトの副王サイードの名からポートサイドと名づけられた（世界史の窓）。黄色の印は紅海側のスエズ。",
      "lines": [
@@ -12773,9 +13023,10 @@
       "body": "一切れのパンを盗んで19年を獄中で過ごしたジャン・バルジャンの生涯"
      },
      "sources": [
-      "c19-d3-kb-lesmis"
+      "c19-d3-kb-lesmis",
+      "c19-r-npr-lesmis"
      ],
-     "note": "刊行年・主人公・パンと19年の投獄・ミリエル司教による回心は、コトバンクの日本大百科全書・改訂新版 世界大百科事典・百科事典マイペディア・ブリタニカ国際大百科事典で確かめた。",
+     "note": "刊行年・主人公・パンと19年の投獄・ミリエル司教による回心は、コトバンクの日本大百科全書・改訂新版 世界大百科事典・百科事典マイペディア・ブリタニカ国際大百科事典で確かめた。 確かめ直し（2026-12-22）：NPR によると、パンを盗んだ罪の刑は5年で、脱獄をくり返して19年に延びた。「パンを盗んだ罪で19年」は刑の長さを言い切りすぎるため、捕らえられて19年獄中にいた、という言い方に直した。",
      "lines": [
       {
        "text": "1862年、ユゴーの新しい長編小説『レ・ミゼラブル』が出ました。",
@@ -12783,8 +13034,8 @@
        "n": 26
       },
       {
-       "text": "主人公はジャン・バルジャン。一切れのパンを盗んだ罪で、19年も獄中で過ごした男です。",
-       "yomi": "しゅじんこうは じゃん ばるじゃん。ひときれの ぱんを ぬすんだ つみで、じゅうきゅうねんも ごくちゅうで すごした おとこです。",
+       "text": "主人公はジャン・バルジャン。一切れのパンを盗んで捕らえられ、19年も獄中で過ごした男です。",
+       "yomi": "しゅじんこうは じゃん ばるじゃん。ひときれの ぱんを ぬすんで とらえられ、じゅうきゅうねんも ごくちゅうで すごした おとこです。",
        "n": 27
       },
       {
@@ -12876,7 +13127,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-sakurada"
+      "c19-d3-kb-sakurada",
+      "c19-r-oup-gordon"
      ],
      "note": "月日は旧暦（安政7年3月3日）。襲ったのは水戸藩の浪士17人と薩摩藩の浪士1人の計18人（日本大百科全書・山川 日本史小辞典・旺文社日本史事典ほか）。厳しい処罰は安政の大獄。",
      "lines": [
@@ -13662,7 +13914,8 @@
      },
      "sources": [
       "d3-wm-zongli",
-      "d3-wp-en-zongli"
+      "d3-wp-en-zongli",
+      "c19-r-ebsco-selfstr"
      ],
      "note": "設置の月を1月とする資料と3月とする資料がある。",
      "lines": [
@@ -13802,7 +14055,8 @@
       "body": "森で昼食をとる裸の女性と服を着た男性たち。不道徳だと大きな騒ぎに"
      },
      "sources": [
-      "c19-d3-kb-dejeuner"
+      "c19-d3-kb-dejeuner",
+      "c19-r-gac-manet"
      ],
      "note": "サロンに『水浴』の題で出して落選し、同じ年の落選展に出された（ブリタニカ国際大百科事典）。不道徳とされ騒ぎになったこと、今はパリのオルセー美術館にあることは、ブリタニカ国際大百科事典・デジタル大辞泉プラスで一致。",
      "lines": [
@@ -14367,7 +14621,8 @@
       "body": "前の車輪にペダルを付け、足でこいで進む二輪車"
      },
      "sources": [
-      "c19-d3-kb-michaux"
+      "c19-d3-kb-michaux",
+      "c19-r-smg-boneshaker"
      ],
      "lines": [
       {
@@ -14857,9 +15112,10 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-homestead"
+      "c19-d3-kb-homestead",
+      "c19-r-nara-homestead"
      ],
-     "note": "資料はコトバンクの日本大百科全書・世界大百科事典 第2版・ブリタニカ国際大百科事典・大辞林・百科事典マイペディア。成立は1862年5月20日（ブリタニカ国際大百科事典）。不動産業者に抜け穴を使われ、自営農民を育てる目的は十分には果たせなかったとする辞典もある（日本大百科全書）。",
+     "note": "資料はコトバンクの日本大百科全書・世界大百科事典 第2版・ブリタニカ国際大百科事典・大辞林・百科事典マイペディア。成立は1862年5月20日（ブリタニカ国際大百科事典）。不動産業者に抜け穴を使われ、自営農民を育てる目的は十分には果たせなかったとする辞典もある（日本大百科全書）。 確かめ直し（2026-12-22）：アメリカ国立公文書館によると、申請のときに10ドルなどの手数料を払う決まりだったため、「ただで」を「わずかな手数料で」に直した（クイズの explain も同じ）。1862年5月20日、21歳以上または世帯主、160エーカー、5年の居住と耕作は一致。",
      "lines": [
       {
        "text": "続いて、アメリカ合衆国で、南北戦争のさなか、ホームステッド法が定められました。",
@@ -14872,8 +15128,8 @@
        "n": 21
       },
       {
-       "text": "21歳以上の市民などが、5年間そこに住んで耕せば、160エーカー、およそ65ヘクタールの公有地を、ただで受け取れます。",
-       "yomi": "にじゅういっさい いじょうの しみん などが、ごねんかん そこに すんで たがやせば、ひゃくろくじゅう えーかー、およそ ろくじゅうご へくたーるの こうゆうちを、ただで うけとれます。",
+       "text": "21歳以上の市民などが、5年間そこに住んで耕せば、160エーカー、およそ65ヘクタールの公有地を、わずかな手数料で受け取れます。",
+       "yomi": "にじゅういっさい いじょうの しみん などが、ごねんかん そこに すんで たがやせば、ひゃくろくじゅう えーかー、およそ ろくじゅうご へくたーるの こうゆうちを、わずかな てすうりょうで うけとれます。",
        "n": 22
       },
       {
@@ -14933,7 +15189,8 @@
      },
      "sources": [
       "c19-d3-kb-pasteur",
-      "c19-d3-kb-lowtemp"
+      "c19-d3-kb-lowtemp",
+      "c19-r-pasteur"
      ],
      "note": "ワインの傷みを防ぐための方法だったことは、日本大百科全書・ブリタニカ国際大百科事典・デジタル大辞泉で一致。考えた年は、日本大百科全書が1865年（約60℃）、ブリタニカ国際大百科事典の「パスツール」の項目が1857年とし、分かれる。今は牛乳の殺菌に広く使われる（ブリタニカ国際大百科事典）。資料はどちらもコトバンク。",
      "lines": [
@@ -15032,9 +15289,10 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-kinmon"
+      "c19-d3-kb-kinmon",
+      "c19-r-wiki-kinmon"
      ],
-     "note": "月日は旧暦の元治元年7月19日ごろ（18日夜とする辞典もある）。前の年の政変は八月十八日の政変。このあと幕府は長州を攻める（第1次長州征討）。京都で約3万戸が焼けた（改訂新版 世界大百科事典）。「1日で敗北」は山川 日本史小辞典。",
+     "note": "月日は旧暦の元治元年7月19日ごろ（18日夜とする辞典もある）。前の年の政変は八月十八日の政変。このあと幕府は長州を攻める（第1次長州征討）。京都で約3万戸が焼けた（改訂新版 世界大百科事典）。「1日で敗北」は山川 日本史小辞典。 確かめ直し（2026-12-22）：「1日で終わった」は山川 日本史小辞典だけで、Wikipedia 英語版（Kinmon incident）にも書かれていないため言わないことにした。長州の兵が会津・薩摩の守る御所に攻め、敗れたこと、京都で約2万8000戸が焼けたこと、このあと第1次長州征討が行われたことは Wikipedia 英語版と一致。",
      "lines": [
       {
        "text": "そのころ日本では、長州藩の兵が京都に攻め上り、会津藩や薩摩藩の兵と戦って敗れました。",
@@ -15052,8 +15310,8 @@
        "n": 34
       },
       {
-       "text": "戦いは1日で終わり、京都の町は大きな火事に見舞われました。",
-       "yomi": "たたかいは いちにちで おわり、きょうとの まちは おおきな かじに みまわれました。",
+       "text": "戦いは長州藩の敗北に終わり、京都の町は大きな火事に見舞われました。",
+       "yomi": "たたかいは ちょうしゅうはんの はいぼくに おわり、きょうとの まちは おおきな かじに みまわれました。",
        "n": 35
       },
       {
@@ -15122,7 +15380,7 @@
         "10年間"
        ],
        "answer": 2,
-       "explain": "ホームステッド法では、5年間住んで耕すと、160エーカーの公有地をただで受け取れました。"
+       "explain": "ホームステッド法では、5年間住んで耕すと、160エーカーの公有地を、わずかな手数料で受け取れました。"
       }
      ]
     },
@@ -15372,7 +15630,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-jiangnan"
+      "c19-d3-kb-jiangnan",
+      "c19-r-ebsco-selfstr"
      ],
      "note": "資料はコトバンクの改訂新版 世界大百科事典・ブリタニカ国際大百科事典・山川 世界史小辞典。李鴻章は当時、江蘇巡撫（山川 世界史小辞典）。のちに外国の本を訳す翻訳館も置かれた（改訂新版 世界大百科事典・ブリタニカ国際大百科事典）。",
      "lines": [
@@ -15455,7 +15714,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-tashkent"
+      "c19-d3-kb-tashkent",
+      "c19-r-wiki-tashkent"
      ],
      "note": "資料はコトバンクのブリタニカ国際大百科事典・百科事典マイペディア（1865年にロシア領、それまではコーカンド＝ホーカンド・ハン国領）と、改訂新版 世界大百科事典・日本大百科全書（19世紀後半のロシアによる征服・占領のあと、中央アジア経営の拠点・行政の中心となった）。",
      "lines": [
@@ -15511,7 +15771,8 @@
       "body": "ウサギを追って穴に落ちた少女アリスが、地下の不思議な国で冒険する"
      },
      "sources": [
-      "c19-d3-kb-alice"
+      "c19-d3-kb-alice",
+      "c19-r-umich-alice"
      ],
      "note": "刊行年と筋は、コトバンクのデジタル大辞泉・精選版 日本国語大辞典・百科事典マイペディアで一致。実在の少女アリス・リデルらに即興で話した物語が元になった（百科事典マイペディア）。地図の印は、話が生まれたオックスフォードのおおよその位置。",
      "lines": [
@@ -16102,7 +16363,8 @@
       "body": "ナポレオンのロシア遠征の時代を舞台にした長編小説"
      },
      "sources": [
-      "c19-d3-kb-warpeace"
+      "c19-d3-kb-warpeace",
+      "c19-r-ebsco-warpeace"
      ],
      "note": "発表は1865〜1869年（精選版 日本国語大辞典・改訂新版 世界大百科事典）。執筆を1863〜1869年とする辞典もある（日本大百科全書・ブリタニカ国際大百科事典）。ナポレオンのロシア侵攻のころを舞台に、ロストフ家・ボルコンスキー家などの貴族の家族を描く（日本大百科全書・改訂新版 世界大百科事典）。",
      "lines": [
@@ -16215,7 +16477,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-satcho"
+      "c19-d3-kb-satcho",
+      "c19-r-oup-gordon"
      ],
      "note": "月日は旧暦（慶応2年1月）。仲立ちは、デジタル大辞泉・改訂新版 世界大百科事典・百科事典マイペディア・共同通信ニュース用語解説が坂本龍馬と中岡慎太郎とする。このあと幕府が長州を攻めた戦い（第2次長州征討）では、長州が優勢になった（共同通信ニュース用語解説・ブリタニカ国際大百科事典）。",
      "lines": [
@@ -16710,7 +16973,8 @@
       "body": "はじめは男声合唱の曲として作られ、のちにオーケストラ用に"
      },
      "sources": [
-      "c19-d3-kb-danube"
+      "c19-d3-kb-danube",
+      "c19-r-ebsco-danube"
      ],
      "note": "作曲は1867年、男声合唱曲からのちに管弦楽用に（デジタル大辞泉・精選版 日本国語大辞典・日本大百科全書）。日本大百科全書は「ワルツ王」と呼び、前年の普墺戦争の敗戦のあとで人々を励まそうと作ったこと、「オーストリアの第二国歌」ともいわれることを書いている。",
      "lines": [
@@ -16765,7 +17029,8 @@
       "body": "危ないニトログリセリンを珪藻土にしみこませ、安全に扱えるようにした爆薬"
      },
      "sources": [
-      "c19-d3-kb-dynamite"
+      "c19-d3-kb-dynamite",
+      "c19-r-shi-nobel"
      ],
      "note": "発明は1866年（デジタル大辞泉・日本大百科全書・改訂新版 世界大百科事典・百科事典マイペディアほか）、特許は1867年（ブリタニカ国際大百科事典・世界大百科事典（旧版））。鉱山・土木、トンネルの工事で使われた（ブリタニカ国際大百科事典・改訂新版 世界大百科事典）。地図の印はノーベルの国スウェーデンの都ストックホルム。",
      "lines": [
@@ -16867,7 +17132,8 @@
      "sources": [
       "d3-kyoto-taisei",
       "d3-wp-en-meiji",
-      "d3-kagoshima-boshin"
+      "d3-kagoshima-boshin",
+      "c19-r-oup-gordon"
      ],
      "note": "月日は旧暦（慶応3年10月14日・12月9日）。新暦では1867年11月・1868年1月にあたる。",
      "lines": [
@@ -17710,7 +17976,8 @@
      },
      "sources": [
       "c19-d3-nps-goldenspike",
-      "c19-d3-kb-railroad"
+      "c19-d3-kb-railroad",
+      "c19-r-oup-gordon"
      ],
      "note": "セントラル・パシフィック鉄道は1万1000人をこえる中国からの労働者を雇った（アメリカ国立公園局）。黄色の印はサクラメントとオマハ。",
      "lines": [
@@ -17780,7 +18047,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-mendeleev"
+      "c19-d3-kb-mendeleev",
+      "c19-r-aip-mendeleev"
      ],
      "note": "資料はコトバンクのブリタニカ国際大百科事典・日本大百科全書・百科事典マイペディア・化学辞典 第2版。発表は1869年3月（日本大百科全書）。予言した元素は、のちにガリウム・スカンジウム・ゲルマニウムとして見つかった。くわしい予言は1870年（日本大百科全書・化学辞典）。",
      "lines": [
@@ -17846,7 +18114,8 @@
       "body": "謎のネモ船長が操る巨大な潜水艦ノーチラス号の、海底の旅"
      },
      "sources": [
-      "c19-d3-kb-verne"
+      "c19-d3-kb-verne",
+      "c19-r-ebsco-verne"
      ],
      "note": "発表の年と、ネモ船長・ノーチラス号・博士たちが海底の旅に巻き込まれる筋は、デジタル大辞泉・日本大百科全書で一致。",
      "lines": [
@@ -17948,7 +18217,8 @@
       ]
      },
      "sources": [
-      "c19-d3-kb-hakodate"
+      "c19-d3-kb-hakodate",
+      "c19-r-wiki-hakodate"
      ],
      "note": "降伏の月は旧暦（明治2年5月、18日に五稜郭を開城）。箱館戦争を戊辰戦争の最後の戦いとするのは日本大百科全書・山川 日本史小辞典。",
      "lines": [
@@ -18325,7 +18595,8 @@
      ],
      "sources": [
       "c19-d4-kb-zhaoshang",
-      "c19-d4-encyc-cmsnc"
+      "c19-d4-encyc-cmsnc",
+      "c19-r-ebsco-selfstr"
      ],
      "note": "設立の年は、1872年（日本大百科全書・ブリタニカ国際大百科事典・山川 世界史小辞典・Encyclopedia.com）のほか、1873年（百科事典マイペディア、官営の輪船招商公局として）、1874年（改訂新版 世界大百科事典）とする資料もある。役所が監督し商人が経営する「官督商弁」の会社とされる。黄色の印は都の北京。",
      "image": "g-east-asia-c19"
@@ -19654,7 +19925,8 @@
       }
      ],
      "sources": [
-      "c19-d4-kb-galette"
+      "c19-d4-kb-galette",
+      "c19-r-gac-renoir"
      ],
      "note": "制作年1876年と、友人やモデルを描いた明るい作品であることは、ブリタニカ国際大百科事典 小項目事典とデジタル大辞泉プラスで確かめた。いまはパリのオルセー美術館にある（デジタル大辞泉プラス）。ダンスホールがあったモンマルトルの丘の名は、確かめきれず台本では言っていない。"
     },
@@ -19784,7 +20056,8 @@
      ],
      "sources": [
       "d4-wm-nitcho",
-      "d4-archives-nitcho"
+      "d4-archives-nitcho",
+      "c19-r-oup-gordon"
      ],
      "note": "条約の性格について、世界史の窓は不平等な内容を、国立公文書館の解説は朝鮮を独立国と認めた点を重く書いている。黄色の印は釜山。",
      "image": "g-japan-c19"
@@ -20375,7 +20648,8 @@
      ],
      "sources": [
       "c19-d4-kagoshima-seinan",
-      "c19-d4-kb-seinan"
+      "c19-d4-kb-seinan",
+      "c19-r-oup-gordon"
      ],
      "note": "きっかけは、政府が鹿児島の武器や弾薬を運び出そうとしたことへの反発とされる（改訂新版 世界大百科事典・百科事典マイペディア・ブリタニカ国際大百科事典）。黄色の印は熊本城。西郷の最期は自刃とも戦死ともされるため、台本では「倒れ」とした。",
      "image": "g-japan-c19"
@@ -20980,7 +21254,8 @@
      ],
      "sources": [
       "c19-d4-okinawa-1879",
-      "c19-d4-kb-ryukyu"
+      "c19-d4-kb-ryukyu",
+      "c19-r-oup-gordon"
      ],
      "note": "3月27日、政府の松田道之が首里城で命令を伝え、4月4日に沖縄県の設置が全国に布告された（沖縄県公文書館）。政府は1872年に琉球を琉球藩とし、国王の尚泰を藩王としていた（沖縄県公文書館・日本大百科全書・山川 日本史小辞典）。清はこれに抗議した（日本大百科全書・改訂新版 世界大百科事典）。",
      "image": "g-japan-c19"
@@ -21855,9 +22130,10 @@
       }
      ],
      "sources": [
-      "c19-d4-kb-koch"
+      "c19-d4-kb-koch",
+      "c19-r-rki-koch"
      ],
-     "note": "結核菌の発見は1882年3月24日、ベルリンの生理学会で講演された（日本大百科全書）。コレラ菌は1883年（改訂新版 世界大百科事典・ブリタニカ国際大百科事典・旺文社世界史事典・山川 世界史小辞典）。1905年にノーベル生理学・医学賞を受け、門下には北里柴三郎がいる（日本大百科全書など）。資料はコトバンクの発行元の違う5つの辞典で、コトバンク以外の資料は取得の上限のため確かめられなかった。",
+     "note": "結核菌の発見は1882年3月24日、ベルリンの生理学会で講演された（日本大百科全書）。コレラ菌は1883年（改訂新版 世界大百科事典・ブリタニカ国際大百科事典・旺文社世界史事典・山川 世界史小辞典）。1905年にノーベル生理学・医学賞を受け、門下には北里柴三郎がいる（日本大百科全書など）。資料はコトバンクの発行元の違う5つの辞典で、コトバンク以外の資料は取得の上限のため確かめられなかった。 確かめ直し（2026-12-22）：ロベルト・コッホ研究所の解説では、コッホが1883年の終わりにインドのカルカッタへ行き、コレラ菌を突き止めたのは1884年のはじめとされる。辞典の「1883年」と分かれるため、クイズの explain の「コレラ菌は翌1883年です」を、1883年から調べて突き止めた、という言い方に直した。1876年の炭疽、1882年3月24日の結核菌の発表、1905年のノーベル賞は一致。",
      "image": "g-europe-c19"
     },
     {
@@ -22087,7 +22363,7 @@
         "ペスト菌"
        ],
        "answer": 1,
-       "explain": "1882年、コッホは結核菌を発見しました。コレラ菌は翌1883年です。"
+       "explain": "1882年、コッホは結核菌を発見しました。翌1883年からはエジプトやインドでコレラを調べ、コレラ菌も突き止めました。"
       },
       {
        "line": 4,
@@ -22387,7 +22663,9 @@
       }
      ],
      "sources": [
-      "c19-d4-kb-shinfutsu"
+      "c19-d4-kb-shinfutsu",
+      "c19-r-oup-gordon",
+      "c19-r-wiki-fuzhou"
      ],
      "note": "戦争の期間は1884年6月（または7月）から1885年6月（日本大百科全書・山川 世界史小辞典など）。陸の戦いでは清軍もよく戦った（山川 世界史小辞典）。番組表の場所はランソンだが、確かめた資料に名がないため、トンキン（ベトナム北部）とした。黄色の印は福州と台湾。資料はコトバンクの発行元の違う5つの辞典で、コトバンク以外の資料は取得の上限のため確かめられなかった。",
      "image": "g-southeast-asia-c19"
@@ -22457,7 +22735,8 @@
       }
      ],
      "sources": [
-      "c19-d4-kb-congress"
+      "c19-d4-kb-congress",
+      "c19-r-ebsco-inc"
      ],
      "note": "結成の場所ボンベイは改訂新版 世界大百科事典・旺文社世界史事典、12月は改訂新版 世界大百科事典、ヒュームは日本大百科全書・改訂新版 世界大百科事典による。イギリスの統治の「安全弁」とも言われた（改訂新版 世界大百科事典・百科事典マイペディア）。資料はコトバンクの発行元の違う4つの辞典で、コトバンク以外の資料は取得の上限のため確かめられなかった。",
      "image": "g-south-asia-c19"
@@ -22513,7 +22792,8 @@
       }
      ],
      "sources": [
-      "c19-d4-kb-seurat"
+      "c19-d4-kb-seurat",
+      "c19-r-artic-seurat"
      ],
      "note": "1886年の第8回（最後）の印象派展に出品された（ブリタニカ国際大百科事典・日本大百科全書）。いまはシカゴ美術館にある（百科事典マイペディア・ブリタニカ国際大百科事典）。グランド・ジャット島はパリ近くのセーヌ川の中州。"
     },
@@ -22620,7 +22900,8 @@
       "c19-d4-archives-naikaku",
       "c19-d4-kantei-naikaku",
       "d4-archives-constitution",
-      "d4-ndl-constitution"
+      "d4-ndl-constitution",
+      "c19-r-oup-gordon"
      ],
      "note": "大臣は宮内・外務・内務・大蔵・陸軍・海軍・司法・文部・農商務・逓信の10で、宮内大臣は内閣に加わらない（首相官邸・国立公文書館）。",
      "image": "g-japan-c19"
@@ -23193,7 +23474,8 @@
       "d4-archives-constitution",
       "d4-ndl-constitution",
       "c19-d5-puff-diet",
-      "c19-d5-nippon-1129"
+      "c19-d5-nippon-1129",
+      "c19-r-oup-gordon"
      ],
      "image": "g-japan-c19"
     },
@@ -23765,7 +24047,8 @@
       "c19-d5-puff-diet",
       "c19-d5-ndl-election",
       "c19-d5-ndl-diet",
-      "c19-d5-nippon-1129"
+      "c19-d5-nippon-1129",
+      "c19-r-oup-gordon"
      ],
      "note": "11月29日は開院式の日（近代日本の歩み・nippon.com）。召集は11月25日とされる。民党が過半数をこえたことは、党派を名乗らない選挙だったため新聞などからの概算（近代日本の歩み）。国立国会図書館も、第1議会が民党と吏党の対決の中で始まったと書く。",
      "lines": [
@@ -24402,7 +24685,8 @@
      },
      "sources": [
       "c19-d5-archives-treaty",
-      "c19-d5-wp-en-treaty"
+      "c19-d5-wp-en-treaty",
+      "c19-r-oup-gordon"
      ],
      "note": "調印したのは青木周蔵公使とイギリスのキンバリー外相（両資料）。国立公文書館は、関税自主権の一部も回復したとする。地図はイギリスと日本を示す（赤はロンドン）。",
      "lines": [
@@ -24866,7 +25150,8 @@
       "body": "動く写真の撮影と映写が1台でできる機械"
      },
      "sources": [
-      "c19-d5-kb-cinematographe"
+      "c19-d5-kb-cinematographe",
+      "c19-r-dpma-lumiere"
      ],
      "note": "1895年、リュミエール兄弟の発明で、撮影と映写を兼ねる装置（デジタル大辞泉・精選版 日本国語大辞典・世界大百科事典（旧版））。パリでスクリーンに映して見せた最初の映画とする説明は平凡社の辞典（百科事典マイペディア・世界大百科事典（旧版））だけなので、台本では言っていない。地図の印はパリ。",
      "lines": [
@@ -24984,7 +25269,8 @@
      "sources": [
       "d5-archives-nisshin",
       "d5-wm-donghak",
-      "d5-wm-sankan"
+      "d5-wm-sankan",
+      "c19-r-oup-gordon"
      ],
      "note": "地図の黄色は遼東半島と台湾のおおよその位置。",
      "lines": [
@@ -26349,7 +26635,8 @@
       "d5-wm-usspain",
       "d5-state-usspain",
       "c19-d5-state-phwar",
-      "c19-d5-wm-phrevolution"
+      "c19-d5-wm-phrevolution",
+      "c19-r-oup-gordon"
      ],
      "note": "黄色の印はプエルトリコ。 見通しの文は、第276回で扱うフィリピン＝アメリカ戦争につなげた。",
      "lines": [
@@ -26434,7 +26721,8 @@
       ]
      },
      "sources": [
-      "c19-d5-kb-fashoda"
+      "c19-d5-kb-fashoda",
+      "c19-r-whe-fashoda"
      ],
      "note": "コトバンクの辞典のうち、改訂新版 世界大百科事典（平凡社）・日本大百科全書（小学館）・山川 世界史小辞典（山川出版社）・旺文社世界史事典（旺文社）・ブリタニカ国際大百科事典で確かめた。先にファショダに入ったフランス軍を率いたのはマルシャン。翌1899年3月の英仏の取り決めで決着した（改訂新版 世界大百科事典・山川 世界史小辞典）。矢印は両国の進出のおおよその向き。 見通しの文は、翌1899年3月の英仏の取り決め（上の資料）と、第278回の英仏協商につなげた。",
      "lines": [
@@ -26613,7 +26901,8 @@
       ]
      },
      "sources": [
-      "c19-d5-kb-kaheiho"
+      "c19-d5-kb-kaheiho",
+      "c19-r-cup-goldstd"
      ],
      "note": "1897年3月公布・10月施行（日本大百科全書・山川 日本史小辞典）。純金750ミリグラムを1円とした（日本大百科全書・ブリタニカ国際大百科事典・山川 日本史小辞典）。賠償金を準備にあてたことは日本大百科全書・山川 日本史小辞典による。",
      "lines": [
@@ -26944,7 +27233,8 @@
      },
      "sources": [
       "d5-wm-boshu",
-      "d5-nwe-100days"
+      "d5-nwe-100days",
+      "c19-r-oup-gordon"
      ],
      "lines": [
       {
@@ -27860,7 +28150,8 @@
       "d5-wm-alliance",
       "d5-wp-en-russojap",
       "d5-wm-boxer",
-      "d5-wm-russojap"
+      "d5-wm-russojap",
+      "c19-r-oup-gordon"
      ],
      "note": "地図の黄色はイギリス（ロンドン）。 見通しの文は、第278回で扱う日露戦争（e-d5-l）につなげた。",
      "lines": [
@@ -28291,7 +28582,8 @@
       ]
      },
      "sources": [
-      "c19-d5-kb-entente"
+      "c19-d5-kb-entente",
+      "c19-r-tna-entente"
      ],
      "note": "調印は1904年4月8日（ブリタニカ国際大百科事典・旺文社世界史事典）、ロンドンで（山川 世界史小辞典）。エジプトとモロッコの優越の相互承認は、デジタル大辞泉・ブリタニカ・旺文社による。黄色はエジプトとモロッコ。",
      "lines": [
@@ -28413,7 +28705,8 @@
       "body": "没落した貴族の一家が、桜の咲く領地を手放すまでを描く4幕の劇"
      },
      "sources": [
-      "c19-d5-kb-cherryorchard"
+      "c19-d5-kb-cherryorchard",
+      "c19-r-ebsco-cherry"
      ],
      "note": "1904年、モスクワ芸術座で初演（精選版 日本国語大辞典・改訂新版 世界大百科事典・日本大百科全書・百科事典マイペディア・ブリタニカ国際大百科事典）。初演を1月17日とするのは改訂新版 世界大百科事典だけ。作者が「喜劇」と名づけたとするのは平凡社の2つの辞典だけなので言っていない。",
      "lines": [
@@ -28441,7 +28734,8 @@
      "status": "確認済み",
      "sources": [
       "c19-d5-kb-fashoda",
-      "c19-d5-kb-entente"
+      "c19-d5-kb-entente",
+      "c19-r-whe-fashoda"
      ],
      "map": {
       "view": [
@@ -29131,7 +29425,8 @@
      "sources": [
       "d6-wm-russojap",
       "d6-wp-en-russojap",
-      "c19-d6-jacar-hibiya"
+      "c19-d6-jacar-hibiya",
+      "c19-r-oup-gordon"
      ],
      "note": "条約が結ばれたのはアメリカのポーツマス。地図の黄色は旅順・大連と樺太の南部、破線は韓国のおおよその範囲。 見通しの文は、第281回の日比谷焼打ち事件につなげた。",
      "lines": [
@@ -29841,7 +30136,8 @@
       ]
      },
      "sources": [
-      "c19-d6-kb-kakyo"
+      "c19-d6-kb-kakyo",
+      "c19-r-wiki-keju"
      ],
      "note": "1905年の廃止はデジタル大辞泉・山川 世界史小辞典・ブリタニカ国際大百科事典・旺文社世界史事典による。日本大百科全書と改訂新版 世界大百科事典は、1904年に行われた試験を最後の科挙としている（廃止が決まったのが1905年、最後の試験が1904年）。始まりは隋の文帝の587年ごろとする説が多い。1300年あまりは改訂新版 世界大百科事典（隋代から清代まで1300余年）と日本大百科全書（587年ごろ〜1904年）による。",
      "lines": [
@@ -30159,7 +30455,8 @@
      },
      "sources": [
       "c19-d6-jacar-hibiya",
-      "c19-d6-wp-hibiya"
+      "c19-d6-wp-hibiya",
+      "c19-r-oup-gordon"
      ],
      "note": "9月5日はポーツマス条約が調印された日（アジア歴史資料センター）。集会の場所が日比谷公園だったこと、戒厳令が出されたのが9月6日であることは Wikipedia英語版による。アジア歴史資料センターは「行政戒厳」が施行されたとする。",
      "lines": [
@@ -30371,7 +30668,8 @@
      "telop": "前回：清が科挙を廃止",
      "status": "確認済み",
      "sources": [
-      "c19-d6-kb-kakyo"
+      "c19-d6-kb-kakyo",
+      "c19-r-wiki-keju"
      ],
      "lines": [
       {
@@ -30733,7 +31031,8 @@
      },
      "sources": [
       "c19-d6-jacar-mantetsu",
-      "c19-d6-nag-mantetsu"
+      "c19-d6-nag-mantetsu",
+      "c19-r-oup-gordon"
      ],
      "note": "設立は1906年11月26日（アジア歴史資料センター）。勅令では本社を東京に、支社を大連に置くとされた（国立公文書館）。地図の赤い印は長春と旅順。",
      "lines": [
@@ -31729,7 +32028,8 @@
      },
      "sources": [
       "d6-wm-annex",
-      "d6-jacar-tokanfu"
+      "d6-jacar-tokanfu",
+      "c19-r-oup-gordon"
      ],
      "note": "統監府の設置を1905年とする資料（アジア歴史資料センター）と1906年とする資料（世界史の窓）があるため、台本では設置の年を言っていない。",
      "lines": [
@@ -31810,7 +32110,8 @@
       "body": "自作の単葉機で、フランスのカレーからイギリスのドーバーへ飛んだ"
      },
      "sources": [
-      "c19-d6-kb-bleriot"
+      "c19-d6-kb-bleriot",
+      "c19-r-ebsco-bleriot"
      ],
      "note": "日付と区間は改訂新版 世界大百科事典・ブリタニカ国際大百科事典、自作の単葉機であることは日本大百科全書・世界大百科事典（旧版）・ブリタニカ国際大百科事典による。所要時間（32分）は世界大百科事典（旧版）だけなので言っていない。新聞社の賞金を得たことはブリタニカ国際大百科事典による。黄色の印はドーバー。こちらは少し先、1909年の出来事。",
      "lines": [
@@ -32517,7 +32818,8 @@
       ]
      },
      "sources": [
-      "c19-d6-kb-kanzei"
+      "c19-d6-kb-kanzei",
+      "c19-r-oup-gordon"
      ],
      "note": "1911年の回復は日本大百科全書・百科事典マイペディア・旺文社日本史事典・改訂新版 世界大百科事典、小村寿太郎外相の交渉によることは日本大百科全書・山川 日本史小辞典・旺文社日本史事典による。改訂新版 世界大百科事典は、1911年の改正で「ほぼ達成された」とする。どの国との条約から改めたかは確かめていないため言っていない。",
      "lines": [
@@ -32861,7 +33163,8 @@
       ]
      },
      "sources": [
-      "c19-d6-kb-tagore"
+      "c19-d6-kb-tagore",
+      "c19-r-poets-tagore"
      ],
      "note": "1913年の受賞と『ギーターンジャリ』は精選版 日本国語大辞典・世界大百科事典、アジア人として初めては ブリタニカ国際大百科事典・旺文社世界史事典、学校は1901年の創設（ブリタニカ国際大百科事典・山川 世界史小辞典）。タゴールは1905年にベンガル分割反対運動の指導者となった（山川 世界史小辞典）。黄色の印はカルカッタ。",
      "lines": [
@@ -32927,7 +33230,8 @@
       ]
      },
      "sources": [
-      "c19-d6-kb-sarekat"
+      "c19-d6-kb-sarekat",
+      "c19-r-wiki-sarekat"
      ],
      "note": "日本大百科全書は1912年にスラカルタで再組織されたとし、ブリタニカ国際大百科事典は1912年9月に正式に発足したとする。前身のイスラーム商業同盟は1909〜11年ごろジャワ各地にできた（ブリタニカ国際大百科事典）。最盛期の会員は36万人、250万人とする説もある（同）。",
      "lines": [
@@ -33002,7 +33306,8 @@
       "body": "古代ロシアの春の祭りを描いたバレエ音楽。初演の客席は大騒ぎになった"
      },
      "sources": [
-      "c19-d6-kb-rite"
+      "c19-d6-kb-rite",
+      "c19-r-ht-rite"
      ],
      "note": "初演は1913年5月29日、パリのシャンゼリゼ劇場でのバレエ・リュス（ロシア・バレエ団）の公演（改訂新版 世界大百科事典。劇場は日本大百科全書も同じ）。ニジンスキーの振付は百科事典マイペディア・改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典。騒ぎは改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典。作品の筋には生贄の場面があるが、台本では言っていない。作曲者の没年は1971年で著作権が残るため、番組表の方針どおり音源は使わず、文字だけで紹介する。",
      "lines": [
@@ -33114,7 +33419,8 @@
      },
      "sources": [
       "c19-d6-nag-taiso",
-      "c19-d6-kb-taishokaigen"
+      "c19-d6-kb-taishokaigen",
+      "c19-r-oup-gordon"
      ],
      "note": "国立公文書館は、1912年7月30日に宮内省が崩御を発表したとする。世界大百科事典（旧版）は、改元の詔書に「明治四十五年七月三十日以後」とあるとし、天皇の位を継いだあと直ちに元号を改めると定めた登極令（1909年）に基づく改元だったとする。9月13日に東京の青山練兵場で葬場殿の儀が行われ、9月15日に京都の伏見桃山陵に葬られた（国立公文書館）。",
      "lines": [

@@ -1,123 +1,123 @@
 # 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-## b-087　第87回の速報
-ファイル名：b-087-bulletin-087.webp
+## b-054　第54回の速報「後漢で党錮の禁、宦官が官僚を弾圧」
+ファイル名：b-054-luoyang-palace-officials-led.webp
+使う回：第54回
+見分ける特徴：luoyang-palace-officials-led
+In a palace courtyard of the Han capital, officials in black robes and caps are led out through a gate by guards. Students watch silently from behind a low wall, and palace roofs rise beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## b-057　第57回の速報「赤壁の戦い、曹操の南下を止める」
+ファイル名：b-057-red-cliffs-fire-ships.webp
+使う回：第57回
+見分ける特徴：red-cliffs-fire-ships
+Night on the broad Yangtze below reddish cliffs: a line of burning fire ships drifts on the wind toward a fleet of large war junks. Orange glow on the water, figures tiny and far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## b-067　第67回の速報「西ゴート人が移動を始め、ゲルマン人の大移動へ」
+ファイル名：b-067-steppe-wagon-column-west.webp
+使う回：第67回
+見分ける特徴：steppe-wagon-column-west
+A long column of covered ox wagons, families and cattle moving west across the open steppe north of the Black Sea. Dust and horsemen on the eastern horizon behind them. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## b-080　第80回の速報「楊堅が隋を建てる」
+ファイル名：b-080-daxing-capital-construction.webp
+使う回：第80回
+見分ける特徴：daxing-capital-construction
+A grand new capital being laid out on a wide plain: straight avenues marked by ropes, rammed-earth walls rising, and workers carrying baskets. A large ceremonial gate frame stands half built in the center. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## b-087　第87回の速報「ニハーヴァンドの戦い、ササン朝が大敗」
+ファイル名：b-087-zagros-valley-cavalry.webp
 使う回：第87回
-見分ける特徴：bulletin-087
-（プロンプト準備中）
+見分ける特徴：zagros-valley-cavalry
+A mountain valley in western Iran where Arab cavalry on horses and camels cross a stream toward a Sasanian camp of large tents. Steep rocky slopes and a cold blue sky. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-095　第95回の速報
-ファイル名：b-095-bulletin-095.webp
+## b-095　第95回の速報「タラス河畔で唐軍が大敗」
+ファイル名：b-095-talas-valley-tent-armies.webp
 使う回：第95回
-見分ける特徴：bulletin-095
-（プロンプト準備中）
+見分ける特徴：talas-valley-tent-armies
+A wide river valley at the foot of snowy Tianshan mountains, with two armies' tent camps on opposite banks and dust rising from moving cavalry. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-103　第103回の速報
-ファイル名：b-103-bulletin-103.webp
+## b-103　第103回の速報「唐で黄巣の乱、反乱軍が長安を占領」
+ファイル名：b-103-salt-sacks-rebel-camp.webp
 使う回：第103回
-見分ける特徴：bulletin-103
-（プロンプト準備中）
+見分ける特徴：salt-sacks-rebel-camp
+A huge rebel camp spreads outside the tall walls of the Tang capital. In the foreground, a cart loaded with sacks of salt stands by the roadside. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-116　第116回の速報
-ファイル名：b-116-bulletin-116.webp
+## b-116　第116回の速報「クレルモン宗教会議、教皇が十字軍を呼びかける」
+ファイル名：b-116-clermont-field-gathering.webp
 使う回：第116回
-見分ける特徴：bulletin-116
-（プロンプト準備中）
+見分ける特徴：clermont-field-gathering
+A great crowd gathered in an open field outside a medieval hill town in central France, facing a wooden platform where a tiny robed figure raises both arms. Tents and horses wait at the edge of the field. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-124　第124回の速報
-ファイル名：b-124-bulletin-124.webp
+## b-124　第124回の速報「サラディン、イェルサレムを奪い返す」
+ファイル名：b-124-jerusalem-gate-ayyubid-riders.webp
 使う回：第124回
-見分ける特徴：bulletin-124
-（プロンプト準備中）
+見分ける特徴：jerusalem-gate-ayyubid-riders
+Ayyubid horsemen with plain banners ride up to an opened gate of Jerusalem's golden stone walls in autumn light, a golden dome visible over the walls. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-134　第134回の速報
-ファイル名：b-134-bulletin-134.webp
+## b-134　第134回の速報「ワールシュタットの戦い、モンゴル軍が勝利」
+ファイル名：b-134-silesian-plain-horse-archers.webp
 使う回：第134回
-見分ける特徴：bulletin-134
-（プロンプト準備中）
+見分ける特徴：silesian-plain-horse-archers
+Mongol horse archers stand on a low ridge looking over a green Silesian plain, with a small walled town and church spires in the distance. Dust clouds rise where armored knights gather far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-137　第137回の速報
-ファイル名：b-137-bulletin-137.webp
+## b-137　第137回の速報「フラグ、バグダードを攻略　アッバース朝滅亡」
+ファイル名：b-137-baghdad-tigris-siege-camp.webp
 使う回：第137回
-見分ける特徴：bulletin-137
-（プロンプト準備中）
+見分ける特徴：baghdad-tigris-siege-camp
+Mongol siege engines and felt tents line the bank of the Tigris facing a walled city of domes and minarets. Smoke rises from beyond the walls. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-148　第148回の速報
-ファイル名：b-148-bulletin-148.webp
+## b-148　第148回の速報「黒死病（ペスト）、ヨーロッパに広がる」
+ファイル名：b-148-messina-galley-dusk.webp
 使う回：第148回
-見分ける特徴：bulletin-148
-（プロンプト準備中）
+見分ける特徴：messina-galley-dusk
+A merchant galley moored at a Sicilian harbor quay at dusk, Mount Etna faint behind. Harbor workers step back from the ship, and the windows of the houses are shuttered. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-155　第155回の速報
-ファイル名：b-155-bulletin-155.webp
+## b-155　第155回の速報「鄭和の艦隊、南海遠征に出発」
+ファイル名：b-155-red-sails-fleet-dawn.webp
 使う回：第155回
-見分ける特徴：bulletin-155
-（プロンプト準備中）
+見分ける特徴：red-sails-fleet-dawn
+A vast fleet of huge many-masted Chinese ships leaving a river mouth on the coast at dawn, red sails unfurling one after another. Tiny crowds watch from the shore. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-162　第162回の速報
-ファイル名：b-162-bulletin-162.webp
+## b-162　第162回の速報「オスマン帝国、コンスタンティノープルを攻め落とす」
+ファイル名：b-162-constantinople-walls-breach.webp
 使う回：第162回
-見分ける特徴：bulletin-162
-（プロンプト準備中）
+見分ける特徴：constantinople-walls-breach
+The massive triple land walls of Constantinople with damaged towers under morning haze, Ottoman tents covering the plain outside. A giant bronze cannon on a wooden cradle in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-173　第173回の速報
-ファイル名：b-173-bulletin-173.webp
+## b-173　第173回の速報「ルター、九十五か条の論題を示す」
+ファイル名：b-173-wittenberg-church-door.webp
 使う回：第173回
-見分ける特徴：bulletin-173
-（プロンプト準備中）
+見分ける特徴：wittenberg-church-door
+The wooden door of a Gothic castle church in a small German town, with a single blank sheet of paper nailed to it and a hammer resting on the step. Townspeople pass in the square beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-184　第184回の速報
-ファイル名：b-184-bulletin-184.webp
+## b-184　第184回の速報「アルカセル=キビールの戦い、ポルトガル王戦死」
+ファイル名：b-184-moroccan-plain-empty-camp.webp
 使う回：第184回
-見分ける特徴：bulletin-184
-（プロンプト準備中）
+見分ける特徴：moroccan-plain-empty-camp
+A hot, dry plain beside a river in northern Morocco: an abandoned European royal camp of tents and dropped plain standards after the battle. Moroccan horsemen watch from a hill. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-197　第197回の速報
-ファイル名：b-197-bulletin-197.webp
+## b-197　第197回の速報「李自成が北京を占領、明が滅ぶ」
+ファイル名：b-197-beijing-gate-rebel-army.webp
 使う回：第197回
-見分ける特徴：bulletin-197
-（プロンプト準備中）
+見分ける特徴：beijing-gate-rebel-army
+A rebel army streams through a massive gate in the walls of Beijing at dawn. Smoke rises above the yellow-tiled palace roofs beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-205　第205回の速報
-ファイル名：b-205-bulletin-205.webp
+## b-205　第205回の速報「イギリスで名誉革命」
+ファイル名：b-205-torbay-fleet-landing.webp
 使う回：第205回
-見分ける特徴：bulletin-205
-（プロンプト準備中）
+見分ける特徴：torbay-fleet-landing
+A large Dutch fleet anchored in a bay on the English coast under an east wind, small boats landing soldiers and horses on the beach. Green cliffs and a small fishing village. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-213　第213回の速報
-ファイル名：b-213-bulletin-213.webp
+## b-213　第213回の速報「ナーディル=シャー、デリーを略奪」
+ファイル名：b-213-delhi-treasure-caravan.webp
 使う回：第213回
-見分ける特徴：bulletin-213
-（プロンプト準備中）
+見分ける特徴：delhi-treasure-caravan
+A long line of camels and ox carts loaded with chests leaves a red sandstone fort gate in Delhi. On one cart, a jeweled golden throne glints in the dusty sunlight. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## b-220　第220回の速報
-ファイル名：b-220-bulletin-220.webp
+## b-220　第220回の速報「ボストン茶会事件」
+ファイル名：b-220-tea-chests-harbor-night.webp
 使う回：第220回
-見分ける特徴：bulletin-220
-（プロンプト準備中）
-
-## b-232　第232回の速報
-ファイル名：b-232-bulletin-232.webp
-使う回：第232回
-見分ける特徴：bulletin-232
-（プロンプト準備中）
-
-## b-241　第241回の速報
-ファイル名：b-241-bulletin-241.webp
-使う回：第241回
-見分ける特徴：bulletin-241
-（プロンプト準備中）
-
-## b-248　第248回の速報
-ファイル名：b-248-bulletin-248.webp
-使う回：第248回
-見分ける特徴：bulletin-248
-（プロンプト準備中）
-
-## b-253　第253回の速報
-ファイル名：b-253-bulletin-253.webp
-使う回：第253回
-見分ける特徴：bulletin-253
-（プロンプト準備中）
+見分ける特徴：tea-chests-harbor-night
+Night at Boston harbor: small figures on the deck of a merchant ship tip wooden tea chests into the dark water, by lantern light. Onlookers stand quietly on the wharf. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 

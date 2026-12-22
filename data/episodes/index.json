@@ -2762,7 +2762,7 @@
    "dateLabel": "西暦1857年ごろの世界",
    "title": "アロー戦争が始まる",
    "ready": true,
-   "status": "確認中",
+   "status": "確認済み",
    "lines": 45
   },
   {
@@ -3774,7 +3774,7 @@
    "dateLabel": "西暦1968年ごろの世界",
    "title": "「プラハの春」に軍事介入",
    "ready": true,
-   "status": "確認中",
+   "status": "確認済み",
    "lines": 42
   },
   {
@@ -3783,10 +3783,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1971年ごろの世界",
-   "title": "アメリカ、ドルと金の交換を停止",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "米がドルと金の交換を停止",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 46
   },
   {
    "no": 342,
@@ -3794,10 +3794,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1973年ごろの世界",
-   "title": "イギリスなど3か国がECに加盟",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ECが9か国に拡大",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 343,
@@ -3806,9 +3806,9 @@
    "stage": "e7",
    "dateLabel": "西暦1973年ごろの世界",
    "title": "石油がゆさぶった世界経済",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 32
   },
   {
    "no": 344,
@@ -3816,10 +3816,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1973年ごろの世界",
-   "title": "ベトナム和平協定、米軍が撤退へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ベトナム和平協定に調印",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 345,
@@ -3827,10 +3827,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1973年ごろの世界",
-   "title": "アラブ産油国の石油戦略、石油危機へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "産油国の石油戦略で危機",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 346,
@@ -3839,9 +3839,9 @@
    "stage": "e7",
    "dateLabel": "西暦1979年ごろの世界",
    "title": "イラン革命、国王が国外へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 347,
@@ -3849,10 +3849,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1979年ごろの世界",
-   "title": "ソ連軍、アフガニスタンに侵攻",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ソ連軍がアフガニスタン侵攻",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 348,
@@ -3860,10 +3860,10 @@
    "era": "c20",
    "stage": "e7",
    "dateLabel": "西暦1986年ごろの世界",
-   "title": "チェルノブイリ原子力発電所で事故",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "チェルノブイリ原発で事故",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 349,
@@ -3871,10 +3871,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1989年ごろの世界",
-   "title": "ベルリンの壁が開かれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ベルリンの壁が開く",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 350,
@@ -3883,9 +3883,9 @@
    "stage": "e8",
    "dateLabel": "西暦1989年ごろの世界",
    "title": "冷戦の終わりと世界の再編",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 31
   },
   {
    "no": 351,
@@ -3893,10 +3893,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1989年ごろの世界",
-   "title": "マルタ会談、米ソ首脳が冷戦の終わりを宣言",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マルタ会談で冷戦終結宣言",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 352,
@@ -3904,10 +3904,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1991年ごろの世界",
-   "title": "湾岸戦争、多国籍軍がイラクを攻撃",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "湾岸戦争、多国籍軍が攻撃",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 353,
@@ -3915,10 +3915,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1991年ごろの世界",
-   "title": "ソ連が解体、独立国家共同体へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ソ連が解体、CISへ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 41
   },
   {
    "no": 354,
@@ -3926,10 +3926,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1993年ごろの世界",
-   "title": "マーストリヒト条約が発効、EUが発足",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "EUが発足",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 355,
@@ -3937,10 +3937,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1994年ごろの世界",
-   "title": "南アフリカで全人種選挙、マンデラが大統領に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マンデラが大統領に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 356,
@@ -3948,10 +3948,10 @@
    "era": "c20",
    "stage": "e8",
    "dateLabel": "西暦1997年ごろの世界",
-   "title": "タイから広がったアジア通貨危機",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アジア通貨危機が広がる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 47
   },
   {
    "no": 357,
@@ -3960,9 +3960,9 @@
    "stage": "e8",
    "dateLabel": "西暦1997年ごろの世界",
    "title": "広がる自由貿易と地域統合",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 31
   },
   {
    "no": 358,
@@ -3970,10 +3970,10 @@
    "era": "c20",
    "stage": "e9",
    "dateLabel": "西暦2001年ごろの世界",
-   "title": "中国が世界貿易機関",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "中国がWTOに加盟",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 359,
@@ -3981,10 +3981,10 @@
    "era": "c20",
    "stage": "e9",
    "dateLabel": "西暦2001年ごろの世界",
-   "title": "アメリカなど、アフガニスタンを攻撃",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "米などがアフガニスタン攻撃",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 360,
@@ -3993,9 +3993,9 @@
    "stage": "e9",
    "dateLabel": "西暦2003年ごろの世界",
    "title": "イラク戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 45
   },
   {
    "no": 361,
@@ -4004,9 +4004,9 @@
    "stage": "e9",
    "dateLabel": "西暦2008年ごろの世界",
    "title": "北京オリンピックが開幕",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 362,
@@ -4014,10 +4014,10 @@
    "era": "c20",
    "stage": "e9",
    "dateLabel": "西暦2008年ごろの世界",
-   "title": "ワシントンで初のG20首脳会議",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "初のG20首脳会議",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 363,
@@ -4025,10 +4025,10 @@
    "era": "c20",
    "stage": "e9",
    "dateLabel": "西暦2013年ごろの世界",
-   "title": "中国が「一帯一路」構想を提唱",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "中国が一帯一路を提唱",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 44
   },
   {
    "no": 364,
@@ -4037,9 +4037,9 @@
    "stage": "e9",
    "dateLabel": "西暦2013年ごろの世界",
    "title": "感染症と人類：SARSから新型コロナへ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 31
   },
   {
    "no": 365,
@@ -4047,10 +4047,10 @@
    "era": "c20",
    "stage": "e9",
    "dateLabel": "西暦2020年ごろの世界",
-   "title": "WHO、新型コロナを「パンデミック」と表明",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "WHOがパンデミック表明",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 46
   }
  ]
 }

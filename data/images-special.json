@@ -1,0 +1,470 @@
+{
+ "note": "特集と速報の専用の絵のプロンプト",
+ "items": {
+  "b-003": {
+   "feature": "akkad-onager-wagons",
+   "label": "第3回の速報「サルゴン1世、メソポタミアを統一」",
+   "prompt": "A royal army column with bronze spears and four-wheeled battle wagons drawn by donkeys passes through the gate of a Sumerian walled city. Plain bronze standards are raised above the soldiers, and the canals and fields stretch beyond."
+  },
+  "s-007": {
+   "feature": "clay-tablet-oracle-bone",
+   "label": "特集「文字の誕生と広がり」",
+   "prompt": "Writing materials of four ancient lands laid side by side on a scribe's low wooden table: a clay tablet pressed with wedge-shaped marks, a papyrus roll with a reed pen, small square stone stamp seals, and a cracked turtle shell with incised marks. Through an open doorway, a mud-brick river city glows in evening light."
+  },
+  "b-012": {
+   "feature": "hattusa-walls-smoke",
+   "label": "第12回の速報「ヒッタイトの都ハットゥシャ陥落」",
+   "prompt": "The massive stone walls and a lion-guarded gate of a Hittite capital on a rocky Anatolian hillside, abandoned and silent. Smoke rises from burned storerooms on dry yellow grass."
+  },
+  "s-014": {
+   "feature": "mycenae-ruins-sea-raiders",
+   "label": "特集「前1200年、青銅器文明の崩壊」",
+   "prompt": "A ruined hilltop citadel of the Late Bronze Age Aegean with a great stone gate and tumbled walls above a parched, drought-cracked plain. Far out on the sea, a fleet of raiders' ships with bird-head prows approaches the coast."
+  },
+  "s-021": {
+   "feature": "aegean-two-shores-trireme",
+   "label": "特集「ペルシア戦争、東西の激突」",
+   "prompt": "The Aegean Sea seen from high above an Ionian coast: on the near shore, stone columns of a Persian-style hall with bull-shaped capitals; across the blue water, a Greek hill city with a small temple. A single trireme crosses the strait between them."
+  },
+  "b-024": {
+   "feature": "ionian-harbor-triremes",
+   "label": "第24回の速報「イオニアのギリシア人都市が反乱」",
+   "prompt": "Greek triremes arrive at an Ionian harbor city with a white temple on the hill, citizens gathered on the quay. Smoke rises inland from a hilltop city in the distance."
+  },
+  "s-028": {
+   "feature": "three-sages-shared-horizon",
+   "label": "特集「思想家が次々に現れた時代」",
+   "prompt": "One continuous landscape under a single sky that blends three lands: a Chinese courtyard with a pine tree, a broad Indian river with a spreading fig tree, and a Greek colonnade above the sea. In each place a tiny teacher seen from behind sits with a few listeners."
+  },
+  "b-030": {
+   "feature": "hellespont-crossing-fleet",
+   "label": "第30回の速報「アレクサンドロス、東方遠征に出発」",
+   "prompt": "A fleet of ancient ships crosses a narrow strait in the morning, cavalry horses splashing ashore on the Asian side. Spears glint in the sun, and a low grassy plain with a river lies ahead."
+  },
+  "s-035": {
+   "feature": "pharos-lighthouse-scrolls",
+   "label": "特集「アレクサンドロスとヘレニズム」",
+   "prompt": "The tall stone lighthouse of Alexandria rising at the mouth of a busy Hellenistic harbor, with colonnaded buildings of a great library along the waterfront. In the foreground, papyrus scrolls in cubbyholes and a vertical sundial rod casting a long shadow on the pavement."
+  },
+  "s-042": {
+   "feature": "envoy-caravan-ferghana-horse",
+   "label": "特集「シルクロードのはじまり」",
+   "prompt": "A small Han envoy caravan of horses and one camel crossing a gravel desert toward the snowy Tianshan mountains under a vast sky. In the foreground stands a powerful, glossy chestnut horse of the Ferghana valley with a simple bridle."
+  },
+  "b-045": {
+   "feature": "actium-galleys-purple-sail",
+   "label": "第45回の速報「アクティウムの海戦、オクタウィアヌス勝利」",
+   "prompt": "Two fleets of oared warships face each other off a rocky Greek headland. A large royal galley with purple sails turns away toward the open sea, followed by a few ships."
+  },
+  "s-049": {
+   "feature": "monsoon-ship-red-sea",
+   "label": "特集「海と陸の道でつながる東西」",
+   "prompt": "A Roman-era merchant ship with a big square sail leaving a Red Sea port for the open ocean, its sail filled by the monsoon wind over turquoise water. On the stone quay in the foreground, sacks of black pepper, a bolt of shimmering silk and a small heap of gold coins."
+  },
+  "b-054": {
+   "feature": "luoyang-palace-officials-led",
+   "label": "第54回の速報「後漢で党錮の禁、宦官が官僚を弾圧」",
+   "prompt": "In a palace courtyard of the Han capital, officials in black robes and caps are led out through a gate by guards. Students watch silently from behind a low wall, and palace roofs rise beyond."
+  },
+  "s-056": {
+   "feature": "gandhara-statue-house-church",
+   "label": "特集「キリスト教と仏教が広がる」",
+   "prompt": "A landscape divided by a long road: on the left, a modest Roman town house where a small gathering sits by oil-lamp light near a simple fish symbol carved in stone; on the right, a mountain monastery courtyard in Gandhara with a Greek-styled stone Buddha statue, and a caravan heading east toward distant peaks."
+  },
+  "b-057": {
+   "feature": "red-cliffs-fire-ships",
+   "label": "第57回の速報「赤壁の戦い、曹操の南下を止める」",
+   "prompt": "Night on the broad Yangtze below reddish cliffs: a line of burning fire ships drifts on the wind toward a fleet of large war junks. Orange glow on the water, figures tiny and far away."
+  },
+  "s-063": {
+   "feature": "three-capitals-misty-river",
+   "label": "特集「三国志の時代と東アジア」",
+   "prompt": "A misty panorama of a divided China: a walled city on the northern plain, a basin city ringed by Sichuan mountains, and a riverside city on the lower Yangtze, linked by a long winding river. A small envoy ship sails out toward the sea at the river mouth."
+  },
+  "b-067": {
+   "feature": "steppe-wagon-column-west",
+   "label": "第67回の速報「西ゴート人が移動を始め、ゲルマン人の大移動へ」",
+   "prompt": "A long column of covered ox wagons, families and cattle moving west across the open steppe north of the Black Sea. Dust and horsemen on the eastern horizon behind them."
+  },
+  "s-070": {
+   "feature": "danube-fort-wagon-rafts",
+   "label": "特集「ゲルマン人の大移動とローマの分裂」",
+   "prompt": "The Danube frontier at dusk: a Roman stone fort with watchtowers on the south bank, while on the misty north bank long trains of ox wagons and families wait to cross on rafts. A dented Roman bronze helmet rests on a fence post in the foreground."
+  },
+  "s-077": {
+   "feature": "grain-ship-hagia-sophia",
+   "label": "特集「ユスティニアヌスの疫病」",
+   "prompt": "Grain ships from Egypt moored at a harbor of Constantinople beneath a vast new domed church, sacks stacked on an unusually quiet quay. A single rat sits on a coiled mooring rope in the foreground."
+  },
+  "b-080": {
+   "feature": "daxing-capital-construction",
+   "label": "第80回の速報「楊堅が隋を建てる」",
+   "prompt": "A grand new capital being laid out on a wide plain: straight avenues marked by ropes, rammed-earth walls rising, and workers carrying baskets. A large ceremonial gate frame stands half built in the center."
+  },
+  "s-084": {
+   "feature": "medina-palms-desert-road",
+   "label": "特集「イスラームの誕生と広がり」",
+   "prompt": "A desert oasis town of simple mud-brick houses and palm groves in western Arabia, with a long road leading out across the dunes toward a faint Mediterranean coastline on one side and Iranian mountains on the other. A resting camel with saddlebags and a brass lantern in the foreground."
+  },
+  "b-087": {
+   "feature": "zagros-valley-cavalry",
+   "label": "第87回の速報「ニハーヴァンドの戦い、ササン朝が大敗」",
+   "prompt": "A mountain valley in western Iran where Arab cavalry on horses and camels cross a stream toward a Sasanian camp of large tents. Steep rocky slopes and a cold blue sky."
+  },
+  "s-091": {
+   "feature": "goose-pagoda-pilgrim-scrolls",
+   "label": "特集「長安と東アジアの国際関係」",
+   "prompt": "View from the upper floor of a tall square brick pagoda over the grid of the Tang capital, tiled roofs and wide avenues stretching to the walls. Below, a returning pilgrim with a wooden frame pack full of scrolls walks beside a caravan of camels."
+  },
+  "b-095": {
+   "feature": "talas-valley-tent-armies",
+   "label": "第95回の速報「タラス河畔で唐軍が大敗」",
+   "prompt": "A wide river valley at the foot of snowy Tianshan mountains, with two armies' tent camps on opposite banks and dust rising from moving cavalry."
+  },
+  "s-098": {
+   "feature": "samarkand-paper-drying-racks",
+   "label": "特集「紙の道：製紙法の西への旅」",
+   "prompt": "A papermaking workshop in an oasis city of Central Asia: square sheets drying on wooden racks in the sun, vats of soaking plant fiber, and a worker lifting a mould from the water. Blue domes and mud walls of the city behind."
+  },
+  "b-103": {
+   "feature": "salt-sacks-rebel-camp",
+   "label": "第103回の速報「唐で黄巣の乱、反乱軍が長安を占領」",
+   "prompt": "A huge rebel camp spreads outside the tall walls of the Tang capital. In the foreground, a cart loaded with sacks of salt stands by the roadside."
+  },
+  "s-105": {
+   "feature": "longship-river-forest",
+   "label": "特集「ヴァイキングの海と川」",
+   "prompt": "A Viking longship with a striped square sail and oars rowing up a broad, calm river through dark pine forest. Far away beyond the river mouth, another longship sails on the grey North Atlantic toward a coast of glaciers."
+  },
+  "s-112": {
+   "feature": "pilgrims-road-east-crosses",
+   "label": "特集「十字軍への道」",
+   "prompt": "Knights on horseback and pilgrims on foot, with red cloth crosses sewn on their cloaks, setting off along a long dusty road from a Romanesque hill town. The road winds east across hills toward the faint domes of a great city on the far horizon."
+  },
+  "b-116": {
+   "feature": "clermont-field-gathering",
+   "label": "第116回の速報「クレルモン宗教会議、教皇が十字軍を呼びかける」",
+   "prompt": "A great crowd gathered in an open field outside a medieval hill town in central France, facing a wooden platform where a tiny robed figure raises both arms. Tents and horses wait at the edge of the field."
+  },
+  "s-119": {
+   "feature": "jerusalem-walls-two-camps",
+   "label": "特集「サラディンと十字軍」",
+   "prompt": "The golden stone walls and domes of Jerusalem at sunset seen from a nearby hill, with a camp of European tents on one side and a camp of Ayyubid tents on the other. Two small groups of envoys on horseback ride toward each other under plain white pennants."
+  },
+  "b-124": {
+   "feature": "jerusalem-gate-ayyubid-riders",
+   "label": "第124回の速報「サラディン、イェルサレムを奪い返す」",
+   "prompt": "Ayyubid horsemen with plain banners ride up to an opened gate of Jerusalem's golden stone walls in autumn light, a golden dome visible over the walls."
+  },
+  "s-126": {
+   "feature": "toledo-scriptorium-fair",
+   "label": "特集「12世紀ルネサンスと大学」",
+   "prompt": "A translator's room in Toledo: Arabic manuscripts and fresh Latin copies spread on a desk beside an armillary sphere. Through the arched window, a busy cloth fair in a town square and students gathered under the arcade of a lecture hall."
+  },
+  "s-133": {
+   "feature": "karakorum-walls-caravans",
+   "label": "特集「草原の道：モンゴルがつないだ東西」",
+   "prompt": "The walled Mongol capital of Karakorum in a wide grassy valley, with a few Chinese-style halls, a mosque dome and many felt tents inside its earthen walls. Long caravans approach along the steppe road from both east and west."
+  },
+  "b-134": {
+   "feature": "silesian-plain-horse-archers",
+   "label": "第134回の速報「ワールシュタットの戦い、モンゴル軍が勝利」",
+   "prompt": "Mongol horse archers stand on a low ridge looking over a green Silesian plain, with a small walled town and church spires in the distance. Dust clouds rise where armored knights gather far away."
+  },
+  "b-137": {
+   "feature": "baghdad-tigris-siege-camp",
+   "label": "第137回の速報「フラグ、バグダードを攻略　アッバース朝滅亡」",
+   "prompt": "Mongol siege engines and felt tents line the bank of the Tigris facing a walled city of domes and minarets. Smoke rises from beyond the walls."
+  },
+  "s-140": {
+   "feature": "silver-tree-fountain",
+   "label": "特集「モンゴルがつないだユーラシア」",
+   "prompt": "Inside a khan's palace hall in Karakorum, a tall silver tree-shaped fountain stands at the entrance, its branches gleaming under hanging lamps. Small distant figures of friars in brown habits and envoys in silk robes are seen from behind, waiting at the side."
+  },
+  "s-147": {
+   "feature": "caffa-walls-steppe-camp",
+   "label": "特集「黒死病　ユーラシアを襲った疫病」",
+   "prompt": "The walled Genoese port of Caffa on the Black Sea, with galleys in its harbor, while a besieging army's felt tents spread across the brown steppe outside. Grey clouds hang low and a merchant ship is quietly slipping out to sea."
+  },
+  "b-148": {
+   "feature": "messina-galley-dusk",
+   "label": "第148回の速報「黒死病（ペスト）、ヨーロッパに広がる」",
+   "prompt": "A merchant galley moored at a Sicilian harbor quay at dusk, Mount Etna faint behind. Harbor workers step back from the ship, and the windows of the houses are shuttered."
+  },
+  "s-154": {
+   "feature": "treasure-fleet-giraffe",
+   "label": "特集「鄭和の大航海と朝貢の海」",
+   "prompt": "A tropical strait port of wooden stilt warehouses with enormous many-masted Ming treasure ships anchored offshore. A tall giraffe is being led along the beach toward a boat, watched by small crowds."
+  },
+  "b-155": {
+   "feature": "red-sails-fleet-dawn",
+   "label": "第155回の速報「鄭和の艦隊、南海遠征に出発」",
+   "prompt": "A vast fleet of huge many-masted Chinese ships leaving a river mouth on the coast at dawn, red sails unfurling one after another. Tiny crowds watch from the shore."
+  },
+  "s-161": {
+   "feature": "caravel-cape-padrao",
+   "label": "特集「ポルトガル、アフリカの海へ」",
+   "prompt": "A small Portuguese caravel with triangular lateen sails rounding a sandy cape on the West African coast, rough surf breaking on the rocks. A lonely stone pillar topped with a cross stands on the headland."
+  },
+  "b-162": {
+   "feature": "constantinople-walls-breach",
+   "label": "第162回の速報「オスマン帝国、コンスタンティノープルを攻め落とす」",
+   "prompt": "The massive triple land walls of Constantinople with damaged towers under morning haze, Ottoman tents covering the plain outside. A giant bronze cannon on a wooden cradle in the foreground."
+  },
+  "s-168": {
+   "feature": "carrack-two-oceans-compass",
+   "label": "特集「大航海時代の幕開け」",
+   "prompt": "Two sailing ships part ways on the wide blue Atlantic: a carrack heading south toward a distant African cape, a caravel heading west toward a palm-fringed island. A brass astrolabe and a compass rest on a sea chest in the foreground."
+  },
+  "b-173": {
+   "feature": "wittenberg-church-door",
+   "label": "第173回の速報「ルター、九十五か条の論題を示す」",
+   "prompt": "The wooden door of a Gothic castle church in a small German town, with a single blank sheet of paper nailed to it and a hammer resting on the step. Townspeople pass in the square beyond."
+  },
+  "s-175": {
+   "feature": "two-silver-mountains-sea",
+   "label": "特集「銀が結ぶ世界　ポトシと石見」",
+   "prompt": "Two silver mountains joined by an ocean: a bare reddish cone in the high Andes on the left, and green forested Japanese hills with small smelting huts and smoke on the right. Sailing ships cross the sea between them, and a few silver ingots lie on a dock in the foreground."
+  },
+  "s-182": {
+   "feature": "manila-galleon-junks-exchange",
+   "label": "特集「太平洋を渡った銀」",
+   "prompt": "A large Spanish galleon anchored in Manila Bay beside several Chinese junks. On the beach, chests of silver coins are being exchanged for bolts of silk and blue-and-white porcelain."
+  },
+  "b-184": {
+   "feature": "moroccan-plain-empty-camp",
+   "label": "第184回の速報「アルカセル=キビールの戦い、ポルトガル王戦死」",
+   "prompt": "A hot, dry plain beside a river in northern Morocco: an abandoned European royal camp of tents and dropped plain standards after the battle. Moroccan horsemen watch from a hill."
+  },
+  "s-189": {
+   "feature": "fatehpur-debate-hall",
+   "label": "特集「宗教と国家、16世紀の選択」",
+   "prompt": "An open red sandstone hall in a Mughal palace city where small distant figures of scholars of different faiths sit in a circle in discussion. In the foreground, several different holy books and manuscripts rest on low wooden stands."
+  },
+  "s-196": {
+   "feature": "shanhai-pass-banner-cavalry",
+   "label": "特集「明から清へ、王朝交代」",
+   "prompt": "The fortified gate where the Great Wall meets the sea, with a massive gate tower on the dry northern plain. Columns of Manchu banner cavalry with plain colored banners ride through the opened gate toward the south."
+  },
+  "b-197": {
+   "feature": "beijing-gate-rebel-army",
+   "label": "第197回の速報「李自成が北京を占領、明が滅ぶ」",
+   "prompt": "A rebel army streams through a massive gate in the walls of Beijing at dawn. Smoke rises above the yellow-tiled palace roofs beyond."
+  },
+  "s-203": {
+   "feature": "table-mountain-fluyts-pelts",
+   "label": "特集「海の覇者、オランダからイギリスへ」",
+   "prompt": "A supply harbor below flat-topped Table Mountain with Dutch merchant ships at anchor and an English warship arriving under full sail. In the foreground, a stack of beaver pelts and blue-and-white Japanese porcelain plates on a crate."
+  },
+  "b-205": {
+   "feature": "torbay-fleet-landing",
+   "label": "第205回の速報「イギリスで名誉革命」",
+   "prompt": "A large Dutch fleet anchored in a bay on the English coast under an east wind, small boats landing soldiers and horses on the beach. Green cliffs and a small fishing village."
+  },
+  "s-210": {
+   "feature": "neva-marsh-crown",
+   "label": "特集「王位をめぐる戦争と大国の顔ぶれ」",
+   "prompt": "A new city rising on the marshy banks of the Neva: wooden piles being driven, a star-shaped fortress and a church spire under construction, Baltic sailing ships on the water. A royal crown rests on a red cushion in the foreground."
+  },
+  "b-213": {
+   "feature": "delhi-treasure-caravan",
+   "label": "第213回の速報「ナーディル=シャー、デリーを略奪」",
+   "prompt": "A long line of camels and ox carts loaded with chests leaves a red sandstone fort gate in Delhi. On one cart, a jeweled golden throne glints in the dusty sunlight."
+  },
+  "s-217": {
+   "feature": "three-front-panorama",
+   "label": "特集「七年戦争は世界戦争」",
+   "prompt": "Three landscapes merging under one sky: a fortified Central European town on a green plain, a mango grove beside a broad Indian river, and a wooden fort in a North American forest by a lake. Tiny columns of soldiers in red and white coats move far away in each."
+  },
+  "b-220": {
+   "feature": "tea-chests-harbor-night",
+   "label": "第220回の速報「ボストン茶会事件」",
+   "prompt": "Night at Boston harbor: small figures on the deck of a merchant ship tip wooden tea chests into the dark water, by lantern light. Onlookers stand quietly on the wharf."
+  },
+  "s-224": {
+   "feature": "encyclopedia-quill-brick-hall",
+   "label": "特集「啓蒙思想とアメリカの独立」",
+   "prompt": "A scholar's desk with thick volumes of an encyclopedia, engraved plates of machines, a quill and an inkwell. Through the window, a red-brick assembly hall with a white bell tower in an American colonial town."
+  },
+  "s-231": {
+   "feature": "bastille-citadel-atlantic",
+   "label": "特集「フランス革命の波、大西洋をこえて」",
+   "prompt": "The Atlantic Ocean as a bridge between two shores: on the left, a grim stone fortress prison in Paris under drifting smoke with a crowd in the street; on the right, a Caribbean mountain landscape with sugarcane fields and a great stone citadel on a green peak."
+  },
+  "b-232": {
+   "feature": "snow-retreat-birch-road",
+   "label": "第232回の速報「ナポレオン、ロシア遠征に失敗」",
+   "prompt": "A long column of soldiers in greatcoats trudges west through deep snow on a birch-lined road, with abandoned wagons. The distant glow of a burning city on the horizon."
+  },
+  "s-238": {
+   "feature": "canton-factories-tea-silver",
+   "label": "特集「茶とアヘンと銀の三角貿易」",
+   "prompt": "A row of Western trading houses on the Pearl River waterfront at Canton with sampans and a sailing ship. In the foreground, a wooden tea chest, a balance scale and stacks of silver coins on a counter."
+  },
+  "b-241": {
+   "feature": "steam-warship-china-coast",
+   "label": "第241回の速報「アヘン戦争が始まる」",
+   "prompt": "A British steam warship and sailing frigates off the Chinese coast near a stone fortress, Chinese war junks spread across the bay. Grey sea and low hills."
+  },
+  "s-245": {
+   "feature": "nanjing-walls-yangtze-banners",
+   "label": "特集「太平天国と、内と外から揺らぐ清」",
+   "prompt": "The massive grey city walls of Nanjing by the Yangtze, with plain yellow banners flying on the gate towers. Far downriver, Western steam gunboats leave trails of smoke on the water."
+  },
+  "b-248": {
+   "feature": "sepoy-riders-red-fort",
+   "label": "第248回の速報「インド大反乱が起こる」",
+   "prompt": "Sepoy cavalry in red coats ride along a dusty road toward the red sandstone walls of Delhi's fort at dawn."
+  },
+  "s-252": {
+   "feature": "idle-mill-cotton-bales",
+   "label": "特集「南北戦争と世界の綿花」",
+   "prompt": "A large brick cotton mill in a Lancashire town with cold chimneys and silent looms inside. Through a window, a steamship being loaded with bales of cotton at a sunny Indian port."
+  },
+  "b-253": {
+   "feature": "sea-fort-harbor-dawn",
+   "label": "第253回の速報「アメリカで南北戦争が始まる」",
+   "prompt": "A brick sea fort on a small island in Charleston Harbor at dawn, puffs of cannon smoke from shore batteries, spectators standing on rooftops far away."
+  },
+  "s-259": {
+   "feature": "palace-townhall-castle-dusk",
+   "label": "特集「国づくりの10年：イタリア・ドイツ・日本」",
+   "prompt": "A long river at dusk with three towns along its banks as in a dream: an Italian baroque palace square, a German brick town hall with spires, and a Japanese castle gate with stone walls. Small crowds gather in each square."
+  },
+  "b-261": {
+   "feature": "sedan-valley-white-flag",
+   "label": "第261回の速報「普仏戦争が始まる」",
+   "prompt": "A small walled French town by the Meuse in a river valley, surrounded by hills lined with Prussian artillery. A plain white flag is raised over the town's fortress."
+  },
+  "s-266": {
+   "feature": "cairo-opera-ledgers",
+   "label": "特集「スエズ運河とエジプトの借金」",
+   "prompt": "A new European-style opera house in Cairo lit at night with carriages arriving. In the foreground, a moneylender's desk with open ledgers, stacks of coins and a sealed share certificate."
+  },
+  "s-273": {
+   "feature": "leased-bays-warships",
+   "label": "特集「列強の中国分割」",
+   "prompt": "The Chinese coast seen from high above, with foreign warships of several kinds anchored in different bays, new railway lines and harbor forts being built inland. Old walled towns and junks remain between them."
+  },
+  "b-277": {
+   "feature": "allied-column-beijing-walls",
+   "label": "第277回の速報「義和団事件、8か国の軍が北京を占領」",
+   "prompt": "Allied soldiers in many different uniforms march along a dusty road toward the tall walls and gate towers of Beijing in summer heat."
+  },
+  "s-280": {
+   "feature": "tehran-garden-assembly-press",
+   "label": "特集「日露戦争の後、アジアで広がる立憲と民族運動」",
+   "prompt": "A large crowd gathered in a walled garden in Tehran in front of a palace building with an ornate tiled gateway. In the foreground, a small printing press with freshly printed newspaper sheets."
+  },
+  "b-285": {
+   "feature": "wuchang-barracks-night",
+   "label": "第285回の速報「武昌で蜂起、辛亥革命が始まる」",
+   "prompt": "Night in Wuchang on the Yangtze: soldiers of a new-style army in modern uniforms gather with rifles at a barracks gate under lanterns. The river and city lights lie beyond."
+  },
+  "s-287": {
+   "feature": "rubber-tap-oil-gusher",
+   "label": "特集「石油と自動車の時代」",
+   "prompt": "A row of tapped rubber trees with latex cups on a Malayan plantation, an oil well derrick spouting black oil in the far Persian hills. In the foreground, a black early motor car on a dirt road."
+  },
+  "b-292": {
+   "feature": "atlantic-uboat-steamship",
+   "label": "第292回の速報「ドイツ、無制限潜水艦作戦を始める」",
+   "prompt": "A merchant steamship sails on a grey Atlantic swell, while far away the conning tower of a submarine barely breaks the surface."
+  },
+  "s-294": {
+   "feature": "munitions-factory-women",
+   "label": "特集「総力戦、植民地も巻き込んで」",
+   "prompt": "A huge munitions factory where women workers in caps and overalls, seen from behind, fill rows of brass shells. Through tall windows, a troopship is docking at a busy harbor."
+  },
+  "b-297": {
+   "feature": "hall-of-mirrors-signing",
+   "label": "第297回の速報「パリ講和会議、ヴェルサイユ条約調印」",
+   "prompt": "A long palace hall of mirrors with crystal chandeliers, delegates seen from behind crowded around a table, a pen resting beside a document."
+  },
+  "s-301": {
+   "feature": "student-march-gate-tower",
+   "label": "特集「大戦後のアジア、広がる民族運動」",
+   "prompt": "Students and citizens holding plain white banners march across a wide square in front of an old gate tower of a Chinese city. Bundles of newspapers lie on a street stall in the foreground."
+  },
+  "b-306": {
+   "feature": "mukden-railway-night",
+   "label": "第306回の速報「柳条湖事件、満州事変始まる」",
+   "prompt": "A railway line across flat Manchurian sorghum fields at night, a small plume of smoke rising beside the tracks under a pale moon. Distant lantern lights of soldiers."
+  },
+  "s-308": {
+   "feature": "closed-bank-idle-ships",
+   "label": "特集「世界恐慌とブロック経済」",
+   "prompt": "A crowd in winter coats waits outside a closed bank with tall stone columns on a cold New York street. Beyond, freighters lie idle in the harbor, and scraps of paper blow on the pavement."
+  },
+  "s-315": {
+   "feature": "tanker-dock-tropical-hills",
+   "label": "特集「戦争と物の流れ」",
+   "prompt": "An oil tanker docked at a coastal port with storage tanks and freight trains, oil derricks on green tropical hills behind. Grey warships patrol on the horizon."
+  },
+  "b-318": {
+   "feature": "wheat-plain-tank-dust",
+   "label": "第318回の速報「ドイツがソ連に侵攻、独ソ戦始まる」",
+   "prompt": "Endless summer wheat fields and a birch forest at dawn on a vast plain, columns of dust rising from tanks far on the horizon."
+  },
+  "s-322": {
+   "feature": "desert-test-tower-lab",
+   "label": "特集「原子の力、発見から兵器へ」",
+   "prompt": "A lone steel test tower stands in a wide New Mexico desert basin at pre-dawn, with mountains behind and small bunkers far away. In the foreground, a wooden laboratory table with glass flasks and a simple counter device."
+  },
+  "b-327": {
+   "feature": "blocked-tracks-cargo-plane",
+   "label": "第327回の速報「ソ連がベルリンを封鎖」",
+   "prompt": "A West Berlin street with stopped freight wagons at a barrier across the rail tracks, and a cargo plane flying low over war-damaged buildings toward an airfield."
+  },
+  "s-329": {
+   "feature": "border-barrier-two-villages",
+   "label": "特集「冷戦の始まり、分かれる世界」",
+   "prompt": "A striped wooden barrier and a watchtower on a country road cutting through German farmland, with a village on each side of a fence line. Grey sky, a lonely signpost without writing in the foreground."
+  },
+  "s-336": {
+   "feature": "sputnik-sphere-moon",
+   "label": "特集「宇宙開発競争の始まり」",
+   "prompt": "A small polished metal sphere with four long antennas orbiting above the blue curve of the Earth, the Moon large and bright in the dark sky behind it."
+  },
+  "b-337": {
+   "feature": "naval-quarantine-caribbean",
+   "label": "第337回の速報「キューバ危機」",
+   "prompt": "Grey navy destroyers form a line across a blue Caribbean sea off a palm-lined island coast, a reconnaissance plane high above."
+  },
+  "s-343": {
+   "feature": "gas-station-queue-tanker",
+   "label": "特集「石油がゆさぶった世界経済」",
+   "prompt": "A long queue of 1970s cars waiting at a gas station with dark pumps on a grey morning. A large oil tanker rides at anchor on the sea horizon behind the town."
+  },
+  "b-344": {
+   "feature": "canal-pontoon-tanks",
+   "label": "第344回の速報「第4次中東戦争が始まる」",
+   "prompt": "Tanks cross a pontoon bridge over a desert canal at dawn, with sand ridges and dust beyond."
+  },
+  "s-350": {
+   "feature": "wall-opening-night-crowd",
+   "label": "特集「冷戦の終わりと世界の再編」",
+   "prompt": "At night under floodlights, crowds seen from behind pour through an opened gap in a long concrete wall, some standing on top of it. Plain smooth wall surfaces, no writing."
+  },
+  "b-351": {
+   "feature": "gulf-highway-armor-column",
+   "label": "第351回の速報「イラク、クウェートに侵攻」",
+   "prompt": "A desert highway at dawn leading to a Gulf coastal city skyline with tall water towers, a column of armored vehicles on the road far away."
+  },
+  "s-357": {
+   "feature": "trading-floor-screens",
+   "label": "特集「広がる自由貿易と地域統合」",
+   "prompt": "A trading floor with rows of computer screens showing falling lines and blank charts, traders seen from behind. Through the window, a harbor with container cranes and a dense skyline of tall towers."
+  },
+  "b-358": {
+   "feature": "river-skyline-haze",
+   "label": "第358回の速報「アメリカで同時多発テロ」",
+   "prompt": "A grey haze of dust drifts over a great city skyline across a river on a clear morning. Fire engines cross a bridge, and small figures seen from behind watch in silence from the opposite bank."
+  },
+  "s-364": {
+   "feature": "airport-masks-quiet",
+   "label": "特集「感染症と人類：SARSから新型コロナへ」",
+   "prompt": "A large, nearly empty airport departure hall with a few masked travelers seen from behind pulling suitcases. In the foreground, a disposable face mask and a thermometer on a bench."
+  }
+ }
+}

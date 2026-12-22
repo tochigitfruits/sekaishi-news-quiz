@@ -1483,7 +1483,24 @@
     337,
     338,
     339,
-    340
+    340,
+    341,
+    342,
+    345,
+    346,
+    347,
+    348,
+    349,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    359,
+    362,
+    363,
+    365
    ]
   },
   "g-west-asia-c20": {
@@ -1510,7 +1527,15 @@
     333,
     334,
     335,
-    339
+    339,
+    341,
+    345,
+    346,
+    347,
+    352,
+    354,
+    360,
+    362
    ]
   },
   "g-east-asia-c20": {
@@ -1538,7 +1563,16 @@
     330,
     333,
     334,
-    339
+    339,
+    342,
+    346,
+    349,
+    353,
+    356,
+    358,
+    360,
+    361,
+    363
    ]
   },
   "g-south-asia-c20": {
@@ -1554,7 +1588,11 @@
     317,
     320,
     325,
-    326
+    326,
+    342,
+    352,
+    361,
+    365
    ]
   },
   "g-southeast-asia-c20": {
@@ -1572,7 +1610,12 @@
     323,
     331,
     332,
-    338
+    338,
+    344,
+    345,
+    348,
+    356,
+    360
    ]
   },
   "g-central-asia-c20": {
@@ -1589,7 +1632,11 @@
     321,
     330,
     334,
-    337
+    337,
+    347,
+    349,
+    358,
+    359
    ]
   },
   "g-africa-c20": {
@@ -1603,7 +1650,9 @@
     311,
     326,
     335,
-    340
+    340,
+    355,
+    359
    ]
   },
   "g-americas-c20": {
@@ -1640,7 +1689,18 @@
     328,
     332,
     338,
-    340
+    340,
+    341,
+    344,
+    348,
+    351,
+    353,
+    354,
+    355,
+    361,
+    362,
+    363,
+    365
    ]
   },
   "g-japan-c20": {
@@ -1695,15 +1755,36 @@
     337,
     338,
     339,
-    340
+    340,
+    341,
+    342,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    365
    ]
   },
   "b-003": {
    "kind": "bulletin",
-   "label": "第3回の速報",
-   "feature": "bulletin-003",
-   "file": "images/b-003-bulletin-003.webp",
-   "prompt": "",
+   "label": "第3回の速報「サルゴン1世、メソポタミアを統一」",
+   "feature": "akkad-onager-wagons",
+   "file": "images/b-003-akkad-onager-wagons.webp",
+   "prompt": "A royal army column with bronze spears and four-wheeled battle wagons drawn by donkeys passes through the gate of a Sumerian walled city. Plain bronze standards are raised above the soldiers, and the canals and fields stretch beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     3
    ]
@@ -1711,19 +1792,19 @@
   "s-007": {
    "kind": "special",
    "label": "特集「文字の誕生と広がり」",
-   "feature": "special-007",
-   "file": "images/s-007-special-007.webp",
-   "prompt": "",
+   "feature": "clay-tablet-oracle-bone",
+   "file": "images/s-007-clay-tablet-oracle-bone.webp",
+   "prompt": "Writing materials of four ancient lands laid side by side on a scribe's low wooden table: a clay tablet pressed with wedge-shaped marks, a papyrus roll with a reed pen, small square stone stamp seals, and a cracked turtle shell with incised marks. Through an open doorway, a mud-brick river city glows in evening light. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     7
    ]
   },
   "b-012": {
    "kind": "bulletin",
-   "label": "第12回の速報",
-   "feature": "bulletin-012",
-   "file": "images/b-012-bulletin-012.webp",
-   "prompt": "",
+   "label": "第12回の速報「ヒッタイトの都ハットゥシャ陥落」",
+   "feature": "hattusa-walls-smoke",
+   "file": "images/b-012-hattusa-walls-smoke.webp",
+   "prompt": "The massive stone walls and a lion-guarded gate of a Hittite capital on a rocky Anatolian hillside, abandoned and silent. Smoke rises from burned storerooms on dry yellow grass. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     12
    ]
@@ -1731,9 +1812,9 @@
   "s-014": {
    "kind": "special",
    "label": "特集「前1200年、青銅器文明の崩壊」",
-   "feature": "special-014",
-   "file": "images/s-014-special-014.webp",
-   "prompt": "",
+   "feature": "mycenae-ruins-sea-raiders",
+   "file": "images/s-014-mycenae-ruins-sea-raiders.webp",
+   "prompt": "A ruined hilltop citadel of the Late Bronze Age Aegean with a great stone gate and tumbled walls above a parched, drought-cracked plain. Far out on the sea, a fleet of raiders' ships with bird-head prows approaches the coast. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     14
    ]
@@ -1741,19 +1822,19 @@
   "s-021": {
    "kind": "special",
    "label": "特集「ペルシア戦争、東西の激突」",
-   "feature": "special-021",
-   "file": "images/s-021-special-021.webp",
-   "prompt": "",
+   "feature": "aegean-two-shores-trireme",
+   "file": "images/s-021-aegean-two-shores-trireme.webp",
+   "prompt": "The Aegean Sea seen from high above an Ionian coast: on the near shore, stone columns of a Persian-style hall with bull-shaped capitals; across the blue water, a Greek hill city with a small temple. A single trireme crosses the strait between them. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     21
    ]
   },
   "b-024": {
    "kind": "bulletin",
-   "label": "第24回の速報",
-   "feature": "bulletin-024",
-   "file": "images/b-024-bulletin-024.webp",
-   "prompt": "",
+   "label": "第24回の速報「イオニアのギリシア人都市が反乱」",
+   "feature": "ionian-harbor-triremes",
+   "file": "images/b-024-ionian-harbor-triremes.webp",
+   "prompt": "Greek triremes arrive at an Ionian harbor city with a white temple on the hill, citizens gathered on the quay. Smoke rises inland from a hilltop city in the distance. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     24
    ]
@@ -1761,19 +1842,19 @@
   "s-028": {
    "kind": "special",
    "label": "特集「思想家が次々に現れた時代」",
-   "feature": "special-028",
-   "file": "images/s-028-special-028.webp",
-   "prompt": "",
+   "feature": "three-sages-shared-horizon",
+   "file": "images/s-028-three-sages-shared-horizon.webp",
+   "prompt": "One continuous landscape under a single sky that blends three lands: a Chinese courtyard with a pine tree, a broad Indian river with a spreading fig tree, and a Greek colonnade above the sea. In each place a tiny teacher seen from behind sits with a few listeners. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     28
    ]
   },
   "b-030": {
    "kind": "bulletin",
-   "label": "第30回の速報",
-   "feature": "bulletin-030",
-   "file": "images/b-030-bulletin-030.webp",
-   "prompt": "",
+   "label": "第30回の速報「アレクサンドロス、東方遠征に出発」",
+   "feature": "hellespont-crossing-fleet",
+   "file": "images/b-030-hellespont-crossing-fleet.webp",
+   "prompt": "A fleet of ancient ships crosses a narrow strait in the morning, cavalry horses splashing ashore on the Asian side. Spears glint in the sun, and a low grassy plain with a river lies ahead. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     30
    ]
@@ -1781,9 +1862,9 @@
   "s-035": {
    "kind": "special",
    "label": "特集「アレクサンドロスとヘレニズム」",
-   "feature": "special-035",
-   "file": "images/s-035-special-035.webp",
-   "prompt": "",
+   "feature": "pharos-lighthouse-scrolls",
+   "file": "images/s-035-pharos-lighthouse-scrolls.webp",
+   "prompt": "The tall stone lighthouse of Alexandria rising at the mouth of a busy Hellenistic harbor, with colonnaded buildings of a great library along the waterfront. In the foreground, papyrus scrolls in cubbyholes and a vertical sundial rod casting a long shadow on the pavement. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     35
    ]
@@ -1791,19 +1872,19 @@
   "s-042": {
    "kind": "special",
    "label": "特集「シルクロードのはじまり」",
-   "feature": "special-042",
-   "file": "images/s-042-special-042.webp",
-   "prompt": "",
+   "feature": "envoy-caravan-ferghana-horse",
+   "file": "images/s-042-envoy-caravan-ferghana-horse.webp",
+   "prompt": "A small Han envoy caravan of horses and one camel crossing a gravel desert toward the snowy Tianshan mountains under a vast sky. In the foreground stands a powerful, glossy chestnut horse of the Ferghana valley with a simple bridle. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     42
    ]
   },
   "b-045": {
    "kind": "bulletin",
-   "label": "第45回の速報",
-   "feature": "bulletin-045",
-   "file": "images/b-045-bulletin-045.webp",
-   "prompt": "",
+   "label": "第45回の速報「アクティウムの海戦、オクタウィアヌス勝利」",
+   "feature": "actium-galleys-purple-sail",
+   "file": "images/b-045-actium-galleys-purple-sail.webp",
+   "prompt": "Two fleets of oared warships face each other off a rocky Greek headland. A large royal galley with purple sails turns away toward the open sea, followed by a few ships. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     45
    ]
@@ -1811,19 +1892,19 @@
   "s-049": {
    "kind": "special",
    "label": "特集「海と陸の道でつながる東西」",
-   "feature": "special-049",
-   "file": "images/s-049-special-049.webp",
-   "prompt": "",
+   "feature": "monsoon-ship-red-sea",
+   "file": "images/s-049-monsoon-ship-red-sea.webp",
+   "prompt": "A Roman-era merchant ship with a big square sail leaving a Red Sea port for the open ocean, its sail filled by the monsoon wind over turquoise water. On the stone quay in the foreground, sacks of black pepper, a bolt of shimmering silk and a small heap of gold coins. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     49
    ]
   },
   "b-054": {
    "kind": "bulletin",
-   "label": "第54回の速報",
-   "feature": "bulletin-054",
-   "file": "images/b-054-bulletin-054.webp",
-   "prompt": "",
+   "label": "第54回の速報「後漢で党錮の禁、宦官が官僚を弾圧」",
+   "feature": "luoyang-palace-officials-led",
+   "file": "images/b-054-luoyang-palace-officials-led.webp",
+   "prompt": "In a palace courtyard of the Han capital, officials in black robes and caps are led out through a gate by guards. Students watch silently from behind a low wall, and palace roofs rise beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     54
    ]
@@ -1831,19 +1912,19 @@
   "s-056": {
    "kind": "special",
    "label": "特集「キリスト教と仏教が広がる」",
-   "feature": "special-056",
-   "file": "images/s-056-special-056.webp",
-   "prompt": "",
+   "feature": "gandhara-statue-house-church",
+   "file": "images/s-056-gandhara-statue-house-church.webp",
+   "prompt": "A landscape divided by a long road: on the left, a modest Roman town house where a small gathering sits by oil-lamp light near a simple fish symbol carved in stone; on the right, a mountain monastery courtyard in Gandhara with a Greek-styled stone Buddha statue, and a caravan heading east toward distant peaks. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     56
    ]
   },
   "b-057": {
    "kind": "bulletin",
-   "label": "第57回の速報",
-   "feature": "bulletin-057",
-   "file": "images/b-057-bulletin-057.webp",
-   "prompt": "",
+   "label": "第57回の速報「赤壁の戦い、曹操の南下を止める」",
+   "feature": "red-cliffs-fire-ships",
+   "file": "images/b-057-red-cliffs-fire-ships.webp",
+   "prompt": "Night on the broad Yangtze below reddish cliffs: a line of burning fire ships drifts on the wind toward a fleet of large war junks. Orange glow on the water, figures tiny and far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     57
    ]
@@ -1851,19 +1932,19 @@
   "s-063": {
    "kind": "special",
    "label": "特集「三国志の時代と東アジア」",
-   "feature": "special-063",
-   "file": "images/s-063-special-063.webp",
-   "prompt": "",
+   "feature": "three-capitals-misty-river",
+   "file": "images/s-063-three-capitals-misty-river.webp",
+   "prompt": "A misty panorama of a divided China: a walled city on the northern plain, a basin city ringed by Sichuan mountains, and a riverside city on the lower Yangtze, linked by a long winding river. A small envoy ship sails out toward the sea at the river mouth. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     63
    ]
   },
   "b-067": {
    "kind": "bulletin",
-   "label": "第67回の速報",
-   "feature": "bulletin-067",
-   "file": "images/b-067-bulletin-067.webp",
-   "prompt": "",
+   "label": "第67回の速報「西ゴート人が移動を始め、ゲルマン人の大移動へ」",
+   "feature": "steppe-wagon-column-west",
+   "file": "images/b-067-steppe-wagon-column-west.webp",
+   "prompt": "A long column of covered ox wagons, families and cattle moving west across the open steppe north of the Black Sea. Dust and horsemen on the eastern horizon behind them. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     67
    ]
@@ -1871,9 +1952,9 @@
   "s-070": {
    "kind": "special",
    "label": "特集「ゲルマン人の大移動とローマの分裂」",
-   "feature": "special-070",
-   "file": "images/s-070-special-070.webp",
-   "prompt": "",
+   "feature": "danube-fort-wagon-rafts",
+   "file": "images/s-070-danube-fort-wagon-rafts.webp",
+   "prompt": "The Danube frontier at dusk: a Roman stone fort with watchtowers on the south bank, while on the misty north bank long trains of ox wagons and families wait to cross on rafts. A dented Roman bronze helmet rests on a fence post in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     70
    ]
@@ -1881,19 +1962,19 @@
   "s-077": {
    "kind": "special",
    "label": "特集「ユスティニアヌスの疫病」",
-   "feature": "special-077",
-   "file": "images/s-077-special-077.webp",
-   "prompt": "",
+   "feature": "grain-ship-hagia-sophia",
+   "file": "images/s-077-grain-ship-hagia-sophia.webp",
+   "prompt": "Grain ships from Egypt moored at a harbor of Constantinople beneath a vast new domed church, sacks stacked on an unusually quiet quay. A single rat sits on a coiled mooring rope in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     77
    ]
   },
   "b-080": {
    "kind": "bulletin",
-   "label": "第80回の速報",
-   "feature": "bulletin-080",
-   "file": "images/b-080-bulletin-080.webp",
-   "prompt": "",
+   "label": "第80回の速報「楊堅が隋を建てる」",
+   "feature": "daxing-capital-construction",
+   "file": "images/b-080-daxing-capital-construction.webp",
+   "prompt": "A grand new capital being laid out on a wide plain: straight avenues marked by ropes, rammed-earth walls rising, and workers carrying baskets. A large ceremonial gate frame stands half built in the center. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     80
    ]
@@ -1901,19 +1982,19 @@
   "s-084": {
    "kind": "special",
    "label": "特集「イスラームの誕生と広がり」",
-   "feature": "special-084",
-   "file": "images/s-084-special-084.webp",
-   "prompt": "",
+   "feature": "medina-palms-desert-road",
+   "file": "images/s-084-medina-palms-desert-road.webp",
+   "prompt": "A desert oasis town of simple mud-brick houses and palm groves in western Arabia, with a long road leading out across the dunes toward a faint Mediterranean coastline on one side and Iranian mountains on the other. A resting camel with saddlebags and a brass lantern in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     84
    ]
   },
   "b-087": {
    "kind": "bulletin",
-   "label": "第87回の速報",
-   "feature": "bulletin-087",
-   "file": "images/b-087-bulletin-087.webp",
-   "prompt": "",
+   "label": "第87回の速報「ニハーヴァンドの戦い、ササン朝が大敗」",
+   "feature": "zagros-valley-cavalry",
+   "file": "images/b-087-zagros-valley-cavalry.webp",
+   "prompt": "A mountain valley in western Iran where Arab cavalry on horses and camels cross a stream toward a Sasanian camp of large tents. Steep rocky slopes and a cold blue sky. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     87
    ]
@@ -1921,19 +2002,19 @@
   "s-091": {
    "kind": "special",
    "label": "特集「長安と東アジアの国際関係」",
-   "feature": "special-091",
-   "file": "images/s-091-special-091.webp",
-   "prompt": "",
+   "feature": "goose-pagoda-pilgrim-scrolls",
+   "file": "images/s-091-goose-pagoda-pilgrim-scrolls.webp",
+   "prompt": "View from the upper floor of a tall square brick pagoda over the grid of the Tang capital, tiled roofs and wide avenues stretching to the walls. Below, a returning pilgrim with a wooden frame pack full of scrolls walks beside a caravan of camels. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     91
    ]
   },
   "b-095": {
    "kind": "bulletin",
-   "label": "第95回の速報",
-   "feature": "bulletin-095",
-   "file": "images/b-095-bulletin-095.webp",
-   "prompt": "",
+   "label": "第95回の速報「タラス河畔で唐軍が大敗」",
+   "feature": "talas-valley-tent-armies",
+   "file": "images/b-095-talas-valley-tent-armies.webp",
+   "prompt": "A wide river valley at the foot of snowy Tianshan mountains, with two armies' tent camps on opposite banks and dust rising from moving cavalry. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     95
    ]
@@ -1941,19 +2022,19 @@
   "s-098": {
    "kind": "special",
    "label": "特集「紙の道：製紙法の西への旅」",
-   "feature": "special-098",
-   "file": "images/s-098-special-098.webp",
-   "prompt": "",
+   "feature": "samarkand-paper-drying-racks",
+   "file": "images/s-098-samarkand-paper-drying-racks.webp",
+   "prompt": "A papermaking workshop in an oasis city of Central Asia: square sheets drying on wooden racks in the sun, vats of soaking plant fiber, and a worker lifting a mould from the water. Blue domes and mud walls of the city behind. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     98
    ]
   },
   "b-103": {
    "kind": "bulletin",
-   "label": "第103回の速報",
-   "feature": "bulletin-103",
-   "file": "images/b-103-bulletin-103.webp",
-   "prompt": "",
+   "label": "第103回の速報「唐で黄巣の乱、反乱軍が長安を占領」",
+   "feature": "salt-sacks-rebel-camp",
+   "file": "images/b-103-salt-sacks-rebel-camp.webp",
+   "prompt": "A huge rebel camp spreads outside the tall walls of the Tang capital. In the foreground, a cart loaded with sacks of salt stands by the roadside. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     103
    ]
@@ -1961,9 +2042,9 @@
   "s-105": {
    "kind": "special",
    "label": "特集「ヴァイキングの海と川」",
-   "feature": "special-105",
-   "file": "images/s-105-special-105.webp",
-   "prompt": "",
+   "feature": "longship-river-forest",
+   "file": "images/s-105-longship-river-forest.webp",
+   "prompt": "A Viking longship with a striped square sail and oars rowing up a broad, calm river through dark pine forest. Far away beyond the river mouth, another longship sails on the grey North Atlantic toward a coast of glaciers. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     105
    ]
@@ -1971,19 +2052,19 @@
   "s-112": {
    "kind": "special",
    "label": "特集「十字軍への道」",
-   "feature": "special-112",
-   "file": "images/s-112-special-112.webp",
-   "prompt": "",
+   "feature": "pilgrims-road-east-crosses",
+   "file": "images/s-112-pilgrims-road-east-crosses.webp",
+   "prompt": "Knights on horseback and pilgrims on foot, with red cloth crosses sewn on their cloaks, setting off along a long dusty road from a Romanesque hill town. The road winds east across hills toward the faint domes of a great city on the far horizon. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     112
    ]
   },
   "b-116": {
    "kind": "bulletin",
-   "label": "第116回の速報",
-   "feature": "bulletin-116",
-   "file": "images/b-116-bulletin-116.webp",
-   "prompt": "",
+   "label": "第116回の速報「クレルモン宗教会議、教皇が十字軍を呼びかける」",
+   "feature": "clermont-field-gathering",
+   "file": "images/b-116-clermont-field-gathering.webp",
+   "prompt": "A great crowd gathered in an open field outside a medieval hill town in central France, facing a wooden platform where a tiny robed figure raises both arms. Tents and horses wait at the edge of the field. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     116
    ]
@@ -1991,19 +2072,19 @@
   "s-119": {
    "kind": "special",
    "label": "特集「サラディンと十字軍」",
-   "feature": "special-119",
-   "file": "images/s-119-special-119.webp",
-   "prompt": "",
+   "feature": "jerusalem-walls-two-camps",
+   "file": "images/s-119-jerusalem-walls-two-camps.webp",
+   "prompt": "The golden stone walls and domes of Jerusalem at sunset seen from a nearby hill, with a camp of European tents on one side and a camp of Ayyubid tents on the other. Two small groups of envoys on horseback ride toward each other under plain white pennants. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     119
    ]
   },
   "b-124": {
    "kind": "bulletin",
-   "label": "第124回の速報",
-   "feature": "bulletin-124",
-   "file": "images/b-124-bulletin-124.webp",
-   "prompt": "",
+   "label": "第124回の速報「サラディン、イェルサレムを奪い返す」",
+   "feature": "jerusalem-gate-ayyubid-riders",
+   "file": "images/b-124-jerusalem-gate-ayyubid-riders.webp",
+   "prompt": "Ayyubid horsemen with plain banners ride up to an opened gate of Jerusalem's golden stone walls in autumn light, a golden dome visible over the walls. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     124
    ]
@@ -2011,9 +2092,9 @@
   "s-126": {
    "kind": "special",
    "label": "特集「12世紀ルネサンスと大学」",
-   "feature": "special-126",
-   "file": "images/s-126-special-126.webp",
-   "prompt": "",
+   "feature": "toledo-scriptorium-fair",
+   "file": "images/s-126-toledo-scriptorium-fair.webp",
+   "prompt": "A translator's room in Toledo: Arabic manuscripts and fresh Latin copies spread on a desk beside an armillary sphere. Through the arched window, a busy cloth fair in a town square and students gathered under the arcade of a lecture hall. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     126
    ]
@@ -2021,29 +2102,29 @@
   "s-133": {
    "kind": "special",
    "label": "特集「草原の道：モンゴルがつないだ東西」",
-   "feature": "special-133",
-   "file": "images/s-133-special-133.webp",
-   "prompt": "",
+   "feature": "karakorum-walls-caravans",
+   "file": "images/s-133-karakorum-walls-caravans.webp",
+   "prompt": "The walled Mongol capital of Karakorum in a wide grassy valley, with a few Chinese-style halls, a mosque dome and many felt tents inside its earthen walls. Long caravans approach along the steppe road from both east and west. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     133
    ]
   },
   "b-134": {
    "kind": "bulletin",
-   "label": "第134回の速報",
-   "feature": "bulletin-134",
-   "file": "images/b-134-bulletin-134.webp",
-   "prompt": "",
+   "label": "第134回の速報「ワールシュタットの戦い、モンゴル軍が勝利」",
+   "feature": "silesian-plain-horse-archers",
+   "file": "images/b-134-silesian-plain-horse-archers.webp",
+   "prompt": "Mongol horse archers stand on a low ridge looking over a green Silesian plain, with a small walled town and church spires in the distance. Dust clouds rise where armored knights gather far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     134
    ]
   },
   "b-137": {
    "kind": "bulletin",
-   "label": "第137回の速報",
-   "feature": "bulletin-137",
-   "file": "images/b-137-bulletin-137.webp",
-   "prompt": "",
+   "label": "第137回の速報「フラグ、バグダードを攻略　アッバース朝滅亡」",
+   "feature": "baghdad-tigris-siege-camp",
+   "file": "images/b-137-baghdad-tigris-siege-camp.webp",
+   "prompt": "Mongol siege engines and felt tents line the bank of the Tigris facing a walled city of domes and minarets. Smoke rises from beyond the walls. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     137
    ]
@@ -2051,9 +2132,9 @@
   "s-140": {
    "kind": "special",
    "label": "特集「モンゴルがつないだユーラシア」",
-   "feature": "special-140",
-   "file": "images/s-140-special-140.webp",
-   "prompt": "",
+   "feature": "silver-tree-fountain",
+   "file": "images/s-140-silver-tree-fountain.webp",
+   "prompt": "Inside a khan's palace hall in Karakorum, a tall silver tree-shaped fountain stands at the entrance, its branches gleaming under hanging lamps. Small distant figures of friars in brown habits and envoys in silk robes are seen from behind, waiting at the side. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     140
    ]
@@ -2061,19 +2142,19 @@
   "s-147": {
    "kind": "special",
    "label": "特集「黒死病　ユーラシアを襲った疫病」",
-   "feature": "special-147",
-   "file": "images/s-147-special-147.webp",
-   "prompt": "",
+   "feature": "caffa-walls-steppe-camp",
+   "file": "images/s-147-caffa-walls-steppe-camp.webp",
+   "prompt": "The walled Genoese port of Caffa on the Black Sea, with galleys in its harbor, while a besieging army's felt tents spread across the brown steppe outside. Grey clouds hang low and a merchant ship is quietly slipping out to sea. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     147
    ]
   },
   "b-148": {
    "kind": "bulletin",
-   "label": "第148回の速報",
-   "feature": "bulletin-148",
-   "file": "images/b-148-bulletin-148.webp",
-   "prompt": "",
+   "label": "第148回の速報「黒死病（ペスト）、ヨーロッパに広がる」",
+   "feature": "messina-galley-dusk",
+   "file": "images/b-148-messina-galley-dusk.webp",
+   "prompt": "A merchant galley moored at a Sicilian harbor quay at dusk, Mount Etna faint behind. Harbor workers step back from the ship, and the windows of the houses are shuttered. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     148
    ]
@@ -2081,19 +2162,19 @@
   "s-154": {
    "kind": "special",
    "label": "特集「鄭和の大航海と朝貢の海」",
-   "feature": "special-154",
-   "file": "images/s-154-special-154.webp",
-   "prompt": "",
+   "feature": "treasure-fleet-giraffe",
+   "file": "images/s-154-treasure-fleet-giraffe.webp",
+   "prompt": "A tropical strait port of wooden stilt warehouses with enormous many-masted Ming treasure ships anchored offshore. A tall giraffe is being led along the beach toward a boat, watched by small crowds. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     154
    ]
   },
   "b-155": {
    "kind": "bulletin",
-   "label": "第155回の速報",
-   "feature": "bulletin-155",
-   "file": "images/b-155-bulletin-155.webp",
-   "prompt": "",
+   "label": "第155回の速報「鄭和の艦隊、南海遠征に出発」",
+   "feature": "red-sails-fleet-dawn",
+   "file": "images/b-155-red-sails-fleet-dawn.webp",
+   "prompt": "A vast fleet of huge many-masted Chinese ships leaving a river mouth on the coast at dawn, red sails unfurling one after another. Tiny crowds watch from the shore. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     155
    ]
@@ -2101,19 +2182,19 @@
   "s-161": {
    "kind": "special",
    "label": "特集「ポルトガル、アフリカの海へ」",
-   "feature": "special-161",
-   "file": "images/s-161-special-161.webp",
-   "prompt": "",
+   "feature": "caravel-cape-padrao",
+   "file": "images/s-161-caravel-cape-padrao.webp",
+   "prompt": "A small Portuguese caravel with triangular lateen sails rounding a sandy cape on the West African coast, rough surf breaking on the rocks. A lonely stone pillar topped with a cross stands on the headland. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     161
    ]
   },
   "b-162": {
    "kind": "bulletin",
-   "label": "第162回の速報",
-   "feature": "bulletin-162",
-   "file": "images/b-162-bulletin-162.webp",
-   "prompt": "",
+   "label": "第162回の速報「オスマン帝国、コンスタンティノープルを攻め落とす」",
+   "feature": "constantinople-walls-breach",
+   "file": "images/b-162-constantinople-walls-breach.webp",
+   "prompt": "The massive triple land walls of Constantinople with damaged towers under morning haze, Ottoman tents covering the plain outside. A giant bronze cannon on a wooden cradle in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     162
    ]
@@ -2121,19 +2202,19 @@
   "s-168": {
    "kind": "special",
    "label": "特集「大航海時代の幕開け」",
-   "feature": "special-168",
-   "file": "images/s-168-special-168.webp",
-   "prompt": "",
+   "feature": "carrack-two-oceans-compass",
+   "file": "images/s-168-carrack-two-oceans-compass.webp",
+   "prompt": "Two sailing ships part ways on the wide blue Atlantic: a carrack heading south toward a distant African cape, a caravel heading west toward a palm-fringed island. A brass astrolabe and a compass rest on a sea chest in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     168
    ]
   },
   "b-173": {
    "kind": "bulletin",
-   "label": "第173回の速報",
-   "feature": "bulletin-173",
-   "file": "images/b-173-bulletin-173.webp",
-   "prompt": "",
+   "label": "第173回の速報「ルター、九十五か条の論題を示す」",
+   "feature": "wittenberg-church-door",
+   "file": "images/b-173-wittenberg-church-door.webp",
+   "prompt": "The wooden door of a Gothic castle church in a small German town, with a single blank sheet of paper nailed to it and a hammer resting on the step. Townspeople pass in the square beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     173
    ]
@@ -2141,9 +2222,9 @@
   "s-175": {
    "kind": "special",
    "label": "特集「銀が結ぶ世界　ポトシと石見」",
-   "feature": "special-175",
-   "file": "images/s-175-special-175.webp",
-   "prompt": "",
+   "feature": "two-silver-mountains-sea",
+   "file": "images/s-175-two-silver-mountains-sea.webp",
+   "prompt": "Two silver mountains joined by an ocean: a bare reddish cone in the high Andes on the left, and green forested Japanese hills with small smelting huts and smoke on the right. Sailing ships cross the sea between them, and a few silver ingots lie on a dock in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     175
    ]
@@ -2151,19 +2232,19 @@
   "s-182": {
    "kind": "special",
    "label": "特集「太平洋を渡った銀」",
-   "feature": "special-182",
-   "file": "images/s-182-special-182.webp",
-   "prompt": "",
+   "feature": "manila-galleon-junks-exchange",
+   "file": "images/s-182-manila-galleon-junks-exchange.webp",
+   "prompt": "A large Spanish galleon anchored in Manila Bay beside several Chinese junks. On the beach, chests of silver coins are being exchanged for bolts of silk and blue-and-white porcelain. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     182
    ]
   },
   "b-184": {
    "kind": "bulletin",
-   "label": "第184回の速報",
-   "feature": "bulletin-184",
-   "file": "images/b-184-bulletin-184.webp",
-   "prompt": "",
+   "label": "第184回の速報「アルカセル=キビールの戦い、ポルトガル王戦死」",
+   "feature": "moroccan-plain-empty-camp",
+   "file": "images/b-184-moroccan-plain-empty-camp.webp",
+   "prompt": "A hot, dry plain beside a river in northern Morocco: an abandoned European royal camp of tents and dropped plain standards after the battle. Moroccan horsemen watch from a hill. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     184
    ]
@@ -2171,9 +2252,9 @@
   "s-189": {
    "kind": "special",
    "label": "特集「宗教と国家、16世紀の選択」",
-   "feature": "special-189",
-   "file": "images/s-189-special-189.webp",
-   "prompt": "",
+   "feature": "fatehpur-debate-hall",
+   "file": "images/s-189-fatehpur-debate-hall.webp",
+   "prompt": "An open red sandstone hall in a Mughal palace city where small distant figures of scholars of different faiths sit in a circle in discussion. In the foreground, several different holy books and manuscripts rest on low wooden stands. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     189
    ]
@@ -2181,19 +2262,19 @@
   "s-196": {
    "kind": "special",
    "label": "特集「明から清へ、王朝交代」",
-   "feature": "special-196",
-   "file": "images/s-196-special-196.webp",
-   "prompt": "",
+   "feature": "shanhai-pass-banner-cavalry",
+   "file": "images/s-196-shanhai-pass-banner-cavalry.webp",
+   "prompt": "The fortified gate where the Great Wall meets the sea, with a massive gate tower on the dry northern plain. Columns of Manchu banner cavalry with plain colored banners ride through the opened gate toward the south. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     196
    ]
   },
   "b-197": {
    "kind": "bulletin",
-   "label": "第197回の速報",
-   "feature": "bulletin-197",
-   "file": "images/b-197-bulletin-197.webp",
-   "prompt": "",
+   "label": "第197回の速報「李自成が北京を占領、明が滅ぶ」",
+   "feature": "beijing-gate-rebel-army",
+   "file": "images/b-197-beijing-gate-rebel-army.webp",
+   "prompt": "A rebel army streams through a massive gate in the walls of Beijing at dawn. Smoke rises above the yellow-tiled palace roofs beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     197
    ]
@@ -2201,19 +2282,19 @@
   "s-203": {
    "kind": "special",
    "label": "特集「海の覇者、オランダからイギリスへ」",
-   "feature": "special-203",
-   "file": "images/s-203-special-203.webp",
-   "prompt": "",
+   "feature": "table-mountain-fluyts-pelts",
+   "file": "images/s-203-table-mountain-fluyts-pelts.webp",
+   "prompt": "A supply harbor below flat-topped Table Mountain with Dutch merchant ships at anchor and an English warship arriving under full sail. In the foreground, a stack of beaver pelts and blue-and-white Japanese porcelain plates on a crate. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     203
    ]
   },
   "b-205": {
    "kind": "bulletin",
-   "label": "第205回の速報",
-   "feature": "bulletin-205",
-   "file": "images/b-205-bulletin-205.webp",
-   "prompt": "",
+   "label": "第205回の速報「イギリスで名誉革命」",
+   "feature": "torbay-fleet-landing",
+   "file": "images/b-205-torbay-fleet-landing.webp",
+   "prompt": "A large Dutch fleet anchored in a bay on the English coast under an east wind, small boats landing soldiers and horses on the beach. Green cliffs and a small fishing village. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     205
    ]
@@ -2221,19 +2302,19 @@
   "s-210": {
    "kind": "special",
    "label": "特集「王位をめぐる戦争と大国の顔ぶれ」",
-   "feature": "special-210",
-   "file": "images/s-210-special-210.webp",
-   "prompt": "",
+   "feature": "neva-marsh-crown",
+   "file": "images/s-210-neva-marsh-crown.webp",
+   "prompt": "A new city rising on the marshy banks of the Neva: wooden piles being driven, a star-shaped fortress and a church spire under construction, Baltic sailing ships on the water. A royal crown rests on a red cushion in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     210
    ]
   },
   "b-213": {
    "kind": "bulletin",
-   "label": "第213回の速報",
-   "feature": "bulletin-213",
-   "file": "images/b-213-bulletin-213.webp",
-   "prompt": "",
+   "label": "第213回の速報「ナーディル=シャー、デリーを略奪」",
+   "feature": "delhi-treasure-caravan",
+   "file": "images/b-213-delhi-treasure-caravan.webp",
+   "prompt": "A long line of camels and ox carts loaded with chests leaves a red sandstone fort gate in Delhi. On one cart, a jeweled golden throne glints in the dusty sunlight. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     213
    ]
@@ -2241,19 +2322,19 @@
   "s-217": {
    "kind": "special",
    "label": "特集「七年戦争は世界戦争」",
-   "feature": "special-217",
-   "file": "images/s-217-special-217.webp",
-   "prompt": "",
+   "feature": "three-front-panorama",
+   "file": "images/s-217-three-front-panorama.webp",
+   "prompt": "Three landscapes merging under one sky: a fortified Central European town on a green plain, a mango grove beside a broad Indian river, and a wooden fort in a North American forest by a lake. Tiny columns of soldiers in red and white coats move far away in each. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     217
    ]
   },
   "b-220": {
    "kind": "bulletin",
-   "label": "第220回の速報",
-   "feature": "bulletin-220",
-   "file": "images/b-220-bulletin-220.webp",
-   "prompt": "",
+   "label": "第220回の速報「ボストン茶会事件」",
+   "feature": "tea-chests-harbor-night",
+   "file": "images/b-220-tea-chests-harbor-night.webp",
+   "prompt": "Night at Boston harbor: small figures on the deck of a merchant ship tip wooden tea chests into the dark water, by lantern light. Onlookers stand quietly on the wharf. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     220
    ]
@@ -2261,9 +2342,9 @@
   "s-224": {
    "kind": "special",
    "label": "特集「啓蒙思想とアメリカの独立」",
-   "feature": "special-224",
-   "file": "images/s-224-special-224.webp",
-   "prompt": "",
+   "feature": "encyclopedia-quill-brick-hall",
+   "file": "images/s-224-encyclopedia-quill-brick-hall.webp",
+   "prompt": "A scholar's desk with thick volumes of an encyclopedia, engraved plates of machines, a quill and an inkwell. Through the window, a red-brick assembly hall with a white bell tower in an American colonial town. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     224
    ]
@@ -2271,19 +2352,19 @@
   "s-231": {
    "kind": "special",
    "label": "特集「フランス革命の波、大西洋をこえて」",
-   "feature": "special-231",
-   "file": "images/s-231-special-231.webp",
-   "prompt": "",
+   "feature": "bastille-citadel-atlantic",
+   "file": "images/s-231-bastille-citadel-atlantic.webp",
+   "prompt": "The Atlantic Ocean as a bridge between two shores: on the left, a grim stone fortress prison in Paris under drifting smoke with a crowd in the street; on the right, a Caribbean mountain landscape with sugarcane fields and a great stone citadel on a green peak. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     231
    ]
   },
   "b-232": {
    "kind": "bulletin",
-   "label": "第232回の速報",
-   "feature": "bulletin-232",
-   "file": "images/b-232-bulletin-232.webp",
-   "prompt": "",
+   "label": "第232回の速報「ナポレオン、ロシア遠征に失敗」",
+   "feature": "snow-retreat-birch-road",
+   "file": "images/b-232-snow-retreat-birch-road.webp",
+   "prompt": "A long column of soldiers in greatcoats trudges west through deep snow on a birch-lined road, with abandoned wagons. The distant glow of a burning city on the horizon. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     232
    ]
@@ -2291,19 +2372,19 @@
   "s-238": {
    "kind": "special",
    "label": "特集「茶とアヘンと銀の三角貿易」",
-   "feature": "special-238",
-   "file": "images/s-238-special-238.webp",
-   "prompt": "",
+   "feature": "canton-factories-tea-silver",
+   "file": "images/s-238-canton-factories-tea-silver.webp",
+   "prompt": "A row of Western trading houses on the Pearl River waterfront at Canton with sampans and a sailing ship. In the foreground, a wooden tea chest, a balance scale and stacks of silver coins on a counter. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     238
    ]
   },
   "b-241": {
    "kind": "bulletin",
-   "label": "第241回の速報",
-   "feature": "bulletin-241",
-   "file": "images/b-241-bulletin-241.webp",
-   "prompt": "",
+   "label": "第241回の速報「アヘン戦争が始まる」",
+   "feature": "steam-warship-china-coast",
+   "file": "images/b-241-steam-warship-china-coast.webp",
+   "prompt": "A British steam warship and sailing frigates off the Chinese coast near a stone fortress, Chinese war junks spread across the bay. Grey sea and low hills. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     241
    ]
@@ -2311,19 +2392,19 @@
   "s-245": {
    "kind": "special",
    "label": "特集「太平天国と、内と外から揺らぐ清」",
-   "feature": "special-245",
-   "file": "images/s-245-special-245.webp",
-   "prompt": "",
+   "feature": "nanjing-walls-yangtze-banners",
+   "file": "images/s-245-nanjing-walls-yangtze-banners.webp",
+   "prompt": "The massive grey city walls of Nanjing by the Yangtze, with plain yellow banners flying on the gate towers. Far downriver, Western steam gunboats leave trails of smoke on the water. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     245
    ]
   },
   "b-248": {
    "kind": "bulletin",
-   "label": "第248回の速報",
-   "feature": "bulletin-248",
-   "file": "images/b-248-bulletin-248.webp",
-   "prompt": "",
+   "label": "第248回の速報「インド大反乱が起こる」",
+   "feature": "sepoy-riders-red-fort",
+   "file": "images/b-248-sepoy-riders-red-fort.webp",
+   "prompt": "Sepoy cavalry in red coats ride along a dusty road toward the red sandstone walls of Delhi's fort at dawn. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     248
    ]
@@ -2331,19 +2412,19 @@
   "s-252": {
    "kind": "special",
    "label": "特集「南北戦争と世界の綿花」",
-   "feature": "special-252",
-   "file": "images/s-252-special-252.webp",
-   "prompt": "",
+   "feature": "idle-mill-cotton-bales",
+   "file": "images/s-252-idle-mill-cotton-bales.webp",
+   "prompt": "A large brick cotton mill in a Lancashire town with cold chimneys and silent looms inside. Through a window, a steamship being loaded with bales of cotton at a sunny Indian port. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     252
    ]
   },
   "b-253": {
    "kind": "bulletin",
-   "label": "第253回の速報",
-   "feature": "bulletin-253",
-   "file": "images/b-253-bulletin-253.webp",
-   "prompt": "",
+   "label": "第253回の速報「アメリカで南北戦争が始まる」",
+   "feature": "sea-fort-harbor-dawn",
+   "file": "images/b-253-sea-fort-harbor-dawn.webp",
+   "prompt": "A brick sea fort on a small island in Charleston Harbor at dawn, puffs of cannon smoke from shore batteries, spectators standing on rooftops far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     253
    ]
@@ -2351,19 +2432,19 @@
   "s-259": {
    "kind": "special",
    "label": "特集「国づくりの10年：イタリア・ドイツ・日本」",
-   "feature": "special-259",
-   "file": "images/s-259-special-259.webp",
-   "prompt": "",
+   "feature": "palace-townhall-castle-dusk",
+   "file": "images/s-259-palace-townhall-castle-dusk.webp",
+   "prompt": "A long river at dusk with three towns along its banks as in a dream: an Italian baroque palace square, a German brick town hall with spires, and a Japanese castle gate with stone walls. Small crowds gather in each square. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     259
    ]
   },
   "b-261": {
    "kind": "bulletin",
-   "label": "第261回の速報",
-   "feature": "bulletin-261",
-   "file": "images/b-261-bulletin-261.webp",
-   "prompt": "",
+   "label": "第261回の速報「普仏戦争が始まる」",
+   "feature": "sedan-valley-white-flag",
+   "file": "images/b-261-sedan-valley-white-flag.webp",
+   "prompt": "A small walled French town by the Meuse in a river valley, surrounded by hills lined with Prussian artillery. A plain white flag is raised over the town's fortress. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     261
    ]
@@ -2371,9 +2452,9 @@
   "s-266": {
    "kind": "special",
    "label": "特集「スエズ運河とエジプトの借金」",
-   "feature": "special-266",
-   "file": "images/s-266-special-266.webp",
-   "prompt": "",
+   "feature": "cairo-opera-ledgers",
+   "file": "images/s-266-cairo-opera-ledgers.webp",
+   "prompt": "A new European-style opera house in Cairo lit at night with carriages arriving. In the foreground, a moneylender's desk with open ledgers, stacks of coins and a sealed share certificate. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     266
    ]
@@ -2381,19 +2462,19 @@
   "s-273": {
    "kind": "special",
    "label": "特集「列強の中国分割」",
-   "feature": "special-273",
-   "file": "images/s-273-special-273.webp",
-   "prompt": "",
+   "feature": "leased-bays-warships",
+   "file": "images/s-273-leased-bays-warships.webp",
+   "prompt": "The Chinese coast seen from high above, with foreign warships of several kinds anchored in different bays, new railway lines and harbor forts being built inland. Old walled towns and junks remain between them. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     273
    ]
   },
   "b-277": {
    "kind": "bulletin",
-   "label": "第277回の速報",
-   "feature": "bulletin-277",
-   "file": "images/b-277-bulletin-277.webp",
-   "prompt": "",
+   "label": "第277回の速報「義和団事件、8か国の軍が北京を占領」",
+   "feature": "allied-column-beijing-walls",
+   "file": "images/b-277-allied-column-beijing-walls.webp",
+   "prompt": "Allied soldiers in many different uniforms march along a dusty road toward the tall walls and gate towers of Beijing in summer heat. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     277
    ]
@@ -2401,19 +2482,19 @@
   "s-280": {
    "kind": "special",
    "label": "特集「日露戦争の後、アジアで広がる立憲と民族運動」",
-   "feature": "special-280",
-   "file": "images/s-280-special-280.webp",
-   "prompt": "",
+   "feature": "tehran-garden-assembly-press",
+   "file": "images/s-280-tehran-garden-assembly-press.webp",
+   "prompt": "A large crowd gathered in a walled garden in Tehran in front of a palace building with an ornate tiled gateway. In the foreground, a small printing press with freshly printed newspaper sheets. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     280
    ]
   },
   "b-285": {
    "kind": "bulletin",
-   "label": "第285回の速報",
-   "feature": "bulletin-285",
-   "file": "images/b-285-bulletin-285.webp",
-   "prompt": "",
+   "label": "第285回の速報「武昌で蜂起、辛亥革命が始まる」",
+   "feature": "wuchang-barracks-night",
+   "file": "images/b-285-wuchang-barracks-night.webp",
+   "prompt": "Night in Wuchang on the Yangtze: soldiers of a new-style army in modern uniforms gather with rifles at a barracks gate under lanterns. The river and city lights lie beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     285
    ]
@@ -2421,19 +2502,19 @@
   "s-287": {
    "kind": "special",
    "label": "特集「石油と自動車の時代」",
-   "feature": "special-287",
-   "file": "images/s-287-special-287.webp",
-   "prompt": "",
+   "feature": "rubber-tap-oil-gusher",
+   "file": "images/s-287-rubber-tap-oil-gusher.webp",
+   "prompt": "A row of tapped rubber trees with latex cups on a Malayan plantation, an oil well derrick spouting black oil in the far Persian hills. In the foreground, a black early motor car on a dirt road. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     287
    ]
   },
   "b-292": {
    "kind": "bulletin",
-   "label": "第292回の速報",
-   "feature": "bulletin-292",
-   "file": "images/b-292-bulletin-292.webp",
-   "prompt": "",
+   "label": "第292回の速報「ドイツ、無制限潜水艦作戦を始める」",
+   "feature": "atlantic-uboat-steamship",
+   "file": "images/b-292-atlantic-uboat-steamship.webp",
+   "prompt": "A merchant steamship sails on a grey Atlantic swell, while far away the conning tower of a submarine barely breaks the surface. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     292
    ]
@@ -2441,19 +2522,19 @@
   "s-294": {
    "kind": "special",
    "label": "特集「総力戦、植民地も巻き込んで」",
-   "feature": "special-294",
-   "file": "images/s-294-special-294.webp",
-   "prompt": "",
+   "feature": "munitions-factory-women",
+   "file": "images/s-294-munitions-factory-women.webp",
+   "prompt": "A huge munitions factory where women workers in caps and overalls, seen from behind, fill rows of brass shells. Through tall windows, a troopship is docking at a busy harbor. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     294
    ]
   },
   "b-297": {
    "kind": "bulletin",
-   "label": "第297回の速報",
-   "feature": "bulletin-297",
-   "file": "images/b-297-bulletin-297.webp",
-   "prompt": "",
+   "label": "第297回の速報「パリ講和会議、ヴェルサイユ条約調印」",
+   "feature": "hall-of-mirrors-signing",
+   "file": "images/b-297-hall-of-mirrors-signing.webp",
+   "prompt": "A long palace hall of mirrors with crystal chandeliers, delegates seen from behind crowded around a table, a pen resting beside a document. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     297
    ]
@@ -2461,19 +2542,19 @@
   "s-301": {
    "kind": "special",
    "label": "特集「大戦後のアジア、広がる民族運動」",
-   "feature": "special-301",
-   "file": "images/s-301-special-301.webp",
-   "prompt": "",
+   "feature": "student-march-gate-tower",
+   "file": "images/s-301-student-march-gate-tower.webp",
+   "prompt": "Students and citizens holding plain white banners march across a wide square in front of an old gate tower of a Chinese city. Bundles of newspapers lie on a street stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     301
    ]
   },
   "b-306": {
    "kind": "bulletin",
-   "label": "第306回の速報",
-   "feature": "bulletin-306",
-   "file": "images/b-306-bulletin-306.webp",
-   "prompt": "",
+   "label": "第306回の速報「柳条湖事件、満州事変始まる」",
+   "feature": "mukden-railway-night",
+   "file": "images/b-306-mukden-railway-night.webp",
+   "prompt": "A railway line across flat Manchurian sorghum fields at night, a small plume of smoke rising beside the tracks under a pale moon. Distant lantern lights of soldiers. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     306
    ]
@@ -2481,9 +2562,9 @@
   "s-308": {
    "kind": "special",
    "label": "特集「世界恐慌とブロック経済」",
-   "feature": "special-308",
-   "file": "images/s-308-special-308.webp",
-   "prompt": "",
+   "feature": "closed-bank-idle-ships",
+   "file": "images/s-308-closed-bank-idle-ships.webp",
+   "prompt": "A crowd in winter coats waits outside a closed bank with tall stone columns on a cold New York street. Beyond, freighters lie idle in the harbor, and scraps of paper blow on the pavement. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     308
    ]
@@ -2491,19 +2572,19 @@
   "s-315": {
    "kind": "special",
    "label": "特集「戦争と物の流れ」",
-   "feature": "special-315",
-   "file": "images/s-315-special-315.webp",
-   "prompt": "",
+   "feature": "tanker-dock-tropical-hills",
+   "file": "images/s-315-tanker-dock-tropical-hills.webp",
+   "prompt": "An oil tanker docked at a coastal port with storage tanks and freight trains, oil derricks on green tropical hills behind. Grey warships patrol on the horizon. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     315
    ]
   },
   "b-318": {
    "kind": "bulletin",
-   "label": "第318回の速報",
-   "feature": "bulletin-318",
-   "file": "images/b-318-bulletin-318.webp",
-   "prompt": "",
+   "label": "第318回の速報「ドイツがソ連に侵攻、独ソ戦始まる」",
+   "feature": "wheat-plain-tank-dust",
+   "file": "images/b-318-wheat-plain-tank-dust.webp",
+   "prompt": "Endless summer wheat fields and a birch forest at dawn on a vast plain, columns of dust rising from tanks far on the horizon. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     318
    ]
@@ -2511,19 +2592,19 @@
   "s-322": {
    "kind": "special",
    "label": "特集「原子の力、発見から兵器へ」",
-   "feature": "special-322",
-   "file": "images/s-322-special-322.webp",
-   "prompt": "",
+   "feature": "desert-test-tower-lab",
+   "file": "images/s-322-desert-test-tower-lab.webp",
+   "prompt": "A lone steel test tower stands in a wide New Mexico desert basin at pre-dawn, with mountains behind and small bunkers far away. In the foreground, a wooden laboratory table with glass flasks and a simple counter device. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     322
    ]
   },
   "b-327": {
    "kind": "bulletin",
-   "label": "第327回の速報",
-   "feature": "bulletin-327",
-   "file": "images/b-327-bulletin-327.webp",
-   "prompt": "",
+   "label": "第327回の速報「ソ連がベルリンを封鎖」",
+   "feature": "blocked-tracks-cargo-plane",
+   "file": "images/b-327-blocked-tracks-cargo-plane.webp",
+   "prompt": "A West Berlin street with stopped freight wagons at a barrier across the rail tracks, and a cargo plane flying low over war-damaged buildings toward an airfield. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     327
    ]
@@ -2531,9 +2612,9 @@
   "s-329": {
    "kind": "special",
    "label": "特集「冷戦の始まり、分かれる世界」",
-   "feature": "special-329",
-   "file": "images/s-329-special-329.webp",
-   "prompt": "",
+   "feature": "border-barrier-two-villages",
+   "file": "images/s-329-border-barrier-two-villages.webp",
+   "prompt": "A striped wooden barrier and a watchtower on a country road cutting through German farmland, with a village on each side of a fence line. Grey sky, a lonely signpost without writing in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     329
    ]
@@ -2541,21 +2622,91 @@
   "s-336": {
    "kind": "special",
    "label": "特集「宇宙開発競争の始まり」",
-   "feature": "special-336",
-   "file": "images/s-336-special-336.webp",
-   "prompt": "",
+   "feature": "sputnik-sphere-moon",
+   "file": "images/s-336-sputnik-sphere-moon.webp",
+   "prompt": "A small polished metal sphere with four long antennas orbiting above the blue curve of the Earth, the Moon large and bright in the dark sky behind it. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     336
    ]
   },
   "b-337": {
    "kind": "bulletin",
-   "label": "第337回の速報",
-   "feature": "bulletin-337",
-   "file": "images/b-337-bulletin-337.webp",
-   "prompt": "",
+   "label": "第337回の速報「キューバ危機」",
+   "feature": "naval-quarantine-caribbean",
+   "file": "images/b-337-naval-quarantine-caribbean.webp",
+   "prompt": "Grey navy destroyers form a line across a blue Caribbean sea off a palm-lined island coast, a reconnaissance plane high above. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
    "episodes": [
     337
+   ]
+  },
+  "s-343": {
+   "kind": "special",
+   "label": "特集「石油がゆさぶった世界経済」",
+   "feature": "gas-station-queue-tanker",
+   "file": "images/s-343-gas-station-queue-tanker.webp",
+   "prompt": "A long queue of 1970s cars waiting at a gas station with dark pumps on a grey morning. A large oil tanker rides at anchor on the sea horizon behind the town. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    343
+   ]
+  },
+  "b-344": {
+   "kind": "bulletin",
+   "label": "第344回の速報「第4次中東戦争が始まる」",
+   "feature": "canal-pontoon-tanks",
+   "file": "images/b-344-canal-pontoon-tanks.webp",
+   "prompt": "Tanks cross a pontoon bridge over a desert canal at dawn, with sand ridges and dust beyond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    344
+   ]
+  },
+  "s-350": {
+   "kind": "special",
+   "label": "特集「冷戦の終わりと世界の再編」",
+   "feature": "wall-opening-night-crowd",
+   "file": "images/s-350-wall-opening-night-crowd.webp",
+   "prompt": "At night under floodlights, crowds seen from behind pour through an opened gap in a long concrete wall, some standing on top of it. Plain smooth wall surfaces, no writing. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    350
+   ]
+  },
+  "b-351": {
+   "kind": "bulletin",
+   "label": "第351回の速報「イラク、クウェートに侵攻」",
+   "feature": "gulf-highway-armor-column",
+   "file": "images/b-351-gulf-highway-armor-column.webp",
+   "prompt": "A desert highway at dawn leading to a Gulf coastal city skyline with tall water towers, a column of armored vehicles on the road far away. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    351
+   ]
+  },
+  "s-357": {
+   "kind": "special",
+   "label": "特集「広がる自由貿易と地域統合」",
+   "feature": "trading-floor-screens",
+   "file": "images/s-357-trading-floor-screens.webp",
+   "prompt": "A trading floor with rows of computer screens showing falling lines and blank charts, traders seen from behind. Through the window, a harbor with container cranes and a dense skyline of tall towers. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    357
+   ]
+  },
+  "b-358": {
+   "kind": "bulletin",
+   "label": "第358回の速報「アメリカで同時多発テロ」",
+   "feature": "river-skyline-haze",
+   "file": "images/b-358-river-skyline-haze.webp",
+   "prompt": "A grey haze of dust drifts over a great city skyline across a river on a clear morning. Fire engines cross a bridge, and small figures seen from behind watch in silence from the opposite bank. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    358
+   ]
+  },
+  "s-364": {
+   "kind": "special",
+   "label": "特集「感染症と人類：SARSから新型コロナへ」",
+   "feature": "airport-masks-quiet",
+   "file": "images/s-364-airport-masks-quiet.webp",
+   "prompt": "A large, nearly empty airport departure hall with a few masked travelers seen from behind pulling suitcases. In the foreground, a disposable face mask and a thermometer on a bench. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    364
    ]
   }
  }

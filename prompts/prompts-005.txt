@@ -2,122 +2,122 @@
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
 ## s-126　特集「12世紀ルネサンスと大学」
-ファイル名：s-126-special-126.webp
+ファイル名：s-126-toledo-scriptorium-fair.webp
 使う回：第126回
-見分ける特徴：special-126
-（プロンプト準備中）
+見分ける特徴：toledo-scriptorium-fair
+A translator's room in Toledo: Arabic manuscripts and fresh Latin copies spread on a desk beside an armillary sphere. Through the arched window, a busy cloth fair in a town square and students gathered under the arcade of a lecture hall. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-133　特集「草原の道：モンゴルがつないだ東西」
-ファイル名：s-133-special-133.webp
+ファイル名：s-133-karakorum-walls-caravans.webp
 使う回：第133回
-見分ける特徴：special-133
-（プロンプト準備中）
+見分ける特徴：karakorum-walls-caravans
+The walled Mongol capital of Karakorum in a wide grassy valley, with a few Chinese-style halls, a mosque dome and many felt tents inside its earthen walls. Long caravans approach along the steppe road from both east and west. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-140　特集「モンゴルがつないだユーラシア」
-ファイル名：s-140-special-140.webp
+ファイル名：s-140-silver-tree-fountain.webp
 使う回：第140回
-見分ける特徴：special-140
-（プロンプト準備中）
+見分ける特徴：silver-tree-fountain
+Inside a khan's palace hall in Karakorum, a tall silver tree-shaped fountain stands at the entrance, its branches gleaming under hanging lamps. Small distant figures of friars in brown habits and envoys in silk robes are seen from behind, waiting at the side. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-147　特集「黒死病　ユーラシアを襲った疫病」
-ファイル名：s-147-special-147.webp
+ファイル名：s-147-caffa-walls-steppe-camp.webp
 使う回：第147回
-見分ける特徴：special-147
-（プロンプト準備中）
+見分ける特徴：caffa-walls-steppe-camp
+The walled Genoese port of Caffa on the Black Sea, with galleys in its harbor, while a besieging army's felt tents spread across the brown steppe outside. Grey clouds hang low and a merchant ship is quietly slipping out to sea. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-154　特集「鄭和の大航海と朝貢の海」
-ファイル名：s-154-special-154.webp
+ファイル名：s-154-treasure-fleet-giraffe.webp
 使う回：第154回
-見分ける特徴：special-154
-（プロンプト準備中）
+見分ける特徴：treasure-fleet-giraffe
+A tropical strait port of wooden stilt warehouses with enormous many-masted Ming treasure ships anchored offshore. A tall giraffe is being led along the beach toward a boat, watched by small crowds. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-161　特集「ポルトガル、アフリカの海へ」
-ファイル名：s-161-special-161.webp
+ファイル名：s-161-caravel-cape-padrao.webp
 使う回：第161回
-見分ける特徴：special-161
-（プロンプト準備中）
+見分ける特徴：caravel-cape-padrao
+A small Portuguese caravel with triangular lateen sails rounding a sandy cape on the West African coast, rough surf breaking on the rocks. A lonely stone pillar topped with a cross stands on the headland. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-168　特集「大航海時代の幕開け」
-ファイル名：s-168-special-168.webp
+ファイル名：s-168-carrack-two-oceans-compass.webp
 使う回：第168回
-見分ける特徴：special-168
-（プロンプト準備中）
+見分ける特徴：carrack-two-oceans-compass
+Two sailing ships part ways on the wide blue Atlantic: a carrack heading south toward a distant African cape, a caravel heading west toward a palm-fringed island. A brass astrolabe and a compass rest on a sea chest in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-175　特集「銀が結ぶ世界　ポトシと石見」
-ファイル名：s-175-special-175.webp
+ファイル名：s-175-two-silver-mountains-sea.webp
 使う回：第175回
-見分ける特徴：special-175
-（プロンプト準備中）
+見分ける特徴：two-silver-mountains-sea
+Two silver mountains joined by an ocean: a bare reddish cone in the high Andes on the left, and green forested Japanese hills with small smelting huts and smoke on the right. Sailing ships cross the sea between them, and a few silver ingots lie on a dock in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-182　特集「太平洋を渡った銀」
-ファイル名：s-182-special-182.webp
+ファイル名：s-182-manila-galleon-junks-exchange.webp
 使う回：第182回
-見分ける特徴：special-182
-（プロンプト準備中）
+見分ける特徴：manila-galleon-junks-exchange
+A large Spanish galleon anchored in Manila Bay beside several Chinese junks. On the beach, chests of silver coins are being exchanged for bolts of silk and blue-and-white porcelain. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-189　特集「宗教と国家、16世紀の選択」
-ファイル名：s-189-special-189.webp
+ファイル名：s-189-fatehpur-debate-hall.webp
 使う回：第189回
-見分ける特徴：special-189
-（プロンプト準備中）
+見分ける特徴：fatehpur-debate-hall
+An open red sandstone hall in a Mughal palace city where small distant figures of scholars of different faiths sit in a circle in discussion. In the foreground, several different holy books and manuscripts rest on low wooden stands. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-196　特集「明から清へ、王朝交代」
-ファイル名：s-196-special-196.webp
+ファイル名：s-196-shanhai-pass-banner-cavalry.webp
 使う回：第196回
-見分ける特徴：special-196
-（プロンプト準備中）
+見分ける特徴：shanhai-pass-banner-cavalry
+The fortified gate where the Great Wall meets the sea, with a massive gate tower on the dry northern plain. Columns of Manchu banner cavalry with plain colored banners ride through the opened gate toward the south. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-203　特集「海の覇者、オランダからイギリスへ」
-ファイル名：s-203-special-203.webp
+ファイル名：s-203-table-mountain-fluyts-pelts.webp
 使う回：第203回
-見分ける特徴：special-203
-（プロンプト準備中）
+見分ける特徴：table-mountain-fluyts-pelts
+A supply harbor below flat-topped Table Mountain with Dutch merchant ships at anchor and an English warship arriving under full sail. In the foreground, a stack of beaver pelts and blue-and-white Japanese porcelain plates on a crate. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-210　特集「王位をめぐる戦争と大国の顔ぶれ」
-ファイル名：s-210-special-210.webp
+ファイル名：s-210-neva-marsh-crown.webp
 使う回：第210回
-見分ける特徴：special-210
-（プロンプト準備中）
+見分ける特徴：neva-marsh-crown
+A new city rising on the marshy banks of the Neva: wooden piles being driven, a star-shaped fortress and a church spire under construction, Baltic sailing ships on the water. A royal crown rests on a red cushion in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-217　特集「七年戦争は世界戦争」
-ファイル名：s-217-special-217.webp
+ファイル名：s-217-three-front-panorama.webp
 使う回：第217回
-見分ける特徴：special-217
-（プロンプト準備中）
+見分ける特徴：three-front-panorama
+Three landscapes merging under one sky: a fortified Central European town on a green plain, a mango grove beside a broad Indian river, and a wooden fort in a North American forest by a lake. Tiny columns of soldiers in red and white coats move far away in each. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-224　特集「啓蒙思想とアメリカの独立」
-ファイル名：s-224-special-224.webp
+ファイル名：s-224-encyclopedia-quill-brick-hall.webp
 使う回：第224回
-見分ける特徴：special-224
-（プロンプト準備中）
+見分ける特徴：encyclopedia-quill-brick-hall
+A scholar's desk with thick volumes of an encyclopedia, engraved plates of machines, a quill and an inkwell. Through the window, a red-brick assembly hall with a white bell tower in an American colonial town. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-231　特集「フランス革命の波、大西洋をこえて」
-ファイル名：s-231-special-231.webp
+ファイル名：s-231-bastille-citadel-atlantic.webp
 使う回：第231回
-見分ける特徴：special-231
-（プロンプト準備中）
+見分ける特徴：bastille-citadel-atlantic
+The Atlantic Ocean as a bridge between two shores: on the left, a grim stone fortress prison in Paris under drifting smoke with a crowd in the street; on the right, a Caribbean mountain landscape with sugarcane fields and a great stone citadel on a green peak. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-238　特集「茶とアヘンと銀の三角貿易」
-ファイル名：s-238-special-238.webp
+ファイル名：s-238-canton-factories-tea-silver.webp
 使う回：第238回
-見分ける特徴：special-238
-（プロンプト準備中）
+見分ける特徴：canton-factories-tea-silver
+A row of Western trading houses on the Pearl River waterfront at Canton with sampans and a sailing ship. In the foreground, a wooden tea chest, a balance scale and stacks of silver coins on a counter. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-245　特集「太平天国と、内と外から揺らぐ清」
-ファイル名：s-245-special-245.webp
+ファイル名：s-245-nanjing-walls-yangtze-banners.webp
 使う回：第245回
-見分ける特徴：special-245
-（プロンプト準備中）
+見分ける特徴：nanjing-walls-yangtze-banners
+The massive grey city walls of Nanjing by the Yangtze, with plain yellow banners flying on the gate towers. Far downriver, Western steam gunboats leave trails of smoke on the water. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-252　特集「南北戦争と世界の綿花」
-ファイル名：s-252-special-252.webp
+ファイル名：s-252-idle-mill-cotton-bales.webp
 使う回：第252回
-見分ける特徴：special-252
-（プロンプト準備中）
+見分ける特徴：idle-mill-cotton-bales
+A large brick cotton mill in a Lancashire town with cold chimneys and silent looms inside. Through a window, a steamship being loaded with bales of cotton at a sunny Indian port. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
 ## s-259　特集「国づくりの10年：イタリア・ドイツ・日本」
-ファイル名：s-259-special-259.webp
+ファイル名：s-259-palace-townhall-castle-dusk.webp
 使う回：第259回
-見分ける特徴：special-259
-（プロンプト準備中）
+見分ける特徴：palace-townhall-castle-dusk
+A long river at dusk with three towns along its banks as in a dream: an Italian baroque palace square, a German brick town hall with spires, and a Japanese castle gate with stone walls. Small crowds gather in each square. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
