@@ -3,7 +3,7 @@
 
 import { studioSvg } from './studio.js';
 
-const APP_VERSION = '0.7.5';
+const APP_VERSION = '0.7.6';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1408,7 +1408,7 @@ async function viewEpisode(no) {
   const setEra = t => {
     if (t === clockCur) return;
     const first = clockCur === null; clockCur = t;
-    $id('tvEra').classList.toggle('ck-long', textEm(t) > 11); // 「630年代から640年代」のような幅の言い方は小さめに
+    $id('tvEra').classList.toggle('ck-long', textEm(t) > 8.5); // 「630年代から640年代」のような幅の言い方は小さめに
     const box = $id('tvEraV'), nv = document.createElement('span');
     nv.className = 'ck-v'; nv.innerHTML = esc(t).replace(/\d[\d,]*/g, d => `<b>${d}</b>`);
     if (first || motionReduced()) { box.replaceChildren(nv); return; }
