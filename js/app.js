@@ -3,7 +3,7 @@
 
 import { studioSvg } from './studio.js';
 
-const APP_VERSION = '0.7.1';
+const APP_VERSION = '0.7.2';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1256,7 +1256,7 @@ async function viewEpisode(no) {
       <div class="tv-news" id="tvNews" hidden>ニュース速報</div>
       <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
       <div class="tv-card" id="tvCard" hidden></div>
-      <div class="tv-quiz" id="tvQ" hidden role="group" aria-labelledby="tvQp"><span class="tq-k" id="tvQk"></span><p class="tq-p" id="tvQp" aria-live="polite"></p><p class="tq-r" id="tvQr" aria-live="polite" hidden></p></div>
+      <div class="tv-quiz" id="tvQ" hidden role="group" aria-labelledby="tvQp"><span class="tq-k" id="tvQk"></span><p class="tq-p" id="tvQp" aria-live="polite"></p><ol class="tq-list" id="tvQl" aria-hidden="true"></ol><p class="tq-r" id="tvQr" aria-live="polite" hidden></p></div>
       <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><circle cx="50" cy="36" r="21"/><path d="M8 122c0-32 19-52 42-52s42 20 42 52z"/></svg>
       <div class="tv-tl"><div class="tv-clock" id="tvEra"><span class="ck-w" id="tvEraV"></span></div><div class="tv-place" id="tvPlace" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span id="tvPlaceT"></span></div></div>
       <div class="tv-tr"><div class="tv-seg" id="tvSeg"></div><span class="tv-imgtag" id="tvImgTag" hidden></span><small class="tv-imgcr" id="tvImgCr" hidden></small></div>
@@ -1373,7 +1373,7 @@ async function viewEpisode(no) {
   const SMALL = { opening: 'きょうの放送', recap: '前回のおさらい', link: '解説', preview: '明日の予告', review: '今週の振り返り', quiz: 'プレゼントクイズ', quiztime: 'クイズ大会', fortune: 'きょうの運勢', cm: 'CM' };
   const smallOf = s => {
     if (s.kind === 'bulletin') return ['速報', s.yearLabel].filter(Boolean).join('　');
-    if (NEWSK.has(s.kind)) return [s.region ? region(s.region).name.split('・')[0] : SEGNAME[s.kind], s.yearLabel].filter(Boolean).join('　');
+    if (NEWSK.has(s.kind)) return [s.region ? region(s.region).name : SEGNAME[s.kind], s.yearLabel].filter(Boolean).join('　');
     return SMALL[s.kind] || '';
   };
   const setLower = s => {
@@ -1503,6 +1503,7 @@ async function viewEpisode(no) {
     qShown = q; player.hold = q;
     $id('tvQk').textContent = `${q.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}　第${q.no}問${q.of > 1 ? `／全${q.of}問` : ''}`;
     $id('tvQp').textContent = q.prompt;
+    $id('tvQl').innerHTML = q.choices.map((c, ci) => `<li class="tq-${QCOL[ci % 4]}"><i>${QMARK[ci] || ci + 1}</i>${esc(c)}</li>`).join('');
     $id('tvQc').innerHTML = q.choices.map((c, ci) => `<button type="button" class="tq-b tq-${QCOL[ci % 4]}" data-ci="${ci}" aria-label="${QMARK[ci] || ''}（${QCNAME[ci % 4]}）${esc(c)}"><i aria-hidden="true">${QMARK[ci] || ci + 1}</i><span>${esc(c)}</span></button>`).join('');
     tq.hidden = false; pad.hidden = false; tvs.classList.add('is-quiz'); document.body.classList.add('tv-quiz-on');
     paintQ(q);

@@ -700,3 +700,10 @@ html.reduce-motion .tq-b{transition:none}
 .sv-tag{font-size:11px;font-weight:800;padding:0 8px;border-radius:3px;color:#fff}
 .sv-gold .sv-tag{background:#b88a0e}.sv-silver .sv-tag{background:#6c7882}.sv-bronze .sv-tag{background:#9a5a24}
 .sv-empty > a,.sv-empty > div{background:transparent;border:1px dashed var(--c-line)}
+
+/* 0.7.2 画面の中に4つの答え */
+.tv-quiz .tq-list{list-style:none;margin:.5em 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.35em;width:100%;text-align:left}
+.tv-quiz .tq-list li{display:flex;align-items:center;gap:.4em;padding:.25em .45em;border-radius:.35em;font-weight:700;font-size:.82em;line-height:1.25;color:#fff}
+.tv-quiz .tq-list li i{font-style:normal;display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:#fff;color:#222;flex:none;font-size:.85em}
+.tv-quiz .tq-list .tq-blue{background:#1f5fd1}.tv-quiz .tq-list .tq-red{background:#cf3434}.tv-quiz .tq-list .tq-green{background:#23893f}.tv-quiz .tq-list .tq-yellow{background:#e8b81f;color:#222}
+.tv-quiz.done .tq-list{display:none}.tv-quiz .tq-p{font-size:.98em}
