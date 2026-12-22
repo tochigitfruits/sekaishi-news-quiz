@@ -46,7 +46,7 @@
    "title": "ナイル川に統一の王",
    "ready": true,
    "status": "確認済み",
-   "lines": 43
+   "lines": 46
   },
   {
    "no": 2,
@@ -57,7 +57,7 @@
    "title": "インダス川に計画都市",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 3,
@@ -68,7 +68,7 @@
    "title": "インダスの港町ロータル",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 4,
@@ -79,7 +79,7 @@
    "title": "アッカドの後、ウルが復活",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 47
   },
   {
    "no": 5,
@@ -90,7 +90,7 @@
    "title": "ハンムラビ王が統一",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 6,
@@ -101,7 +101,7 @@
    "title": "ヒクソスがエジプト北部へ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 51
   },
   {
    "no": 7,
@@ -112,7 +112,7 @@
    "title": "文字の誕生と広がり",
    "ready": true,
    "status": "確認済み",
-   "lines": 37
+   "lines": 39
   },
   {
    "no": 8,
@@ -123,7 +123,7 @@
    "title": "黄河流域に殷が興る",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 9,
@@ -134,7 +134,7 @@
    "title": "エジプト新王国が始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 10,
@@ -145,7 +145,7 @@
    "title": "エジプト王が宗教改革",
    "ready": true,
    "status": "確認済み",
-   "lines": 47
+   "lines": 49
   },
   {
    "no": 11,
@@ -156,7 +156,7 @@
    "title": "カデシュでエジプト対ヒッタイト",
    "ready": true,
    "status": "諸説あり",
-   "lines": 48
+   "lines": 50
   },
   {
    "no": 12,
@@ -167,7 +167,7 @@
    "title": "ミケーネ文明が崩れる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 46
   },
   {
    "no": 13,
@@ -189,7 +189,7 @@
    "title": "前1200年、青銅器文明の崩壊",
    "ready": true,
    "status": "諸説あり",
-   "lines": 29
+   "lines": 31
   },
   {
    "no": 15,
@@ -200,7 +200,7 @@
    "title": "アーリヤ人ガンジス川へ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 50
   },
   {
    "no": 16,
@@ -211,7 +211,7 @@
    "title": "オリンピアで競技会",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 49
   },
   {
    "no": 17,
@@ -222,7 +222,7 @@
    "title": "アッシリアがエジプト征服",
    "ready": true,
    "status": "確認中",
-   "lines": 45
+   "lines": 46
   },
   {
    "no": 18,
@@ -233,7 +233,7 @@
    "title": "アッシリアの都が陥落",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 19,
@@ -244,7 +244,7 @@
    "title": "ユダ王国滅亡、バビロン捕囚",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 20,
@@ -255,7 +255,7 @@
    "title": "リディアで金貨と銀貨",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 51
   },
   {
    "no": 21,
@@ -266,7 +266,7 @@
    "title": "ペルシア戦争、東西の激突",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 36
   },
   {
    "no": 22,
@@ -277,7 +277,7 @@
    "title": "キュロスが新バビロニアを倒す",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 23,
@@ -288,7 +288,7 @@
    "title": "ダレイオス1世が即位",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 51
   },
   {
    "no": 24,
@@ -299,7 +299,7 @@
    "title": "アテネで民主政の改革",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 25,
@@ -310,7 +310,7 @@
    "title": "マラトンでアテネ軍勝利",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 49
   },
   {
    "no": 26,
@@ -321,7 +321,7 @@
    "title": "サラミスの海戦",
    "ready": true,
    "status": "確認済み",
-   "lines": 44
+   "lines": 47
   },
   {
    "no": 27,
@@ -332,7 +332,7 @@
    "title": "ペロポネソス戦争始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 50
+   "lines": 52
   },
   {
    "no": 28,
@@ -343,7 +343,7 @@
    "title": "思想家が次々に現れた時代",
    "ready": true,
    "status": "諸説あり",
-   "lines": 32
+   "lines": 37
   },
   {
    "no": 29,
@@ -354,7 +354,7 @@
    "title": "秦で商鞅の改革",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 30,
@@ -365,7 +365,7 @@
    "title": "斉の都に学者が集まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 31,
@@ -376,7 +376,7 @@
    "title": "アケメネス朝が滅亡",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 32,
@@ -387,7 +387,7 @@
    "title": "アレクサンドロスが急死",
    "ready": true,
    "status": "諸説あり",
-   "lines": 48
+   "lines": 50
   },
   {
    "no": 33,
@@ -398,7 +398,7 @@
    "title": "ポエニ戦争が始まる",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 34,
@@ -409,7 +409,7 @@
    "title": "秦が中国を統一",
    "ready": true,
    "status": "確認済み",
-   "lines": 46
+   "lines": 49
   },
   {
    "no": 35,
@@ -431,7 +431,7 @@
    "title": "ハンニバルがカンネーで大勝",
    "ready": true,
    "status": "確認済み",
-   "lines": 44
+   "lines": 48
   },
   {
    "no": 37,
@@ -442,7 +442,7 @@
    "title": "劉邦が漢を開く",
    "ready": true,
    "status": "確認済み",
-   "lines": 44
+   "lines": 46
   },
   {
    "no": 38,
@@ -453,7 +453,7 @@
    "title": "匈奴が漢の高祖を包囲",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 50
   },
   {
    "no": 39,
@@ -464,7 +464,7 @@
    "title": "カルタゴが滅亡",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 40,
@@ -475,7 +475,7 @@
    "title": "漢の武帝が即位",
    "ready": true,
    "status": "確認済み",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 41,
@@ -486,7 +486,7 @@
    "title": "張騫が帰国",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 50
   },
   {
    "no": 42,
@@ -497,7 +497,7 @@
    "title": "シルクロードのはじまり",
    "ready": true,
    "status": "諸説あり",
-   "lines": 34
+   "lines": 35
   },
   {
    "no": 43,
@@ -508,7 +508,7 @@
    "title": "スパルタクスの反乱",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 50
   },
   {
    "no": 44,
@@ -519,7 +519,7 @@
    "title": "カエサルが暗殺される",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 46
   },
   {
    "no": 45,
@@ -530,7 +530,7 @@
    "title": "王昭君が匈奴へ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 47
   },
   {
    "no": 46,
@@ -541,7 +541,7 @@
    "title": "プトレマイオス朝が滅亡",
    "ready": true,
    "status": "確認済み",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 47,
@@ -552,7 +552,7 @@
    "title": "王莽が新を建てる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 48,
@@ -563,7 +563,7 @@
    "title": "劉秀が即位、後漢が始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 47
   },
   {
    "no": 49,
@@ -574,7 +574,7 @@
    "title": "海と陸の道でつながる東西",
    "ready": true,
    "status": "確認済み",
-   "lines": 31
+   "lines": 36
   },
   {
    "no": 50,
@@ -585,7 +585,7 @@
    "title": "エルサレム神殿が破壊される",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 48
   },
   {
    "no": 51,
@@ -596,7 +596,7 @@
    "title": "班超が甘英を大秦へ送る",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 51
   },
   {
    "no": 52,
@@ -607,7 +607,7 @@
    "title": "蔡倫が紙を献上",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 49
   },
   {
    "no": 53,
@@ -618,7 +618,7 @@
    "title": "ハドリアヌスが長城を築く",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 47
   },
   {
    "no": 54,
@@ -629,7 +629,7 @@
    "title": "プトレマイオスの天文書",
    "ready": true,
    "status": "諸説あり",
-   "lines": 43
+   "lines": 46
   },
   {
    "no": 55,
@@ -640,7 +640,7 @@
    "title": "続報　黄巾の乱が起きる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 47
   },
   {
    "no": 56,
@@ -651,7 +651,7 @@
    "title": "キリスト教と仏教が広がる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 32
+   "lines": 36
   },
   {
    "no": 57,
@@ -662,7 +662,7 @@
    "title": "カラカラ帝が市民権を拡大",
    "ready": true,
    "status": "確認済み",
-   "lines": 46
+   "lines": 48
   },
   {
    "no": 58,
@@ -673,7 +673,7 @@
    "title": "続報　曹丕が魏を建てる",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 59,
@@ -684,7 +684,7 @@
    "title": "マニがマニ教を説く",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 50
   },
   {
    "no": 60,
@@ -695,7 +695,7 @@
    "title": "魏が蜀を滅ぼす",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 47
   },
   {
    "no": 61,
@@ -706,7 +706,7 @@
    "title": "捕虜のローマ兵が橋とダムを築く",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 62,
@@ -717,7 +717,7 @@
    "title": "晋が呉を滅ぼし中国統一",
    "ready": true,
    "status": "諸説あり",
-   "lines": 48
+   "lines": 50
   },
   {
    "no": 63,
@@ -728,7 +728,7 @@
    "title": "三国志の時代と東アジア",
    "ready": true,
    "status": "諸説あり",
-   "lines": 31
+   "lines": 35
   },
   {
    "no": 64,
@@ -739,7 +739,7 @@
    "title": "ディオクレティアヌスが即位",
    "ready": true,
    "status": "諸説あり",
-   "lines": 45
+   "lines": 50
   },
   {
    "no": 65,
@@ -750,7 +750,7 @@
    "title": "長安陥落、西晋が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 52
   },
   {
    "no": 66,
@@ -761,7 +761,7 @@
    "title": "ニケーア公会議開く",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 49
   },
   {
    "no": 67,
@@ -772,7 +772,7 @@
    "title": "テオティワカン勢力がティカルへ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 51
   },
   {
    "no": 68,
@@ -783,7 +783,7 @@
    "title": "続報　ローマ皇帝が戦死",
    "ready": true,
    "status": "諸説あり",
-   "lines": 47
+   "lines": 51
   },
   {
    "no": 69,
@@ -794,7 +794,7 @@
    "title": "キリスト教がローマの国教に",
    "ready": true,
    "status": "諸説あり",
-   "lines": 49
+   "lines": 52
   },
   {
    "no": 70,
@@ -805,7 +805,7 @@
    "title": "ゲルマン人の大移動とローマの分裂",
    "ready": true,
    "status": "確認済み",
-   "lines": 31
+   "lines": 33
   },
   {
    "no": 71,
@@ -816,7 +816,7 @@
    "title": "ローマ帝国が東西に分かれる",
    "ready": true,
    "status": "確認済み",
-   "lines": 45
+   "lines": 48
   },
   {
    "no": 72,
@@ -827,7 +827,7 @@
    "title": "西ローマ帝国が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 49
   },
   {
    "no": 73,
@@ -838,7 +838,7 @@
    "title": "北魏、都を洛陽へ移す",
    "ready": true,
    "status": "確認済み",
-   "lines": 46
+   "lines": 49
   },
   {
    "no": 74,
@@ -849,7 +849,7 @@
    "title": "ユスティニアヌスが即位",
    "ready": true,
    "status": "確認済み",
-   "lines": 49
+   "lines": 52
   },
   {
    "no": 75,
@@ -860,7 +860,7 @@
    "title": "ヴァンダル王国が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 46
+   "lines": 51
   },
   {
    "no": 76,
@@ -871,7 +871,7 @@
    "title": "ハギア＝ソフィアが再建",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 46
   },
   {
    "no": 77,
@@ -893,7 +893,7 @@
    "title": "ビザンツで絹づくりが始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 50
   },
   {
    "no": 79,
@@ -904,7 +904,7 @@
    "title": "突厥とササン朝がエフタルを破る",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 47
   },
   {
    "no": 80,
@@ -915,7 +915,7 @@
    "title": "ランゴバルド王国が成立",
    "ready": true,
    "status": "確認済み",
-   "lines": 50
+   "lines": 52
   },
   {
    "no": 81,
@@ -926,7 +926,7 @@
    "title": "続報　隋が中国を統一",
    "ready": true,
    "status": "諸説あり",
-   "lines": 44
+   "lines": 49
   },
   {
    "no": 82,

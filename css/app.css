@@ -611,6 +611,7 @@ html.reduce-motion .tv-tick-w span{animation:none;padding-left:8px}
   body.tv-mode .tvp-screen .tv-tick{font-size:clamp(11px,3.9cqh,16px)}
   body.tv-mode .tvp-screen .tv-card{font-size:clamp(13px,4.8cqh,21px)}
   body.tv-mode .tvp-screen .tv-card{bottom:26%}
+  body.tv-mode .tvp-screen .tv-card.sponsor{bottom:0}
   body.tv-mode .tv-roll{bottom:40%}
   body.tv-mode .tvp-ctrl{left:auto;top:0;right:0;bottom:0;width:calc(64px + env(safe-area-inset-right, 0px));z-index:41;flex-direction:column;justify-content:center;
     gap:6px;padding:6px env(safe-area-inset-right, 0px) 6px 0}
@@ -707,3 +708,66 @@ html.reduce-motion .tq-b{transition:none}
 .tv-quiz .tq-list li i{font-style:normal;display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:#fff;color:#222;flex:none;font-size:.85em}
 .tv-quiz .tq-list .tq-blue{background:#1f5fd1}.tv-quiz .tq-list .tq-red{background:#cf3434}.tv-quiz .tq-list .tq-green{background:#23893f}.tv-quiz .tq-list .tq-yellow{background:#e8b81f;color:#222}
 .tv-quiz.done .tq-list{display:none}.tv-quiz .tq-p{font-size:.98em}
+
+/* ==== 0.7.3 台本の第2段（format 3）：中継・街の声2人・運勢ランキング・提供・交通情報・相場・年代の幅 ==== */
+/* 中継の枠：右上に赤い「中継」、その下に地名 */
+.tv-live{display:flex;flex-direction:column;align-items:flex-end;gap:2px;max-width:100%}
+.tv-live[hidden]{display:none}
+.tv-live b{background:#c0281f;color:#fff;font-weight:800;letter-spacing:.2em;padding:0 .45em 0 .65em;border-radius:3px;line-height:1.5;
+  font-size:13px;font-size:clamp(12px,3.8cqw,21px);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.tv-live b::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:#fff;margin-right:.35em;vertical-align:.12em;animation:liveDot 1.2s ease-in-out infinite}
+.tv-live span{background:rgba(255,255,255,.95);color:var(--c-text);font-weight:700;border-radius:3px;padding:0 .5em;line-height:1.55;max-width:100%;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-size:clamp(11px,3.3cqw,17px);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.tv-live span:empty{display:none}
+@keyframes liveDot{50%{opacity:.25}}
+.tvp-screen.is-live::after{content:"";position:absolute;inset:0;z-index:6;border:3px solid rgba(192,40,31,.75);pointer-events:none;border-radius:inherit}
+.sl-live{color:#a3231b}
+.sl-live i{font-style:normal;background:#c0281f;color:#fff;padding:0 .4em;border-radius:2px;font-size:11px;letter-spacing:.1em}
+.sl-rep .sl-t{border-left:3px solid #e3a39d;padding-left:8px}
+.sl-g2 .sl-t{border-left-color:#d8c79a}
+.sl-rk{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;background:#d9a441;color:#fff;padding:0 .45em;border-radius:3px}
+/* 街の声の2人目：名前の枠の色と、シルエットの形・向きを変える */
+.tv-spk.g2{border-left-color:#a5651a}
+.tv-sil .sil2{display:none}
+.tv-sil.alt{transform:scaleX(-1);right:auto;left:6%}
+.tv-sil.alt .sil2{display:inline}
+/* 運勢ランキング */
+.tvp-screen .tv-card.fortune.rk{inset:21% 3% 11%;padding:5px 8px;gap:3px;justify-content:flex-start}
+.tv-card .tc-rk{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:3px;flex:1 1 auto;min-height:0;text-align:left}
+.tv-card .tc-rk li{display:grid;grid-template-columns:3em 1fr;column-gap:6px;align-items:center;padding:1px 6px;border-radius:4px;background:rgba(217,164,65,.12);
+  line-height:1.25;transition:background .3s,transform .3s}
+.tv-card .tc-rk li em{grid-row:span 2;font-style:normal;font-weight:800;text-align:center;color:#a5651a;font-size:1em}
+.tv-card .tc-rk li b{font-size:1em!important;line-height:1.3}
+.tv-card .tc-rk li small{font-size:.74em!important;line-height:1.3;opacity:.85}
+.tv-card .tc-rk li.on{background:#d9a441;color:#fff;transform:scale(1.02)}
+.tv-card .tc-rk li.on em{color:#fff}
+.tv-card .tc-lk{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%;border-radius:4px;padding:1px 4px;transition:background .3s}
+.tv-card .tc-lk.on{background:rgba(217,164,65,.28)}
+.tv-card .tc-lk .tc-f b{font-size:.95em!important}
+.tv-card .tc-lk .tc-f small{font-size:.7em!important}
+@container (max-height: 260px){.tv-card .tc-rk li small,.tv-card .tc-lk .tc-f small{display:none}}
+html.reduce-motion .tv-card .tc-rk li.on{transform:none}
+/* 提供：白地に黒い文字の、静かなカード（CMとは違う見た目） */
+.tvp-screen .tv-card.sponsor{inset:0;border-radius:0;border:0;box-shadow:none;background:#fbfaf7;color:#1b1b1b;gap:.4em;font-family:var(--font)}
+.tv-card.sponsor .tc-k{background:none;color:#555;border:1px solid #999;letter-spacing:.5em;padding:0 .3em 0 .8em;font-weight:600}
+.tv-card .tc-sp{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35em;align-items:center}
+.tv-card .tc-sp li{font-size:1.15em;font-weight:600;letter-spacing:.08em;line-height:1.35}
+/* きょうの相場：掲示板ふうのカード */
+.tvp-screen .tv-card.market{inset:24% 10% 22%;background:#13261d;border:3px solid #6b5a2e;color:#f3e7b4;border-radius:6px;
+  box-shadow:inset 0 0 0 2px #0a1510,0 4px 16px rgba(0,0,0,.3)}
+.tv-card.market .tc-k{background:#6b5a2e;color:#fff}
+.tv-card.market .tc-mk{color:#ffd65a;letter-spacing:.04em;font-family:"Helvetica Neue",Arial,var(--font)}
+.tv-card.market .tc-mp{font-size:.9em;opacity:.9}
+/* 交通情報の帯（下のテロップの上に積む） */
+.tv-band{align-self:flex-start;display:flex;align-items:stretch;margin:0 var(--pad) 3px;max-width:calc(100% - var(--pad) * 2);font-weight:700;line-height:1.55;
+  font-size:12px;font-size:clamp(11px,3.4cqw,18px);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.tv-band[hidden]{display:none}
+.tv-band b{background:repeating-linear-gradient(135deg,#f2b632 0 8px,#e0a21c 8px 16px);color:#1b1b1b;padding:0 .6em;letter-spacing:.12em}
+.tv-band span{background:#1b1b1b;color:#fff;padding:0 .6em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tv-band span:empty{display:none}
+/* 年代の幅（「630年代から640年代」）は小さめに */
+.tv-clock.ck-long{font-size:11px;font-size:clamp(10px,3.1cqw,18px)}
+.tv-clock.ck-long .ck-v b{font-size:1.45em}
+.seg-sponsor .seg-h,.seg-traffic .seg-h,.seg-market .seg-h{color:#5a4a1e;border-color:#b79a52}
+.seg-sponsor .sl-t{color:#555}
+.tvp-screen.is-quiz .tv-live,.tvp-screen.is-quiz .tv-band{display:none!important}

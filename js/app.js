@@ -3,7 +3,7 @@
 
 import { studioSvg } from './studio.js';
 
-const APP_VERSION = '0.7.2';
+const APP_VERSION = '0.7.3';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -87,6 +87,7 @@ const sound = {
     const S = {
       opening: { n: [['G4', 0, .45], ['C5', .13, .45], ['E5', .26, .45], ['G5', .39, .5], ['C6', .56, 1.1], ['E5', .56, 1.1], ['G5', .56, 1.1]], len: 1.2 },
       corner: { n: [['E6', 0, .22], ['A5', .1, .45]], len: .45 },
+      cornerShort: { n: [['A5', 0, .2]], len: .22 },
       cmIn: { n: [['C6', 0, .16], ['D6', .09, .16], ['G5', .18, .16], ['E6', .3, .45]], len: .6, tri: true },
       cmOut: { n: [['E6', 0, .16], ['G5', .09, .16], ['D6', .18, .16], ['C6', .3, .45]], len: .55, tri: true },
       ending: { n: [['C6', 0, .45], ['G5', .2, .45], ['E5', .4, .45], ['C5', .62, 1.3], ['E5', .62, 1.3], ['G4', .62, 1.3]], len: 1.3 },
@@ -1171,7 +1172,8 @@ function mapLayers(m, era, vb) {
 }
 
 /* ---- 再生 ---- */
-const VOICE = { list: [], anchor: null, cm: null, guest: null };
+// 声の役：anchor（キャスター）・cm・guest（街の声1人目）・guest2（2人目）・reporter（中継の記者）
+const VOICE = { list: [], anchor: null, cm: null, guest: null, guest2: null, reporter: null };
 function pickVoices() {
   if (!('speechSynthesis' in window)) return;
   const ja = speechSynthesis.getVoices().filter(v => /^ja/i.test(v.lang));
@@ -1179,6 +1181,21 @@ function pickVoices() {
   VOICE.anchor = ja.find(v => /kyoko|o-ren|nanami|haruka/i.test(v.name)) || ja[0] || null;
   VOICE.cm = ja.find(v => v !== VOICE.anchor) || VOICE.anchor;
   VOICE.guest = ja.find(v => v !== VOICE.anchor && v !== VOICE.cm) || VOICE.cm || VOICE.anchor;
+  const used = [VOICE.anchor, VOICE.cm, VOICE.guest];
+  VOICE.reporter = ja.find(v => !used.includes(v)) || VOICE.anchor;
+  VOICE.guest2 = ja.find(v => !used.includes(v) && v !== VOICE.reporter) || VOICE.guest;
+}
+// 端末の声が足りず同じ声になるときは、高さと速さで聞き分けられるようにする
+function voiceTune(role) {
+  const v = VOICE[role] || VOICE.anchor, t = { voice: v, pitch: 1, rate: 1 };
+  if (role === 'cm' && v === VOICE.anchor) t.pitch = 1.25;
+  if (role === 'guest' && v === VOICE.anchor) t.pitch = 0.8;
+  if (role === 'guest2') {
+    if (v === VOICE.guest) t.pitch = VOICE.guest === VOICE.anchor ? 1.3 : 1.25;
+    else if (v === VOICE.anchor) t.pitch = 1.3;
+  }
+  if (role === 'reporter' && v === VOICE.anchor) { t.pitch = 1.12; t.rate = 1.07; }
+  return t;
 }
 if ('speechSynthesis' in window) { pickVoices(); speechSynthesis.onvoiceschanged = pickVoices; }
 
@@ -1196,7 +1213,14 @@ async function viewEpisode(no) {
   setTicker(''); setClock(`第${no}回`, ' ' + (ep.type === 'special' ? '特集' : '放送中'));
   // 文を一列に並べる
   const lines = [];
-  ep.segments.forEach((s, si) => s.lines.forEach((l, li) => lines.push({ ...l, si, li, voice: l.speaker ? 'guest' : (l.voice || s.voice || 'anchor') })));
+  // 街の声が2人（肩書きが違う）の区切りは、2人目を別の声に。中継の記者も別の声
+  ep.segments.forEach((s, si) => {
+    const who = [...new Set(s.lines.filter(l => l.speaker).map(l => l.speaker.title))];
+    s.lines.forEach((l, li) => {
+      const gi = l.speaker ? Math.max(0, who.indexOf(l.speaker.title)) : -1;
+      lines.push({ ...l, si, li, gi, voice: l.reporter ? 'reporter' : l.speaker ? (gi === 1 ? 'guest2' : 'guest') : (l.voice || s.voice || 'anchor') });
+    });
+  });
   const IMG = (TV.images ||= await fetch('data/images.json').then(r => r.json()).then(j => j.items || {}).catch(() => ({})));
   // 写真（data/photos.json）と場面の絵（data/scenes.json ＋ js/scenes.js）。どちらも無くても動く
   const loadItems = path => fetch(path).then(r => r.ok ? r.json() : {}).then(j => (j && j.items) || {}).catch(() => ({}));
@@ -1206,7 +1230,9 @@ async function viewEpisode(no) {
   const photoOf = (s, si) => { const p = PH[`${no}-${si}`]; return p && p.file ? p : (s.photo || null); };
   // エンディングで流す「取材協力」（その回の資料。重複は1回）
   const rollItems = [...new Set(ep.segments.flatMap(s => s.sources || []).map(id => srcAll[id]).filter(Boolean).map(x => `${x.site}「${x.title}」`))];
-  const epClock = (ep.dateLabel || '').replace(/の世界$/, '').replace(/^紀元前/, '前').replace(/^西暦/, '');
+  // 年代に幅がある回（format 3 の span）は、dateLabel の代わりに幅の言い方を出す
+  const epDate = ep.span ? `${ep.span}の世界` : (ep.dateLabel || '');
+  const epClock = ep.span ? ep.span.replace(/紀元前/g, '前') : (ep.dateLabel || '').replace(/の世界$/, '').replace(/^紀元前/, '前').replace(/^西暦/, '');
   const stBadge = meta.status && meta.status !== '確認済み' ? statusBadge(meta.status) : '';
   // ---- 画面の中のクイズ：問題の一覧（gate＝その文を読み終えたところで出す） ----
   const QS = [];
@@ -1230,8 +1256,11 @@ async function viewEpisode(no) {
   const quizHtml = (s, si) => s.kind === 'quiz' ? '' : s.kind === 'quiztime' ? `<ol class="qt">${s.quizIds.map((id, k) => { const q = findQuiz(id); if (!q) return ''; return `<li class="qt-q" data-qid="${esc(id)}" data-key="t-${si}-${k}"><p class="qt-p">${k + 1}．${esc(q.prompt)}</p><div class="qt-c">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}">${esc(c)}</button>`).join('')}</div><p class="qt-x" hidden></p></li>`; }).join('')}</ol>` : '';
   const lineHtml = (l, s) => {
     const qi = s.kind === 'quiz' ? (s.questions || []).findIndex(q => q.line === l.li + 1) : -1, q = qi >= 0 ? s.questions[qi] : null;
-    const who = l.speaker ? `<span class="sl-who">${esc(l.speaker.title)}${l.speaker.place ? `（${esc(l.speaker.place)}）` : ''}<small>架空のインタビュー</small></span>` : '';
-    return `<p class="sl${l.speaker ? ' sl-guest' : ''}" data-n="${l.n}" tabindex="-1"><span class="sl-n">${l.n}</span><span class="sl-t">${who}${esc(l.text)}</span></p>` +
+    const who = l.reporter ? `<span class="sl-who sl-live"><i>中継</i>${l.reporter.place ? `（${esc(l.reporter.place)}）` : ''}</span>`
+      : l.speaker ? `<span class="sl-who">${esc(l.speaker.title)}${l.speaker.place ? `（${esc(l.speaker.place)}）` : ''}<small>架空のインタビュー</small></span>`
+      : l.rank ? `<span class="sl-rk">${esc(l.rank)}位</span>` : '';
+    const cls = l.reporter ? ' sl-rep' : l.speaker ? ` sl-guest${l.gi === 1 ? ' sl-g2' : ''}` : '';
+    return `<p class="sl${cls}" data-n="${l.n}" tabindex="-1"><span class="sl-n">${l.n}</span><span class="sl-t">${who}${esc(l.text)}</span></p>` +
       (q ? `<div class="pq" data-n="${l.n}" data-key="p-${l.si}-${qi}">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}" data-ans="${q.answer}">${esc(c)}</button>`).join('')}<p class="qt-x" hidden>${esc(q.explain || '')}</p></div>` : '');
   };
   const segHtml = ep.segments.map((s, si) => {
@@ -1257,10 +1286,11 @@ async function viewEpisode(no) {
       <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
       <div class="tv-card" id="tvCard" hidden></div>
       <div class="tv-quiz" id="tvQ" hidden role="group" aria-labelledby="tvQp"><span class="tq-k" id="tvQk"></span><p class="tq-p" id="tvQp" aria-live="polite"></p><ol class="tq-list" id="tvQl" aria-hidden="true"></ol><p class="tq-r" id="tvQr" aria-live="polite" hidden></p></div>
-      <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><circle cx="50" cy="36" r="21"/><path d="M8 122c0-32 19-52 42-52s42 20 42 52z"/></svg>
+      <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><circle cx="50" cy="36" r="21"/><path d="M8 122c0-32 19-52 42-52s42 20 42 52z"/><path class="sil2" d="M24 30c2-17 14-24 26-24s26 7 28 22c-10-6-44-6-54 2z"/></svg>
       <div class="tv-tl"><div class="tv-clock" id="tvEra"><span class="ck-w" id="tvEraV"></span></div><div class="tv-place" id="tvPlace" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span id="tvPlaceT"></span></div></div>
-      <div class="tv-tr"><div class="tv-seg" id="tvSeg"></div><span class="tv-imgtag" id="tvImgTag" hidden></span><small class="tv-imgcr" id="tvImgCr" hidden></small></div>
+      <div class="tv-tr"><div class="tv-seg" id="tvSeg"></div><div class="tv-live" id="tvLive" hidden><b>中継</b><span id="tvLiveP"></span></div><span class="tv-imgtag" id="tvImgTag" hidden></span><small class="tv-imgcr" id="tvImgCr" hidden></small></div>
       <div class="tv-bot">
+        <div class="tv-band" id="tvBand" hidden><b>交通情報</b><span id="tvBandT"></span></div>
         <div class="tv-spk" id="tvSpk" hidden><b id="tvSpkName"></b><small>架空のインタビューです</small></div>
         <div class="tv-lower" id="tvLower"><span class="tv-tag" id="tvTag"></span><span class="tv-label" id="tvTelop"></span></div>
         <div class="tv-sub" id="tvSub"></div>
@@ -1269,7 +1299,7 @@ async function viewEpisode(no) {
     </div></div>
     <div class="tvq-pad" id="tvQpad" hidden><div class="tq-c" id="tvQc"></div><div class="tq-a"><button type="button" class="tq-skip" id="tvQskip">答えを見る</button><button type="button" class="tq-next" id="tvQnext" hidden>つぎへ ›</button></div></div>
     <div class="tvp-script" id="scr">
-      <div class="tvp-head"><span class="tvp-no">第${no}回${ep.type === 'special' ? '　特集' : ''}</span><span class="tvp-d">${esc(ep.dateLabel)}</span>${stBadge}</div>
+      <div class="tvp-head"><span class="tvp-no">第${no}回${ep.type === 'special' ? '　特集' : ''}</span><span class="tvp-d">${esc(epDate)}</span>${stBadge}</div>
       ${ep.title ? `<h1 class="tvp-title">${esc(ep.title)}</h1>` : ''}
       ${segHtml}
       <div class="tvp-end" id="tvEnd" hidden></div>
@@ -1308,7 +1338,7 @@ async function viewEpisode(no) {
     raf = requestAnimationFrame(tick);
   };
   new ResizeObserver(() => { if (tvs.clientWidth > 1 && tvs.clientHeight > 1) setVB(fitAspect(curView, aspect())); }).observe(tvs);
-  const SEGNAME = { opening: 'オープニング', recap: '前回のおさらい', top: 'トップニュース', local: '各地のニュース', bulletin: 'ニュース速報', cm: 'CM', link: '解説　つながり', japan: 'そのころ日本では', quiz: 'プレゼントクイズ', fortune: 'きょうの運勢', preview: '明日の予告', special: '特集', review: '今週の振り返り', quiztime: 'クイズ大会' };
+  const SEGNAME = { opening: 'オープニング', recap: '前回のおさらい', top: 'トップニュース', local: '各地のニュース', bulletin: 'ニュース速報', cm: 'CM', link: '解説　つながり', japan: 'そのころ日本では', quiz: 'プレゼントクイズ', fortune: 'きょうの運勢', preview: '明日の予告', special: '特集', review: '今週の振り返り', quiztime: 'クイズ大会', sponsor: '提供', traffic: '交易路の交通情報', market: 'きょうの相場' };
   const NEWSK = new Set(['top', 'local', 'bulletin', 'japan', 'special']);
   const imgOK = {};
   const tryImg = (src) => imgOK[src] ??= new Promise(res => { const im = new Image(); im.onload = () => res(im.naturalWidth > 0); im.onerror = () => res(false); im.src = src; });
@@ -1317,7 +1347,7 @@ async function viewEpisode(no) {
       const n = ep.segments[k];
       if (n.kind === 'bulletin') continue; // 速報は予告しない
       if (NEWSK.has(n.kind)) return `次のニュース　${n.telop || ''}`;
-      if (n.kind === 'cm') continue;
+      if (n.kind === 'cm' || n.kind === 'sponsor') continue; // 提供は予告しない
       return `このあと　${SEGNAME[n.kind] || n.title || ''}${n.kind === 'link' && n.telop ? '：' + n.telop : ''}`;
     }
     return 'このあと　また明日';
@@ -1363,6 +1393,7 @@ async function viewEpisode(no) {
   const setEra = t => {
     if (t === clockCur) return;
     const first = clockCur === null; clockCur = t;
+    $id('tvEra').classList.toggle('ck-long', textEm(t) > 11); // 「630年代から640年代」のような幅の言い方は小さめに
     const box = $id('tvEraV'), nv = document.createElement('span');
     nv.className = 'ck-v'; nv.innerHTML = esc(t).replace(/\d[\d,]*/g, d => `<b>${d}</b>`);
     if (first || motionReduced()) { box.replaceChildren(nv); return; }
@@ -1370,10 +1401,12 @@ async function viewEpisode(no) {
     nv.classList.add('in'); box.appendChild(nv);
   };
   // ---- 下の2段のテロップ（小見出し＋大見出し） ----
-  const SMALL = { opening: 'きょうの放送', recap: '前回のおさらい', link: '解説', preview: '明日の予告', review: '今週の振り返り', quiz: 'プレゼントクイズ', quiztime: 'クイズ大会', fortune: 'きょうの運勢', cm: 'CM' };
+  const MINI = { traffic: '交通情報', market: '相場' };
+  const SMALL = { sponsor: '提供', opening: 'きょうの放送', recap: '前回のおさらい', link: '解説', preview: '明日の予告', review: '今週の振り返り', quiz: 'プレゼントクイズ', quiztime: 'クイズ大会', fortune: 'きょうの運勢', cm: 'CM' };
   const smallOf = s => {
     if (s.kind === 'bulletin') return ['速報', s.yearLabel].filter(Boolean).join('　');
     if (NEWSK.has(s.kind)) return [s.region ? region(s.region).name : SEGNAME[s.kind], s.yearLabel].filter(Boolean).join('　');
+    if (MINI[s.kind]) return [MINI[s.kind], s.yearLabel].filter(Boolean).join('　');
     return SMALL[s.kind] || '';
   };
   const setLower = s => {
@@ -1400,6 +1433,19 @@ async function viewEpisode(no) {
     }
     if (s.kind === 'cm') { const p = photoOf(s, si); return cmCard(s, p && (p.src || p.file) ? { ...p, type: 'photo', src: p.src || p.file } : null); }
     if (s.kind === 'quiz' || s.kind === 'quiztime') return ['tv-card quiz', `<span class="tc-k">${s.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}</span><b>問題が出たら、4色のボタンで答えてください</b>`];
+    if (s.kind === 'sponsor') {
+      const L = (s.sponsors || []).filter(Boolean);
+      return ['tv-card sponsor', `<span class="tc-k">提供</span>${L.length ? `<ul class="tc-sp">${L.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}`];
+    }
+    if (s.kind === 'market') {
+      const pl = s.place && s.place.name;
+      return ['tv-card market', `<span class="tc-k">きょうの相場</span><b class="tc-mk">${esc(s.telop || s.title || '')}</b>${pl || s.yearLabel ? `<span class="tc-mp">${esc([pl, s.yearLabel].filter(Boolean).join('　'))}</span>` : ''}`];
+    }
+    if (s.kind === 'fortune' && s.fortune && Array.isArray(s.fortune.ranking) && s.fortune.ranking.length) {
+      const f = s.fortune, R = f.ranking.slice().sort((a, b) => (+a.rank || 0) - (+b.rank || 0));
+      const lucky = f.item || f.place ? `<div class="tc-lk">${f.item ? `<span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b>${f.itemWhy ? `<small>${esc(f.itemWhy)}</small>` : ''}</span>` : ''}${f.place ? `<span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b>${f.placeWhy ? `<small>${esc(f.placeWhy)}</small>` : ''}</span>` : ''}</div>` : '';
+      return ['tv-card fortune rk', `<span class="tc-k">きょうの運勢ランキング</span><small class="tc-play">遊びのコーナーです</small><ol class="tc-rk">${R.map(r => `<li data-rank="${esc(r.rank)}"><em>${esc(r.rank)}位</em><b>${esc(r.who)}</b><small>${esc(r.why || '')}</small></li>`).join('')}</ol>${lucky}`];
+    }
     if (s.kind === 'fortune' && s.fortune && s.fortune.types) { return ['tv-card fortune bt', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><div class="tc-btg">` + s.fortune.types.map(t => `<span class="tc-bt"><em>${esc(t.type)}型</em><b>${esc(t.luck)}</b><small>アイテム：${esc(t.item)}／プレイス：${esc(t.place)}</small><small class="tc-why">${esc(t.why)}</small></span>`).join('') + '</div>']; }
     if (s.kind === 'fortune' && s.fortune) { const f = s.fortune; return ['tv-card fortune', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b><small>${esc(f.itemWhy || '')}</small></span><span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b><small>${esc(f.placeWhy || '')}</small></span>`]; }
     return null;
@@ -1419,6 +1465,8 @@ async function viewEpisode(no) {
     setLower(s);
     $id('tvTickT').textContent = nextLabel(si);
     $id('tvNews').hidden = s.kind !== 'bulletin';
+    // 交易路の交通情報は、地図の上に「交通情報」の帯
+    $id('tvBand').hidden = s.kind !== 'traffic'; $id('tvBandT').textContent = s.kind === 'traffic' ? ((s.place && s.place.name) || s.telop || '') : '';
     tvs.classList.toggle('is-bul', s.kind === 'bulletin');
     low.classList.toggle('news', s.kind === 'bulletin'); low.classList.toggle('big', NEWSK.has(s.kind)); low.classList.remove('in'); void low.offsetWidth; low.classList.add('in');
     setEra(s.yearLabel || epClock);
@@ -1444,8 +1492,10 @@ async function viewEpisode(no) {
     if (player.playing) {
       if (s.kind === 'bulletin') { sound.bulletin(); lead = 1.4; }
       else if (s.kind === 'opening') lead = sound.bgmStart();
+      else if (s.kind === 'sponsor') lead = 0; // 提供は静かに（CMの入りの音は、このあとのCMで鳴る）
       else if (s.kind === 'cm' && lastKind !== 'cm') lead = sound.jingle('cmIn');
       else if (s.kind !== 'cm' && lastKind === 'cm') lead = sound.jingle('cmOut');
+      else if (MINI[s.kind]) lead = sound.jingle('cornerShort');
       else if (s.kind !== 'cm') lead = sound.jingle('corner');
     }
     lastKind = s.kind;
@@ -1467,14 +1517,31 @@ async function viewEpisode(no) {
     curLi = L.li;
     const lead = showSeg(L.si);
     const s = ep.segments[L.si];
-    if (L.li >= 2) hideVisual();
+    // 中継の間は、その区切りの写真・絵・場面の絵を出したままにする
+    if (L.reporter) {
+      if (s.kind !== 'link') studio.classList.remove('on');
+      if (!im.classList.contains('on')) visualOf(s, L.si).then(v => { if (v && curSeg === L.si && lines[player.i] === L && !im.classList.contains('on')) showVisual(v); });
+    } else if (L.li >= 2) hideVisual();
     if (s.kind === 'link') studio.classList.toggle('on', L.li < 1);
     if (s.kind === 'opening') setCard(L.li >= 2 ? segCard : null);
     // 横向きの全画面で出す字幕
-    $id('tvSub').textContent = (L.speaker ? `${L.speaker.title}：` : '') + L.text;
+    $id('tvSub').textContent = (L.reporter ? `中継${L.reporter.place ? '（' + L.reporter.place + '）' : ''}：` : L.speaker ? `${L.speaker.title}：` : '') + L.text;
     const spk = $id('tvSpk'), sil = $id('tvSil');
     if (L.speaker) { $id('tvSpkName').textContent = `${L.speaker.title}${L.speaker.place ? '（' + L.speaker.place + '）' : ''}`; spk.hidden = false; sil.hidden = false; }
     else { spk.hidden = true; sil.hidden = true; }
+    // 街の声の2人目は、名前の枠の色とシルエットの形・向きを変える
+    spk.classList.toggle('g2', L.gi === 1); sil.classList.toggle('alt', L.gi === 1);
+    // 中継の枠（右上に赤い「中継」、その下に地名）
+    const live = $id('tvLive');
+    if (L.reporter) { $id('tvLiveP').textContent = L.reporter.place || (s.place && s.place.name) || ''; live.hidden = false; }
+    else live.hidden = true;
+    tvs.classList.toggle('is-live', !!L.reporter);
+    // 運勢ランキング：読んでいる順位を強調。順位を読み終えたあとはラッキーアイテムとプレイスを強調
+    if (s.kind === 'fortune' && card.classList.contains('rk')) {
+      const segL = lines.filter(x => x.si === L.si), lastR = Math.max(-1, ...segL.filter(x => x.rank != null).map(x => x.li));
+      card.querySelectorAll('.tc-rk li').forEach(li => li.classList.toggle('on', L.rank != null && li.dataset.rank === String(L.rank)));
+      const lk = card.querySelector('.tc-lk'); if (lk) lk.classList.toggle('on', L.rank == null && lastR >= 0 && L.li > lastR);
+    }
     return lead;
   };
   // ---- 画面の中のクイズ（4色のボタン。答えるまで先へ進まない） ----
@@ -1583,10 +1650,10 @@ async function viewEpisode(no) {
         if (tk !== this.token) return;
         if (set.voiceMode === 'text' || !hasTTS) return byTimer();
         const u = new SpeechSynthesisUtterance(L.yomi.replace(/\s+/g, ''));
-        u.lang = 'ja-JP'; u.rate = this.rate();
-        const v = L.voice === 'cm' ? VOICE.cm : L.voice === 'guest' ? VOICE.guest : VOICE.anchor; if (v) u.voice = v;
-        if (L.voice === 'cm' && VOICE.cm === VOICE.anchor) u.pitch = 1.25;
-        if (L.voice === 'guest' && VOICE.guest === VOICE.anchor) u.pitch = 0.8;
+        const vt = voiceTune(VOICE[L.voice] !== undefined ? L.voice : 'anchor');
+        u.lang = 'ja-JP'; u.rate = this.rate() * vt.rate; if (vt.voice) u.voice = vt.voice;
+        if (vt.pitch !== 1) u.pitch = vt.pitch;
+        u.snqRole = L.voice; // 点検用（どの役の声で読んだか）
         u.onend = done;
         u.onerror = (e) => { if (tk === this.token && e.error !== 'interrupted' && e.error !== 'canceled') byTimer(); };
         const go = () => {

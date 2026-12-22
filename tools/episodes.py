@@ -99,7 +99,14 @@ def check(path, T=None, P=None, quiz_ids=None):
         if want == 'regular':
             k2 = ['local' if k == 'bulletin' else k for k in kinds]
             k2 = [k for i, k in enumerate(k2) if not (k == 'cm' and i > 0 and k2[i - 1] == 'cm')]
-            if k2 != (REGULAR2 if ep.get('format') == 2 else REGULAR): E.append(f'{tag} 構成が違う：{kinds}')
+            if ep.get('format') == 3:
+                k3 = [k for k in k2 if k not in ('traffic', 'market', 'sponsor')]
+                if k3 != REGULAR2: E.append(f'{tag} 構成が違う：{kinds}')
+                if kinds.count('sponsor') != 1 or kinds.index('sponsor') + 1 >= len(kinds) or kinds[kinds.index('sponsor') + 1] != 'cm': E.append(f'{tag} 提供（sponsor）はCMの直前に1つ')
+                mc = [i for i, k in enumerate(kinds) if k in ('traffic', 'market')]
+                if len(mc) > 1: E.append(f'{tag} 交通情報・相場は1回に1つまで')
+                if mc and not (kinds.index('top') < mc[0] < kinds.index('sponsor')): E.append(f'{tag} 交通情報・相場は各地のニュースのあと、提供の前')
+            elif k2 != (REGULAR2 if ep.get('format') == 2 else REGULAR): E.append(f'{tag} 構成が違う：{kinds}')
             pl = P.get(no, {})
             ev = [s.get('event') for s in ep['segments'] if s['kind'] in ('top', 'local', 'bulletin')]
             if pl and ev[:1] != [pl['top']]: E.append(f'{tag} トップの出来事が番組表（{pl["top"]}）と違う')
@@ -118,9 +125,10 @@ def check(path, T=None, P=None, quiz_ids=None):
         else:
             if kinds[0] != 'opening' or kinds[-1] != 'preview' or 'review' not in kinds or 'quiztime' not in kinds or kinds.count('special') < 2:
                 E.append(f'{tag} 特集の構成が違う：{kinds}')
-            if ep.get('format') == 2 and (kinds[-2:] != ['fortune', 'preview'] or kinds[-3] != 'quiztime'): E.append(f'{tag} 特集は クイズ大会→きょうの運勢→予告 の順')
+            if ep.get('format') in (2, 3) and (kinds[-2:] != ['fortune', 'preview'] or kinds[-3] != 'quiztime'): E.append(f'{tag} 特集は クイズ大会→きょうの運勢→予告 の順')
             if ep.get('title') != row['special']: W.append(f'{tag} title が番組表の特集の題（{row["special"]}）と違う')
-        if ep.get('format') == 2: check2(ep, tag, E, W, srcs)
+        if ep.get('format') in (2, 3): check2(ep, tag, E, W, srcs)
+        if ep.get('format') == 3: check3(ep, tag, E, W, srcs)
         n = 0; total = 0
         for s in ep['segments']:
             if not s.get('lines'): E.append(f'{tag} {s["kind"]} に lines がない')
@@ -162,6 +170,31 @@ def check(path, T=None, P=None, quiz_ids=None):
     return E, W
 
 IMG_REG = None
+def check3(ep, tag, E, W, srcs):
+    """第2段（format 3）の点検：中継・提供・交通情報と相場・年代の幅"""
+    segs = ep['segments']
+    for s in segs:
+        rp = [i for i, l in enumerate(s['lines']) if l.get('reporter')]
+        if rp:
+            if s['kind'] not in ('top', 'local', 'bulletin', 'japan', 'special'): E.append(f'{tag} {s["kind"]} に中継は入れない')
+            if rp[-1] - rp[0] + 1 != len(rp) or len(rp) > 3: E.append(f'{tag} {s["kind"]} の中継は1か所・3文まで')
+            if rp[0] == 0: E.append(f'{tag} {s["kind"]} の中継の前に、キャスターの振りの文を置く')
+            for i in rp:
+                if not s['lines'][i]['reporter'].get('place'): E.append(f'{tag} 中継の place がない')
+        if s['kind'] == 'sponsor':
+            sp = s.get('sponsors') or []
+            if not 2 <= len(sp) <= 3: E.append(f'{tag} 提供の名前は2〜3')
+            if len(s['lines']) != 1 or '提供' not in s['lines'][0]['text']: E.append(f'{tag} 提供の文は「…の提供でお送りします」の1文')
+        if s['kind'] in ('traffic', 'market'):
+            if not s.get('sources'): E.append(f'{tag} {s["kind"]} の資料（sources）がない')
+            for x in s.get('sources', []):
+                if x not in srcs: E.append(f'{tag} {s["kind"]} の資料 {x} がない')
+            if not s.get('status'): E.append(f'{tag} {s["kind"]} の status がない')
+            if not 2 <= len(s['lines']) <= 3: E.append(f'{tag} {s["kind"]} は2〜3文')
+    if ep.get('span'):
+        op = segs[0]
+        if not any(ep['span'] in l['text'] for l in op['lines'][:3]): E.append(f'{tag} オープニングで年代の幅（span）を言っていない')
+
 def check2(ep, tag, E, W, srcs):
     """新しい形（format 2）の点検"""
     global IMG_REG
@@ -179,7 +212,10 @@ def check2(ep, tag, E, W, srcs):
         sp = [i for i, l in enumerate(s['lines']) if l.get('speaker')]
         if sp:
             if s['kind'] not in NEWS: E.append(f'{tag} {s["kind"]} にインタビューは入れない')
-            if sp[-1] - sp[0] + 1 != len(sp) or len(sp) > 2: E.append(f'{tag} {s["kind"]} のインタビューは1か所・2文まで')
+            nsp = len({l['speaker'].get('title') for l in s['lines'] if l.get('speaker')})
+            if ep.get('format') == 3:
+                if nsp > 2 or len(sp) > 4: E.append(f'{tag} {s["kind"]} の街の声は2人・4文まで')
+            elif sp[-1] - sp[0] + 1 != len(sp) or len(sp) > 2: E.append(f'{tag} {s["kind"]} のインタビューは1か所・2文まで')
             if sp[0] == 0: E.append(f'{tag} {s["kind"]} のインタビューの前に、誰に聞いたかを言う文を置く')
             for i in sp:
                 if not s['lines'][i]['speaker'].get('title'): E.append(f'{tag} 話し手の title がない')
@@ -194,7 +230,15 @@ def check2(ep, tag, E, W, srcs):
             if s['kind'] not in ('cm', 'top', 'local', 'japan', 'special', 'bulletin'): E.append(f'{tag} 写真を付けられるのは CM とニュースの区切りだけ')
         if s['kind'] == 'fortune':
             f = s.get('fortune') or {}
-            if f.get('types'):
+            if ep.get('format') == 3:
+                rk = f.get('ranking') or []
+                if not 3 <= len(rk) <= 4 or [r.get('rank') for r in rk] != list(range(1, len(rk) + 1)): E.append(f'{tag} 運勢ランキングは1位から3〜4位まで')
+                for r in rk:
+                    if not r.get('who') or not r.get('why'): E.append(f'{tag} 運勢ランキングの who・why がない')
+                for k in ('item', 'itemWhy', 'place', 'placeWhy'):
+                    if not f.get(k): E.append(f'{tag} 運勢の fortune.{k} がない')
+                if sum(1 for l in s['lines'] if l.get('rank')) != len(rk): E.append(f'{tag} 運勢の各順位の文（rank）がそろっていない')
+            elif f.get('types'):
                 if [t.get('type') for t in f['types']] != ['A', 'B', 'O', 'AB']: E.append(f'{tag} 運勢の types は A・B・O・AB の順の4つ')
                 for t in f['types']:
                     for k in ('luck', 'item', 'place', 'why'):
