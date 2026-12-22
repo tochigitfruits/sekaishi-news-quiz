@@ -1,0 +1,702 @@
+{
+ "stage": "b3",
+ "events": [
+  {
+   "id": "e-b3-a",
+   "year": 316,
+   "yearLabel": "316年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "長安が陥落し、西晋が滅ぶ",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-b",
+   "year": 320,
+   "yearLabel": "320年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "チャンドラグプタ1世、グプタ朝を開く",
+   "place": {
+    "name": "パータリプトラ",
+    "lat": 25.61,
+    "lon": 85.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-c",
+   "year": 375,
+   "yearLabel": "375年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "西ゴート人が移動を始め、ゲルマン人の大移動へ",
+   "place": {
+    "name": "ドナウ川下流",
+    "lat": 44.2,
+    "lon": 28.0
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-d",
+   "year": 383,
+   "yearLabel": "383年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "淝水の戦い、前秦が東晋に敗れる",
+   "place": {
+    "name": "淝水（今の安徽省寿県付近）",
+    "lat": 32.58,
+    "lon": 116.78
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-e",
+   "year": 395,
+   "yearLabel": "395年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "テオドシウス帝が没し、ローマ帝国が東西に分かれる",
+   "place": {
+    "name": "ミラノ",
+    "lat": 45.46,
+    "lon": 9.19
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-f",
+   "year": 399,
+   "yearLabel": "399年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "法顕、経典を求めてインドへ旅立つ",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-g",
+   "year": 439,
+   "yearLabel": "439年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "北魏の太武帝、華北を統一",
+   "place": {
+    "name": "平城（今の大同）",
+    "lat": 40.08,
+    "lon": 113.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-h",
+   "year": 476,
+   "yearLabel": "476年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "オドアケルが皇帝を退位させ、西ローマ帝国が滅ぶ",
+   "place": {
+    "name": "ラヴェンナ",
+    "lat": 44.42,
+    "lon": 12.2
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-j",
+   "year": 485,
+   "yearLabel": "485年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "北魏、均田制を始める",
+   "place": {
+    "name": "平城（今の大同）",
+    "lat": 40.08,
+    "lon": 113.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b3-k",
+   "year": 494,
+   "yearLabel": "494年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "孝文帝、都を平城から洛陽へ移す",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-b3-a",
+   "year": 313,
+   "yearLabel": "313年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ミラノ勅令、キリスト教が公認される",
+   "place": {
+    "name": "ミラノ",
+    "lat": 45.46,
+    "lon": 9.19
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-b",
+   "year": 313,
+   "yearLabel": "313年ごろ",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "ソグド商人の手紙、中国の混乱を伝える",
+   "place": {
+    "name": "敦煌",
+    "lat": 40.14,
+    "lon": 94.66
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-c",
+   "year": 325,
+   "yearLabel": "325年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ニケーア公会議、アリウス派を異端に",
+   "place": {
+    "name": "ニケーア",
+    "lat": 40.43,
+    "lon": 29.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-d",
+   "year": 330,
+   "yearLabel": "330年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "コンスタンティノープルに都を移す",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-e",
+   "year": 340,
+   "yearLabel": "4世紀半ばごろ",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "アクスム王エザナ、キリスト教に改宗",
+   "place": {
+    "name": "アクスム",
+    "lat": 14.13,
+    "lon": 38.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-f",
+   "year": 378,
+   "yearLabel": "378年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "テオティワカンの勢力、マヤのティカルへ",
+   "place": {
+    "name": "ティカル",
+    "lat": 17.22,
+    "lon": -89.62
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-g",
+   "year": 378,
+   "yearLabel": "378年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ハドリアノープルの戦い、皇帝が戦死",
+   "place": {
+    "name": "ハドリアノープル",
+    "lat": 41.68,
+    "lon": 26.56
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-h",
+   "year": 392,
+   "yearLabel": "392年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "テオドシウス帝、キリスト教を国教に",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-i",
+   "year": 400,
+   "yearLabel": "4〜5世紀ごろ",
+   "region": "southeast-asia",
+   "field": "文化",
+   "headline": "東南アジアにインドの文字と宗教が広まる",
+   "place": {
+    "name": "オケオ（扶南）",
+    "lat": 10.2,
+    "lon": 105.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-j",
+   "year": 400,
+   "yearLabel": "4世紀ごろ",
+   "region": "africa",
+   "field": "社会",
+   "headline": "バントゥー系の人々、鉄と農耕を南へ広げる",
+   "place": {
+    "name": "リンポポ川流域",
+    "lat": -22.4,
+    "lon": 29.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-k",
+   "year": 431,
+   "yearLabel": "431年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "エフェソス公会議、ネストリウス派を異端に",
+   "place": {
+    "name": "エフェソス",
+    "lat": 37.94,
+    "lon": 27.34
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-l",
+   "year": 440,
+   "yearLabel": "5世紀前半ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "ナーランダー僧院が開かれる",
+   "place": {
+    "name": "ナーランダー",
+    "lat": 25.14,
+    "lon": 85.44
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-m",
+   "year": 484,
+   "yearLabel": "484年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "エフタル、ササン朝の王を破る",
+   "place": {
+    "name": "バルフ付近",
+    "lat": 36.76,
+    "lon": 66.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b3-n",
+   "year": 499,
+   "yearLabel": "499年",
+   "region": "south-asia",
+   "field": "科学技術",
+   "headline": "アーリヤバタ、天文学と数学の書を著す",
+   "place": {
+    "name": "パータリプトラ",
+    "lat": 25.61,
+    "lon": 85.14
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-b3-i",
+   "year": 478,
+   "yearLabel": "478年",
+   "headline": "倭王武、宋に上表文を送る",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-b3-a",
+   "year": 320,
+   "yearLabel": "4世紀前半ごろ",
+   "headline": "大和の王たちが大きな前方後円墳を築く",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-b",
+   "year": 330,
+   "yearLabel": "4世紀ごろ",
+   "headline": "古墳のまわりに埴輪が並べられる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-c",
+   "year": 369,
+   "yearLabel": "369年（銘文の年）",
+   "headline": "百済から倭王に七支刀が贈られる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-d",
+   "year": 391,
+   "yearLabel": "4世紀末",
+   "headline": "倭の軍、朝鮮半島で高句麗と戦う",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-e",
+   "year": 400,
+   "yearLabel": "4世紀末〜5世紀",
+   "headline": "渡来人が須恵器や鉄の技術を伝える",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-f",
+   "year": 421,
+   "yearLabel": "421年",
+   "headline": "倭王讃、宋に使いを送る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b3-g",
+   "year": 471,
+   "yearLabel": "471年（銘文の年）",
+   "headline": "稲荷山古墳の鉄剣に大王の名が刻まれる",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-b3-a",
+   "topic": "王羲之の書「蘭亭序」",
+   "region": "east-asia",
+   "yearLabel": "353年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-b",
+   "topic": "顧愷之の絵「女史箴図」",
+   "region": "east-asia",
+   "yearLabel": "4世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-c",
+   "topic": "コンスタンティヌスの凱旋門",
+   "region": "europe",
+   "yearLabel": "315年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-d",
+   "topic": "カタコンベの壁画（初期キリスト教美術）",
+   "region": "europe",
+   "yearLabel": "3〜4世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-e",
+   "topic": "アジャンター石窟の壁画",
+   "region": "south-asia",
+   "yearLabel": "5世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-f",
+   "topic": "カーリダーサの戯曲『シャクンタラー』",
+   "region": "south-asia",
+   "yearLabel": "4〜5世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b3-g",
+   "topic": "陶淵明の詩「帰去来辞」",
+   "region": "east-asia",
+   "yearLabel": "405年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b3-h",
+   "topic": "雲崗石窟の大仏",
+   "region": "east-asia",
+   "yearLabel": "460年〜",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-i",
+   "topic": "竜門石窟",
+   "region": "east-asia",
+   "yearLabel": "494年〜",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b3-j",
+   "topic": "アウグスティヌス『神の国』",
+   "region": "europe",
+   "yearLabel": "413〜426年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b3-k",
+   "topic": "デリーの鉄柱（さびにくい鉄）",
+   "region": "south-asia",
+   "yearLabel": "5世紀初めごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b3-m",
+   "topic": "祖沖之の円周率と大明暦",
+   "region": "east-asia",
+   "yearLabel": "5世紀後半",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 65,
+   "year": 316,
+   "dateLabel": "西暦316年ごろの世界",
+   "top": "e-b3-a",
+   "regional": [
+    "n-b3-a",
+    "n-b3-b"
+   ],
+   "japan": "j-b3-a",
+   "cm": [
+    "cm-b3-c"
+   ],
+   "bulletin": "n-b3-a",
+   "followUpOf": null,
+   "headlines": [
+    "長安陥落、西晋が滅ぶ",
+    "速報　キリスト教が公認",
+    "ソグド商人が混乱を伝える"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 66,
+   "year": 325,
+   "dateLabel": "西暦325年ごろの世界",
+   "top": "n-b3-c",
+   "regional": [
+    "e-b3-b",
+    "n-b3-d"
+   ],
+   "japan": "j-b3-b",
+   "cm": [
+    "cm-b3-d"
+   ],
+   "bulletin": null,
+   "followUpOf": "n-b3-a",
+   "headlines": [
+    "続報　ニケーア公会議開く",
+    "グプタ朝が興る",
+    "コンスタンティノープルへ遷都"
+   ],
+   "preview": "明日は、中米のマヤで起きた大きな変化をお伝えします"
+  },
+  {
+   "no": 67,
+   "year": 378,
+   "dateLabel": "西暦378年ごろの世界",
+   "top": "n-b3-f",
+   "regional": [
+    "e-b3-c",
+    "n-b3-e"
+   ],
+   "japan": "j-b3-c",
+   "cm": [
+    "cm-b3-a"
+   ],
+   "bulletin": "e-b3-c",
+   "followUpOf": null,
+   "headlines": [
+    "テオティワカン勢力がティカルへ",
+    "速報　ゲルマン人が移動開始",
+    "アクスム王がキリスト教に改宗"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 68,
+   "year": 378,
+   "dateLabel": "西暦378年ごろの世界",
+   "top": "n-b3-g",
+   "regional": [
+    "e-b3-d",
+    "n-b3-i"
+   ],
+   "japan": "j-b3-d",
+   "cm": [
+    "cm-b3-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b3-c",
+   "headlines": [
+    "続報　ローマ皇帝が戦死",
+    "淝水の戦い、前秦が敗れる",
+    "東南アジアにインド文化"
+   ],
+   "preview": "明日は、キリスト教がローマの国教になる知らせをお伝えします"
+  },
+  {
+   "no": 69,
+   "year": 392,
+   "dateLabel": "西暦392年ごろの世界",
+   "top": "n-b3-h",
+   "regional": [
+    "e-b3-f",
+    "n-b3-j"
+   ],
+   "japan": "j-b3-e",
+   "cm": [
+    "cm-b3-f",
+    "cm-b3-k"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "キリスト教がローマの国教に",
+    "法顕がインドへ旅立つ",
+    "バントゥー系の人々が南へ"
+   ],
+   "preview": "明日は特集番組をお送りします"
+  },
+  {
+   "no": 71,
+   "year": 395,
+   "dateLabel": "西暦395年ごろの世界",
+   "top": "e-b3-e",
+   "regional": [
+    "e-b3-g",
+    "n-b3-k"
+   ],
+   "japan": "j-b3-f",
+   "cm": [
+    "cm-b3-g",
+    "cm-b3-j"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ローマ帝国が東西に分かれる",
+    "北魏が華北を統一",
+    "ネストリウス派が異端に"
+   ],
+   "preview": "明日は、西ローマ帝国の最後をお伝えします"
+  },
+  {
+   "no": 72,
+   "year": 476,
+   "dateLabel": "西暦476年ごろの世界",
+   "top": "e-b3-h",
+   "regional": [
+    "e-b3-j",
+    "n-b3-l"
+   ],
+   "japan": "j-b3-g",
+   "cm": [
+    "cm-b3-h",
+    "cm-b3-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "西ローマ帝国が滅ぶ",
+    "北魏が均田制を始める",
+    "ナーランダー僧院が開かれる"
+   ],
+   "preview": "明日は、北魏の都が洛陽へ移る知らせをお伝えします"
+  },
+  {
+   "no": 73,
+   "year": 494,
+   "dateLabel": "西暦494年ごろの世界",
+   "top": "e-b3-k",
+   "regional": [
+    "n-b3-n",
+    "n-b3-m"
+   ],
+   "japan": "e-b3-i",
+   "cm": [
+    "cm-b3-m",
+    "cm-b3-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "北魏、都を洛陽へ移す",
+    "アーリヤバタの天文学",
+    "エフタルがササン朝を破る"
+   ],
+   "preview": "明日は、ビザンツ帝国の新しい皇帝の話題をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "ゲルマン人の大移動とローマの分裂",
+   "theme": "フン人に押された西ゴート人の移動からハドリアノープルの戦い、帝国の東西分裂、西ローマの滅亡までをつなげて見る",
+   "events": [
+    "e-b3-c",
+    "n-b3-g",
+    "e-b3-e",
+    "e-b3-h",
+    "n-b3-m"
+   ]
+  },
+  {
+   "title": "キリスト教と仏教、帝国の宗教へ",
+   "theme": "ミラノ勅令から国教化、公会議での教義の争い、アクスムへの広がりと、法顕やナーランダーに見る仏教の学びを比べる",
+   "events": [
+    "n-b3-a",
+    "n-b3-c",
+    "n-b3-h",
+    "n-b3-k",
+    "n-b3-e",
+    "e-b3-f",
+    "n-b3-l"
+   ]
+  }
+ ],
+ "notes": "n-b3-b ソグド語の古代書簡は313〜314年ごろとされ、西晋の洛陽の荒廃を記す。n-b3-e エザナ王の改宗は330年代〜350年ごろで諸説。n-b3-f 378年1月、テオティワカンから来たシヤフ・カックがティカルに入ったとされる（マヤ碑文の解読による）。n-b3-h 380年のテッサロニキ勅令で正統派を国の信仰とし、392年に異教の祭儀を全面的に禁じた。国教化を380年とする資料もある。n-b3-i, n-b3-j は年代の幅が大きく、おおよその年を置いた。n-b3-l ナーランダーの創建はクマーラグプタ1世（415〜455年ごろ）の時代とされる。n-b3-m ペーローズ1世がエフタルとの戦いで戦死したのは484年。j-b3-c 七支刀の銘の年（泰和4年）を369年とする説による。j-b3-d 好太王碑（414年建立）は391年以降の倭との戦いを記す。j-b3-g 稲荷山鉄剣の辛亥年は471年説が有力。アッティラのフン人（451年カタラウヌムの戦い）は候補から外した。特集で触れる。"
+}

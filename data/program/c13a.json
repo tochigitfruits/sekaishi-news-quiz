@@ -1,0 +1,685 @@
+{
+ "stage": "c13a",
+ "events": [
+  {
+   "id": "e-chinggis",
+   "year": 1206,
+   "yearLabel": "1206年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "テムジン、チンギス=ハンとなる",
+   "place": {
+    "name": "オノン川流域",
+    "lat": 48.8,
+    "lon": 110.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-delhi",
+   "year": 1206,
+   "yearLabel": "1206年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "アイバク、北インドに奴隷王朝を開く",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-magna",
+   "year": 1215,
+   "yearLabel": "1215年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "イギリス王、大憲章を認める",
+   "place": {
+    "name": "ラニーミード",
+    "lat": 51.44,
+    "lon": -0.56
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-khwarazm",
+   "year": 1219,
+   "yearLabel": "1219年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "チンギス=ハン、ホラズム=シャー朝に遠征",
+   "place": {
+    "name": "サマルカンド",
+    "lat": 39.65,
+    "lon": 66.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-jinfall",
+   "year": 1234,
+   "yearLabel": "1234年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "金が滅ぶ",
+   "place": {
+    "name": "蔡州",
+    "lat": 33.0,
+    "lon": 114.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-karakorum",
+   "year": 1235,
+   "yearLabel": "1235年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "オゴデイ、カラコルムに都城を築く",
+   "place": {
+    "name": "カラコルム",
+    "lat": 47.2,
+    "lon": 102.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-wahlstatt",
+   "year": 1241,
+   "yearLabel": "1241年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ワールシュタットの戦い、モンゴル軍が勝利",
+   "place": {
+    "name": "リーグニッツ（ワールシュタット）",
+    "lat": 51.2,
+    "lon": 16.16
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-carpini",
+   "year": 1245,
+   "yearLabel": "1245〜1246年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "教皇、モンゴルへ使節プラノ=カルピニを送る",
+   "place": {
+    "name": "リヨン",
+    "lat": 45.76,
+    "lon": 4.84
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-mamluk",
+   "year": 1250,
+   "yearLabel": "1250年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "エジプトでマムルーク朝が成立",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c13a-a",
+   "year": 1204,
+   "yearLabel": "1204年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "第4回十字軍、コンスタンティノープルを占領",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認",
+   "note": "ヴェネツィアの意向も働き、聖地ではなくビザンツ帝国の都を攻めた。ラテン帝国が建てられた。"
+  },
+  {
+   "id": "n-c13a-b",
+   "year": 1211,
+   "yearLabel": "1211年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "チンギス=ハン、金への遠征を始める",
+   "place": {
+    "name": "金の北辺（野狐嶺付近）",
+    "lat": 40.6,
+    "lon": 114.6
+   },
+   "status": "未確認",
+   "note": "1215年に金の中都（現在の北京）が落ちた。"
+  },
+  {
+   "id": "n-c13a-c",
+   "year": 1209,
+   "yearLabel": "1209年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "フランチェスコ修道会が生まれる",
+   "place": {
+    "name": "アッシジ",
+    "lat": 43.07,
+    "lon": 12.62
+   },
+   "status": "未確認",
+   "note": "教皇の口頭での認可は1209年または1210年、会則の正式な認可は1223年。"
+  },
+  {
+   "id": "n-c13a-d",
+   "year": 1210,
+   "yearLabel": "13世紀初めごろ",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "エチオピアのラリベラに岩の教会",
+   "place": {
+    "name": "ラリベラ",
+    "lat": 12.03,
+    "lon": 39.04
+   },
+   "status": "未確認",
+   "note": "ラリベラ王（12世紀末〜13世紀前半）の時代とされるが、造営の年代には諸説ある。"
+  },
+  {
+   "id": "n-c13a-e",
+   "year": 1225,
+   "yearLabel": "1225年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "泉州の役人、海外の国々と産物を記録",
+   "place": {
+    "name": "泉州",
+    "lat": 24.87,
+    "lon": 118.68
+   },
+   "status": "未確認",
+   "note": "趙汝适『諸蕃志』。成立を1225年とするのが一般的。"
+  },
+  {
+   "id": "n-c13a-f",
+   "year": 1229,
+   "yearLabel": "1229年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "オゴデイ、第2代の大ハンに選ばれる",
+   "place": {
+    "name": "ケルレン川流域",
+    "lat": 47.3,
+    "lon": 109.0
+   },
+   "status": "未確認",
+   "note": "チンギス=ハンは1227年、西夏攻めの最中に死んだ。"
+  },
+  {
+   "id": "n-c13a-g",
+   "year": 1202,
+   "yearLabel": "1202年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "フィボナッチ、アラビア数字を紹介",
+   "place": {
+    "name": "ピサ",
+    "lat": 43.72,
+    "lon": 10.4
+   },
+   "status": "未確認",
+   "note": "『算盤の書』。1228年に改訂版が出た。"
+  },
+  {
+   "id": "n-c13a-h",
+   "year": 1229,
+   "yearLabel": "1229年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "アナトリアに大きな隊商宿が建つ",
+   "place": {
+    "name": "スルタン=ハン（アクサライ近く）",
+    "lat": 38.25,
+    "lon": 33.55
+   },
+   "status": "未確認",
+   "note": "ルーム=セルジューク朝。この隊商宿の建設を1229年とする資料が多い。"
+  },
+  {
+   "id": "n-c13a-i",
+   "year": 1230,
+   "yearLabel": "13世紀ごろ",
+   "region": "africa",
+   "field": "社会",
+   "headline": "ジンバブエ高原で石造りの町が築かれる",
+   "place": {
+    "name": "グレート=ジンバブエ",
+    "lat": -20.27,
+    "lon": 30.93
+   },
+   "status": "未確認",
+   "note": "建設の始まりは11〜13世紀と幅がある。最盛期は14世紀。"
+  },
+  {
+   "id": "n-c13a-j",
+   "year": 1230,
+   "yearLabel": "13世紀",
+   "region": "europe",
+   "field": "経済",
+   "headline": "フランドルの毛織物業が栄える",
+   "place": {
+    "name": "ヘント",
+    "lat": 51.05,
+    "lon": 3.72
+   },
+   "status": "未確認",
+   "note": "イングランドの羊毛を使った。長い期間の動きで特定の年の出来事ではない。"
+  },
+  {
+   "id": "n-c13a-k",
+   "year": 1241,
+   "yearLabel": "1241年",
+   "region": "europe",
+   "field": "交易",
+   "headline": "リューベックとハンブルクが同盟を結ぶ",
+   "place": {
+    "name": "リューベック",
+    "lat": 53.87,
+    "lon": 10.69
+   },
+   "status": "未確認",
+   "note": "のちのハンザ同盟のもとの一つとされる。"
+  },
+  {
+   "id": "n-c13a-l",
+   "year": 1245,
+   "yearLabel": "13世紀半ばごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "メシカ人、メキシコ盆地に移り住む",
+   "place": {
+    "name": "チャプルテペク",
+    "lat": 19.42,
+    "lon": -99.18
+   },
+   "status": "未確認",
+   "note": "のちのアステカ王国をつくる人々。年代は伝承に基づき諸説ある。"
+  },
+  {
+   "id": "n-c13a-m",
+   "year": 1236,
+   "yearLabel": "1236年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "高麗、大蔵経の版木を彫り始める",
+   "place": {
+    "name": "江華島",
+    "lat": 37.7,
+    "lon": 126.45
+   },
+   "status": "未確認",
+   "note": "1236〜1251年。モンゴルの侵入を仏の力で退けようとした。"
+  },
+  {
+   "id": "n-c13a-n",
+   "year": 1235,
+   "yearLabel": "1235年ごろ",
+   "region": "africa",
+   "field": "政治",
+   "headline": "スンジャータ、マリ王国を興す",
+   "place": {
+    "name": "ニアニ",
+    "lat": 11.38,
+    "lon": -8.38
+   },
+   "status": "未確認",
+   "note": "キリナの戦いの年は伝承による。"
+  },
+  {
+   "id": "n-c13a-o",
+   "year": 1235,
+   "yearLabel": "1230年代",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "モンゴル帝国、駅伝の制度を整える",
+   "place": {
+    "name": "カラコルム",
+    "lat": 47.2,
+    "lon": 102.8
+   },
+   "status": "未確認",
+   "note": "ジャムチ。オゴデイの時代に整えられたとされる。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c13a-a",
+   "year": 1203,
+   "yearLabel": "1203年",
+   "headline": "北条時政、執権となる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13a-b",
+   "year": 1212,
+   "yearLabel": "1212年",
+   "headline": "鴨長明『方丈記』",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-jokyu",
+   "year": 1221,
+   "yearLabel": "1221年",
+   "headline": "承久の乱、後鳥羽上皇が敗れる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c13a-c",
+   "year": 1227,
+   "yearLabel": "1227年",
+   "headline": "道元、宋から帰り禅を伝える",
+   "kind": "出来事",
+   "status": "未確認",
+   "note": "曹洞宗。"
+  },
+  {
+   "id": "e-goseibai",
+   "year": 1232,
+   "yearLabel": "1232年",
+   "headline": "御成敗式目が定められる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c13a-d",
+   "year": 1235,
+   "yearLabel": "1235年ごろ",
+   "headline": "藤原定家、和歌百首を選ぶ",
+   "kind": "暮らし",
+   "status": "未確認",
+   "note": "のちの「小倉百人一首」のもととされる。成立には諸説ある。"
+  },
+  {
+   "id": "j-c13a-e",
+   "year": 1240,
+   "yearLabel": "13世紀",
+   "headline": "西日本で米と麦の二毛作が広がる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13a-f",
+   "year": 1247,
+   "yearLabel": "1247年",
+   "headline": "宝治合戦、三浦氏が滅ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c13a-a",
+   "topic": "シャルトル大聖堂のステンドグラス",
+   "region": "europe",
+   "yearLabel": "13世紀初め",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13a-b",
+   "topic": "南宋の山水画（馬遠・夏珪）",
+   "region": "east-asia",
+   "yearLabel": "13世紀初め",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13a-c",
+   "topic": "デリーのクトゥブ=ミナール",
+   "region": "south-asia",
+   "yearLabel": "13世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13a-d",
+   "topic": "モンゴルの移動式の住まい、ゲル",
+   "region": "central-asia",
+   "yearLabel": "13世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c13a-e",
+   "topic": "金の火薬兵器「震天雷」",
+   "region": "east-asia",
+   "yearLabel": "1232年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c13a-f",
+   "topic": "『モンゴル秘史』",
+   "region": "central-asia",
+   "yearLabel": "13世紀半ば",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c13a-g",
+   "topic": "高麗青磁",
+   "region": "east-asia",
+   "yearLabel": "12〜13世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13a-h",
+   "topic": "パリのサント=シャペル",
+   "region": "europe",
+   "yearLabel": "1248年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 127,
+   "year": 1204,
+   "dateLabel": "西暦1204年ごろの世界",
+   "top": "n-c13a-a",
+   "regional": [
+    "e-chinggis",
+    "e-delhi"
+   ],
+   "japan": "j-c13a-a",
+   "cm": [
+    "cm-c13a-a"
+   ],
+   "bulletin": "e-chinggis",
+   "followUpOf": null,
+   "headlines": [
+    "十字軍、ビザンツの都占領",
+    "速報　チンギス=ハン即位",
+    "北インドに奴隷王朝"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 128,
+   "year": 1211,
+   "dateLabel": "西暦1211年ごろの世界",
+   "top": "n-c13a-b",
+   "regional": [
+    "n-c13a-c",
+    "n-c13a-d"
+   ],
+   "japan": "j-c13a-b",
+   "cm": [
+    "cm-c13a-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-chinggis",
+   "headlines": [
+    "モンゴル、金へ遠征",
+    "フランチェスコ会生まれる",
+    "ラリベラに岩の教会"
+   ],
+   "preview": "明日は中央アジアへのモンゴルの遠征をお伝えします"
+  },
+  {
+   "no": 129,
+   "year": 1219,
+   "dateLabel": "西暦1219年ごろの世界",
+   "top": "e-khwarazm",
+   "regional": [
+    "e-magna",
+    "n-c13a-e"
+   ],
+   "japan": "e-jokyu",
+   "cm": [
+    "cm-c13a-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "モンゴル、ホラズムへ遠征",
+    "イギリス王、大憲章を認める",
+    "泉州で海外の国を記録"
+   ],
+   "preview": "明日はモンゴル帝国の新しい大ハンをお伝えします"
+  },
+  {
+   "no": 130,
+   "year": 1229,
+   "dateLabel": "西暦1229年ごろの世界",
+   "top": "n-c13a-f",
+   "regional": [
+    "n-c13a-g",
+    "n-c13a-h"
+   ],
+   "japan": "j-c13a-c",
+   "cm": [
+    "cm-c13a-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "オゴデイが大ハンに",
+    "アラビア数字を紹介",
+    "アナトリアに隊商宿"
+   ],
+   "preview": "明日は金の滅亡をお伝えします"
+  },
+  {
+   "no": 131,
+   "year": 1234,
+   "dateLabel": "西暦1234年ごろの世界",
+   "top": "e-jinfall",
+   "regional": [
+    "n-c13a-i",
+    "n-c13a-j"
+   ],
+   "japan": "e-goseibai",
+   "cm": [
+    "cm-c13a-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "金が滅ぶ",
+    "ジンバブエに石造りの町",
+    "フランドルの毛織物業"
+   ],
+   "preview": "明日はモンゴル帝国の都カラコルムをお伝えします"
+  },
+  {
+   "no": 132,
+   "year": 1235,
+   "dateLabel": "西暦1235年ごろの世界",
+   "top": "e-karakorum",
+   "regional": [
+    "n-c13a-k",
+    "n-c13a-l"
+   ],
+   "japan": "j-c13a-d",
+   "cm": [
+    "cm-c13a-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カラコルムに都城",
+    "リューベックとハンブルク同盟",
+    "メシカ人、盆地へ移る"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは高麗の大蔵経をお伝えします"
+  },
+  {
+   "no": 134,
+   "year": 1236,
+   "dateLabel": "西暦1236年ごろの世界",
+   "top": "n-c13a-m",
+   "regional": [
+    "e-wahlstatt",
+    "n-c13a-n"
+   ],
+   "japan": "j-c13a-e",
+   "cm": [
+    "cm-c13a-g"
+   ],
+   "bulletin": "e-wahlstatt",
+   "followUpOf": null,
+   "headlines": [
+    "高麗、大蔵経を彫る",
+    "速報　モンゴル軍、欧州で勝利",
+    "マリ王国が興る"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 135,
+   "year": 1245,
+   "dateLabel": "西暦1245年ごろの世界",
+   "top": "e-carpini",
+   "regional": [
+    "e-mamluk",
+    "n-c13a-o"
+   ],
+   "japan": "j-c13a-f",
+   "cm": [
+    "cm-c13a-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-wahlstatt",
+   "headlines": [
+    "教皇、モンゴルへ使節",
+    "エジプトにマムルーク朝",
+    "モンゴル、駅伝を整える"
+   ],
+   "preview": "明日はフビライの時代へ。モンゴル帝国のその後をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "草原の道：モンゴルがつないだ東西",
+   "theme": "交易路と人の移動。チンギス=ハンの即位からホラズム遠征、カラコルム、駅伝の制度、ヨーロッパ遠征、教皇の使節までを地図の矢印で結ぶ。",
+   "events": [
+    "e-chinggis",
+    "e-khwarazm",
+    "e-karakorum",
+    "n-c13a-o",
+    "e-wahlstatt",
+    "e-carpini"
+   ]
+  },
+  {
+   "title": "13世紀の商人たち",
+   "theme": "交易と経済。泉州の海の交易、アナトリアの隊商宿、リューベックとハンブルクの同盟、フランドルの毛織物を並べて、同じ時代の商業の広がりを見る。",
+   "events": [
+    "n-c13a-e",
+    "n-c13a-h",
+    "n-c13a-k",
+    "n-c13a-j"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。迷う点：フランチェスコ会の認可年（1209年／1210年、正式は1223年）、ラリベラの岩窟教会の年代、スルタン=ハンの建設年、グレート=ジンバブエの建設時期、メシカ人の移住年代（伝承）、マリ王国の成立年（キリナの戦い、伝承）、『モンゴル秘史』の成立年（1228年／1240年など諸説）。政治と戦争は24件中12件でちょうど半分。130回のフィボナッチ（1202年）は年がやや離れるが同じ時代の話題として入れた。132回の次は特集（133回）のため、予告は特集の案内と次の通常回の内容を併記した。速報はチンギス=ハンの即位（127回）とワールシュタットの戦い（134回）。 e-wahlstatt の見出しは24字以内に収めるため番組表では短くした（events.json は変更していない）。"
+}

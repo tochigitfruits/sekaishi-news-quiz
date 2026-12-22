@@ -1,0 +1,673 @@
+{
+ "stage": "c13b",
+ "events": [
+  {
+   "id": "e-baghdad1258",
+   "year": 1258,
+   "yearLabel": "1258年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "フラグ、バグダードを攻略　アッバース朝滅亡",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-ainjalut",
+   "year": 1260,
+   "yearLabel": "1260年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "マムルーク朝、アイン=ジャールートでモンゴル撃退",
+   "place": {
+    "name": "アイン=ジャールート",
+    "lat": 32.55,
+    "lon": 35.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-yuan",
+   "year": 1271,
+   "yearLabel": "1271年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "フビライ、国号を元とする",
+   "place": {
+    "name": "大都",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-polo",
+   "year": 1275,
+   "yearLabel": "1275年ごろ",
+   "region": "europe",
+   "field": "交易",
+   "headline": "マルコ=ポーロ、フビライの宮廷へ",
+   "place": {
+    "name": "上都",
+    "lat": 42.36,
+    "lon": 116.18
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-songfall",
+   "year": 1276,
+   "yearLabel": "1276〜1279年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "南宋が滅ぶ",
+   "place": {
+    "name": "臨安（杭州）",
+    "lat": 30.27,
+    "lon": 120.15
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c13b-a",
+   "year": 1291,
+   "yearLabel": "1291年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "マムルーク朝、十字軍最後の拠点アッコンを落とす",
+   "place": {
+    "name": "アッコン",
+    "lat": 32.92,
+    "lon": 35.07
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c13b-b",
+   "year": 1293,
+   "yearLabel": "1292〜1293年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "元軍がジャワから撤退、マジャパヒト王国が台頭",
+   "place": {
+    "name": "マジャパヒト（トロウラン）",
+    "lat": -7.54,
+    "lon": 112.38
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c13b-c",
+   "year": 1295,
+   "yearLabel": "1295年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "イル=ハン国のガザン=ハン、イスラームに改宗",
+   "place": {
+    "name": "タブリーズ",
+    "lat": 38.08,
+    "lon": 46.29
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c13b-a",
+   "year": 1251,
+   "yearLabel": "1251年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "モンケ、大ハンに即位",
+   "place": {
+    "name": "カラコルム",
+    "lat": 47.2,
+    "lon": 102.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-b",
+   "year": 1252,
+   "yearLabel": "1252年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "フィレンツェ、フィオリーノ金貨を発行",
+   "place": {
+    "name": "フィレンツェ",
+    "lat": 43.77,
+    "lon": 11.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-c",
+   "year": 1251,
+   "yearLabel": "1251年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "高麗、大蔵経の版木を彫り終える",
+   "place": {
+    "name": "江華島",
+    "lat": 37.75,
+    "lon": 126.49
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-d",
+   "year": 1254,
+   "yearLabel": "1253〜1254年",
+   "region": "central-asia",
+   "field": "宗教",
+   "headline": "修道士ルブルック、カラコルムに着く",
+   "place": {
+    "name": "カラコルム",
+    "lat": 47.2,
+    "lon": 102.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-e",
+   "year": 1257,
+   "yearLabel": "1257年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "パリにソルボンヌ学寮が開かれる",
+   "place": {
+    "name": "パリ",
+    "lat": 48.85,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-f",
+   "year": 1260,
+   "yearLabel": "1260年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "フビライ、紙幣「中統鈔」を発行",
+   "place": {
+    "name": "開平（上都）",
+    "lat": 42.36,
+    "lon": 116.18
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-g",
+   "year": 1261,
+   "yearLabel": "1261年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ビザンツ帝国、コンスタンティノープルを奪回",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-h",
+   "year": 1259,
+   "yearLabel": "1259年",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "フラグ、マラーゲに天文台を建てる",
+   "place": {
+    "name": "マラーゲ",
+    "lat": 37.39,
+    "lon": 46.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-i",
+   "year": 1269,
+   "yearLabel": "1269年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "ハイドゥら、タラスに集まりフビライに対抗",
+   "place": {
+    "name": "タラス",
+    "lat": 42.52,
+    "lon": 72.23
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-j",
+   "year": 1266,
+   "yearLabel": "1266年ごろ",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "トマス=アクィナス、『神学大全』を書き始める",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-k",
+   "year": 1270,
+   "yearLabel": "1270年",
+   "region": "africa",
+   "field": "政治",
+   "headline": "エチオピアでソロモン朝が始まる",
+   "place": {
+    "name": "エチオピア高原",
+    "lat": 11.6,
+    "lon": 39.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-l",
+   "year": 1273,
+   "yearLabel": "1273年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "神秘主義の詩人ルーミー、コンヤで死去",
+   "place": {
+    "name": "コンヤ",
+    "lat": 37.87,
+    "lon": 32.48
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-m",
+   "year": 1276,
+   "yearLabel": "1276年ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "北米南西部で大干ばつ、プエブロの人々移住",
+   "place": {
+    "name": "メサ・ヴェルデ",
+    "lat": 37.18,
+    "lon": -108.49
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-n",
+   "year": 1277,
+   "yearLabel": "1277年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "元、泉州などに市舶司を置き海の交易を管理",
+   "place": {
+    "name": "泉州",
+    "lat": 24.87,
+    "lon": 118.68
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-o",
+   "year": 1283,
+   "yearLabel": "1283年（伝承）",
+   "region": "southeast-asia",
+   "field": "文化",
+   "headline": "スコータイ朝、タイ文字を定めたと伝わる",
+   "place": {
+    "name": "スコータイ",
+    "lat": 17.02,
+    "lon": 99.7
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c13b-p",
+   "year": 1290,
+   "yearLabel": "1290年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "デリーでハルジー朝が始まる",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c13b-a",
+   "year": 1252,
+   "yearLabel": "1252年",
+   "headline": "鎌倉で銅の大仏の鋳造が始まる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13b-b",
+   "year": 1253,
+   "yearLabel": "1253年",
+   "headline": "鎌倉に建長寺、宋の禅僧を開山に招く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13b-c",
+   "year": 1260,
+   "yearLabel": "1260年",
+   "headline": "日蓮、『立正安国論』を北条時頼に出す",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13b-d",
+   "year": 1268,
+   "yearLabel": "1268年",
+   "headline": "モンゴル（のちの元）の国書が届く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-bunei",
+   "year": 1274,
+   "yearLabel": "1274年・1281年",
+   "headline": "元・高麗の軍が九州北部に襲来",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c13b-e",
+   "year": 1274,
+   "yearLabel": "1274年",
+   "headline": "一遍、念仏の札を配り諸国をめぐる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c13b-f",
+   "year": 1280,
+   "yearLabel": "1280年ごろ",
+   "headline": "西日本で二毛作や定期市が広がる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c13b-d",
+   "year": 1297,
+   "yearLabel": "1297年",
+   "headline": "鎌倉幕府、永仁の徳政令を出す",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c13b-a",
+   "topic": "サント=シャペル（パリ）のステンドグラス",
+   "region": "europe",
+   "yearLabel": "1248年完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13b-b",
+   "topic": "カラコルムの銀の木の噴水（パリの金細工師ギヨーム=ブーシェ作、ルブルックが記録）",
+   "region": "central-asia",
+   "yearLabel": "1254年ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c13b-c",
+   "topic": "ニコラ=ピサーノ『ピサ洗礼堂の説教壇』",
+   "region": "europe",
+   "yearLabel": "1260年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13b-d",
+   "topic": "ロジャー=ベーコン『大著作』（観察と実験を重んじる）",
+   "region": "europe",
+   "yearLabel": "1267年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c13b-e",
+   "topic": "パスパ文字（フビライが定めた新しい文字）",
+   "region": "east-asia",
+   "yearLabel": "1269年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c13b-f",
+   "topic": "龍泉窯の青磁",
+   "region": "east-asia",
+   "yearLabel": "13世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13b-g",
+   "topic": "眼鏡（老眼鏡）、イタリアで作られ始める",
+   "region": "europe",
+   "yearLabel": "1280年代ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c13b-h",
+   "topic": "ドゥッチョ『ルチェッライの聖母』",
+   "region": "europe",
+   "yearLabel": "1285年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c13b-i",
+   "topic": "『蒙古襲来絵詞』（竹崎季長が描かせた絵巻）",
+   "region": "japan",
+   "yearLabel": "1293年ごろ",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 136,
+   "year": 1251,
+   "dateLabel": "西暦1251年ごろの世界",
+   "top": "n-c13b-a",
+   "regional": [
+    "n-c13b-b",
+    "n-c13b-c"
+   ],
+   "japan": "j-c13b-a",
+   "cm": [
+    "cm-c13b-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "モンケが大ハンに即位",
+    "フィレンツェで金貨発行",
+    "高麗の大蔵経が完成"
+   ],
+   "preview": "明日は、モンゴルの都に着いたヨーロッパの修道士の話題をお伝えします。"
+  },
+  {
+   "no": 137,
+   "year": 1255,
+   "dateLabel": "西暦1255年ごろの世界",
+   "top": "n-c13b-d",
+   "regional": [
+    "n-c13b-e",
+    "e-baghdad1258"
+   ],
+   "japan": "j-c13b-b",
+   "cm": [
+    "cm-c13b-b"
+   ],
+   "bulletin": "e-baghdad1258",
+   "followUpOf": null,
+   "headlines": [
+    "ルブルックがカラコルムへ",
+    "パリにソルボンヌ学寮",
+    "バグダードが陥落"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 138,
+   "year": 1260,
+   "dateLabel": "西暦1260年ごろの世界",
+   "top": "e-ainjalut",
+   "regional": [
+    "n-c13b-f",
+    "n-c13b-g"
+   ],
+   "japan": "j-c13b-c",
+   "cm": [
+    "cm-c13b-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-baghdad1258",
+   "headlines": [
+    "モンゴル軍、シリアで敗れる",
+    "フビライが紙幣を発行",
+    "ビザンツ帝国が都を奪回"
+   ],
+   "preview": "明日は、フビライに対抗するモンゴルの王族たちの動きをお伝えします。"
+  },
+  {
+   "no": 139,
+   "year": 1269,
+   "dateLabel": "西暦1269年ごろの世界",
+   "top": "n-c13b-i",
+   "regional": [
+    "n-c13b-j",
+    "n-c13b-h"
+   ],
+   "japan": "j-c13b-d",
+   "cm": [
+    "cm-c13b-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ハイドゥらがフビライに対抗",
+    "『神学大全』書き始める",
+    "マラーゲに天文台"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  },
+  {
+   "no": 141,
+   "year": 1271,
+   "dateLabel": "西暦1271年ごろの世界",
+   "top": "e-yuan",
+   "regional": [
+    "n-c13b-k",
+    "n-c13b-l"
+   ],
+   "japan": "e-bunei",
+   "cm": [
+    "cm-c13b-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "フビライ、国号を元に",
+    "エチオピアにソロモン朝",
+    "詩人ルーミーが死去"
+   ],
+   "preview": "明日は、ヴェネツィアから来た商人マルコ=ポーロの話題をお伝えします。"
+  },
+  {
+   "no": 142,
+   "year": 1275,
+   "dateLabel": "西暦1275年ごろの世界",
+   "top": "e-polo",
+   "regional": [
+    "e-songfall",
+    "n-c13b-m"
+   ],
+   "japan": "j-c13b-e",
+   "cm": [
+    "cm-c13b-f"
+   ],
+   "bulletin": "e-songfall",
+   "followUpOf": null,
+   "headlines": [
+    "マルコ=ポーロが元の宮廷へ",
+    "南宋の都が陥落",
+    "北米南西部で大干ばつ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 143,
+   "year": 1277,
+   "dateLabel": "西暦1277年ごろの世界",
+   "top": "n-c13b-n",
+   "regional": [
+    "n-c13b-o",
+    "e-c13b-a"
+   ],
+   "japan": "j-c13b-f",
+   "cm": [
+    "cm-c13b-g"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-songfall",
+   "headlines": [
+    "元、海の交易を管理",
+    "スコータイ朝のタイ文字",
+    "十字軍最後の拠点が陥落"
+   ],
+   "preview": "明日は、イル=ハン国の君主がイスラームに改宗した話題をお伝えします。"
+  },
+  {
+   "no": 144,
+   "year": 1295,
+   "dateLabel": "西暦1295年ごろの世界",
+   "top": "e-c13b-c",
+   "regional": [
+    "e-c13b-b",
+    "n-c13b-p"
+   ],
+   "japan": "e-c13b-d",
+   "cm": [
+    "cm-c13b-h",
+    "cm-c13b-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ガザン=ハンがイスラームに",
+    "元軍がジャワから撤退",
+    "デリーにハルジー朝"
+   ],
+   "preview": "明日は、14世紀に入った世界のニュースをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "モンゴルがつないだユーラシア",
+   "theme": "交易路：モンゴルの広い支配のもとで、修道士や商人の行き来、紙幣、港の交易が広がった流れ",
+   "events": [
+    "n-c13b-d",
+    "n-c13b-f",
+    "e-polo",
+    "n-c13b-n"
+   ]
+  },
+  {
+   "title": "海を越える元の遠征",
+   "theme": "元の海外遠征（日本・ジャワ）と各地の抵抗、南宋の海の力を取り込んだ元",
+   "events": [
+    "e-yuan",
+    "e-songfall",
+    "e-c13b-b"
+   ]
+  }
+ ],
+ "notes": "新規16件はすべて未確認。迷う点：ルブルックはモンケの宿営に1253年末、カラコルムに1254年春に着いた。タラス会議は1269年とする説が一般的だが年に異説あり。『神学大全』の書き始めは1265〜1266年ごろ。マラーゲ天文台は1259年着工。タイ文字の1283年はラームカムヘーン碑文（真偽に議論あり）による伝承。北米南西部の大干ばつは年輪から1276〜1299年とされる。泉州などへの市舶司設置は1277年。e-c13b-bは「1292〜1293年」。日本：一遍の遊行開始1274年、建長寺1253年。"
+}

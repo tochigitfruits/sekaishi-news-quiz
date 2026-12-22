@@ -1,0 +1,682 @@
+{
+ "stage": "c15b",
+ "events": [
+  {
+   "id": "e-c15b-constantinople",
+   "year": 1453,
+   "yearLabel": "1453年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン帝国、コンスタンティノープルを攻め落とす",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-hundred",
+   "year": 1453,
+   "yearLabel": "1453年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "百年戦争が終わる、イギリスにはカレーだけが残る",
+   "place": {
+    "name": "ボルドー",
+    "lat": 44.84,
+    "lon": -0.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-gutenberg",
+   "year": 1455,
+   "yearLabel": "1455年ごろ",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "マインツで活版印刷の聖書が刷られる",
+   "place": {
+    "name": "マインツ",
+    "lat": 50.0,
+    "lon": 8.27
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-moscow",
+   "year": 1480,
+   "yearLabel": "1480年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "モスクワ大公国、タタールの支配から抜け出す",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.76,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-dias",
+   "year": 1488,
+   "yearLabel": "1488年",
+   "region": "africa",
+   "field": "交易",
+   "headline": "バルトロメウ=ディアス、アフリカ南端に達する",
+   "place": {
+    "name": "喜望峰",
+    "lat": -34.36,
+    "lon": 18.47
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-granada",
+   "year": 1492,
+   "yearLabel": "1492年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "グラナダ陥落、レコンキスタが終わる",
+   "place": {
+    "name": "グラナダ",
+    "lat": 37.18,
+    "lon": -3.6
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-columbus",
+   "year": 1492,
+   "yearLabel": "1492年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "コロンブス、大西洋を渡りカリブ海の島に着く",
+   "place": {
+    "name": "サンサルバドル島",
+    "lat": 24.05,
+    "lon": -74.48
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-tordesillas",
+   "year": 1494,
+   "yearLabel": "1494年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "トルデシリャス条約で海外の勢力範囲を分ける",
+   "place": {
+    "name": "トルデシリャス",
+    "lat": 41.5,
+    "lon": -5.0
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15b-gama",
+   "year": 1498,
+   "yearLabel": "1498年",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "ヴァスコ=ダ=ガマ、インドのカリカットに着く",
+   "place": {
+    "name": "カリカット",
+    "lat": 11.25,
+    "lon": 75.78
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c15b-a",
+   "year": 1459,
+   "yearLabel": "1459年ごろ",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "マラッカ王国、東南アジア最大の港市に",
+   "place": {
+    "name": "マラッカ",
+    "lat": 2.19,
+    "lon": 102.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-b",
+   "year": 1461,
+   "yearLabel": "1455〜1461年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "メフメト2世、イスタンブルに大市場を開く",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.97
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-c",
+   "year": 1468,
+   "yearLabel": "1468年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "ソンガイ王国のソンニ=アリ、トンブクトゥを取る",
+   "place": {
+    "name": "トンブクトゥ",
+    "lat": 16.77,
+    "lon": -3.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-d",
+   "year": 1490,
+   "yearLabel": "15世紀後半",
+   "region": "central-asia",
+   "field": "文化",
+   "headline": "ヘラート、ティムール朝の文化が花開く",
+   "place": {
+    "name": "ヘラート",
+    "lat": 34.35,
+    "lon": 62.2
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-e",
+   "year": 1470,
+   "yearLabel": "1470年ごろ",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "インカ帝国、海岸のチムー王国を従える",
+   "place": {
+    "name": "チャンチャン",
+    "lat": -8.11,
+    "lon": -79.07
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-f",
+   "year": 1471,
+   "yearLabel": "1471年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "ベトナムの黎朝、チャンパーの都を落とす",
+   "place": {
+    "name": "ヴィジャヤ（クイニョン付近）",
+    "lat": 13.9,
+    "lon": 109.1
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-g",
+   "year": 1474,
+   "yearLabel": "1474年ごろ",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "明、北の守りに長城を築き直す",
+   "place": {
+    "name": "楡林",
+    "lat": 38.29,
+    "lon": 109.73
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-h",
+   "year": 1478,
+   "yearLabel": "1478年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "スペインで異端審問所が置かれる",
+   "place": {
+    "name": "セビリャ",
+    "lat": 37.39,
+    "lon": -5.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-i",
+   "year": 1482,
+   "yearLabel": "1482年",
+   "region": "africa",
+   "field": "交易",
+   "headline": "ポルトガル、黄金海岸にエルミナ城を築く",
+   "place": {
+    "name": "エルミナ",
+    "lat": 5.08,
+    "lon": -1.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-j",
+   "year": 1485,
+   "yearLabel": "1485年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "朝鮮、法典『経国大典』を施行",
+   "place": {
+    "name": "漢城",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-k",
+   "year": 1487,
+   "yearLabel": "1487年",
+   "region": "americas",
+   "field": "宗教",
+   "headline": "アステカ、テノチティトランの大神殿を改築",
+   "place": {
+    "name": "テノチティトラン",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-l",
+   "year": 1491,
+   "yearLabel": "1491年",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "コンゴ王国の王、キリスト教の洗礼を受ける",
+   "place": {
+    "name": "ンバンザ=コンゴ",
+    "lat": -6.27,
+    "lon": 14.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-m",
+   "year": 1500,
+   "yearLabel": "1500年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "カブラルの船団、ブラジルに着く",
+   "place": {
+    "name": "ポルト=セグーロ",
+    "lat": -16.45,
+    "lon": -39.06
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-n",
+   "year": 1469,
+   "yearLabel": "1469年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "カスティリャとアラゴンの王位継承者が結婚",
+   "place": {
+    "name": "バリャドリッド",
+    "lat": 41.65,
+    "lon": -4.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15b-o",
+   "year": 1492,
+   "yearLabel": "1492年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "スペインを追われたユダヤ教徒、オスマン帝国へ",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.97
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c15b-a",
+   "year": 1457,
+   "yearLabel": "1457年",
+   "headline": "太田道灌、江戸城を築く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15b-b",
+   "year": 1461,
+   "yearLabel": "1460〜1461年",
+   "headline": "寛正の大飢饉、京都で多くの人が亡くなる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c15b-onin",
+   "year": 1467,
+   "yearLabel": "1467年",
+   "headline": "京都で応仁の乱が始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c15b-c",
+   "year": 1471,
+   "yearLabel": "1471年",
+   "headline": "蓮如、越前の吉崎に坊舎を建てて布教",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15b-d",
+   "year": 1485,
+   "yearLabel": "1485年",
+   "headline": "山城の国一揆、守護の軍を追い出す",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15b-e",
+   "year": 1488,
+   "yearLabel": "1488年",
+   "headline": "加賀の一向一揆、守護を倒す",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15b-f",
+   "year": 1493,
+   "yearLabel": "1493年",
+   "headline": "明応の政変、細川政元が将軍を替える",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15b-g",
+   "year": 1500,
+   "yearLabel": "1500年",
+   "headline": "京都の町衆、祇園祭を再び行う",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c15b-a",
+   "topic": "ギベルティ『天国の門』（フィレンツェ洗礼堂の扉）",
+   "region": "europe",
+   "yearLabel": "1452年完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-b",
+   "topic": "イズニク陶器（オスマン帝国の彩色陶器）",
+   "region": "west-asia",
+   "yearLabel": "15世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-c",
+   "topic": "雪舟、明に渡り水墨画を学ぶ",
+   "region": "japan",
+   "yearLabel": "1467〜1469年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-d",
+   "topic": "インカの道と結縄（キープ）",
+   "region": "americas",
+   "yearLabel": "15世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c15b-e",
+   "topic": "ボッティチェリ『ヴィーナスの誕生』",
+   "region": "europe",
+   "yearLabel": "1485年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-f",
+   "topic": "ベハイムの地球儀（現存する最古の地球儀）",
+   "region": "europe",
+   "yearLabel": "1492年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c15b-g",
+   "topic": "慈照寺観音殿（銀閣）",
+   "region": "japan",
+   "yearLabel": "1489年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-h",
+   "topic": "レオナルド=ダ=ヴィンチ『最後の晩餐』",
+   "region": "europe",
+   "yearLabel": "1495〜1498年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-i",
+   "topic": "デューラー『自画像』",
+   "region": "europe",
+   "yearLabel": "1500年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15b-j",
+   "topic": "トウモロコシやトウガラシ、大西洋を渡る",
+   "region": "americas",
+   "yearLabel": "1490年代〜",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 162,
+   "year": 1453,
+   "dateLabel": "西暦1453年ごろの世界",
+   "top": "e-c15b-hundred",
+   "regional": [
+    "e-c15b-constantinople",
+    "n-c15b-a"
+   ],
+   "japan": "j-c15b-a",
+   "cm": [
+    "cm-c15b-a"
+   ],
+   "bulletin": "e-c15b-constantinople",
+   "followUpOf": null,
+   "headlines": [
+    "百年戦争が終わる",
+    "コンスタンティノープル陥落",
+    "マラッカが港市として繁栄"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 163,
+   "year": 1461,
+   "dateLabel": "西暦1461年ごろの世界",
+   "top": "n-c15b-b",
+   "regional": [
+    "e-c15b-gutenberg",
+    "n-c15b-c"
+   ],
+   "japan": "j-c15b-b",
+   "cm": [
+    "cm-c15b-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c15b-constantinople",
+   "headlines": [
+    "イスタンブルに大市場",
+    "活版印刷の聖書が完成",
+    "ソンガイがトンブクトゥ取る"
+   ],
+   "preview": "明日は、南アメリカのインカ帝国の広がりをお伝えします。"
+  },
+  {
+   "no": 164,
+   "year": 1470,
+   "dateLabel": "西暦1470年ごろの世界",
+   "top": "n-c15b-e",
+   "regional": [
+    "n-c15b-n",
+    "n-c15b-f"
+   ],
+   "japan": "e-c15b-onin",
+   "cm": [
+    "cm-c15b-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "インカがチムー王国を従える",
+    "スペインの二王家が結婚",
+    "黎朝がチャンパーを攻略"
+   ],
+   "preview": "明日は、明が北の守りを固めた話題をお伝えします。"
+  },
+  {
+   "no": 165,
+   "year": 1474,
+   "dateLabel": "西暦1474年ごろの世界",
+   "top": "n-c15b-g",
+   "regional": [
+    "n-c15b-h",
+    "n-c15b-i"
+   ],
+   "japan": "j-c15b-c",
+   "cm": [
+    "cm-c15b-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "明が長城を築き直す",
+    "スペインに異端審問所",
+    "ポルトガルがエルミナ城"
+   ],
+   "preview": "明日は、モンゴル系の支配から抜け出したモスクワの話題をお伝えします。"
+  },
+  {
+   "no": 166,
+   "year": 1480,
+   "dateLabel": "西暦1480年ごろの世界",
+   "top": "e-c15b-moscow",
+   "regional": [
+    "n-c15b-j",
+    "n-c15b-k"
+   ],
+   "japan": "j-c15b-d",
+   "cm": [
+    "cm-c15b-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "モスクワが支配から独立",
+    "朝鮮が『経国大典』施行",
+    "アステカが大神殿を改築"
+   ],
+   "preview": "明日は、アフリカの南の端に達したポルトガルの船の話題をお伝えします。"
+  },
+  {
+   "no": 167,
+   "year": 1488,
+   "dateLabel": "西暦1488年ごろの世界",
+   "top": "e-c15b-dias",
+   "regional": [
+    "e-c15b-granada",
+    "n-c15b-o"
+   ],
+   "japan": "j-c15b-e",
+   "cm": [
+    "cm-c15b-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ディアスがアフリカ南端へ",
+    "グラナダが陥落",
+    "ユダヤ教徒がオスマン帝国へ"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  },
+  {
+   "no": 169,
+   "year": 1491,
+   "dateLabel": "西暦1491年ごろの世界",
+   "top": "n-c15b-l",
+   "regional": [
+    "e-c15b-columbus",
+    "n-c15b-d"
+   ],
+   "japan": "j-c15b-f",
+   "cm": [
+    "cm-c15b-g",
+    "cm-c15b-h"
+   ],
+   "bulletin": "e-c15b-columbus",
+   "followUpOf": null,
+   "headlines": [
+    "コンゴ王が洗礼を受ける",
+    "コロンブスが大西洋横断",
+    "ヘラートで文化が花開く"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 170,
+   "year": 1494,
+   "dateLabel": "西暦1494年ごろの世界",
+   "top": "e-c15b-tordesillas",
+   "regional": [
+    "e-c15b-gama",
+    "n-c15b-m"
+   ],
+   "japan": "j-c15b-g",
+   "cm": [
+    "cm-c15b-i",
+    "cm-c15b-j"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c15b-columbus",
+   "headlines": [
+    "トルデシリャス条約",
+    "ガマがインドに着く",
+    "カブラルがブラジルへ"
+   ],
+   "preview": "明日は、16世紀に入った世界のニュースをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "大航海時代の幕開け",
+   "theme": "交易路：アフリカ回りのインド航路と大西洋横断、スペインとポルトガルの海外進出",
+   "events": [
+    "e-c15b-dias",
+    "e-c15b-columbus",
+    "e-c15b-tordesillas",
+    "e-c15b-gama",
+    "n-c15b-m"
+   ]
+  },
+  {
+   "title": "コンスタンティノープル陥落",
+   "theme": "ビザンツ帝国の滅亡と、イスタンブルを都にしたオスマン帝国の発展",
+   "events": [
+    "e-c15b-constantinople",
+    "n-c15b-b",
+    "n-c15b-o"
+   ]
+  }
+ ],
+ "notes": "新規15件はすべて未確認。迷う点：イスタンブルの大市場（大バザール）の中心部は1455〜1461年に建設。ソンニ=アリのトンブクトゥ占領は1468年（1469年とする資料もある）。インカのチムー王国征服は1470年ごろ（1460年代〜1470年代で幅がある）。明の長城の築き直しは1474年の余子俊によるオルドス方面のものを想定。スペインの異端審問所は1478年の教皇勅書で設置が認められ、最初の法廷は1480年セビリャ。『経国大典』は1485年の版が施行された。大神殿の改築・再奉献は1487年。コンゴ王ンジンガ=ア=ンクウの洗礼は1491年。ヘラートの文化はスルタン=フサイン（1469〜1506年在位）の時代で、yearは代表として1490を置いた。日本：寛正の大飢饉は1460〜1461年、山城の国一揆は1485年、加賀の一向一揆は1488年、祇園祭の再開は1500年。ep167のあとに特集回168が入るため、2本目の速報はコロンブス（ep169）とし、続報をトルデシリャス条約（ep170）にした。"
+}

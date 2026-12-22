@@ -1,0 +1,709 @@
+{
+ "stage": "c08",
+ "events": [
+  {
+   "id": "e-setsudoshi",
+   "year": 710,
+   "yearLabel": "710年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "唐、辺境に節度使を置く",
+   "place": {
+    "name": "唐の西北辺境（河西）",
+    "lat": 38.9,
+    "lon": 100.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-kaigen",
+   "year": 712,
+   "yearLabel": "712年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "玄宗が即位、「開元の治」へ",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-abbasid",
+   "year": 750,
+   "yearLabel": "750年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "アッバース朝が成立",
+   "place": {
+    "name": "クーファ",
+    "lat": 32.03,
+    "lon": 44.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-talas",
+   "year": 751,
+   "yearLabel": "751年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "タラス河畔で唐軍が大敗",
+   "place": {
+    "name": "タラス河畔",
+    "lat": 42.5,
+    "lon": 72.2
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-paper",
+   "year": 751,
+   "yearLabel": "8世紀後半",
+   "region": "central-asia",
+   "field": "科学技術",
+   "headline": "製紙法、西方へ",
+   "place": {
+    "name": "サマルカンド",
+    "lat": 39.65,
+    "lon": 66.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-anshi",
+   "year": 755,
+   "yearLabel": "755〜763年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "安史の乱が起きる",
+   "place": {
+    "name": "范陽（現在の北京付近）",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-uyghur",
+   "year": 757,
+   "yearLabel": "757年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ウイグルの援軍、長安・洛陽を奪回",
+   "place": {
+    "name": "モンゴル高原",
+    "lat": 47.5,
+    "lon": 102.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-baghdad",
+   "year": 762,
+   "yearLabel": "762年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "新都バグダードの建設始まる",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-ryozei",
+   "year": 780,
+   "yearLabel": "780年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "唐、両税法を始める",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c08-a",
+   "year": 711,
+   "yearLabel": "711年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ウマイヤ朝の軍、イベリア半島に上陸",
+   "place": {
+    "name": "ジブラルタル",
+    "lat": 36.14,
+    "lon": -5.35
+   },
+   "status": "未確認",
+   "note": "この遠征で西ゴート王国が滅んだ。"
+  },
+  {
+   "id": "n-c08-b",
+   "year": 712,
+   "yearLabel": "711〜712年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "ウマイヤ朝、インダス川下流を征服",
+   "place": {
+    "name": "シンド（デーバル付近）",
+    "lat": 24.75,
+    "lon": 67.5
+   },
+   "status": "未確認",
+   "note": "ムハンマド=ブン=カースィムの遠征。開始年を711年とする資料もある。"
+  },
+  {
+   "id": "n-c08-c",
+   "year": 726,
+   "yearLabel": "726年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ビザンツ皇帝、聖像の崇拝を禁じる",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認",
+   "note": "レオン3世。726年を始まりとし、正式な禁令を730年とする見方もある。"
+  },
+  {
+   "id": "n-c08-d",
+   "year": 734,
+   "yearLabel": "730年代ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "マヤの都市ティカル、最盛期を迎える",
+   "place": {
+    "name": "ティカル",
+    "lat": 17.22,
+    "lon": -89.62
+   },
+   "status": "未確認",
+   "note": "大神殿（1号神殿）の建設年代は資料で幅がある。"
+  },
+  {
+   "id": "n-c08-e",
+   "year": 732,
+   "yearLabel": "732年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "トゥール・ポワティエ間の戦い、フランク軍勝利",
+   "place": {
+    "name": "ポワティエ付近",
+    "lat": 46.6,
+    "lon": 0.34
+   },
+   "status": "未確認",
+   "note": "カール=マルテルがウマイヤ朝の軍を退けた。"
+  },
+  {
+   "id": "n-c08-f",
+   "year": 714,
+   "yearLabel": "714年ごろ",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "唐、広州に市舶使を置く",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "未確認",
+   "note": "最初の市舶使の設置年は資料で差がある（714年説など）。"
+  },
+  {
+   "id": "n-c08-g",
+   "year": 732,
+   "yearLabel": "732年",
+   "region": "central-asia",
+   "field": "文化",
+   "headline": "突厥、オルホン河畔に文字の碑を建てる",
+   "place": {
+    "name": "オルホン河畔",
+    "lat": 47.56,
+    "lon": 102.83
+   },
+   "status": "未確認",
+   "note": "キュル=テギン碑が732年、ビルゲ=カガン碑が735年とされる。"
+  },
+  {
+   "id": "n-c08-h",
+   "year": 751,
+   "yearLabel": "751年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ピピンが王位に、カロリング朝始まる",
+   "place": {
+    "name": "ソワソン",
+    "lat": 49.38,
+    "lon": 3.32
+   },
+   "status": "未確認",
+   "note": "教皇の支持を得て即位。756年に「ピピンの寄進」。"
+  },
+  {
+   "id": "n-c08-i",
+   "year": 756,
+   "yearLabel": "756年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "後ウマイヤ朝、コルドバに成立",
+   "place": {
+    "name": "コルドバ",
+    "lat": 37.88,
+    "lon": -4.78
+   },
+   "status": "未確認",
+   "note": "アッバース朝の成立後、ウマイヤ家のアブド=アッラフマーン1世が建てた。"
+  },
+  {
+   "id": "n-c08-j",
+   "year": 758,
+   "yearLabel": "758年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "唐、塩の専売を始める",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "未確認",
+   "note": "安史の乱の最中、財源確保のため第五琦の提案で始まったとされる。"
+  },
+  {
+   "id": "n-c08-k",
+   "year": 760,
+   "yearLabel": "8世紀後半",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "エローラでカイラーサ寺院の造営",
+   "place": {
+    "name": "エローラ",
+    "lat": 20.02,
+    "lon": 75.18
+   },
+   "status": "未確認",
+   "note": "ラーシュトラクータ朝クリシュナ1世（在位756〜773年ごろ）の時代とされる。"
+  },
+  {
+   "id": "n-c08-l",
+   "year": 770,
+   "yearLabel": "8世紀後半ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "ガーナ王国、金と塩の交易で栄える",
+   "place": {
+    "name": "クンビ=サレー",
+    "lat": 15.66,
+    "lon": -7.99
+   },
+   "status": "未確認",
+   "note": "アラビア語の文献にガーナが「金の国」として現れるのは8世紀後半とされる。"
+  },
+  {
+   "id": "n-c08-m",
+   "year": 779,
+   "yearLabel": "779年ごろ",
+   "region": "central-asia",
+   "field": "宗教",
+   "headline": "吐蕃、仏教を国の教えとする",
+   "place": {
+    "name": "サムイェー寺（ラサ近く）",
+    "lat": 29.33,
+    "lon": 91.5
+   },
+   "status": "未確認",
+   "note": "ティソン=デツェン王の時代。サムイェー寺の完成を775〜779年とする説がある。"
+  },
+  {
+   "id": "n-c08-n",
+   "year": 780,
+   "yearLabel": "8世紀",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "シュリーヴィジャヤ、海の交易で栄える",
+   "place": {
+    "name": "パレンバン",
+    "lat": -2.99,
+    "lon": 104.76
+   },
+   "status": "未確認",
+   "note": "7世紀後半から栄えた。8世紀の具体的な出来事は台本の段階で選ぶ。"
+  },
+  {
+   "id": "n-c08-o",
+   "year": 800,
+   "yearLabel": "800年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "カール大帝、ローマで皇帝の冠を受ける",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "status": "未確認",
+   "note": "12月25日、教皇レオ3世が戴冠。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c08-a",
+   "year": 710,
+   "yearLabel": "710年",
+   "headline": "平城京に都を移す",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c08-b",
+   "year": 712,
+   "yearLabel": "712年",
+   "headline": "『古事記』ができる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c08-c",
+   "year": 743,
+   "yearLabel": "743年",
+   "headline": "墾田永年私財法が出される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-daibutsu",
+   "year": 752,
+   "yearLabel": "752年",
+   "headline": "東大寺の大仏が開眼",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-ganjin",
+   "year": 753,
+   "yearLabel": "753〜754年",
+   "headline": "鑑真、平城京に到着",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c08-d",
+   "year": 756,
+   "yearLabel": "756年",
+   "headline": "聖武天皇の遺品、東大寺に納められる",
+   "kind": "暮らし",
+   "status": "未確認",
+   "note": "のちの正倉院宝物のもと。"
+  },
+  {
+   "id": "j-c08-e",
+   "year": 770,
+   "yearLabel": "770年ごろ",
+   "headline": "百万塔陀羅尼、印刷したお経を塔に納める",
+   "kind": "暮らし",
+   "status": "未確認",
+   "note": "現存する年代のわかる印刷物として古い例とされる。完成年は770年とされる。"
+  },
+  {
+   "id": "j-c08-f",
+   "year": 794,
+   "yearLabel": "794年",
+   "headline": "平安京に都を移す",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c08-a",
+   "topic": "唐三彩：緑・褐・白の釉薬の焼き物",
+   "region": "east-asia",
+   "yearLabel": "8世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c08-b",
+   "topic": "李白の詩",
+   "region": "east-asia",
+   "yearLabel": "8世紀前半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c08-c",
+   "topic": "ダマスクスのウマイヤ=モスク",
+   "region": "west-asia",
+   "yearLabel": "715年ごろ完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c08-d",
+   "topic": "長安で流行した西方風の服と音楽（胡服・胡楽）",
+   "region": "east-asia",
+   "yearLabel": "8世紀前半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c08-e",
+   "topic": "敦煌莫高窟の唐代の壁画",
+   "region": "central-asia",
+   "yearLabel": "8世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c08-f",
+   "topic": "新羅の仏国寺と石窟庵",
+   "region": "east-asia",
+   "yearLabel": "751年ごろ造営開始",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c08-g",
+   "topic": "杜甫「春望」",
+   "region": "east-asia",
+   "yearLabel": "757年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c08-h",
+   "topic": "陸羽『茶経』",
+   "region": "east-asia",
+   "yearLabel": "760年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c08-i",
+   "topic": "バグダードでのインドの天文学書の翻訳",
+   "region": "west-asia",
+   "yearLabel": "770年代",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c08-j",
+   "topic": "アーヘンの宮廷礼拝堂",
+   "region": "europe",
+   "yearLabel": "8世紀末",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c08-k",
+   "topic": "『ケルズの書』（装飾された福音書の写本）",
+   "region": "europe",
+   "yearLabel": "800年ごろ",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 92,
+   "year": 710,
+   "dateLabel": "西暦710年ごろの世界",
+   "top": "e-setsudoshi",
+   "regional": [
+    "n-c08-a",
+    "n-c08-b"
+   ],
+   "japan": "j-c08-a",
+   "cm": [
+    "cm-c08-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "唐、辺境に節度使を置く",
+    "イスラーム軍、イベリアへ",
+    "インダス川下流も征服"
+   ],
+   "preview": "明日は唐の玄宗の即位と「開元の治」をお伝えします"
+  },
+  {
+   "no": 93,
+   "year": 712,
+   "dateLabel": "西暦712年ごろの世界",
+   "top": "e-kaigen",
+   "regional": [
+    "n-c08-c",
+    "n-c08-d"
+   ],
+   "japan": "j-c08-b",
+   "cm": [
+    "cm-c08-b",
+    "cm-c08-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "玄宗が即位、開元の治へ",
+    "ビザンツで聖像禁止令",
+    "マヤの都市ティカル繁栄"
+   ],
+   "preview": "明日はフランク王国とイスラーム軍の戦いをお伝えします"
+  },
+  {
+   "no": 94,
+   "year": 732,
+   "dateLabel": "西暦732年ごろの世界",
+   "top": "n-c08-e",
+   "regional": [
+    "n-c08-f",
+    "n-c08-g"
+   ],
+   "japan": "j-c08-c",
+   "cm": [
+    "cm-c08-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "トゥール・ポワティエ間の戦い",
+    "唐、広州に市舶使",
+    "突厥が文字の碑を建てる"
+   ],
+   "preview": "明日は西アジアの王朝交代をお伝えします"
+  },
+  {
+   "no": 95,
+   "year": 750,
+   "dateLabel": "西暦750年ごろの世界",
+   "top": "e-abbasid",
+   "regional": [
+    "n-c08-h",
+    "e-talas"
+   ],
+   "japan": "e-daibutsu",
+   "cm": [
+    "cm-c08-e"
+   ],
+   "bulletin": "e-talas",
+   "followUpOf": null,
+   "headlines": [
+    "アッバース朝が成立",
+    "フランクにカロリング朝",
+    "速報　タラス河畔で唐軍大敗"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 96,
+   "year": 755,
+   "dateLabel": "西暦755年ごろの世界",
+   "top": "e-paper",
+   "regional": [
+    "e-anshi",
+    "n-c08-i"
+   ],
+   "japan": "e-ganjin",
+   "cm": [
+    "cm-c08-f"
+   ],
+   "bulletin": "e-anshi",
+   "followUpOf": "e-talas",
+   "headlines": [
+    "製紙法、西方へ",
+    "速報　安史の乱が起きる",
+    "コルドバに後ウマイヤ朝"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 97,
+   "year": 757,
+   "dateLabel": "西暦757年ごろの世界",
+   "top": "e-uyghur",
+   "regional": [
+    "n-c08-j",
+    "e-baghdad"
+   ],
+   "japan": "j-c08-d",
+   "cm": [
+    "cm-c08-g"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-anshi",
+   "headlines": [
+    "ウイグル援軍、長安を奪回",
+    "唐、塩の専売を始める",
+    "新都バグダード建設へ"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは唐の新しい税制、両税法をお伝えします"
+  },
+  {
+   "no": 99,
+   "year": 780,
+   "dateLabel": "西暦780年ごろの世界",
+   "top": "e-ryozei",
+   "regional": [
+    "n-c08-k",
+    "n-c08-l"
+   ],
+   "japan": "j-c08-e",
+   "cm": [
+    "cm-c08-h",
+    "cm-c08-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "唐、両税法を始める",
+    "エローラに岩の寺院",
+    "ガーナ、金と塩の交易"
+   ],
+   "preview": "明日はローマでの戴冠をお伝えします"
+  },
+  {
+   "no": 100,
+   "year": 800,
+   "dateLabel": "西暦800年ごろの世界",
+   "top": "n-c08-o",
+   "regional": [
+    "n-c08-m",
+    "n-c08-n"
+   ],
+   "japan": "j-c08-f",
+   "cm": [
+    "cm-c08-j",
+    "cm-c08-k"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カール大帝が皇帝に",
+    "吐蕃、仏教を国の教えに",
+    "海の国シュリーヴィジャヤ"
+   ],
+   "preview": "明日はイスラーム世界の学問と、フランク王国のその後をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "紙の道：製紙法の西への旅",
+   "theme": "科学技術と交易。唐からサマルカンド、バグダードへ紙が伝わり、イスラーム世界の学問を支えた流れを追う。タラスの捕虜説は学説が分かれる点も伝える。",
+   "events": [
+    "e-talas",
+    "e-paper",
+    "e-baghdad",
+    "e-abbasid"
+   ]
+  },
+  {
+   "title": "750年代、ユーラシアが揺れた",
+   "theme": "アッバース朝の成立、タラス河畔の戦い、カロリング朝、安史の乱がわずか数年のうちに続いた8世紀半ばを、東西の地図でまとめて振り返る。",
+   "events": [
+    "e-abbasid",
+    "e-talas",
+    "n-c08-h",
+    "e-anshi",
+    "e-uyghur",
+    "n-c08-i"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。迷う点：市舶使の最初の設置年（714年説）、マヤのティカル最盛期の具体的な年、吐蕃の仏教国教化の年（779年ごろ）、シュリーヴィジャヤは7世紀後半からの繁栄で8世紀の特定の出来事ではない、ガーナの成立年代は不明確。e-paper の field は科学技術、e-baghdad は経済とした。97回の次は特集（98回）のため、予告は特集の案内と次の通常回の内容を併記した。速報はタラス（95回）と安史の乱（96回）の2回。"
+}

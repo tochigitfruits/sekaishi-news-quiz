@@ -1,0 +1,673 @@
+{
+ "stage": "e4",
+ "events": [
+  {
+   "id": "e-e4-dokuso",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "独ソ不可侵条約が結ばれる",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.76,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e4-poland",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ドイツがポーランド侵攻、第二次大戦へ",
+   "place": {
+    "name": "ワルシャワ",
+    "lat": 52.23,
+    "lon": 21.01
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-a",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ノモンハンで日本軍とソ連・モンゴル軍が衝突",
+   "place": {
+    "name": "ノモンハン（ハルハ河）",
+    "lat": 47.75,
+    "lon": 118.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-b",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "アインシュタインらが原爆研究を大統領に進言",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-c",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "アメリカ、現金払いなら武器を売る方式に",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-d",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "援蔣ルート、ビルマ経由で重慶へ物資",
+   "place": {
+    "name": "昆明",
+    "lat": 25.04,
+    "lon": 102.71
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-france",
+   "year": 1940,
+   "yearLabel": "1940年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "パリ占領、フランスが降伏",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-e",
+   "year": 1940,
+   "yearLabel": "1940年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ムスリム連盟、ラホール決議を採択",
+   "place": {
+    "name": "ラホール",
+    "lat": 31.55,
+    "lon": 74.34
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-g",
+   "year": 1940,
+   "yearLabel": "1940年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "南京に汪兆銘の政府がつくられる",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-barbarossa",
+   "year": 1941,
+   "yearLabel": "1941年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ドイツがソ連に侵攻、独ソ戦始まる",
+   "place": {
+    "name": "独ソ国境（ブレスト付近）",
+    "lat": 52.1,
+    "lon": 23.7
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-f",
+   "year": 1941,
+   "yearLabel": "1941年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "アメリカで武器貸与法が成立",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-h",
+   "year": 1941,
+   "yearLabel": "1941年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "アメリカ、日本への石油輸出を禁止",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-i",
+   "year": 1941,
+   "yearLabel": "1941〜42年",
+   "region": "central-asia",
+   "field": "経済",
+   "headline": "ソ連の工場、ウラル・中央アジアへ疎開",
+   "place": {
+    "name": "タシケント",
+    "lat": 41.31,
+    "lon": 69.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-singapore",
+   "year": 1942,
+   "yearLabel": "1942年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "日本軍がシンガポールを占領",
+   "place": {
+    "name": "シンガポール",
+    "lat": 1.35,
+    "lon": 103.82
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-j",
+   "year": 1942,
+   "yearLabel": "1942年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ヴァンゼー会議、ユダヤ人の大量殺害を組織化",
+   "place": {
+    "name": "ベルリン（ヴァンゼー）",
+    "lat": 52.43,
+    "lon": 13.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-k",
+   "year": 1942,
+   "yearLabel": "1942年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "インドで「インドを立ち去れ」運動",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e4-l",
+   "year": 1942,
+   "yearLabel": "1942年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "マンハッタン計画、シカゴで原子炉が稼働",
+   "place": {
+    "name": "シカゴ",
+    "lat": 41.79,
+    "lon": -87.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-stalingrad",
+   "year": 1943,
+   "yearLabel": "1942〜43年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "スターリングラードでドイツ軍が降伏",
+   "place": {
+    "name": "スターリングラード",
+    "lat": 48.71,
+    "lon": 44.51
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e4-cairo",
+   "year": 1943,
+   "yearLabel": "1943年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "カイロで米英中の首脳が会談",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-m",
+   "year": 1943,
+   "yearLabel": "1943年",
+   "region": "central-asia",
+   "field": "宗教",
+   "headline": "ソ連、中央アジアのムスリム宗務局を設置",
+   "place": {
+    "name": "タシケント",
+    "lat": 41.31,
+    "lon": 69.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-normandy",
+   "year": 1944,
+   "yearLabel": "1944年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "連合軍がノルマンディーに上陸",
+   "place": {
+    "name": "ノルマンディー海岸",
+    "lat": 49.34,
+    "lon": -0.6
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-n",
+   "year": 1944,
+   "yearLabel": "1944年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ブレトン＝ウッズ会議、戦後の通貨体制を決定",
+   "place": {
+    "name": "ブレトン＝ウッズ",
+    "lat": 44.26,
+    "lon": -71.44
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-yalta",
+   "year": 1945,
+   "yearLabel": "1945年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ヤルタ会談、戦後の処理を話し合う",
+   "place": {
+    "name": "ヤルタ",
+    "lat": 44.47,
+    "lon": 34.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e4-o",
+   "year": 1945,
+   "yearLabel": "1944〜45年",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "ベトナム北部で大規模な飢饉",
+   "place": {
+    "name": "ハノイ",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e4-a",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "headline": "独ソ不可侵条約を受け、平沼内閣が総辞職",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e4-b",
+   "year": 1939,
+   "yearLabel": "1939年",
+   "headline": "価格等統制令、物価を国が決める",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-tripartite",
+   "year": 1940,
+   "yearLabel": "1940年",
+   "headline": "北部仏印進駐と日独伊三国同盟",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e4-c",
+   "year": 1941,
+   "yearLabel": "1941年",
+   "headline": "日本軍、南部仏印に進駐",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-pacific",
+   "year": 1941,
+   "yearLabel": "1941年",
+   "headline": "日本が米英と開戦、太平洋戦争始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e4-d",
+   "year": 1942,
+   "yearLabel": "1942年",
+   "headline": "ミッドウェー海戦で日本が空母4隻を失う",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e4-e",
+   "year": 1943,
+   "yearLabel": "1943年",
+   "headline": "学徒出陣、学生も戦場へ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e4-surrender",
+   "year": 1945,
+   "yearLabel": "1945年",
+   "headline": "日本がポツダム宣言を受け入れ降伏",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e4-a",
+   "topic": "映画『風と共に去りぬ』公開",
+   "region": "americas",
+   "yearLabel": "1939年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e4-b",
+   "topic": "ナイロンのストッキングが発売",
+   "region": "americas",
+   "yearLabel": "1940年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e4-c",
+   "topic": "ラスコー洞窟の壁画が見つかる",
+   "region": "europe",
+   "yearLabel": "1940年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e4-d",
+   "topic": "映画『市民ケーン』",
+   "region": "americas",
+   "yearLabel": "1941年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e4-e",
+   "topic": "ショスタコーヴィチ、交響曲第7番「レニングラード」",
+   "region": "europe",
+   "yearLabel": "1942年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e4-f",
+   "topic": "ペニシリンの大量生産",
+   "region": "americas",
+   "yearLabel": "1943年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e4-g",
+   "topic": "サン＝テグジュペリ『星の王子さま』",
+   "region": "americas",
+   "yearLabel": "1943年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e4-h",
+   "topic": "自動計算機ハーヴァード・マークⅠ",
+   "region": "americas",
+   "yearLabel": "1944年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e4-i",
+   "topic": "アンネ・フランクの日記",
+   "region": "europe",
+   "yearLabel": "1942〜44年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 314,
+   "year": 1939,
+   "dateLabel": "西暦1939年ごろの世界",
+   "top": "n-e4-a",
+   "regional": [
+    "e-e4-dokuso",
+    "n-e4-b"
+   ],
+   "japan": "j-e4-a",
+   "cm": [
+    "cm-e4-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ノモンハンで日ソ衝突",
+    "独ソ不可侵条約",
+    "米大統領に原爆研究を進言"
+   ],
+   "preview": "明日は特集です。今週のニュースをふり返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 316,
+   "year": 1939,
+   "dateLabel": "西暦1939年ごろの世界",
+   "top": "e-e4-poland",
+   "regional": [
+    "n-e4-c",
+    "n-e4-d"
+   ],
+   "japan": "j-e4-b",
+   "cm": [
+    "cm-e4-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "独がポーランドに侵攻",
+    "米が武器の現金売り",
+    "援蔣ルートで物資輸送"
+   ],
+   "preview": "明日はパリ占領とフランスの降伏などをお伝えします。"
+  },
+  {
+   "no": 317,
+   "year": 1940,
+   "dateLabel": "西暦1940年ごろの世界",
+   "top": "e-e4-france",
+   "regional": [
+    "n-e4-e",
+    "n-e4-f"
+   ],
+   "japan": "e-e4-tripartite",
+   "cm": [
+    "cm-e4-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "パリ占領、仏が降伏",
+    "ラホール決議を採択",
+    "米で武器貸与法"
+   ],
+   "preview": "明日はアメリカの対日石油禁輸などをお伝えします。"
+  },
+  {
+   "no": 318,
+   "year": 1941,
+   "dateLabel": "西暦1941年ごろの世界",
+   "top": "n-e4-h",
+   "regional": [
+    "e-e4-barbarossa",
+    "n-e4-g"
+   ],
+   "japan": "j-e4-c",
+   "cm": [
+    "cm-e4-d"
+   ],
+   "bulletin": "e-e4-barbarossa",
+   "followUpOf": null,
+   "headlines": [
+    "米が対日石油禁輸",
+    "南京に汪兆銘政権",
+    "南部仏印進駐"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 319,
+   "year": 1941,
+   "dateLabel": "西暦1941年ごろの世界",
+   "top": "n-e4-i",
+   "regional": [
+    "n-e4-j",
+    "e-e4-singapore"
+   ],
+   "japan": "e-e4-pacific",
+   "cm": [
+    "cm-e4-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e4-barbarossa",
+   "headlines": [
+    "ソ連の工場が東へ疎開",
+    "ヴァンゼー会議",
+    "日本軍がシンガポール占領"
+   ],
+   "preview": "明日はスターリングラードの戦いなどをお伝えします。"
+  },
+  {
+   "no": 320,
+   "year": 1943,
+   "dateLabel": "西暦1943年ごろの世界",
+   "top": "e-e4-stalingrad",
+   "regional": [
+    "n-e4-k",
+    "n-e4-l"
+   ],
+   "japan": "j-e4-d",
+   "cm": [
+    "cm-e4-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "スターリングラードの戦い",
+    "「インドを立ち去れ」運動",
+    "原子炉が初めて稼働"
+   ],
+   "preview": "明日はカイロ会談などをお伝えします。"
+  },
+  {
+   "no": 321,
+   "year": 1943,
+   "dateLabel": "西暦1943年ごろの世界",
+   "top": "e-e4-cairo",
+   "regional": [
+    "e-e4-normandy",
+    "n-e4-m"
+   ],
+   "japan": "j-e4-e",
+   "cm": [
+    "cm-e4-g",
+    "cm-e4-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カイロ会談",
+    "ノルマンディー上陸",
+    "中央アジアに宗務局"
+   ],
+   "preview": "明日は特集です。今週のニュースをふり返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 323,
+   "year": 1945,
+   "dateLabel": "西暦1945年ごろの世界",
+   "top": "e-e4-yalta",
+   "regional": [
+    "n-e4-n",
+    "n-e4-o"
+   ],
+   "japan": "e-e4-surrender",
+   "cm": [
+    "cm-e4-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ヤルタ会談",
+    "ブレトン＝ウッズ会議",
+    "ベトナム北部で飢饉"
+   ],
+   "preview": "明日は国際連合の誕生などをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "戦争と物の流れ",
+   "theme": "武器・石油・物資の輸送路と禁輸が、戦争の広がりとどう結びついたか",
+   "events": [
+    "n-e4-c",
+    "n-e4-d",
+    "n-e4-f",
+    "n-e4-h",
+    "n-e4-i"
+   ]
+  },
+  {
+   "title": "原子の力、発見から兵器へ",
+   "theme": "核分裂の発見から原爆の開発・投下までを、科学と政治の両面からたどる",
+   "events": [
+    "n-e4-b",
+    "n-e4-l"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。n-e4-a：ノモンハン事件（1939年5〜9月）は満州国とモンゴルの境界での衝突。地域はモンゴル高原の草原として central-asia に置いた（east-asia でもよい）。n-e4-b：手紙の日付は1939年8月2日、大統領に届いたのは10月。n-e4-d：ビルマ公路は1938年末に開通。n-e4-i：疎開は1941〜42年。n-e4-j：大量殺害（ホロコースト）は会議の前から始まっており、会議は実施の調整の場とされる。台本は事実のみ、描写は控える。n-e4-m：宗務局の設置は1943年（タシケント）。n-e4-o：犠牲者数は資料により大きく異なるため台本で断定しない。e-e4-stalingrad の year は既存データどおり1943。速報は318（独ソ戦）の1回。314と321の翌日は特集のため速報を置かない。"
+}

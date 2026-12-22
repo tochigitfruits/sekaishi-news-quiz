@@ -1,0 +1,682 @@
+{
+ "stage": "c16a",
+ "events": [
+  {
+   "id": "e-malacca",
+   "year": 1511,
+   "yearLabel": "1510〜1511年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "ポルトガル、ゴアとマラッカを占領",
+   "place": {
+    "name": "マラッカ",
+    "lat": 2.19,
+    "lon": 102.25
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-luther",
+   "year": 1517,
+   "yearLabel": "1517年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ルター、九十五か条の論題を示す",
+   "place": {
+    "name": "ヴィッテンベルク",
+    "lat": 51.87,
+    "lon": 12.65
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-charles",
+   "year": 1519,
+   "yearLabel": "1519年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "スペイン王カルロス1世、神聖ローマ皇帝に",
+   "place": {
+    "name": "フランクフルト",
+    "lat": 50.11,
+    "lon": 8.68
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-tenochtitlan",
+   "year": 1521,
+   "yearLabel": "1521年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "コルテス、テノチティトランを攻め落とす",
+   "place": {
+    "name": "テノチティトラン",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-mughal",
+   "year": 1526,
+   "yearLabel": "1526年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "バーブル、ムガル帝国を開く",
+   "place": {
+    "name": "パーニーパット",
+    "lat": 29.39,
+    "lon": 76.97
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-speyer",
+   "year": 1526,
+   "yearLabel": "1526年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "シュパイアー帝国議会、ルター派を一時容認",
+   "place": {
+    "name": "シュパイアー",
+    "lat": 49.32,
+    "lon": 8.43
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-vienna",
+   "year": 1529,
+   "yearLabel": "1529年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン帝国、ウィーンを包囲",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-inca",
+   "year": 1533,
+   "yearLabel": "1532〜1533年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "ピサロ、インカ帝国を征服",
+   "place": {
+    "name": "クスコ",
+    "lat": -13.53,
+    "lon": -71.97
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-potosi",
+   "year": 1545,
+   "yearLabel": "1545年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ポトシ銀山が見つかる",
+   "place": {
+    "name": "ポトシ",
+    "lat": -19.58,
+    "lon": -65.75
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16a-a",
+   "year": 1501,
+   "yearLabel": "1501年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "サファヴィー朝成立、シーア派を国の宗教に",
+   "place": {
+    "name": "タブリーズ",
+    "lat": 38.08,
+    "lon": 46.29
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-b",
+   "year": 1508,
+   "yearLabel": "1508年ごろ",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "王守仁（王陽明）、知行合一の学を説く",
+   "place": {
+    "name": "龍場（貴州）",
+    "lat": 26.9,
+    "lon": 106.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-c",
+   "year": 1503,
+   "yearLabel": "1503年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "スペイン、エンコミエンダ制で先住民を働かせる",
+   "place": {
+    "name": "サント=ドミンゴ",
+    "lat": 18.47,
+    "lon": -69.89
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-d",
+   "year": 1510,
+   "yearLabel": "1510年ごろ",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "ソンガイ王国のトンブクトゥ、学問の都に",
+   "place": {
+    "name": "トンブクトゥ",
+    "lat": 16.77,
+    "lon": -3.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-e",
+   "year": 1517,
+   "yearLabel": "1517年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン帝国、マムルーク朝を滅ぼす",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-f",
+   "year": 1517,
+   "yearLabel": "1517年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "ポルトガルの使節、明の広州に来航",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-g",
+   "year": 1521,
+   "yearLabel": "1521年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ルター、ヴォルムス帝国議会で自説を曲げず",
+   "place": {
+    "name": "ヴォルムス",
+    "lat": 49.63,
+    "lon": 8.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-h",
+   "year": 1521,
+   "yearLabel": "1521年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "マゼランの船団、フィリピンに着く",
+   "place": {
+    "name": "セブ島",
+    "lat": 10.3,
+    "lon": 123.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-i",
+   "year": 1526,
+   "yearLabel": "1526年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "コンゴ王、奴隷の売買を嘆く手紙をポルトガル王へ",
+   "place": {
+    "name": "ンバンザ=コンゴ",
+    "lat": -6.27,
+    "lon": 14.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-j",
+   "year": 1524,
+   "yearLabel": "1524〜1525年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ドイツ農民戦争が起こる",
+   "place": {
+    "name": "ミュールハウゼン（テューリンゲン）",
+    "lat": 51.21,
+    "lon": 10.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-k",
+   "year": 1531,
+   "yearLabel": "1531年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "ビルマのタウングー朝、統一へ動き出す",
+   "place": {
+    "name": "タウングー",
+    "lat": 18.94,
+    "lon": 96.43
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-l",
+   "year": 1536,
+   "yearLabel": "1535〜1536年ごろ",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "オスマン帝国、フランスに通商の特権を与える",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.97
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-m",
+   "year": 1540,
+   "yearLabel": "1540年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "シェール=シャー、ムガル皇帝を追い北インド支配",
+   "place": {
+    "name": "カナウジ",
+    "lat": 27.05,
+    "lon": 79.92
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-n",
+   "year": 1543,
+   "yearLabel": "1543年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "コペルニクス、地動説の本を出す",
+   "place": {
+    "name": "ニュルンベルク",
+    "lat": 49.45,
+    "lon": 11.08
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16a-o",
+   "year": 1550,
+   "yearLabel": "1550年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "モンゴルのアルタン、北京を包囲",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c16a-a",
+   "year": 1505,
+   "yearLabel": "1500年ごろ〜",
+   "headline": "木綿の栽培が各地に広がり始める",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16a-b",
+   "year": 1510,
+   "yearLabel": "1510年",
+   "headline": "朝鮮の三浦で日本人居留民が蜂起（三浦の乱）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16a-c",
+   "year": 1516,
+   "yearLabel": "1516年",
+   "headline": "伊勢宗瑞（北条早雲）、相模を平定",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16a-d",
+   "year": 1523,
+   "yearLabel": "1523年",
+   "headline": "寧波で大内氏と細川氏の使節が争う（寧波の乱）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16a-e",
+   "year": 1526,
+   "yearLabel": "1526年ごろ",
+   "headline": "博多商人の神屋寿禎、石見銀山の開発を始める",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-haibuki",
+   "year": 1533,
+   "yearLabel": "1533年",
+   "headline": "石見銀山に灰吹法が伝わる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-teppo",
+   "year": 1543,
+   "yearLabel": "1543年",
+   "headline": "種子島に鉄砲が伝わる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-xavier",
+   "year": 1549,
+   "yearLabel": "1549年",
+   "headline": "ザビエル、鹿児島に来る",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c16a-a",
+   "topic": "レオナルド=ダ=ヴィンチ『モナ=リザ』",
+   "region": "europe",
+   "yearLabel": "1503年ごろ〜",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16a-b",
+   "topic": "ミケランジェロ『システィーナ礼拝堂天井画』",
+   "region": "europe",
+   "yearLabel": "1508〜1512年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16a-c",
+   "topic": "ヴァルトゼーミュラーの世界図（「アメリカ」の名が初めて載る）",
+   "region": "europe",
+   "yearLabel": "1507年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c16a-d",
+   "topic": "トマス=モア『ユートピア』",
+   "region": "europe",
+   "yearLabel": "1516年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16a-e",
+   "topic": "カカオの飲み物、メキシコからスペインへ",
+   "region": "americas",
+   "yearLabel": "16世紀前半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16a-f",
+   "topic": "デューラー『四人の使徒』",
+   "region": "europe",
+   "yearLabel": "1526年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16a-g",
+   "topic": "マキァヴェッリ『君主論』",
+   "region": "europe",
+   "yearLabel": "1532年刊行",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16a-h",
+   "topic": "ホルバイン『大使たち』",
+   "region": "europe",
+   "yearLabel": "1533年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16a-i",
+   "topic": "ルターのドイツ語訳聖書（全訳）",
+   "region": "europe",
+   "yearLabel": "1534年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16a-j",
+   "topic": "ヴェサリウス『人体の構造』（解剖図）",
+   "region": "europe",
+   "yearLabel": "1543年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 171,
+   "year": 1501,
+   "dateLabel": "西暦1501年ごろの世界",
+   "top": "n-c16a-a",
+   "regional": [
+    "n-c16a-c",
+    "n-c16a-b"
+   ],
+   "japan": "j-c16a-a",
+   "cm": [
+    "cm-c16a-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "イランにサファヴィー朝",
+    "エンコミエンダ制始まる",
+    "王陽明が知行合一を説く"
+   ],
+   "preview": "明日は、ポルトガルがアジアの港を押さえた話題をお伝えします。"
+  },
+  {
+   "no": 172,
+   "year": 1511,
+   "dateLabel": "西暦1511年ごろの世界",
+   "top": "e-malacca",
+   "regional": [
+    "n-c16a-d",
+    "e-charles"
+   ],
+   "japan": "j-c16a-b",
+   "cm": [
+    "cm-c16a-b",
+    "cm-c16a-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ポルトガルがマラッカ占領",
+    "トンブクトゥが学問の都に",
+    "カルロス1世が皇帝に"
+   ],
+   "preview": "明日は、エジプトのマムルーク朝が滅んだ話題をお伝えします。"
+  },
+  {
+   "no": 173,
+   "year": 1517,
+   "dateLabel": "西暦1517年ごろの世界",
+   "top": "n-c16a-e",
+   "regional": [
+    "e-luther",
+    "n-c16a-f"
+   ],
+   "japan": "j-c16a-c",
+   "cm": [
+    "cm-c16a-d"
+   ],
+   "bulletin": "e-luther",
+   "followUpOf": null,
+   "headlines": [
+    "マムルーク朝が滅ぶ",
+    "ルターが九十五か条の論題",
+    "ポルトガル使節が広州へ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 174,
+   "year": 1521,
+   "dateLabel": "西暦1521年ごろの世界",
+   "top": "n-c16a-g",
+   "regional": [
+    "e-tenochtitlan",
+    "n-c16a-h"
+   ],
+   "japan": "j-c16a-d",
+   "cm": [
+    "cm-c16a-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-luther",
+   "headlines": [
+    "ルター、自説を曲げず",
+    "テノチティトラン陥落",
+    "マゼラン船団がフィリピンへ"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  },
+  {
+   "no": 176,
+   "year": 1526,
+   "dateLabel": "西暦1526年ごろの世界",
+   "top": "e-mughal",
+   "regional": [
+    "n-c16a-i",
+    "n-c16a-j"
+   ],
+   "japan": "j-c16a-e",
+   "cm": [
+    "cm-c16a-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "バーブルがムガル帝国を開く",
+    "コンゴ王が奴隷売買を嘆く",
+    "ドイツ農民戦争"
+   ],
+   "preview": "明日は、オスマン帝国の軍がウィーンを囲んだ話題をお伝えします。"
+  },
+  {
+   "no": 177,
+   "year": 1529,
+   "dateLabel": "西暦1529年ごろの世界",
+   "top": "e-vienna",
+   "regional": [
+    "e-speyer",
+    "n-c16a-k"
+   ],
+   "japan": "e-haibuki",
+   "cm": [
+    "cm-c16a-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "オスマン軍がウィーン包囲",
+    "ルター派を一時容認",
+    "タウングー朝が統一へ"
+   ],
+   "preview": "明日は、南アメリカのインカ帝国が征服された話題をお伝えします。"
+  },
+  {
+   "no": 178,
+   "year": 1533,
+   "dateLabel": "西暦1533年ごろの世界",
+   "top": "e-inca",
+   "regional": [
+    "n-c16a-l",
+    "n-c16a-m"
+   ],
+   "japan": "e-teppo",
+   "cm": [
+    "cm-c16a-h",
+    "cm-c16a-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ピサロがインカ帝国を征服",
+    "オスマン帝国が通商特権",
+    "シェール=シャーが北インドへ"
+   ],
+   "preview": "明日は、南アメリカで見つかった大銀山の話題をお伝えします。"
+  },
+  {
+   "no": 179,
+   "year": 1545,
+   "dateLabel": "西暦1545年ごろの世界",
+   "top": "e-potosi",
+   "regional": [
+    "n-c16a-n",
+    "n-c16a-o"
+   ],
+   "japan": "e-xavier",
+   "cm": [
+    "cm-c16a-j"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ポトシ銀山が見つかる",
+    "コペルニクスが地動説",
+    "アルタンが北京を包囲"
+   ],
+   "preview": "明日は、16世紀半ばからの世界のニュースをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "銀が結ぶ世界　ポトシと石見",
+   "theme": "銀の流れ：アメリカ大陸と日本の銀が、ヨーロッパと明・アジアの交易を結びつけていく",
+   "events": [
+    "e-potosi",
+    "e-inca",
+    "n-c16a-f",
+    "e-malacca"
+   ]
+  },
+  {
+   "title": "宗教改革　ルターから広がる波",
+   "theme": "宗教の広がり：九十五か条の論題から、ヴォルムス、農民戦争、シュパイアーまで",
+   "events": [
+    "e-luther",
+    "n-c16a-g",
+    "n-c16a-j",
+    "e-speyer"
+   ]
+  }
+ ],
+ "notes": "新規15件はすべて未確認。迷う点：王守仁の「龍場の大悟」は1508年、知行合一を説き始めるのは1509年ごろ。エンコミエンダは1503年の勅令で制度化（ブルゴス法は1512年）。トンブクトゥの学問の繁栄はアスキア=ムハンマドの時代で、レオ=アフリカヌスの訪問は1510年ごろ。マゼランはセブ島に1521年に着き、同年マクタン島で戦死、船団の帰還は1522年。コンゴ王アフォンソ1世の手紙は1526年。タウングー朝のタビンシュエーティーの即位は1530年（1531年とする資料もある）。フランスへの通商特権（カピチュレーション）は1535〜1536年の交渉とされるが、条約として発効したかに議論がある。シェール=シャーはカナウジの戦い（1540年）でフマーユーンを破った。アルタンの北京包囲（庚戌の変）は1550年。日本：木綿の国内栽培が広がる時期は16世紀で年は目安。石見銀山の開発開始は1526年（1527年とする説もある）。e-malaccaは「1510〜1511年」。"
+}

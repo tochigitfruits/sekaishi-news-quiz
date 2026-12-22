@@ -1,0 +1,604 @@
+{
+ "stage": "c17b",
+ "events": [
+  {
+   "id": "e-c17b-navigation",
+   "year": 1651,
+   "yearLabel": "1651年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "イギリス、航海法を定める",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17b-cape",
+   "year": 1652,
+   "yearLabel": "1652年",
+   "region": "africa",
+   "field": "交易",
+   "headline": "オランダ、アフリカ南端にケープ植民地",
+   "place": {
+    "name": "ケープタウン",
+    "lat": -33.92,
+    "lon": 18.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-taj",
+   "year": 1653,
+   "yearLabel": "1653年",
+   "region": "south-asia",
+   "field": "文化",
+   "headline": "タージ=マハルが完成",
+   "place": {
+    "name": "アーグラ",
+    "lat": 27.17,
+    "lon": 78.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17b-louis",
+   "year": 1661,
+   "yearLabel": "1661年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ルイ14世、自ら政治を始める",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17b-zheng",
+   "year": 1661,
+   "yearLabel": "1661年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "鄭成功、台湾のオランダ勢力を攻める",
+   "place": {
+    "name": "台南",
+    "lat": 23.0,
+    "lon": 120.16
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17b-plague",
+   "year": 1665,
+   "yearLabel": "1665年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ロンドンでペストが大流行",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-hbc",
+   "year": 1670,
+   "yearLabel": "1670年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "ハドソン湾会社が設立、毛皮の交易へ",
+   "place": {
+    "name": "ハドソン湾",
+    "lat": 57.0,
+    "lon": -92.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-sanfan",
+   "year": 1673,
+   "yearLabel": "1673年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "清で三藩の乱が起こる",
+   "place": {
+    "name": "昆明",
+    "lat": 25.04,
+    "lon": 102.71
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-jizya",
+   "year": 1679,
+   "yearLabel": "1679年",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "アウラングゼーブ、ジズヤを復活",
+   "place": {
+    "name": "デリー",
+    "lat": 28.65,
+    "lon": 77.23
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-banten",
+   "year": 1682,
+   "yearLabel": "1682年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "オランダ、バンテン王国の交易を握る",
+   "place": {
+    "name": "バンテン",
+    "lat": -6.03,
+    "lon": 106.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17b-taiwan",
+   "year": 1683,
+   "yearLabel": "1683年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "清、台湾の鄭氏を降して領土とする",
+   "place": {
+    "name": "澎湖諸島",
+    "lat": 23.57,
+    "lon": 119.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17b-vienna2",
+   "year": 1683,
+   "yearLabel": "1683年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン帝国、再びウィーンを包囲",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17b-kaikin",
+   "year": 1684,
+   "yearLabel": "1684年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "清、海禁を解いて海外交易を認める",
+   "place": {
+    "name": "廈門",
+    "lat": 24.48,
+    "lon": 118.09
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-nantesrev",
+   "year": 1685,
+   "yearLabel": "1685年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ルイ14世、ナントの王令を廃止",
+   "place": {
+    "name": "フォンテーヌブロー",
+    "lat": 48.4,
+    "lon": 2.7
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17b-principia",
+   "year": 1687,
+   "yearLabel": "1687年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ニュートン、『プリンキピア』を出版",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17b-glorious",
+   "year": 1688,
+   "yearLabel": "1688年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "イギリスで名誉革命",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17b-williamwar",
+   "year": 1689,
+   "yearLabel": "1689年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "北アメリカでウィリアム王戦争が始まる",
+   "place": {
+    "name": "ボストン",
+    "lat": 42.36,
+    "lon": -71.06
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17b-nerchinsk",
+   "year": 1689,
+   "yearLabel": "1689年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "清とロシア、ネルチンスク条約を結ぶ",
+   "place": {
+    "name": "ネルチンスク",
+    "lat": 51.98,
+    "lon": 116.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17b-calcutta",
+   "year": 1690,
+   "yearLabel": "1690年",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "イギリス東インド会社、カルカッタに拠点",
+   "place": {
+    "name": "カルカッタ",
+    "lat": 22.57,
+    "lon": 88.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17b-karlowitz",
+   "year": 1699,
+   "yearLabel": "1699年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "カルロヴィッツ条約、オスマンがハンガリーを失う",
+   "place": {
+    "name": "カルロヴィッツ",
+    "lat": 45.2,
+    "lon": 19.93
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17b-northwar",
+   "year": 1700,
+   "yearLabel": "1700年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ロシアとスウェーデンの北方戦争が始まる",
+   "place": {
+    "name": "ナルヴァ",
+    "lat": 59.38,
+    "lon": 28.19
+   },
+   "status": "確認済み"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c17b-meireki",
+   "year": 1657,
+   "yearLabel": "1657年",
+   "headline": "明暦の大火、江戸の大半が焼ける",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17b-shakushain",
+   "year": 1669,
+   "yearLabel": "1669年",
+   "headline": "蝦夷地でシャクシャインの戦い",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17b-kaiun",
+   "year": 1672,
+   "yearLabel": "1672年",
+   "headline": "河村瑞賢、西廻り航路を開く",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17b-jokyo",
+   "year": 1684,
+   "yearLabel": "1684年",
+   "headline": "渋川春海の貞享暦が採用される",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17b-shorui",
+   "year": 1685,
+   "yearLabel": "1685年ごろ",
+   "headline": "生類憐みの令が出始める",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17b-toujin",
+   "year": 1689,
+   "yearLabel": "1689年",
+   "headline": "長崎に唐人屋敷が完成",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c17b-kaichu",
+   "year": 1695,
+   "yearLabel": "1695年",
+   "headline": "元禄の貨幣改鋳",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c17b-coffee",
+   "topic": "ロンドンにコーヒーハウスが開く",
+   "region": "europe",
+   "yearLabel": "1652年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17b-imari",
+   "topic": "伊万里焼、オランダ船でヨーロッパへ",
+   "region": "japan",
+   "yearLabel": "1659年から",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17b-moliere",
+   "topic": "モリエールの喜劇",
+   "region": "europe",
+   "yearLabel": "1660年代",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17b-vermeer",
+   "topic": "フェルメール「真珠の耳飾りの少女」",
+   "region": "europe",
+   "yearLabel": "1665年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17b-leeuwenhoek",
+   "topic": "レーウェンフック、顕微鏡で微生物を観察",
+   "region": "europe",
+   "yearLabel": "1674年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c17b-versailles",
+   "topic": "ヴェルサイユ宮殿",
+   "region": "europe",
+   "yearLabel": "1682年に宮廷が移る",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17b-moronobu",
+   "topic": "菱川師宣「見返り美人図」",
+   "region": "japan",
+   "yearLabel": "17世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17b-basho",
+   "topic": "松尾芭蕉『おくのほそ道』の旅",
+   "region": "japan",
+   "yearLabel": "1689年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17b-piano",
+   "topic": "クリストフォリ、ピアノを考案",
+   "region": "europe",
+   "yearLabel": "1700年ごろ",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 199,
+   "year": 1651,
+   "dateLabel": "西暦1651年ごろの世界",
+   "top": "e-c17b-navigation",
+   "regional": [
+    "n-c17b-cape",
+    "n-c17b-taj"
+   ],
+   "japan": "j-c17b-meireki",
+   "cm": [
+    "cm-c17b-coffee"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "イギリス、航海法",
+    "ケープ植民地",
+    "タージ=マハル完成"
+   ],
+   "preview": "明日は、フランス王ルイ14世の親政の始まりをお伝えします。"
+  },
+  {
+   "no": 200,
+   "year": 1661,
+   "dateLabel": "西暦1661年ごろの世界",
+   "top": "e-c17b-louis",
+   "regional": [
+    "e-c17b-zheng",
+    "n-c17b-hbc"
+   ],
+   "japan": "j-c17b-shakushain",
+   "cm": [
+    "cm-c17b-imari",
+    "cm-c17b-moliere"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ルイ14世が親政",
+    "鄭成功、台湾へ",
+    "ハドソン湾会社"
+   ],
+   "preview": "明日は、ロンドンで大流行したペストをお伝えします。"
+  },
+  {
+   "no": 201,
+   "year": 1665,
+   "dateLabel": "西暦1665年ごろの世界",
+   "top": "n-c17b-plague",
+   "regional": [
+    "n-c17b-sanfan",
+    "n-c17b-jizya"
+   ],
+   "japan": "j-c17b-kaiun",
+   "cm": [
+    "cm-c17b-vermeer",
+    "cm-c17b-leeuwenhoek"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ロンドンでペスト",
+    "清で三藩の乱",
+    "ジズヤが復活"
+   ],
+   "preview": "明日は、オスマン帝国のウィーン包囲をお伝えします。"
+  },
+  {
+   "no": 202,
+   "year": 1683,
+   "dateLabel": "西暦1683年ごろの世界",
+   "top": "e-c17b-vienna2",
+   "regional": [
+    "e-c17b-taiwan",
+    "n-c17b-nantesrev"
+   ],
+   "japan": "j-c17b-shorui",
+   "cm": [
+    "cm-c17b-versailles"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "再びウィーン包囲",
+    "清が台湾を領有",
+    "ナントの王令廃止"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 204,
+   "year": 1684,
+   "dateLabel": "西暦1684年ごろの世界",
+   "top": "n-c17b-kaikin",
+   "regional": [
+    "n-c17b-banten",
+    "n-c17b-principia"
+   ],
+   "japan": "j-c17b-jokyo",
+   "cm": [
+    "cm-c17b-moronobu"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "清、海禁を解く",
+    "オランダ、バンテン支配",
+    "プリンキピア出版"
+   ],
+   "preview": "明日は、清とロシアの国境の取り決めをお伝えします。"
+  },
+  {
+   "no": 205,
+   "year": 1689,
+   "dateLabel": "西暦1689年ごろの世界",
+   "top": "e-c17b-nerchinsk",
+   "regional": [
+    "e-c17b-glorious",
+    "n-c17b-calcutta"
+   ],
+   "japan": "e-c17b-toujin",
+   "cm": [
+    "cm-c17b-basho"
+   ],
+   "bulletin": "e-c17b-glorious",
+   "followUpOf": null,
+   "headlines": [
+    "ネルチンスク条約",
+    "速報 イギリス名誉革命",
+    "カルカッタに拠点"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 206,
+   "year": 1689,
+   "dateLabel": "西暦1689年ごろの世界",
+   "top": "e-c17b-williamwar",
+   "regional": [
+    "e-c17b-karlowitz",
+    "e-c17b-northwar"
+   ],
+   "japan": "j-c17b-kaichu",
+   "cm": [
+    "cm-c17b-piano"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c17b-glorious",
+   "headlines": [
+    "北米で英仏が戦う",
+    "カルロヴィッツ条約",
+    "北方戦争が始まる"
+   ],
+   "preview": "明日は、スペインの王位をめぐる戦争の始まりをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "海の覇者、オランダからイギリスへ",
+   "theme": "航海法・ケープ植民地・ハドソン湾会社・カルカッタを並べ、海と交易の主役がオランダからイギリスへ移っていく流れを追う。",
+   "events": [
+    "e-c17b-navigation",
+    "n-c17b-cape",
+    "n-c17b-hbc",
+    "n-c17b-calcutta",
+    "e-c17b-glorious"
+   ]
+  },
+  {
+   "title": "清の盛世のはじまり",
+   "theme": "康熙帝の清が三藩の乱を収め、台湾を従え、海禁を解き、ロシアと国境を定めるまでをまとめる。",
+   "events": [
+    "n-c17b-sanfan",
+    "e-c17b-taiwan",
+    "n-c17b-kaikin",
+    "e-c17b-nerchinsk"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：タージ=マハルの完成（廟は1643年、全体は1653年ごろ）／清の展海令（1684年、海関の設置は1685年）／生類憐みの令（1685〜1687年に始まるとされ諸説）／貞享暦（1684年に採用決定、1685年施行）／河村瑞賢（東廻り1671年、西廻り1672年）。台湾の領有（ep202）は次の回が特集のため速報にせず、速報はep205の名誉革命→ep206のウィリアム王戦争の1本。"
+}

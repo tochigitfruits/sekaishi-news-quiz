@@ -1,0 +1,740 @@
+{
+ "stage": "a3",
+ "events": [
+  {
+   "id": "e-a3-a",
+   "year": -586,
+   "yearLabel": "前586年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ユダ王国滅亡、バビロン捕囚",
+   "place": {
+    "name": "イェルサレム",
+    "lat": 31.78,
+    "lon": 35.23
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-a",
+   "year": -594,
+   "yearLabel": "前594年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "アテネでソロンの改革、借金の帳消し",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "未確認",
+   "note": "借金を理由に奴隷にすることを禁じ、財産で市民を分けた。年代を前594年とする説明が多い。"
+  },
+  {
+   "id": "n-a3-b",
+   "year": -600,
+   "yearLabel": "前600年ごろ",
+   "region": "americas",
+   "field": "文化",
+   "headline": "オルメカの都ラ=ベンタが栄える",
+   "place": {
+    "name": "ラ=ベンタ",
+    "lat": 18.1,
+    "lon": -94.04
+   },
+   "status": "未確認",
+   "note": "ラ=ベンタの最盛期は前900〜前400年ごろ。"
+  },
+  {
+   "id": "n-a3-c",
+   "year": -550,
+   "yearLabel": "前550年ごろ",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "リディアで金貨と銀貨がつくられる",
+   "place": {
+    "name": "サルデス",
+    "lat": 38.49,
+    "lon": 28.04
+   },
+   "status": "未確認",
+   "note": "最初の硬貨は前7世紀後半のエレクトロン貨。金と銀を分けた貨幣はクロイソス王（前560〜前546年ごろ）の時代とされる。"
+  },
+  {
+   "id": "n-a3-d",
+   "year": -536,
+   "yearLabel": "前536年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "鄭の子産、刑法を鼎に鋳込む",
+   "place": {
+    "name": "新鄭（鄭の都）",
+    "lat": 34.4,
+    "lon": 113.74
+   },
+   "status": "未確認",
+   "note": "成文法を公にした早い例とされる。"
+  },
+  {
+   "id": "n-a3-e",
+   "year": -540,
+   "yearLabel": "前6世紀中ごろ",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "マガダ国、ビンビサーラ王のもと強大に",
+   "place": {
+    "name": "ラージャグリハ",
+    "lat": 25.03,
+    "lon": 85.42
+   },
+   "status": "未確認",
+   "note": "ビンビサーラの在位年代は伝承により前6世紀中ごろとされ、ブッダの年代論と連動して幅がある。"
+  },
+  {
+   "id": "e-a3-b",
+   "year": -539,
+   "yearLabel": "前539年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "キュロス2世、新バビロニアを滅ぼす",
+   "place": {
+    "name": "バビロン",
+    "lat": 32.54,
+    "lon": 44.42
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-f",
+   "year": -530,
+   "yearLabel": "前530年ごろ",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ピタゴラス、数で世界を説く",
+   "place": {
+    "name": "クロトン",
+    "lat": 39.08,
+    "lon": 17.12
+   },
+   "status": "未確認",
+   "note": "南イタリアのクロトンで教団をつくったとされる。いわゆる「ピタゴラスの定理」を本人が証明したかははっきりしない。"
+  },
+  {
+   "id": "n-a3-g",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "region": "africa",
+   "field": "科学技術",
+   "headline": "西アフリカのノク文化で製鉄",
+   "place": {
+    "name": "ノク",
+    "lat": 9.5,
+    "lon": 8.0
+   },
+   "status": "未確認",
+   "note": "ノク文化の製鉄は前5世紀ごろから、あるいはそれ以前とする研究もある。テラコッタの人物像で知られる。"
+  },
+  {
+   "id": "e-a3-c",
+   "year": -522,
+   "yearLabel": "前522年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ダレイオス1世が即位、帝国を整える",
+   "place": {
+    "name": "スサ",
+    "lat": 32.19,
+    "lon": 48.25
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-h",
+   "year": -513,
+   "yearLabel": "前513年ごろ",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ダレイオス1世、スキタイに遠征",
+   "place": {
+    "name": "黒海北岸の草原",
+    "lat": 47.0,
+    "lon": 33.0
+   },
+   "status": "未確認",
+   "note": "年代は前513年ごろ（前512年とも）。スキタイは戦いを避けて退き、遠征は成果なく終わった。"
+  },
+  {
+   "id": "n-a3-i",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "ヴァルダマーナ、ジャイナ教を説く",
+   "place": {
+    "name": "ヴァイシャーリー",
+    "lat": 25.99,
+    "lon": 85.13
+   },
+   "status": "未確認",
+   "note": "ヴァルダマーナの生没年は前6〜前5世紀で諸説ある。"
+  },
+  {
+   "id": "n-a3-j",
+   "year": -508,
+   "yearLabel": "前508年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "アテネでクレイステネスの改革",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "未確認",
+   "note": "前508年（前507年とも）。陶片追放の制度もこのころ定められたとされる。"
+  },
+  {
+   "id": "e-a3-k",
+   "year": -500,
+   "yearLabel": "前500年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "イオニアのギリシア人都市が反乱",
+   "place": {
+    "name": "ミレトス",
+    "lat": 37.53,
+    "lon": 27.28
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-k",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "region": "southeast-asia",
+   "field": "科学技術",
+   "headline": "北ベトナムにドンソンの銅鼓",
+   "place": {
+    "name": "ドンソン",
+    "lat": 19.95,
+    "lon": 105.85
+   },
+   "status": "未確認",
+   "note": "ドンソン文化は前5世紀ごろから紀元1世紀ごろ。銅鼓は東南アジアの各地に運ばれた。"
+  },
+  {
+   "id": "e-a3-e",
+   "year": -490,
+   "yearLabel": "前490年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "マラトンでアテネ軍が勝利",
+   "place": {
+    "name": "マラトン",
+    "lat": 38.15,
+    "lon": 23.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-l",
+   "year": -494,
+   "yearLabel": "前494年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "呉王夫差、越を破る",
+   "place": {
+    "name": "会稽",
+    "lat": 30.0,
+    "lon": 120.58
+   },
+   "status": "未確認",
+   "note": "「臥薪嘗胆」の故事で知られる。越はのち前473年に呉を滅ぼす。"
+  },
+  {
+   "id": "n-a3-m",
+   "year": -490,
+   "yearLabel": "前5世紀ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "カルタゴのハンノ、西アフリカ沿岸へ",
+   "place": {
+    "name": "西アフリカ沿岸",
+    "lat": 10.0,
+    "lon": -14.0
+   },
+   "status": "未確認",
+   "note": "航海の年代は前6〜前5世紀で確かでなく、どこまで進んだかも諸説。"
+  },
+  {
+   "id": "e-a3-f",
+   "year": -480,
+   "yearLabel": "前480年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "サラミスの海戦、ペルシア海軍が敗れる",
+   "place": {
+    "name": "サラミス",
+    "lat": 37.95,
+    "lon": 23.57
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a3-d",
+   "year": -479,
+   "yearLabel": "前479年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "孔子が没する、教えは弟子へ",
+   "place": {
+    "name": "曲阜（魯）",
+    "lat": 35.6,
+    "lon": 116.99
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a3-n",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "サポテカ人、モンテ=アルバンに都",
+   "place": {
+    "name": "モンテ=アルバン",
+    "lat": 17.04,
+    "lon": -96.77
+   },
+   "status": "未確認",
+   "note": "建設は前500年ごろとされる。"
+  },
+  {
+   "id": "e-a3-g",
+   "year": -431,
+   "yearLabel": "前431年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "アテネとスパルタ、ペロポネソス戦争",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a3-h",
+   "year": -450,
+   "yearLabel": "前5世紀ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "ガウタマ=シッダールタ、悟りを開く",
+   "place": {
+    "name": "ブッダガヤ",
+    "lat": 24.7,
+    "lon": 84.99
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a3-i",
+   "year": -403,
+   "yearLabel": "前403年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "晋が三つに分かれ、戦国時代へ",
+   "place": {
+    "name": "洛邑（周の都）",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-a3-j",
+   "year": -600,
+   "yearLabel": "前600年ごろ",
+   "headline": "水田稲作、西日本に広がる",
+   "kind": "暮らし",
+   "status": "確認済み",
+   "place": {
+    "name": "唐津市（菜畑遺跡）",
+    "lat": 33.46,
+    "lon": 129.97
+   }
+  },
+  {
+   "id": "j-a3-a",
+   "year": -550,
+   "yearLabel": "前6世紀ごろ",
+   "headline": "朝鮮半島から渡ってきた人々",
+   "kind": "出来事",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "水田稲作や金属器の技術は朝鮮半島から渡ってきた人々によってもたらされたとされる。時期と規模は諸説。"
+  },
+  {
+   "id": "j-a3-b",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "headline": "石包丁で稲の穂をつみ取る",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "大陸系の磨製石器。年代は目安。"
+  },
+  {
+   "id": "j-a3-c",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "headline": "九州北西部に支石墓",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "糸島市（新町遺跡）",
+    "lat": 33.6,
+    "lon": 130.2
+   },
+   "note": "朝鮮半島に多い墓の形式。新町遺跡などで見つかっている。年代は要確認。"
+  },
+  {
+   "id": "j-a3-d",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "headline": "遠賀川式土器、西日本に広がる",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "遠賀川流域（福岡県）",
+    "lat": 33.8,
+    "lon": 130.7
+   },
+   "note": "弥生時代前期の土器。稲作の広がりを示すとされる。年代は歴博の年代と従来の年代で幅がある。"
+  },
+  {
+   "id": "j-a3-e",
+   "year": -500,
+   "yearLabel": "前500年ごろ",
+   "headline": "東日本では縄文の暮らしが続く",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "東北地方",
+    "lat": 39.7,
+    "lon": 140.1
+   },
+   "note": "西日本で稲作が広がるころ、東日本では狩り・漁・木の実の採集を中心とする暮らしが続いた。"
+  },
+  {
+   "id": "j-a3-f",
+   "year": -450,
+   "yearLabel": "前5世紀ごろ",
+   "headline": "布を織る技術が伝わる",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "糸をつむぐ紡錘車などの出土による。年代は目安。"
+  },
+  {
+   "id": "j-a3-g",
+   "year": -450,
+   "yearLabel": "前5世紀ごろ",
+   "headline": "木のくわやすきで田を耕す",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "西日本各地",
+    "lat": 34.7,
+    "lon": 135.5
+   },
+   "note": "弥生時代の木製農具。年代は目安。"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-a3-a",
+   "topic": "バビロンのイシュタル門（ネブカドネザル2世が建造）",
+   "region": "west-asia",
+   "yearLabel": "前575年ごろ",
+   "kind": "芸術",
+   "note": "ベルリンのペルガモン博物館に復元。"
+  },
+  {
+   "id": "cm-a3-b",
+   "topic": "ギリシアのアルカイック期の青年像「クーロス」",
+   "region": "europe",
+   "yearLabel": "前6世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-a3-c",
+   "topic": "キュロスの円筒印章",
+   "region": "west-asia",
+   "yearLabel": "前539年以降",
+   "kind": "文化",
+   "note": "大英博物館所蔵。"
+  },
+  {
+   "id": "cm-a3-d",
+   "topic": "ペルセポリスの「朝貢者の浮彫」",
+   "region": "west-asia",
+   "yearLabel": "前5世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-a3-e",
+   "topic": "アテネの赤像式陶器",
+   "region": "europe",
+   "yearLabel": "前530年ごろから",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-a3-f",
+   "topic": "兵法書『孫子』",
+   "region": "east-asia",
+   "yearLabel": "前5世紀ごろ",
+   "kind": "文化",
+   "note": "孫武の作と伝えられるが、成立の時期には諸説がある。"
+  },
+  {
+   "id": "cm-a3-g",
+   "topic": "アイスキュロスの悲劇『ペルシア人』",
+   "region": "europe",
+   "yearLabel": "前472年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a3-h",
+   "topic": "パルテノン神殿（フェイディアスらが制作）",
+   "region": "europe",
+   "yearLabel": "前447〜前432年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-a3-i",
+   "topic": "ヘロドトス『歴史』",
+   "region": "europe",
+   "yearLabel": "前5世紀",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 19,
+   "year": -586,
+   "dateLabel": "紀元前586年ごろの世界",
+   "top": "e-a3-a",
+   "regional": [
+    "n-a3-a",
+    "n-a3-b"
+   ],
+   "japan": "e-a3-j",
+   "cm": [
+    "cm-a3-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ユダ王国滅亡、バビロン捕囚",
+    "アテネでソロンの改革",
+    "オルメカの都が栄える"
+   ],
+   "preview": "明日は、リディアで生まれた金貨と銀貨をお伝えします。"
+  },
+  {
+   "no": 20,
+   "year": -550,
+   "dateLabel": "紀元前550年ごろの世界",
+   "top": "n-a3-c",
+   "regional": [
+    "n-a3-d",
+    "n-a3-e"
+   ],
+   "japan": "j-a3-a",
+   "cm": [
+    "cm-a3-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "リディアで金貨と銀貨",
+    "鄭の子産が刑法を公に",
+    "マガダ国が強大に"
+   ],
+   "preview": "明日は特集番組です。今週のニュースを振り返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 22,
+   "year": -539,
+   "dateLabel": "紀元前539年ごろの世界",
+   "top": "e-a3-b",
+   "regional": [
+    "n-a3-f",
+    "n-a3-g"
+   ],
+   "japan": "j-a3-b",
+   "cm": [
+    "cm-a3-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "キュロスが新バビロニアを倒す",
+    "ピタゴラスが数を説く",
+    "西アフリカで製鉄"
+   ],
+   "preview": "明日は、ペルシアの制度を整えたダレイオス1世の即位をお伝えします。"
+  },
+  {
+   "no": 23,
+   "year": -522,
+   "dateLabel": "紀元前522年ごろの世界",
+   "top": "e-a3-c",
+   "regional": [
+    "n-a3-h",
+    "n-a3-i"
+   ],
+   "japan": "j-a3-c",
+   "cm": [
+    "cm-a3-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ダレイオス1世が即位",
+    "スキタイへの遠征",
+    "ジャイナ教が生まれる"
+   ],
+   "preview": "明日は、アテネのクレイステネスの改革をお伝えします。"
+  },
+  {
+   "no": 24,
+   "year": -508,
+   "dateLabel": "紀元前508年ごろの世界",
+   "top": "n-a3-j",
+   "regional": [
+    "e-a3-k",
+    "n-a3-k"
+   ],
+   "japan": "j-a3-d",
+   "cm": [
+    "cm-a3-e"
+   ],
+   "bulletin": "e-a3-k",
+   "followUpOf": null,
+   "headlines": [
+    "アテネで民主政の改革",
+    "イオニアの都市が反乱",
+    "ドンソンの銅鼓"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 25,
+   "year": -490,
+   "dateLabel": "紀元前490年ごろの世界",
+   "top": "e-a3-e",
+   "regional": [
+    "n-a3-l",
+    "n-a3-m"
+   ],
+   "japan": "j-a3-e",
+   "cm": [
+    "cm-a3-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-a3-k",
+   "headlines": [
+    "マラトンでアテネ軍勝利",
+    "呉王夫差が越を破る",
+    "ハンノが西アフリカへ"
+   ],
+   "preview": "明日は、サラミスの海戦をお伝えします。"
+  },
+  {
+   "no": 26,
+   "year": -480,
+   "dateLabel": "紀元前480年ごろの世界",
+   "top": "e-a3-f",
+   "regional": [
+    "e-a3-d",
+    "n-a3-n"
+   ],
+   "japan": "j-a3-f",
+   "cm": [
+    "cm-a3-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "サラミスの海戦",
+    "孔子が亡くなる",
+    "モンテ=アルバンに都"
+   ],
+   "preview": "明日は、アテネとスパルタのペロポネソス戦争をお伝えします。"
+  },
+  {
+   "no": 27,
+   "year": -431,
+   "dateLabel": "紀元前431年ごろの世界",
+   "top": "e-a3-g",
+   "regional": [
+    "e-a3-h",
+    "e-a3-i"
+   ],
+   "japan": "j-a3-g",
+   "cm": [
+    "cm-a3-h",
+    "cm-a3-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ペロポネソス戦争始まる",
+    "ブッダが悟りを開く",
+    "晋が分かれ戦国時代へ"
+   ],
+   "preview": "明日は特集番組です。今週のニュースを振り返り、クイズ大会もお届けします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "ペルシア戦争、東西の激突",
+   "theme": "イオニアの反乱からマラトン・サラミスまで、アケメネス朝とギリシアのポリスの戦いを地図でたどる",
+   "events": [
+    "e-a3-c",
+    "e-a3-k",
+    "e-a3-e",
+    "e-a3-f",
+    "e-a3-g"
+   ]
+  },
+  {
+   "title": "思想家が次々に現れた時代",
+   "theme": "孔子、ブッダ、ヴァルダマーナ、ピタゴラスなど、前6〜前5世紀に各地で新しい考え方が生まれたことを比べる",
+   "events": [
+    "e-a3-d",
+    "e-a3-h",
+    "n-a3-i",
+    "n-a3-f",
+    "e-a3-a"
+   ]
+  }
+ ],
+ "notes": "速報は第5回のイオニアの反乱。続報（第6回）はマラトンの戦い。ブッダ（e-a3-h）とヴァルダマーナの年代は諸説あり、第8回では「前5世紀ごろ」と幅をもたせて伝える。第2回（no.20）と第8回（no.27）は特集の前日なので予告は特集の案内にした。日本の弥生時代の始まりの年代は諸説あり、年号は目安。"
+}

@@ -1,0 +1,699 @@
+{
+ "stage": "c07",
+ "events": [
+  {
+   "id": "e-c07-a",
+   "year": 610,
+   "yearLabel": "610年ごろ",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ムハンマド、啓示を受けて布教を始める",
+   "place": {
+    "name": "メッカ",
+    "lat": 21.42,
+    "lon": 39.83
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-b",
+   "year": 618,
+   "yearLabel": "618年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "隋が倒れ、李淵が唐を建てる",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-c",
+   "year": 622,
+   "yearLabel": "622年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ムハンマド、メディナへ移る（ヒジュラ）",
+   "place": {
+    "name": "メディナ",
+    "lat": 24.47,
+    "lon": 39.61
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-d",
+   "year": 629,
+   "yearLabel": "629年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "玄奘、経典を求めてインドへ旅立つ",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-e",
+   "year": 632,
+   "yearLabel": "632年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ムハンマドが没し、カリフの時代へ",
+   "place": {
+    "name": "メディナ",
+    "lat": 24.47,
+    "lon": 39.61
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-f",
+   "year": 642,
+   "yearLabel": "642年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "ニハーヴァンドの戦い、ササン朝が大敗",
+   "place": {
+    "name": "ニハーヴァンド",
+    "lat": 34.19,
+    "lon": 48.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-h",
+   "year": 651,
+   "yearLabel": "651年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ヤズデギルド3世が殺され、ササン朝が滅ぶ",
+   "place": {
+    "name": "メルヴ",
+    "lat": 37.66,
+    "lon": 62.19
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-i",
+   "year": 661,
+   "yearLabel": "661年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ムアーウィヤ、ウマイヤ朝を開く",
+   "place": {
+    "name": "ダマスクス",
+    "lat": 33.51,
+    "lon": 36.29
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-k",
+   "year": 674,
+   "yearLabel": "674〜678年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ウマイヤ朝、コンスタンティノープルを包囲",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-l",
+   "year": 680,
+   "yearLabel": "680年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "カルバラーの戦い、フサインが倒れる",
+   "place": {
+    "name": "カルバラー",
+    "lat": 32.62,
+    "lon": 44.03
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c07-a",
+   "year": 606,
+   "yearLabel": "606年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ハルシャ王が即位、北インドをまとめる",
+   "place": {
+    "name": "カナウジ",
+    "lat": 27.05,
+    "lon": 79.92
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-b",
+   "year": 610,
+   "yearLabel": "610年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "隋の大運河、華北と江南を結ぶ",
+   "place": {
+    "name": "江都（今の揚州）",
+    "lat": 32.39,
+    "lon": 119.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-c",
+   "year": 615,
+   "yearLabel": "615年ごろ",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "ムハンマドの信者、アクスムへ逃れる",
+   "place": {
+    "name": "アクスム",
+    "lat": 14.13,
+    "lon": 38.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-d",
+   "year": 615,
+   "yearLabel": "615年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "マヤのパレンケでパカル王が即位",
+   "place": {
+    "name": "パレンケ",
+    "lat": 17.48,
+    "lon": -92.05
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-e",
+   "year": 628,
+   "yearLabel": "628年",
+   "region": "south-asia",
+   "field": "科学技術",
+   "headline": "ブラーマグプタ、ゼロの計算規則を記す",
+   "place": {
+    "name": "ビンマール（インド西部）",
+    "lat": 25.0,
+    "lon": 72.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-f",
+   "year": 630,
+   "yearLabel": "630年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "唐が東突厥を破る",
+   "place": {
+    "name": "陰山付近",
+    "lat": 41.0,
+    "lon": 110.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-g",
+   "year": 630,
+   "yearLabel": "7世紀前半",
+   "region": "europe",
+   "field": "社会",
+   "headline": "スラヴ人、バルカン半島に住みつく",
+   "place": {
+    "name": "バルカン半島",
+    "lat": 43.5,
+    "lon": 21.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-h",
+   "year": 635,
+   "yearLabel": "635年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "ネストリウス派（景教）が長安に伝わる",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-i",
+   "year": 650,
+   "yearLabel": "7世紀ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "アクスム、紅海交易の主役を失い衰える",
+   "place": {
+    "name": "アクスム",
+    "lat": 14.13,
+    "lon": 38.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-j",
+   "year": 650,
+   "yearLabel": "7世紀ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アンデスでワリが勢力を広げる",
+   "place": {
+    "name": "ワリ（アヤクーチョ付近）",
+    "lat": -12.98,
+    "lon": -74.2
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-k",
+   "year": 660,
+   "yearLabel": "660年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "唐と新羅、百済を滅ぼす",
+   "place": {
+    "name": "泗沘（今の扶余）",
+    "lat": 36.28,
+    "lon": 126.91
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-l",
+   "year": 678,
+   "yearLabel": "678年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "「ギリシアの火」でアラブ艦隊を退ける",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-m",
+   "year": 671,
+   "yearLabel": "671年",
+   "region": "southeast-asia",
+   "field": "宗教",
+   "headline": "義浄、シュリーヴィジャヤを経てインドへ",
+   "place": {
+    "name": "パレンバン",
+    "lat": -2.99,
+    "lon": 104.76
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c07-n",
+   "year": 690,
+   "yearLabel": "690年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "則天武后が即位、国号を周とする",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-c07-g",
+   "year": 645,
+   "yearLabel": "645年",
+   "headline": "中大兄皇子ら、大化の改新を始める",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c07-j",
+   "year": 663,
+   "yearLabel": "663年",
+   "headline": "白村江の戦い、倭の水軍が唐・新羅に大敗",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c07-a",
+   "year": 604,
+   "yearLabel": "604年",
+   "headline": "十七条の憲法が定められる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c07-b",
+   "year": 607,
+   "yearLabel": "607年",
+   "headline": "小野妹子、隋に派遣される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c07-c",
+   "year": 620,
+   "yearLabel": "7世紀前半",
+   "headline": "法隆寺など飛鳥の寺が建てられる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c07-d",
+   "year": 630,
+   "yearLabel": "630年",
+   "headline": "第1回の遣唐使が送られる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c07-e",
+   "year": 672,
+   "yearLabel": "672年",
+   "headline": "壬申の乱が起きる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c07-f",
+   "year": 694,
+   "yearLabel": "694年",
+   "headline": "藤原京に都が移される",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c07-a",
+   "topic": "ナーランダー僧院の学問（玄奘も学ぶ）",
+   "region": "south-asia",
+   "yearLabel": "7世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c07-b",
+   "topic": "『クルアーン』が一冊の書にまとめられる",
+   "region": "west-asia",
+   "yearLabel": "650年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c07-c",
+   "topic": "岩のドーム（エルサレム）",
+   "region": "west-asia",
+   "yearLabel": "691〜692年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-d",
+   "topic": "閻立本「歴代帝王図巻」",
+   "region": "east-asia",
+   "yearLabel": "7世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-e",
+   "topic": "唐三彩の焼き物",
+   "region": "east-asia",
+   "yearLabel": "7世紀後半〜",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-g",
+   "topic": "マハーバリプラムの岩彫り（パッラヴァ朝）",
+   "region": "south-asia",
+   "yearLabel": "7世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-h",
+   "topic": "パレンケの碑文の神殿（パカル王の墓）",
+   "region": "americas",
+   "yearLabel": "7世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-i",
+   "topic": "サットン・フー船葬墓の兜",
+   "region": "europe",
+   "yearLabel": "7世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c07-j",
+   "topic": "玄奘『大唐西域記』",
+   "region": "east-asia",
+   "yearLabel": "646年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c07-m",
+   "topic": "アラビアの詩「ムアッラカート」",
+   "region": "west-asia",
+   "yearLabel": "6〜7世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c07-n",
+   "topic": "隋の石橋・趙州橋（安済橋）",
+   "region": "east-asia",
+   "yearLabel": "7世紀初め",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 82,
+   "year": 610,
+   "dateLabel": "西暦610年ごろの世界",
+   "top": "e-c07-a",
+   "regional": [
+    "n-c07-a",
+    "n-c07-b"
+   ],
+   "japan": "j-c07-a",
+   "cm": [
+    "cm-c07-n"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ムハンマドが布教を始める",
+    "ハルシャ王が即位",
+    "隋の大運河が南北を結ぶ"
+   ],
+   "preview": "明日は、中国で新しい王朝が始まる知らせをお伝えします"
+  },
+  {
+   "no": 83,
+   "year": 618,
+   "dateLabel": "西暦618年ごろの世界",
+   "top": "e-c07-b",
+   "regional": [
+    "n-c07-c",
+    "n-c07-d"
+   ],
+   "japan": "j-c07-b",
+   "cm": [
+    "cm-c07-m"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "隋が倒れ、唐が建つ",
+    "信者たちがアクスムへ",
+    "パレンケでパカル王即位"
+   ],
+   "preview": "明日は特集番組をお送りします"
+  },
+  {
+   "no": 85,
+   "year": 622,
+   "dateLabel": "西暦622年ごろの世界",
+   "top": "e-c07-c",
+   "regional": [
+    "n-c07-e",
+    "e-c07-d"
+   ],
+   "japan": "j-c07-c",
+   "cm": [
+    "cm-c07-i",
+    "cm-c07-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ムハンマドがメディナへ",
+    "ゼロの計算規則が記される",
+    "玄奘がインドへ旅立つ"
+   ],
+   "preview": "明日は、イスラームの共同体の新しい時代についてお伝えします"
+  },
+  {
+   "no": 86,
+   "year": 632,
+   "dateLabel": "西暦632年ごろの世界",
+   "top": "e-c07-e",
+   "regional": [
+    "n-c07-f",
+    "n-c07-g"
+   ],
+   "japan": "j-c07-d",
+   "cm": [
+    "cm-c07-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ムハンマドが没しカリフの時代",
+    "唐が東突厥を破る",
+    "スラヴ人がバルカン半島へ"
+   ],
+   "preview": "明日は、長安に伝わった西方のキリスト教の話題をお伝えします"
+  },
+  {
+   "no": 87,
+   "year": 635,
+   "dateLabel": "西暦635年ごろの世界",
+   "top": "n-c07-h",
+   "regional": [
+    "e-c07-f",
+    "n-c07-i"
+   ],
+   "japan": "e-c07-g",
+   "cm": [
+    "cm-c07-d",
+    "cm-c07-j"
+   ],
+   "bulletin": "e-c07-f",
+   "followUpOf": null,
+   "headlines": [
+    "景教が長安に伝わる",
+    "速報　ササン朝が大敗",
+    "アクスムが衰える"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 88,
+   "year": 651,
+   "dateLabel": "西暦651年ごろの世界",
+   "top": "e-c07-h",
+   "regional": [
+    "n-c07-k",
+    "n-c07-j"
+   ],
+   "japan": "e-c07-j",
+   "cm": [
+    "cm-c07-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c07-f",
+   "headlines": [
+    "続報　ササン朝が滅ぶ",
+    "唐と新羅が百済を滅ぼす",
+    "アンデスでワリが広がる"
+   ],
+   "preview": "明日は、ダマスクスに開かれた新しい王朝の話題をお伝えします"
+  },
+  {
+   "no": 89,
+   "year": 661,
+   "dateLabel": "西暦661年ごろの世界",
+   "top": "e-c07-i",
+   "regional": [
+    "e-c07-k",
+    "n-c07-m"
+   ],
+   "japan": "j-c07-e",
+   "cm": [
+    "cm-c07-e"
+   ],
+   "bulletin": "e-c07-k",
+   "followUpOf": null,
+   "headlines": [
+    "ウマイヤ朝が開かれる",
+    "速報　都コンスタンティノープル包囲",
+    "義浄が海の道でインドへ"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 90,
+   "year": 678,
+   "dateLabel": "西暦678年ごろの世界",
+   "top": "n-c07-l",
+   "regional": [
+    "e-c07-l",
+    "n-c07-n"
+   ],
+   "japan": "j-c07-f",
+   "cm": [
+    "cm-c07-c",
+    "cm-c07-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c07-k",
+   "headlines": [
+    "続報　ギリシアの火で包囲退く",
+    "カルバラーの戦い",
+    "則天武后が即位"
+   ],
+   "preview": "明日は特集で、この週のニュースをふり返ります"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "イスラームの誕生と広がり",
+   "theme": "ムハンマドの布教からヒジュラ、正統カリフ時代の征服、ササン朝の滅亡、ウマイヤ朝とカルバラーまで、70年で広がったイスラームを地図でたどる",
+   "events": [
+    "e-c07-a",
+    "e-c07-c",
+    "n-c07-c",
+    "e-c07-e",
+    "e-c07-f",
+    "e-c07-h",
+    "e-c07-i",
+    "e-c07-k",
+    "e-c07-l"
+   ]
+  },
+  {
+   "title": "長安と東アジアの国際関係",
+   "theme": "唐の成立と東突厥への勝利、景教や玄奘・義浄の旅、百済の滅亡と白村江、則天武后まで、長安を中心にした7世紀の東アジアを見る",
+   "events": [
+    "e-c07-b",
+    "n-c07-f",
+    "n-c07-h",
+    "e-c07-d",
+    "n-c07-m",
+    "n-c07-k",
+    "e-c07-j",
+    "n-c07-n"
+   ]
+  }
+ ],
+ "notes": "n-c07-b 大運河は通済渠605年、永済渠608年、江南河610年に開かれた。代表の年を610年とした。n-c07-c アビシニア（アクスム）への移住は615年ごろとされる。n-c07-d パカル王の在位は615〜683年。n-c07-g スラヴ人のバルカン定住は6世紀後半〜7世紀に進んだ。n-c07-i アクスムの衰えの時期は7〜8世紀で幅がある。n-c07-j ワリの拡大は600〜1000年ごろ。n-c07-h 阿羅本の長安到着は635年（大秦景教流行中国碑による）。n-c07-l コンスタンティノープル包囲は674〜678年。ギリシアの火の使用年は資料で幅がある。n-c07-n 則天武后の即位と国号の周への改称は690年。j-c07-a 十七条の憲法は『日本書紀』による604年で、成立年に異説がある。j-c07-f 藤原京への遷都は694年。cm-c07-d「歴代帝王図巻」は閻立本の作と伝えられるもの。"
+}

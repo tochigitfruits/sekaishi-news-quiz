@@ -1,0 +1,588 @@
+{
+ "stage": "d6",
+ "events": [
+  {
+   "id": "e-d6-b",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "血の日曜日事件、第1次ロシア革命へ",
+   "place": {
+    "name": "ペテルブルク",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d6-c",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "インド総督、ベンガル分割令を出す",
+   "place": {
+    "name": "カルカッタ",
+    "lat": 22.57,
+    "lon": 88.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d6-d",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "孫文ら、東京で中国同盟会を結成",
+   "place": {
+    "name": "東京",
+    "lat": 35.68,
+    "lon": 139.69
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-a",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "フランス、政教分離法を制定",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d6-b",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "清、科挙を廃止",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d6-c",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "ベトナムで東遊運動、留学生が日本へ",
+   "place": {
+    "name": "ハノイ",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d6-e",
+   "year": 1906,
+   "yearLabel": "1905〜1906年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "イラン立憲革命、議会と憲法が生まれる",
+   "place": {
+    "name": "テヘラン",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-d",
+   "year": 1906,
+   "yearLabel": "1906年",
+   "region": "south-asia",
+   "field": "経済",
+   "headline": "国民会議、英貨排斥とスワデーシを決議",
+   "place": {
+    "name": "カルカッタ",
+    "lat": 22.57,
+    "lon": 88.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d6-e",
+   "year": 1906,
+   "yearLabel": "1906年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "サンフランシスコで大地震と大火",
+   "place": {
+    "name": "サンフランシスコ",
+    "lat": 37.77,
+    "lon": -122.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d6-f",
+   "year": 1907,
+   "yearLabel": "1907年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "イギリスとロシア、英露協商を結ぶ",
+   "place": {
+    "name": "ペテルブルク",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-f",
+   "year": 1907,
+   "yearLabel": "1906〜1907年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "ガンディー、南アフリカで非暴力の抵抗",
+   "place": {
+    "name": "ヨハネスブルク",
+    "lat": -26.2,
+    "lon": 28.05
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d6-g",
+   "year": 1908,
+   "yearLabel": "1908年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "青年トルコ革命、憲法が復活",
+   "place": {
+    "name": "サロニカ",
+    "lat": 40.64,
+    "lon": 22.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-g",
+   "year": 1908,
+   "yearLabel": "1908年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "イラン南西部で油田を発見",
+   "place": {
+    "name": "マスジェデ・ソレイマーン",
+    "lat": 31.94,
+    "lon": 49.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d6-h",
+   "year": 1908,
+   "yearLabel": "1908年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "フォード、T型自動車を発売",
+   "place": {
+    "name": "デトロイト",
+    "lat": 42.33,
+    "lon": -83.05
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d6-h",
+   "year": 1910,
+   "yearLabel": "1910年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "日本、韓国を併合",
+   "place": {
+    "name": "漢城（ソウル）",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-i",
+   "year": 1910,
+   "yearLabel": "1910年ごろ",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "マラヤでゴム園が急増、輸出が拡大",
+   "place": {
+    "name": "クアラルンプール",
+    "lat": 3.14,
+    "lon": 101.69
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d6-i",
+   "year": 1911,
+   "yearLabel": "1911年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "武昌で蜂起、辛亥革命が始まる",
+   "place": {
+    "name": "武昌",
+    "lat": 30.55,
+    "lon": 114.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d6-j",
+   "year": 1911,
+   "yearLabel": "1911年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ベンガル分割令を撤回、首都をデリーへ",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d6-k",
+   "year": 1912,
+   "yearLabel": "1912年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "中華民国が成立、清が滅ぶ",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d6-k",
+   "year": 1912,
+   "yearLabel": "1911〜1912年",
+   "region": "southeast-asia",
+   "field": "宗教",
+   "headline": "ジャワでイスラーム同盟が結成",
+   "place": {
+    "name": "スラカルタ",
+    "lat": -7.57,
+    "lon": 110.82
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d6-j",
+   "year": 1913,
+   "yearLabel": "1913年",
+   "region": "south-asia",
+   "field": "文化",
+   "headline": "タゴール、ノーベル文学賞を受賞",
+   "place": {
+    "name": "シャーンティニケータン",
+    "lat": 23.68,
+    "lon": 87.68
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-d6-a",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "headline": "日露戦争終わる、ポーツマス条約",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d6-a",
+   "year": 1905,
+   "yearLabel": "1905年",
+   "headline": "講和に不満、日比谷焼打ち事件",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d6-b",
+   "year": 1906,
+   "yearLabel": "1906年",
+   "headline": "南満州鉄道株式会社を設立",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d6-c",
+   "year": 1907,
+   "yearLabel": "1907年",
+   "headline": "義務教育が6年に延びる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d6-d",
+   "year": 1908,
+   "yearLabel": "1908年",
+   "headline": "笠戸丸でブラジルへの移民が出発",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d6-e",
+   "year": 1911,
+   "yearLabel": "1911年",
+   "headline": "関税自主権を回復、条約改正が完了",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d6-f",
+   "year": 1912,
+   "yearLabel": "1912年",
+   "headline": "明治天皇が亡くなり、大正と改元",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d6-a",
+   "topic": "ドビュッシーの管弦楽曲「海」",
+   "region": "europe",
+   "yearLabel": "1905年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d6-b",
+   "topic": "夏目漱石『吾輩は猫である』",
+   "region": "japan",
+   "yearLabel": "1905〜1906年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d6-c",
+   "topic": "ガウディの建築「カサ・ミラ」",
+   "region": "europe",
+   "yearLabel": "1906〜1910年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d6-d",
+   "topic": "クリムト「接吻」",
+   "region": "europe",
+   "yearLabel": "1907〜1908年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d6-e",
+   "topic": "ブレリオの飛行機、英仏海峡を横断",
+   "region": "europe",
+   "yearLabel": "1909年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d6-f",
+   "topic": "カンディンスキーの抽象画「コンポジションV」",
+   "region": "europe",
+   "yearLabel": "1911年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d6-g",
+   "topic": "ストラヴィンスキーのバレエ音楽「春の祭典」初演",
+   "region": "europe",
+   "yearLabel": "1913年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 279,
+   "year": 1905,
+   "dateLabel": "西暦1905年ごろの世界",
+   "top": "e-d6-b",
+   "regional": [
+    "e-d6-c",
+    "e-d6-d"
+   ],
+   "japan": "e-d6-a",
+   "cm": [
+    "cm-d6-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ロシアで血の日曜日事件",
+    "ベンガル分割令",
+    "東京で中国同盟会"
+   ],
+   "preview": "明日は清の科挙の廃止をお伝えします。"
+  },
+  {
+   "no": 281,
+   "year": 1905,
+   "dateLabel": "西暦1905年ごろの世界",
+   "top": "n-d6-b",
+   "regional": [
+    "n-d6-a",
+    "n-d6-c"
+   ],
+   "japan": "j-d6-a",
+   "cm": [
+    "cm-d6-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "清、科挙を廃止",
+    "仏で政教分離法",
+    "ベトナムの東遊運動"
+   ],
+   "preview": "明日はイランの立憲革命をお伝えします。"
+  },
+  {
+   "no": 282,
+   "year": 1906,
+   "dateLabel": "西暦1906年ごろの世界",
+   "top": "e-d6-e",
+   "regional": [
+    "n-d6-d",
+    "n-d6-e"
+   ],
+   "japan": "j-d6-b",
+   "cm": [
+    "cm-d6-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "イラン立憲革命",
+    "国民会議がスワデーシ",
+    "サンフランシスコ大地震"
+   ],
+   "preview": "明日はイギリスとロシアの英露協商をお伝えします。"
+  },
+  {
+   "no": 283,
+   "year": 1907,
+   "dateLabel": "西暦1907年ごろの世界",
+   "top": "e-d6-f",
+   "regional": [
+    "n-d6-f",
+    "n-d6-g"
+   ],
+   "japan": "j-d6-c",
+   "cm": [
+    "cm-d6-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "英露協商が結ばれる",
+    "ガンディーの抵抗運動",
+    "イランで油田発見"
+   ],
+   "preview": "明日はオスマン帝国の青年トルコ革命をお伝えします。"
+  },
+  {
+   "no": 284,
+   "year": 1908,
+   "dateLabel": "西暦1908年ごろの世界",
+   "top": "e-d6-g",
+   "regional": [
+    "n-d6-h",
+    "e-d6-h"
+   ],
+   "japan": "j-d6-d",
+   "cm": [
+    "cm-d6-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "青年トルコ革命",
+    "T型フォード発売",
+    "日本が韓国を併合"
+   ],
+   "preview": "明日はインドの首都のデリー移転をお伝えします。"
+  },
+  {
+   "no": 285,
+   "year": 1911,
+   "dateLabel": "西暦1911年ごろの世界",
+   "top": "e-d6-j",
+   "regional": [
+    "e-d6-i",
+    "n-d6-i"
+   ],
+   "japan": "j-d6-e",
+   "cm": [
+    "cm-d6-f"
+   ],
+   "bulletin": "e-d6-i",
+   "followUpOf": null,
+   "headlines": [
+    "ベンガル分割を撤回",
+    "速報 武昌で蜂起",
+    "マラヤのゴム輸出拡大"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 286,
+   "year": 1912,
+   "dateLabel": "西暦1912年ごろの世界",
+   "top": "e-d6-k",
+   "regional": [
+    "n-d6-j",
+    "n-d6-k"
+   ],
+   "japan": "j-d6-f",
+   "cm": [
+    "cm-d6-g"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d6-i",
+   "headlines": [
+    "中華民国が成立",
+    "タゴールにノーベル賞",
+    "イスラーム同盟が結成"
+   ],
+   "preview": "明日からは第一次世界大戦の時代をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "日露戦争の後、アジアで広がる立憲と民族運動",
+   "theme": "社会と政治：イラン・オスマン帝国・中国・ベトナム・インドで同じころ進んだ憲法・議会・民族運動を比べる",
+   "events": [
+    "e-d6-e",
+    "e-d6-g",
+    "e-d6-d",
+    "n-d6-c",
+    "n-d6-d",
+    "e-d6-k"
+   ]
+  },
+  {
+   "title": "石油と自動車の時代",
+   "theme": "経済と科学技術：自動車の量産が石油とゴムの需要を生み、中東と東南アジアの産業を変えた",
+   "events": [
+    "n-d6-h",
+    "n-d6-g",
+    "n-d6-i"
+   ]
+  }
+ ],
+ "notes": "既存の出来事10件がすべて政治のため、新しく足した11件は政治・戦争以外にした（政治・戦争は21件中10件）。日露戦争がアジアの運動に影響したとする説明は、どこまで直接の原因と言えるか見方が分かれるので、特集でも断定しない。n-d6-k のイスラーム同盟は1911年の商人の団体（イスラーム商業同盟）を前身とし、1912年に改称したとする資料が多い。n-d6-f の非暴力の抵抗は1906年9月の集会から始まり、1907年に本格化した。n-d6-i のゴムの値段は1910年が高値の山で、自動車の普及と結びつけるのは台本で確かめる。n-d6-h の T型は1908年発売、流れ作業の導入は1913年。cm-d6-g（「春の祭典」）は作曲者の没年が1971年で著作権が残るため、音源を使わず、文字だけで紹介する前提。"
+}

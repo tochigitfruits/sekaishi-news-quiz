@@ -1,0 +1,607 @@
+{
+ "stage": "b2",
+ "events": [
+  {
+   "id": "e-b2-a",
+   "year": 208,
+   "yearLabel": "208年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "赤壁の戦い、曹操の南下を止める",
+   "place": {
+    "name": "赤壁（長江中流、場所は諸説あり）",
+    "lat": 29.87,
+    "lon": 113.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-b",
+   "year": 212,
+   "yearLabel": "212年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "カラカラ帝、帝国の自由民に市民権を与える",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-c",
+   "year": 220,
+   "yearLabel": "220年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "曹丕が魏を建て、後漢が終わる",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-d",
+   "year": 224,
+   "yearLabel": "224年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "アルダシール1世、ササン朝を開く",
+   "place": {
+    "name": "クテシフォン",
+    "lat": 33.09,
+    "lon": 44.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-e",
+   "year": 235,
+   "yearLabel": "235年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ローマで軍人皇帝の時代が始まる",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-g",
+   "year": 260,
+   "yearLabel": "260年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "エデッサの戦い、ローマ皇帝が捕虜に",
+   "place": {
+    "name": "エデッサ",
+    "lat": 37.16,
+    "lon": 38.79
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-h",
+   "year": 263,
+   "yearLabel": "263年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "魏が蜀を滅ぼす",
+   "place": {
+    "name": "成都",
+    "lat": 30.66,
+    "lon": 104.07
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-i",
+   "year": 265,
+   "yearLabel": "265年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "司馬炎が晋を建てる",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-j",
+   "year": 280,
+   "yearLabel": "280年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "晋が呉を滅ぼし、中国を統一",
+   "place": {
+    "name": "建業",
+    "lat": 32.06,
+    "lon": 118.79
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b2-k",
+   "year": 284,
+   "yearLabel": "284年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ディオクレティアヌスが皇帝となる",
+   "place": {
+    "name": "ニコメディア",
+    "lat": 40.77,
+    "lon": 29.92
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-b2-a",
+   "year": 230,
+   "yearLabel": "3世紀前半ごろ",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "扶南の港オケオ、海の交易で栄える",
+   "place": {
+    "name": "オケオ（メコン川下流）",
+    "lat": 10.2,
+    "lon": 105.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-b",
+   "year": 240,
+   "yearLabel": "240年ごろ",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "マニ、ササン朝でマニ教を説き始める",
+   "place": {
+    "name": "クテシフォン",
+    "lat": 33.09,
+    "lon": 44.58
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-c",
+   "year": 250,
+   "yearLabel": "250年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "デキウス帝、キリスト教徒を迫害",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-d",
+   "year": 250,
+   "yearLabel": "3世紀ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "南インドで仏教の大寺院が栄える",
+   "place": {
+    "name": "ナーガールジュナコンダ",
+    "lat": 16.52,
+    "lon": 79.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-e",
+   "year": 250,
+   "yearLabel": "250年ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "マヤの都市国家が栄え始める",
+   "place": {
+    "name": "ティカル",
+    "lat": 17.22,
+    "lon": -89.62
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-f",
+   "year": 265,
+   "yearLabel": "260年代ごろ",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "捕虜のローマ兵、ササン朝で橋とダムを築く",
+   "place": {
+    "name": "シューシュタル",
+    "lat": 32.05,
+    "lon": 48.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-g",
+   "year": 270,
+   "yearLabel": "3世紀後半",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ローマの銀貨の質が落ち、物価が上がる",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-h",
+   "year": 260,
+   "yearLabel": "3世紀半ばごろ",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "隊商都市パルミラ、東西交易で栄える",
+   "place": {
+    "name": "パルミラ",
+    "lat": 34.55,
+    "lon": 38.27
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-i",
+   "year": 270,
+   "yearLabel": "270年ごろ",
+   "region": "africa",
+   "field": "経済",
+   "headline": "アクスム王国、自前の貨幣をつくる",
+   "place": {
+    "name": "アクスム",
+    "lat": 14.13,
+    "lon": 38.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-j",
+   "year": 280,
+   "yearLabel": "280年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "晋、占田・課田法を定める",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b2-k",
+   "year": 292,
+   "yearLabel": "292年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "ティカルに長期暦を刻んだ石碑が建つ",
+   "place": {
+    "name": "ティカル",
+    "lat": 17.22,
+    "lon": -89.62
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-b2-f",
+   "year": 239,
+   "yearLabel": "239年",
+   "headline": "卑弥呼、魏に使いを送る",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-b2-a",
+   "year": 210,
+   "yearLabel": "3世紀初めごろ",
+   "headline": "奈良盆地に纒向の大集落が現れる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b2-b",
+   "year": 201,
+   "yearLabel": "2世紀末〜3世紀初めごろ",
+   "headline": "倭の国々、卑弥呼を女王に立てる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b2-c",
+   "year": 248,
+   "yearLabel": "248年ごろ",
+   "headline": "卑弥呼が亡くなり、大きな墓がつくられる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b2-d",
+   "year": 266,
+   "yearLabel": "266年",
+   "headline": "倭の女王台与、晋に使いを送る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b2-e",
+   "year": 270,
+   "yearLabel": "3世紀後半ごろ",
+   "headline": "各地で前方後円墳がつくられ始める",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b2-f",
+   "year": 285,
+   "yearLabel": "3世紀後半",
+   "headline": "『魏志』倭人伝、倭の暮らしを記す",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-b2-a",
+   "topic": "カラカラ浴場（ローマの大浴場）",
+   "region": "europe",
+   "yearLabel": "216年ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b2-b",
+   "topic": "曹操・曹植らの建安文学",
+   "region": "east-asia",
+   "yearLabel": "3世紀前半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b2-c",
+   "topic": "ナクシェ・ロスタムの磨崖浮彫（シャープール1世の勝利）",
+   "region": "west-asia",
+   "yearLabel": "260年代ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b2-d",
+   "topic": "竹林の七賢と清談",
+   "region": "east-asia",
+   "yearLabel": "3世紀半ば",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b2-e",
+   "topic": "劉徽の『九章算術』注と円周率の計算",
+   "region": "east-asia",
+   "yearLabel": "263年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b2-g",
+   "topic": "アマラーヴァティーの仏教彫刻",
+   "region": "south-asia",
+   "yearLabel": "2〜3世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b2-i",
+   "topic": "マヤ文字と暦",
+   "region": "americas",
+   "yearLabel": "3世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b2-l",
+   "topic": "ディオファントスの『算術』",
+   "region": "west-asia",
+   "yearLabel": "3世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b2-m",
+   "topic": "ローマを囲むアウレリアヌスの城壁",
+   "region": "europe",
+   "yearLabel": "271年〜",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 57,
+   "year": 212,
+   "dateLabel": "西暦212年ごろの世界",
+   "top": "e-b2-b",
+   "regional": [
+    "e-b2-a",
+    "n-b2-a"
+   ],
+   "japan": "j-b2-b",
+   "cm": [
+    "cm-b2-a"
+   ],
+   "bulletin": "e-b2-a",
+   "followUpOf": null,
+   "headlines": [
+    "カラカラ帝が市民権を拡大",
+    "速報　赤壁で曹操が敗れる",
+    "扶南の港が海の交易で栄える"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 58,
+   "year": 220,
+   "dateLabel": "西暦220年ごろの世界",
+   "top": "e-b2-c",
+   "regional": [
+    "e-b2-d",
+    "e-b2-e"
+   ],
+   "japan": "j-b2-a",
+   "cm": [
+    "cm-b2-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b2-a",
+   "headlines": [
+    "続報　曹丕が魏を建てる",
+    "ササン朝が興る",
+    "ローマで軍人皇帝の時代"
+   ],
+   "preview": "明日は、ササン朝で生まれた新しい宗教の話題をお伝えします"
+  },
+  {
+   "no": 59,
+   "year": 240,
+   "dateLabel": "西暦240年ごろの世界",
+   "top": "n-b2-b",
+   "regional": [
+    "n-b2-c",
+    "n-b2-d"
+   ],
+   "japan": "e-b2-f",
+   "cm": [
+    "cm-b2-g",
+    "cm-b2-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "マニがマニ教を説く",
+    "デキウス帝の迫害",
+    "南インドで仏教寺院が栄える"
+   ],
+   "preview": "明日は、三国の一つ蜀の行方をお伝えします"
+  },
+  {
+   "no": 60,
+   "year": 263,
+   "dateLabel": "西暦263年ごろの世界",
+   "top": "e-b2-h",
+   "regional": [
+    "e-b2-g",
+    "n-b2-e"
+   ],
+   "japan": "j-b2-c",
+   "cm": [
+    "cm-b2-e"
+   ],
+   "bulletin": "e-b2-g",
+   "followUpOf": null,
+   "headlines": [
+    "魏が蜀を滅ぼす",
+    "速報　ローマ皇帝が捕虜に",
+    "マヤの都市国家が栄える"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 61,
+   "year": 265,
+   "dateLabel": "西暦265年ごろの世界",
+   "top": "n-b2-f",
+   "regional": [
+    "e-b2-i",
+    "n-b2-g"
+   ],
+   "japan": "j-b2-d",
+   "cm": [
+    "cm-b2-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b2-g",
+   "headlines": [
+    "続報　捕虜のローマ兵がダム建設",
+    "司馬炎が晋を建てる",
+    "ローマの銀貨の質が落ちる"
+   ],
+   "preview": "明日は、晋が呉を滅ぼして中国を統一する知らせをお伝えします"
+  },
+  {
+   "no": 62,
+   "year": 280,
+   "dateLabel": "西暦280年ごろの世界",
+   "top": "e-b2-j",
+   "regional": [
+    "n-b2-h",
+    "n-b2-i"
+   ],
+   "japan": "j-b2-e",
+   "cm": [
+    "cm-b2-l",
+    "cm-b2-m"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "晋が呉を滅ぼし中国統一",
+    "パルミラが東西交易で栄える",
+    "アクスムが貨幣をつくる"
+   ],
+   "preview": "明日は特集番組をお送りします"
+  },
+  {
+   "no": 64,
+   "year": 284,
+   "dateLabel": "西暦284年ごろの世界",
+   "top": "e-b2-k",
+   "regional": [
+    "n-b2-j",
+    "n-b2-k"
+   ],
+   "japan": "j-b2-f",
+   "cm": [
+    "cm-b2-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ディオクレティアヌスが即位",
+    "晋が占田・課田法を定める",
+    "ティカルに長期暦の石碑"
+   ],
+   "preview": "明日は、中国の西晋が滅びる知らせをお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "三国志の時代と東アジア",
+   "theme": "赤壁の戦いから魏・蜀・呉の分立、晋の統一までを追い、卑弥呼の使いなど周りの国との関わりも見る",
+   "events": [
+    "e-b2-a",
+    "e-b2-c",
+    "e-b2-h",
+    "e-b2-i",
+    "e-b2-j",
+    "e-b2-f"
+   ]
+  },
+  {
+   "title": "ローマとササン朝、東西の大国の対決",
+   "theme": "ササン朝の成立、エデッサの戦い、捕虜の技術者、パルミラの交易から、3世紀のローマの危機を見る",
+   "events": [
+    "e-b2-d",
+    "e-b2-g",
+    "n-b2-f",
+    "n-b2-h",
+    "e-b2-e",
+    "n-b2-g"
+   ]
+  }
+ ],
+ "notes": "e-b2-d は見出しを24字以内に縮めた（events.json の見出しは25字）。n-b2-a 呉の朱応・康泰が扶南を訪れた時期は220〜250年代で諸説。n-b2-d ナーガールジュナコンダの仏教寺院はイクシュヴァーク朝（3世紀）のもの、年代はおおよそ。n-b2-e マヤ古典期の始まりを250年ごろとする区分による。n-b2-f シューシュタルの橋とダム（バンデ・カイサル）は捕虜となったローマ兵が築いたと伝えられ、完成年は不明。n-b2-h パルミラは272〜273年にアウレリアヌスに攻められ衰えた。n-b2-i アクスムの最初の貨幣（エンドゥビス王）は270年ごろとされる。n-b2-k ティカルの石碑29号は292年の日付をもつ、マヤ低地で最も古い長期暦の石碑とされる。j-b2-b 卑弥呼が女王に立てられた年は不明（倭国大乱の後）。j-b2-c 卑弥呼の死は247〜248年ごろ、墓を箸墓古墳とする説がある。j-b2-d 266年に倭人が晋へ朝貢した記事を台与によるものとする見方が多いが確定しない。j-b2-f 陳寿の『三国志』は280年以降に成立。"
+}

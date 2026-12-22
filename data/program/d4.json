@@ -1,0 +1,681 @@
+{
+ "stage": "d4",
+ "events": [
+  {
+   "id": "n-d4-a",
+   "year": 1870,
+   "yearLabel": "1870年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ロックフェラー、スタンダード石油を設立",
+   "place": {
+    "name": "クリーヴランド",
+    "lat": 41.5,
+    "lon": -81.69
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-b",
+   "year": 1870,
+   "yearLabel": "1870〜1871年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "普仏戦争が始まる",
+   "place": {
+    "name": "セダン",
+    "lat": 49.7,
+    "lon": 4.94
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-a",
+   "year": 1871,
+   "yearLabel": "1871年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ドイツ帝国が成立",
+   "place": {
+    "name": "ヴェルサイユ",
+    "lat": 48.8,
+    "lon": 2.12
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d4-c",
+   "year": 1872,
+   "yearLabel": "1872年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "清、汽船会社の輪船招商局を設立",
+   "place": {
+    "name": "上海",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-d",
+   "year": 1873,
+   "yearLabel": "1873年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ウィーンで株価暴落、長い不況へ",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-b",
+   "year": 1875,
+   "yearLabel": "1875年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "財政難のエジプト、スエズ運河株を手放す",
+   "place": {
+    "name": "スエズ運河（イスマイリア）",
+    "lat": 30.6,
+    "lon": 32.27
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d4-c",
+   "year": 1876,
+   "yearLabel": "1876年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "オスマン帝国、ミドハト憲法を発布",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d4-e",
+   "year": 1876,
+   "yearLabel": "1876年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "ベル、電話の特許を取る",
+   "place": {
+    "name": "ボストン",
+    "lat": 42.36,
+    "lon": -71.06
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-e",
+   "year": 1877,
+   "yearLabel": "1877年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "インド帝国が成立",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d4-f",
+   "year": 1877,
+   "yearLabel": "1877〜1878年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "露土戦争、ロシアがオスマン帝国を破る",
+   "place": {
+    "name": "サン＝ステファノ",
+    "lat": 40.97,
+    "lon": 28.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d4-f",
+   "year": 1877,
+   "yearLabel": "1876〜1879年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "華北で大飢饉、多くの人が亡くなる",
+   "place": {
+    "name": "太原（山西）",
+    "lat": 37.87,
+    "lon": 112.55
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-g",
+   "year": 1877,
+   "yearLabel": "1877年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカで鉄道労働者の大ストライキ",
+   "place": {
+    "name": "ボルティモア",
+    "lat": 39.29,
+    "lon": -76.61
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-g",
+   "year": 1878,
+   "yearLabel": "1878年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ベルリン会議、サン＝ステファノ条約を改める",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d4-h",
+   "year": 1878,
+   "yearLabel": "1878年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "アブデュルハミト2世、憲法を停止",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d4-i",
+   "year": 1881,
+   "yearLabel": "1881〜1882年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ウラービーの運動、イギリス軍に敗れる",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d4-h",
+   "year": 1881,
+   "yearLabel": "1881年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "イリ条約、清とロシアが国境を定める",
+   "place": {
+    "name": "イリ（クルジャ）",
+    "lat": 43.9,
+    "lon": 81.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-i",
+   "year": 1881,
+   "yearLabel": "1881年",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "スーダンでマフディー運動が起こる",
+   "place": {
+    "name": "アバ島",
+    "lat": 13.33,
+    "lon": 32.62
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-j",
+   "year": 1882,
+   "yearLabel": "1882年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "コッホ、結核菌を発見",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-j",
+   "year": 1884,
+   "yearLabel": "1884〜1885年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "アフリカをめぐるベルリン会議が開かれる",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d4-k",
+   "year": 1884,
+   "yearLabel": "1884〜1885年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "ベトナムをめぐり清仏戦争",
+   "place": {
+    "name": "トンキン（ランソン）",
+    "lat": 21.85,
+    "lon": 106.76
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-l",
+   "year": 1885,
+   "yearLabel": "1885年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ボンベイでインド国民会議が発足",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-m",
+   "year": 1886,
+   "yearLabel": "1886年",
+   "region": "africa",
+   "field": "経済",
+   "headline": "南アフリカで大金鉱を発見",
+   "place": {
+    "name": "ヨハネスブルク",
+    "lat": -26.2,
+    "lon": 28.05
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-n",
+   "year": 1886,
+   "yearLabel": "1886年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ベンツ、ガソリン自動車の特許を取る",
+   "place": {
+    "name": "マンハイム",
+    "lat": 49.49,
+    "lon": 8.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d4-o",
+   "year": 1888,
+   "yearLabel": "1888年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "ブラジル、奴隷制を廃止",
+   "place": {
+    "name": "リオデジャネイロ",
+    "lat": -22.91,
+    "lon": -43.17
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-d4-a",
+   "year": 1871,
+   "yearLabel": "1871年",
+   "headline": "廃藩置県、全国に府県を置く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d4-b",
+   "year": 1872,
+   "yearLabel": "1872年",
+   "headline": "新橋・横浜間に鉄道が開業",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-d",
+   "year": 1876,
+   "yearLabel": "1875〜1876年",
+   "headline": "日本、朝鮮と日朝修好条規を結ぶ",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d4-c",
+   "year": 1877,
+   "yearLabel": "1877年",
+   "headline": "西南戦争が起こる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d4-d",
+   "year": 1879,
+   "yearLabel": "1879年",
+   "headline": "琉球を沖縄県とする",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d4-e",
+   "year": 1881,
+   "yearLabel": "1881年",
+   "headline": "国会開設の勅諭が出される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d4-f",
+   "year": 1885,
+   "yearLabel": "1885年",
+   "headline": "内閣制度ができる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d4-k",
+   "year": 1889,
+   "yearLabel": "1889年",
+   "headline": "大日本帝国憲法が発布される",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d4-a",
+   "topic": "ヴェルディの歌劇「アイーダ」（カイロで初演）",
+   "region": "west-asia",
+   "yearLabel": "1871年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d4-b",
+   "topic": "モネ「印象・日の出」",
+   "region": "europe",
+   "yearLabel": "1872年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d4-c",
+   "topic": "ヴェルヌ『八十日間世界一周』",
+   "region": "europe",
+   "yearLabel": "1872〜1873年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d4-d",
+   "topic": "ルノワール「ムーラン・ド・ラ・ギャレットの舞踏会」",
+   "region": "europe",
+   "yearLabel": "1876年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d4-e",
+   "topic": "エジソンの蓄音機",
+   "region": "americas",
+   "yearLabel": "1877年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d4-f",
+   "topic": "エジソンの白熱電球",
+   "region": "americas",
+   "yearLabel": "1879年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d4-g",
+   "topic": "ブルックリン橋の開通",
+   "region": "americas",
+   "yearLabel": "1883年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d4-h",
+   "topic": "スーラ「グランド・ジャット島の日曜日の午後」",
+   "region": "europe",
+   "yearLabel": "1884〜1886年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d4-i",
+   "topic": "ゴッホ「ひまわり」",
+   "region": "europe",
+   "yearLabel": "1888年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d4-j",
+   "topic": "パリ万博のエッフェル塔",
+   "region": "europe",
+   "yearLabel": "1889年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 261,
+   "year": 1870,
+   "dateLabel": "西暦1870年ごろの世界",
+   "top": "n-d4-a",
+   "regional": [
+    "n-d4-b",
+    "n-d4-c"
+   ],
+   "japan": "j-d4-a",
+   "cm": [
+    "cm-d4-a"
+   ],
+   "bulletin": "n-d4-b",
+   "followUpOf": null,
+   "headlines": [
+    "スタンダード石油を設立",
+    "速報 普仏戦争始まる",
+    "清が輪船招商局を設立"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 262,
+   "year": 1871,
+   "dateLabel": "西暦1871年ごろの世界",
+   "top": "e-d4-a",
+   "regional": [
+    "e-d4-b",
+    "n-d4-e"
+   ],
+   "japan": "j-d4-b",
+   "cm": [
+    "cm-d4-b",
+    "cm-d4-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "n-d4-b",
+   "headlines": [
+    "ドイツ帝国が成立",
+    "エジプト、運河株を売却",
+    "ベルが電話の特許"
+   ],
+   "preview": "明日はウィーンの株価暴落から始まる不況をお伝えします。"
+  },
+  {
+   "no": 263,
+   "year": 1874,
+   "dateLabel": "西暦1874年ごろの世界",
+   "top": "n-d4-d",
+   "regional": [
+    "e-d4-c",
+    "e-d4-e"
+   ],
+   "japan": "e-d4-d",
+   "cm": [
+    "cm-d4-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ウィーンで株価暴落",
+    "ミドハト憲法を発布",
+    "インド帝国が成立"
+   ],
+   "preview": "明日は華北の大飢饉をお伝えします。"
+  },
+  {
+   "no": 264,
+   "year": 1877,
+   "dateLabel": "西暦1877年ごろの世界",
+   "top": "n-d4-f",
+   "regional": [
+    "e-d4-f",
+    "n-d4-g"
+   ],
+   "japan": "j-d4-c",
+   "cm": [
+    "cm-d4-e"
+   ],
+   "bulletin": "e-d4-f",
+   "followUpOf": null,
+   "headlines": [
+    "華北で大飢饉",
+    "速報 露土戦争",
+    "米で鉄道大ストライキ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 265,
+   "year": 1878,
+   "dateLabel": "西暦1878年ごろの世界",
+   "top": "e-d4-g",
+   "regional": [
+    "e-d4-h",
+    "n-d4-h"
+   ],
+   "japan": "j-d4-d",
+   "cm": [
+    "cm-d4-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d4-f",
+   "headlines": [
+    "ベルリン会議が開かれる",
+    "オスマン、憲法を停止",
+    "イリ条約で国境画定"
+   ],
+   "preview": "明日はエジプトのウラービーの運動をお伝えします。"
+  },
+  {
+   "no": 267,
+   "year": 1881,
+   "dateLabel": "西暦1881年ごろの世界",
+   "top": "e-d4-i",
+   "regional": [
+    "n-d4-i",
+    "n-d4-j"
+   ],
+   "japan": "j-d4-e",
+   "cm": [
+    "cm-d4-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ウラービーの運動",
+    "スーダンでマフディー運動",
+    "コッホ、結核菌を発見"
+   ],
+   "preview": "明日はアフリカをめぐるベルリン会議をお伝えします。"
+  },
+  {
+   "no": 268,
+   "year": 1884,
+   "dateLabel": "西暦1884年ごろの世界",
+   "top": "e-d4-j",
+   "regional": [
+    "n-d4-k",
+    "n-d4-l"
+   ],
+   "japan": "j-d4-f",
+   "cm": [
+    "cm-d4-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アフリカめぐる会議",
+    "清仏戦争",
+    "インド国民会議が発足"
+   ],
+   "preview": "明日は南アフリカの金鉱の発見をお伝えします。"
+  },
+  {
+   "no": 269,
+   "year": 1887,
+   "dateLabel": "西暦1887年ごろの世界",
+   "top": "n-d4-m",
+   "regional": [
+    "n-d4-n",
+    "n-d4-o"
+   ],
+   "japan": "e-d4-k",
+   "cm": [
+    "cm-d4-i",
+    "cm-d4-j"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "南アで大金鉱を発見",
+    "ベンツのガソリン自動車",
+    "ブラジル、奴隷制廃止"
+   ],
+   "preview": "明日からは1890年代、日清戦争の時代をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "スエズ運河とエジプトの借金",
+   "theme": "交易と財政：運河の株の売却から財政管理、ウラービーの運動、イギリスの占領まで",
+   "events": [
+    "e-d4-b",
+    "e-d4-i",
+    "n-d4-d"
+   ]
+  },
+  {
+   "title": "電気と化学の第2次産業革命",
+   "theme": "科学技術：石油・電話・電灯・自動車・細菌学が暮らしと産業を変えた",
+   "events": [
+    "n-d4-a",
+    "n-d4-e",
+    "n-d4-j",
+    "n-d4-n"
+   ]
+  }
+ ],
+ "notes": "n-d4-c の輪船招商局は1872年末に設立が認められ、1873年1月に営業を始めたとする資料がある。n-d4-d の不況（いわゆる大不況）の期間や呼び方は資料で異なる。n-d4-f の華北大飢饉（丁戊奇荒）は1876〜1879年で、死者数は資料により大きく異なるため台本では数を断定しない。n-d4-i のスーダンは africa とした（地図の区分上は西アジア・北アフリカの範囲とも重なる）。n-d4-k の清仏戦争は1884年8月に本格化し、1885年の天津条約で終わる。"
+}

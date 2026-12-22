@@ -1,0 +1,594 @@
+{
+ "stage": "e2",
+ "events": [
+  {
+   "id": "e-e2-versailles",
+   "year": 1919,
+   "yearLabel": "1919年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリ講和会議、ヴェルサイユ条約調印",
+   "place": {
+    "name": "ヴェルサイユ",
+    "lat": 48.8,
+    "lon": 2.12
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e2-sanichi",
+   "year": 1919,
+   "yearLabel": "1919年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "朝鮮で三・一独立運動",
+   "place": {
+    "name": "ソウル",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e2-goshi",
+   "year": 1919,
+   "yearLabel": "1919年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "北京で五・四運動",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e2-league",
+   "year": 1920,
+   "yearLabel": "1920年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "国際連盟が発足",
+   "place": {
+    "name": "ジュネーヴ",
+    "lat": 46.2,
+    "lon": 6.15
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e2-gandhi",
+   "year": 1920,
+   "yearLabel": "1920年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "ガンディー、非協力運動を呼びかける",
+   "place": {
+    "name": "アフマダーバード",
+    "lat": 23.06,
+    "lon": 72.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-a",
+   "year": 1920,
+   "yearLabel": "1920年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカ、憲法修正で女性参政権を認める",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-washington",
+   "year": 1921,
+   "yearLabel": "1921〜22年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "ワシントン会議が開かれる",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-b",
+   "year": 1921,
+   "yearLabel": "1921年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ソヴィエト政権、新経済政策（ネップ）へ",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.76,
+    "lon": 37.62
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e2-c",
+   "year": 1921,
+   "yearLabel": "1921年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "上海で中国共産党が結成される",
+   "place": {
+    "name": "上海",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-rome",
+   "year": 1922,
+   "yearLabel": "1922年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ファシスト党がローマ進軍",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e2-ussr",
+   "year": 1922,
+   "yearLabel": "1922年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ソヴィエト社会主義共和国連邦が成立",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.76,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-d",
+   "year": 1922,
+   "yearLabel": "1922年",
+   "region": "west-asia",
+   "field": "文化",
+   "headline": "エジプトでツタンカーメン王の墓を発見",
+   "place": {
+    "name": "王家の谷（ルクソール）",
+    "lat": 25.74,
+    "lon": 32.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e2-e",
+   "year": 1922,
+   "yearLabel": "1922年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "イギリス、マラヤのゴム輸出を制限",
+   "place": {
+    "name": "クアラルンプール",
+    "lat": 3.14,
+    "lon": 101.69
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-turkey",
+   "year": 1923,
+   "yearLabel": "1923年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "トルコ共和国が成立",
+   "place": {
+    "name": "アンカラ",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-f",
+   "year": 1924,
+   "yearLabel": "1924年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカで移民法、移民を大きく制限",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e2-g",
+   "year": 1924,
+   "yearLabel": "1924年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "トルコ、カリフ制を廃止",
+   "place": {
+    "name": "アンカラ",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-locarno",
+   "year": 1925,
+   "yearLabel": "1925年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ロカルノ条約が結ばれる",
+   "place": {
+    "name": "ロカルノ",
+    "lat": 46.17,
+    "lon": 8.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-h",
+   "year": 1925,
+   "yearLabel": "1925年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "上海で五・三〇運動が起こる",
+   "place": {
+    "name": "上海",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e2-i",
+   "year": 1927,
+   "yearLabel": "1927年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "リンドバーグ、大西洋を単独で無着陸横断",
+   "place": {
+    "name": "ニューヨーク",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-kellogg",
+   "year": 1928,
+   "yearLabel": "1928年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリで不戦条約が調印",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e2-j",
+   "year": 1928,
+   "yearLabel": "1928年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "エジプトでムスリム同胞団が結成",
+   "place": {
+    "name": "イスマイリア",
+    "lat": 30.6,
+    "lon": 32.27
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e2-a",
+   "year": 1919,
+   "yearLabel": "1919年",
+   "headline": "講和会議で人種差別撤廃を提案",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e2-b",
+   "year": 1920,
+   "yearLabel": "1920年",
+   "headline": "初めての国勢調査",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e2-c",
+   "year": 1921,
+   "yearLabel": "1921年",
+   "headline": "原敬首相が東京駅で暗殺される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e2-d",
+   "year": 1922,
+   "yearLabel": "1922年",
+   "headline": "全国水平社が創立",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e2-e",
+   "year": 1923,
+   "yearLabel": "1923年",
+   "headline": "関東大震災が起こる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e2-futsu",
+   "year": 1925,
+   "yearLabel": "1925年",
+   "headline": "日本で普通選挙法が成立",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e2-f",
+   "year": 1927,
+   "yearLabel": "1927年",
+   "headline": "金融恐慌、銀行の休業が相次ぐ",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e2-a",
+   "topic": "バウハウスが開校（ヴァイマル）",
+   "region": "europe",
+   "yearLabel": "1919年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e2-b",
+   "topic": "ピッツバーグでラジオの定時放送が始まる",
+   "region": "americas",
+   "yearLabel": "1920年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e2-c",
+   "topic": "魯迅『阿Q正伝』",
+   "region": "east-asia",
+   "yearLabel": "1921年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e2-d",
+   "topic": "ジョイス『ユリシーズ』刊行",
+   "region": "europe",
+   "yearLabel": "1922年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e2-e",
+   "topic": "ガーシュウィン『ラプソディ・イン・ブルー』",
+   "region": "americas",
+   "yearLabel": "1924年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e2-f",
+   "topic": "パリの博覧会とアール・デコ",
+   "region": "europe",
+   "yearLabel": "1925年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e2-g",
+   "topic": "映画『ジャズ・シンガー』、トーキーの時代へ",
+   "region": "americas",
+   "yearLabel": "1927年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e2-h",
+   "topic": "フレミング、アオカビからペニシリンを発見",
+   "region": "europe",
+   "yearLabel": "1928年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 297,
+   "year": 1919,
+   "dateLabel": "西暦1919年ごろの世界",
+   "top": "e-e2-sanichi",
+   "regional": [
+    "e-e2-versailles",
+    "e-e2-gandhi"
+   ],
+   "japan": "j-e2-a",
+   "cm": [
+    "cm-e2-a"
+   ],
+   "bulletin": "e-e2-versailles",
+   "followUpOf": null,
+   "headlines": [
+    "朝鮮で三・一独立運動",
+    "ガンディーが非協力運動",
+    "日本が人種差別撤廃を提案"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 298,
+   "year": 1920,
+   "dateLabel": "西暦1920年ごろの世界",
+   "top": "e-e2-league",
+   "regional": [
+    "e-e2-goshi",
+    "n-e2-a"
+   ],
+   "japan": "j-e2-b",
+   "cm": [
+    "cm-e2-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e2-versailles",
+   "headlines": [
+    "国際連盟が発足",
+    "北京で五・四運動",
+    "米で女性参政権"
+   ],
+   "preview": "明日はワシントン会議などをお伝えします。"
+  },
+  {
+   "no": 299,
+   "year": 1921,
+   "dateLabel": "西暦1921年ごろの世界",
+   "top": "e-e2-washington",
+   "regional": [
+    "n-e2-b",
+    "n-e2-c"
+   ],
+   "japan": "j-e2-c",
+   "cm": [
+    "cm-e2-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ワシントン会議が開幕",
+    "ソヴィエトがネップへ",
+    "中国共産党が結成"
+   ],
+   "preview": "明日はイタリアのローマ進軍などをお伝えします。"
+  },
+  {
+   "no": 300,
+   "year": 1922,
+   "dateLabel": "西暦1922年ごろの世界",
+   "top": "e-e2-rome",
+   "regional": [
+    "n-e2-d",
+    "n-e2-e"
+   ],
+   "japan": "j-e2-d",
+   "cm": [
+    "cm-e2-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ファシスト党がローマ進軍",
+    "ツタンカーメン王墓を発見",
+    "英がゴムの輸出制限"
+   ],
+   "preview": "明日は特集です。今週のニュースをふり返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 302,
+   "year": 1922,
+   "dateLabel": "西暦1922年ごろの世界",
+   "top": "e-e2-ussr",
+   "regional": [
+    "e-e2-turkey",
+    "n-e2-f"
+   ],
+   "japan": "j-e2-e",
+   "cm": [
+    "cm-e2-e"
+   ],
+   "bulletin": "e-e2-turkey",
+   "followUpOf": null,
+   "headlines": [
+    "ソ連が成立",
+    "米が移民を制限",
+    "関東大震災"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 303,
+   "year": 1924,
+   "dateLabel": "西暦1924年ごろの世界",
+   "top": "n-e2-g",
+   "regional": [
+    "e-e2-locarno",
+    "n-e2-h"
+   ],
+   "japan": "e-e2-futsu",
+   "cm": [
+    "cm-e2-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e2-turkey",
+   "headlines": [
+    "トルコがカリフ制廃止",
+    "ロカルノ条約に調印",
+    "上海で五・三〇運動"
+   ],
+   "preview": "明日はパリの不戦条約などをお伝えします。"
+  },
+  {
+   "no": 304,
+   "year": 1928,
+   "dateLabel": "西暦1928年ごろの世界",
+   "top": "e-e2-kellogg",
+   "regional": [
+    "n-e2-i",
+    "n-e2-j"
+   ],
+   "japan": "j-e2-f",
+   "cm": [
+    "cm-e2-g",
+    "cm-e2-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "パリで不戦条約",
+    "大西洋を無着陸で横断",
+    "ムスリム同胞団が発足"
+   ],
+   "preview": "明日はニューヨークの株価大暴落などをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "大戦後のアジア、広がる民族運動",
+   "theme": "民族自決への期待と失望から、朝鮮・中国・インド・トルコで起きた運動を比べる",
+   "events": [
+    "e-e2-sanichi",
+    "e-e2-goshi",
+    "e-e2-gandhi",
+    "e-e2-turkey",
+    "n-e2-h"
+   ]
+  },
+  {
+   "title": "空と電波とゴム、縮まる世界",
+   "theme": "飛行機・ラジオ・自動車用のゴムが、1920年代の世界をどう結びつけたか",
+   "events": [
+    "n-e2-i",
+    "n-e2-e"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。n-e2-a：憲法修正第19条は1919年に議会通過、1920年8月に成立。n-e2-d：墓の発見は1922年11月（カーター）。n-e2-e：スティーヴンソン案は1922年11月から実施。n-e2-f：1924年移民法は国別の割り当てを定め、日本からの移民は事実上禁じられた。n-e2-g：エジプトは regions.json の区分により west-asia（西アジア・北アフリカ）とした。j-e2-c：1921年11月。速報は297（ヴェルサイユ条約）と302（トルコ共和国）。300の翌日301は特集。"
+}

@@ -1,0 +1,596 @@
+{
+ "stage": "e5",
+ "events": [
+  {
+   "id": "e-e5-un",
+   "year": 1945,
+   "yearLabel": "1945年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "国際連合が発足",
+   "place": {
+    "name": "サンフランシスコ",
+    "lat": 37.78,
+    "lon": -122.42
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e5-a",
+   "year": 1946,
+   "yearLabel": "1946〜49年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "中国で国民党と共産党の内戦が再び始まる",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-b",
+   "year": 1946,
+   "yearLabel": "1946年",
+   "region": "europe",
+   "field": "文化",
+   "headline": "ユネスコ（国連教育科学文化機関）が発足",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-india",
+   "year": 1947,
+   "yearLabel": "1947年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "インドとパキスタンが分かれて独立",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e5-marshall",
+   "year": 1947,
+   "yearLabel": "1947年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "アメリカがマーシャル=プランを発表",
+   "place": {
+    "name": "ハーヴァード大学（ケンブリッジ）",
+    "lat": 42.37,
+    "lon": -71.12
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e5-c",
+   "year": 1947,
+   "yearLabel": "1947年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "死海のほとりで古い聖書の写本が見つかる",
+   "place": {
+    "name": "クムラン",
+    "lat": 31.74,
+    "lon": 35.46
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-israel",
+   "year": 1948,
+   "yearLabel": "1948年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "イスラエルが建国を宣言、第1次中東戦争",
+   "place": {
+    "name": "テルアビブ",
+    "lat": 32.08,
+    "lon": 34.78
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e5-berlin",
+   "year": 1948,
+   "yearLabel": "1948年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ソ連がベルリンを封鎖",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e5-d",
+   "year": 1948,
+   "yearLabel": "1948年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "ガンディー、デリーで暗殺される",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-e",
+   "year": 1948,
+   "yearLabel": "1947〜48年",
+   "region": "europe",
+   "field": "交易",
+   "headline": "関税と貿易の一般協定（GATT）が発効",
+   "place": {
+    "name": "ジュネーヴ",
+    "lat": 46.2,
+    "lon": 6.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-f",
+   "year": 1948,
+   "yearLabel": "1948年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "南アフリカ、アパルトヘイト政策を始める",
+   "place": {
+    "name": "プレトリア",
+    "lat": -25.75,
+    "lon": 28.19
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-g",
+   "year": 1948,
+   "yearLabel": "1947〜48年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "アメリカでトランジスタが発表される",
+   "place": {
+    "name": "マリーヒル（ベル研究所）",
+    "lat": 40.68,
+    "lon": -74.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-nato",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "北大西洋条約機構（NATO）が結成",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e5-germany",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ドイツが東西二つの国家に分かれる",
+   "place": {
+    "name": "ボン",
+    "lat": 50.73,
+    "lon": 7.1
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e5-prc",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "中華人民共和国が成立",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e5-h",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "region": "central-asia",
+   "field": "科学技術",
+   "headline": "ソ連が初めて原爆の実験を行う",
+   "place": {
+    "name": "セミパラチンスク実験場",
+    "lat": 50.44,
+    "lon": 77.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-korea",
+   "year": 1950,
+   "yearLabel": "1950年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "朝鮮戦争が始まる",
+   "place": {
+    "name": "北緯38度線",
+    "lat": 38.0,
+    "lon": 127.0
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e5-i",
+   "year": 1950,
+   "yearLabel": "1950年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "シューマン宣言、石炭と鉄鋼の共同管理を提案",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-j",
+   "year": 1951,
+   "yearLabel": "1951年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "イラン、石油産業を国有化",
+   "place": {
+    "name": "テヘラン",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e5-k",
+   "year": 1953,
+   "yearLabel": "1953年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "DNAの二重らせん構造が発表される",
+   "place": {
+    "name": "ケンブリッジ（イギリス）",
+    "lat": 52.2,
+    "lon": 0.12
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-geneva",
+   "year": 1954,
+   "yearLabel": "1954年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "ジュネーヴ休戦協定、インドシナ戦争が終わる",
+   "place": {
+    "name": "ディエンビエンフー",
+    "lat": 21.39,
+    "lon": 103.02
+   },
+   "status": "確認済み"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e5-a",
+   "year": 1946,
+   "yearLabel": "1946年",
+   "headline": "日本国憲法が公布される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e5-b",
+   "year": 1947,
+   "yearLabel": "1947年",
+   "headline": "六・三制の新しい学校が始まる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e5-c",
+   "year": 1948,
+   "yearLabel": "1948年",
+   "headline": "東京裁判の判決が出る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e5-d",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "headline": "1ドル＝360円の為替レートに",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e5-e",
+   "year": 1949,
+   "yearLabel": "1949年",
+   "headline": "湯川秀樹がノーベル物理学賞",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e5-sf",
+   "year": 1951,
+   "yearLabel": "1951年",
+   "headline": "サンフランシスコ平和条約に調印",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e5-f",
+   "year": 1954,
+   "yearLabel": "1954年",
+   "headline": "第五福竜丸が水爆実験で被ばく",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e5-a",
+   "topic": "電子計算機ENIACが公開",
+   "region": "americas",
+   "yearLabel": "1946年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e5-b",
+   "topic": "ディオールの「ニュールック」",
+   "region": "europe",
+   "yearLabel": "1947年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e5-c",
+   "topic": "ロンドン・オリンピック、12年ぶりの開催",
+   "region": "europe",
+   "yearLabel": "1948年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e5-d",
+   "topic": "LPレコードが登場",
+   "region": "americas",
+   "yearLabel": "1948年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e5-e",
+   "topic": "オーウェル『一九八四年』",
+   "region": "europe",
+   "yearLabel": "1949年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e5-f",
+   "topic": "黒澤明『羅生門』",
+   "region": "japan",
+   "yearLabel": "1950年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e5-g",
+   "topic": "エベレスト初登頂",
+   "region": "south-asia",
+   "yearLabel": "1953年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e5-h",
+   "topic": "エルヴィス・プレスリーとロックンロール",
+   "region": "americas",
+   "yearLabel": "1954年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 324,
+   "year": 1945,
+   "dateLabel": "西暦1945年ごろの世界",
+   "top": "e-e5-un",
+   "regional": [
+    "n-e5-b",
+    "n-e5-a"
+   ],
+   "japan": "j-e5-a",
+   "cm": [
+    "cm-e5-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "国際連合が発足",
+    "ユネスコが発足",
+    "中国で国共内戦"
+   ],
+   "preview": "明日はマーシャル＝プランなどをお伝えします。"
+  },
+  {
+   "no": 325,
+   "year": 1947,
+   "dateLabel": "西暦1947年ごろの世界",
+   "top": "e-e5-marshall",
+   "regional": [
+    "e-e5-india",
+    "n-e5-c"
+   ],
+   "japan": "j-e5-b",
+   "cm": [
+    "cm-e5-b"
+   ],
+   "bulletin": "e-e5-india",
+   "followUpOf": null,
+   "headlines": [
+    "マーシャル＝プラン発表",
+    "死海文書が見つかる",
+    "六・三制が始まる"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 326,
+   "year": 1948,
+   "dateLabel": "西暦1948年ごろの世界",
+   "top": "n-e5-d",
+   "regional": [
+    "n-e5-e",
+    "n-e5-f"
+   ],
+   "japan": "j-e5-c",
+   "cm": [
+    "cm-e5-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e5-india",
+   "headlines": [
+    "ガンディーが暗殺される",
+    "GATTが発効",
+    "南アで人種隔離政策"
+   ],
+   "preview": "明日はイスラエルの建国などをお伝えします。"
+  },
+  {
+   "no": 327,
+   "year": 1948,
+   "dateLabel": "西暦1948年ごろの世界",
+   "top": "e-e5-israel",
+   "regional": [
+    "e-e5-berlin",
+    "n-e5-g"
+   ],
+   "japan": "j-e5-d",
+   "cm": [
+    "cm-e5-d"
+   ],
+   "bulletin": "e-e5-berlin",
+   "followUpOf": null,
+   "headlines": [
+    "イスラエルが建国宣言",
+    "トランジスタを発表",
+    "1ドル＝360円に"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 328,
+   "year": 1949,
+   "dateLabel": "西暦1949年ごろの世界",
+   "top": "e-e5-germany",
+   "regional": [
+    "e-e5-nato",
+    "e-e5-prc"
+   ],
+   "japan": "j-e5-e",
+   "cm": [
+    "cm-e5-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e5-berlin",
+   "headlines": [
+    "ドイツが東西に分かれる",
+    "NATOが結成",
+    "中華人民共和国が成立"
+   ],
+   "preview": "明日は特集です。今週のニュースをふり返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 330,
+   "year": 1950,
+   "dateLabel": "西暦1950年ごろの世界",
+   "top": "e-e5-korea",
+   "regional": [
+    "n-e5-i",
+    "n-e5-h"
+   ],
+   "japan": "e-e5-sf",
+   "cm": [
+    "cm-e5-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "朝鮮戦争が始まる",
+    "シューマン宣言",
+    "ソ連が原爆実験"
+   ],
+   "preview": "明日はインドシナの休戦協定などをお伝えします。"
+  },
+  {
+   "no": 331,
+   "year": 1954,
+   "dateLabel": "西暦1954年ごろの世界",
+   "top": "e-e5-geneva",
+   "regional": [
+    "n-e5-k",
+    "n-e5-j"
+   ],
+   "japan": "j-e5-f",
+   "cm": [
+    "cm-e5-g",
+    "cm-e5-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "インドシナ休戦協定",
+    "DNAの二重らせん",
+    "イランが石油を国有化"
+   ],
+   "preview": "明日は1955年ごろの世界をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "冷戦の始まり、分かれる世界",
+   "theme": "ベルリン封鎖・NATO・原爆実験・朝鮮戦争と、東西の対立が世界に広がる流れ",
+   "events": [
+    "e-e5-berlin",
+    "e-e5-germany",
+    "e-e5-nato",
+    "n-e5-h",
+    "e-e5-korea"
+   ]
+  },
+  {
+   "title": "アジアの独立と新しい国々",
+   "theme": "インド・パキスタン、中国、インドシナなど、戦後のアジアで生まれた国々を比べる",
+   "events": [
+    "e-e5-india",
+    "n-e5-d",
+    "e-e5-prc",
+    "e-e5-geneva"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。n-e5-a：内戦の本格化は1946年。n-e5-b：ユネスコ憲章の採択は1945年11月、発効は1946年11月。n-e5-c：発見は1946年末〜1947年初めとする資料もある。n-e5-e：GATTは1947年10月調印、1948年1月発効。n-e5-f：1948年の国民党政権から。主な法律は1949〜50年。n-e5-g：発明は1947年12月、公表は1948年6月。n-e5-h：実験は1949年8月29日。j-e5-d：単一為替レートの設定は1949年4月。速報は325（インド・パキスタン独立）と327（ベルリン封鎖）。328の翌日329は特集。"
+}

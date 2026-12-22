@@ -1,0 +1,739 @@
+{
+ "stage": "a4",
+ "events": [
+  {
+   "id": "e-a4-a",
+   "year": -359,
+   "yearLabel": "前359年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "秦の孝公、商鞅を用いて改革",
+   "place": {
+    "name": "咸陽",
+    "lat": 34.33,
+    "lon": 108.71
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-a",
+   "year": -399,
+   "yearLabel": "前399年",
+   "region": "europe",
+   "field": "文化",
+   "headline": "ソクラテス、裁判で死刑に",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-a4-b",
+   "year": -345,
+   "yearLabel": "前4世紀中ごろ",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "マガダにナンダ朝、ガンジス流域を支配",
+   "place": {
+    "name": "パータリプトラ",
+    "lat": 25.61,
+    "lon": 85.14
+   },
+   "status": "未確認",
+   "note": "ナンダ朝の成立年は前364年ごろ、前345年ごろなど諸説がある。"
+  },
+  {
+   "id": "n-a4-c",
+   "year": -340,
+   "yearLabel": "前4世紀中ごろ",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "斉の都に学者が集まる（稷下の学）",
+   "place": {
+    "name": "臨淄（斉の都）",
+    "lat": 36.82,
+    "lon": 118.35
+   },
+   "status": "未確認",
+   "note": "稷下の学士が栄えたのは前4世紀後半の斉の威王・宣王のころ。年号は目安。"
+  },
+  {
+   "id": "n-a4-d",
+   "year": -334,
+   "yearLabel": "前334年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "アレクサンドロス、東方遠征に出発",
+   "place": {
+    "name": "ヘレスポントス（ダーダネルス海峡）",
+    "lat": 40.15,
+    "lon": 26.4
+   },
+   "status": "未確認",
+   "note": "前338年のカイロネイアの戦いでマケドニアがギリシアの主導権を握った後の出来事。"
+  },
+  {
+   "id": "n-a4-e",
+   "year": -300,
+   "yearLabel": "前4〜前3世紀",
+   "region": "americas",
+   "field": "社会",
+   "headline": "マヤの低地に大きな都市が育つ",
+   "place": {
+    "name": "エル=ミラドール",
+    "lat": 17.75,
+    "lon": -89.92
+   },
+   "status": "未確認",
+   "note": "マヤ先古典期の都市。エル=ミラドールの最盛期は前3世紀〜後1世紀ごろとされ、年号は目安。"
+  },
+  {
+   "id": "e-a4-b",
+   "year": -330,
+   "yearLabel": "前330年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "アケメネス朝、アレクサンドロスに滅ぼされる",
+   "place": {
+    "name": "ペルセポリス",
+    "lat": 29.93,
+    "lon": 52.89
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a4-d",
+   "year": -317,
+   "yearLabel": "前317年ごろ",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "チャンドラグプタ、マウリヤ朝を開く",
+   "place": {
+    "name": "パータリプトラ",
+    "lat": 25.61,
+    "lon": 85.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-f",
+   "year": -312,
+   "yearLabel": "前312年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ローマ、アッピア街道を造り始める",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.86,
+    "lon": 12.5
+   },
+   "status": "未確認",
+   "note": "ローマからカプアまで。のちにブルンディシウムまで延ばされた。"
+  },
+  {
+   "id": "e-a4-c",
+   "year": -323,
+   "yearLabel": "前323年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "アレクサンドロス、バビロンで急死",
+   "place": {
+    "name": "バビロン",
+    "lat": 32.54,
+    "lon": 44.42
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-g",
+   "year": -300,
+   "yearLabel": "前3世紀ごろ",
+   "region": "africa",
+   "field": "経済",
+   "headline": "メロエ王国、鉄と交易で栄える",
+   "place": {
+    "name": "メロエ",
+    "lat": 16.94,
+    "lon": 33.75
+   },
+   "status": "未確認",
+   "note": "クシュ王国の中心がナパタからメロエに移った時期は前6〜前3世紀で諸説。"
+  },
+  {
+   "id": "n-a4-h",
+   "year": -300,
+   "yearLabel": "前4世紀ごろ",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "タイにインドのガラス玉、海の交易",
+   "place": {
+    "name": "バンドンタペット",
+    "lat": 14.05,
+    "lon": 99.68
+   },
+   "status": "未確認",
+   "note": "バンドンタペット遺跡からインド製とみられる玉が出ている。年代は前4世紀ごろとする説が多いが幅がある。"
+  },
+  {
+   "id": "n-a4-i",
+   "year": -264,
+   "yearLabel": "前264年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ローマとカルタゴ、ポエニ戦争始まる",
+   "place": {
+    "name": "シチリア島",
+    "lat": 37.6,
+    "lon": 14.0
+   },
+   "status": "未確認",
+   "note": "第1回ポエニ戦争（前264〜前241年）。"
+  },
+  {
+   "id": "e-a4-e",
+   "year": -268,
+   "yearLabel": "前268年ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "アショーカ王が即位、のちに仏教を保護",
+   "place": {
+    "name": "パータリプトラ",
+    "lat": 25.61,
+    "lon": 85.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-j",
+   "year": -256,
+   "yearLabel": "前256年ごろ",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "秦の李冰、都江堰を築く",
+   "place": {
+    "name": "都江堰",
+    "lat": 31.0,
+    "lon": 103.6
+   },
+   "status": "未確認",
+   "note": "建設は前256〜前251年ごろとされる。四川盆地の農業を支えた。"
+  },
+  {
+   "id": "e-a4-f",
+   "year": -221,
+   "yearLabel": "前221年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "秦王政、中国を統一し始皇帝に",
+   "place": {
+    "name": "咸陽",
+    "lat": 34.33,
+    "lon": 108.71
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-k",
+   "year": -240,
+   "yearLabel": "前240年ごろ",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "エラトステネス、地球の大きさを測る",
+   "place": {
+    "name": "アレクサンドリア",
+    "lat": 31.2,
+    "lon": 29.92
+   },
+   "status": "未確認",
+   "note": "アレクサンドリアのムセイオン（研究所）で活動した。測定の年は目安。"
+  },
+  {
+   "id": "n-a4-l",
+   "year": -250,
+   "yearLabel": "前3世紀中ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "仏教、スリランカに伝わる",
+   "place": {
+    "name": "アヌラーダプラ",
+    "lat": 8.35,
+    "lon": 80.39
+   },
+   "status": "未確認",
+   "note": "アショーカ王の子マヒンダが伝えたとする伝承による。"
+  },
+  {
+   "id": "e-a4-g",
+   "year": -216,
+   "yearLabel": "前216年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ハンニバル、カンネーでローマに大勝",
+   "place": {
+    "name": "カンネー",
+    "lat": 41.31,
+    "lon": 16.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a4-h",
+   "year": -209,
+   "yearLabel": "前209年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "陳勝・呉広が秦に反乱",
+   "place": {
+    "name": "大沢郷",
+    "lat": 33.6,
+    "lon": 117.0
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-m",
+   "year": -209,
+   "yearLabel": "前209年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "冒頓単于、匈奴をまとめる",
+   "place": {
+    "name": "モンゴル高原",
+    "lat": 47.0,
+    "lon": 102.0
+   },
+   "status": "未確認",
+   "note": "父を倒して単于となり、東胡や月氏を破って勢力を広げた。"
+  },
+  {
+   "id": "e-a4-j",
+   "year": -202,
+   "yearLabel": "前202年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "劉邦、項羽を破り漢を開く",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a4-i",
+   "year": -202,
+   "yearLabel": "前202年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "ザマの戦い、スキピオがハンニバルを破る",
+   "place": {
+    "name": "ザマ",
+    "lat": 36.3,
+    "lon": 9.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a4-n",
+   "year": -212,
+   "yearLabel": "前212年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "シラクサ陥落、アルキメデス死す",
+   "place": {
+    "name": "シラクサ",
+    "lat": 37.08,
+    "lon": 15.29
+   },
+   "status": "未確認",
+   "note": "第2回ポエニ戦争でローマがシラクサを攻め落とした。前211年とする説明もある。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-a4-a",
+   "year": -350,
+   "yearLabel": "前4世紀ごろ",
+   "headline": "銅剣や銅矛が大陸から伝わる",
+   "kind": "出来事",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "青銅器が伝わった時期は弥生時代前期末〜中期初めとされ、実年代は年代観によって幅がある。"
+  },
+  {
+   "id": "j-a4-b",
+   "year": -300,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "奈良盆地に唐古・鍵のムラ",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "田原本町（唐古・鍵遺跡）",
+    "lat": 34.56,
+    "lon": 135.79
+   },
+   "note": "弥生時代前期から続く大きな環濠集落。年代は目安。"
+  },
+  {
+   "id": "j-a4-c",
+   "year": -300,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "鉄の道具が使われ始める",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "日本列島で鉄器が使われ始めた時期は諸説あり、要確認。"
+  },
+  {
+   "id": "j-a4-d",
+   "year": -300,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "本州の北の端、青森に水田",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "弘前市（砂沢遺跡）",
+    "lat": 40.58,
+    "lon": 140.43
+   },
+   "note": "砂沢遺跡は弥生時代前期の水田跡。年代は目安。"
+  },
+  {
+   "id": "e-a4-k",
+   "year": -250,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "吉野ヶ里の丘に稲作のムラ",
+   "kind": "暮らし",
+   "status": "確認済み",
+   "place": {
+    "name": "吉野ヶ里遺跡",
+    "lat": 33.33,
+    "lon": 130.38
+   }
+  },
+  {
+   "id": "j-a4-e",
+   "year": -250,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "高床の倉で米を蓄える",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "西日本各地",
+    "lat": 34.7,
+    "lon": 135.5
+   },
+   "note": "高床倉庫の普及の時期は要確認。"
+  },
+  {
+   "id": "j-a4-f",
+   "year": -220,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "ムラどうしの争い、堀と柵で守る",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.5,
+    "lon": 130.4
+   },
+   "note": "環濠集落や、武器による傷のある人骨から争いがあったと考えられている。"
+  },
+  {
+   "id": "j-a4-g",
+   "year": -220,
+   "yearLabel": "前3世紀ごろ",
+   "headline": "九州北部で甕棺に葬る",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.4,
+    "lon": 130.4
+   },
+   "note": "大型の甕棺墓は弥生時代前期末〜中期に盛ん。年代は目安。"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-a4-a",
+   "topic": "プラトン『国家』",
+   "region": "europe",
+   "yearLabel": "前4世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a4-b",
+   "topic": "ハリカルナッソスのマウソロス霊廟",
+   "region": "west-asia",
+   "yearLabel": "前350年ごろ",
+   "kind": "技術",
+   "note": "世界の七不思議の一つ。"
+  },
+  {
+   "id": "cm-a4-c",
+   "topic": "「アレクサンドロス・モザイク」（イッソスの戦い）",
+   "region": "europe",
+   "yearLabel": "前100年ごろ（原画は前4世紀末）",
+   "kind": "芸術",
+   "note": "ポンペイ出土、ナポリ国立考古学博物館所蔵。原画の作者は不明。"
+  },
+  {
+   "id": "cm-a4-d",
+   "topic": "アレクサンドリアの大灯台",
+   "region": "west-asia",
+   "yearLabel": "前3世紀前半",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-a4-e",
+   "topic": "アショーカ王の石柱の獅子柱頭（サールナート）",
+   "region": "south-asia",
+   "yearLabel": "前3世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-a4-f",
+   "topic": "屈原らの詩を集めた『楚辞』",
+   "region": "east-asia",
+   "yearLabel": "前3世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a4-g",
+   "topic": "始皇帝陵の兵馬俑",
+   "region": "east-asia",
+   "yearLabel": "前3世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-a4-h",
+   "topic": "ロードス島の巨像",
+   "region": "europe",
+   "yearLabel": "前280年ごろ",
+   "kind": "技術",
+   "note": "前226年ごろの地震で倒れた。"
+  },
+  {
+   "id": "cm-a4-i",
+   "topic": "秦の半両銭",
+   "region": "east-asia",
+   "yearLabel": "前221年以降",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 29,
+   "year": -359,
+   "dateLabel": "紀元前359年ごろの世界",
+   "top": "e-a4-a",
+   "regional": [
+    "n-a4-a",
+    "n-a4-b"
+   ],
+   "japan": "j-a4-a",
+   "cm": [
+    "cm-a4-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "秦で商鞅の改革",
+    "ソクラテスが死刑に",
+    "マガダにナンダ朝"
+   ],
+   "preview": "明日は、斉の都に集まった学者たちをお伝えします。"
+  },
+  {
+   "no": 30,
+   "year": -340,
+   "dateLabel": "紀元前340年ごろの世界",
+   "top": "n-a4-c",
+   "regional": [
+    "n-a4-d",
+    "n-a4-e"
+   ],
+   "japan": "j-a4-b",
+   "cm": [
+    "cm-a4-b"
+   ],
+   "bulletin": "n-a4-d",
+   "followUpOf": null,
+   "headlines": [
+    "斉の都に学者が集まる",
+    "アレクサンドロスが出陣",
+    "マヤの都市が育つ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 31,
+   "year": -330,
+   "dateLabel": "紀元前330年ごろの世界",
+   "top": "e-a4-b",
+   "regional": [
+    "e-a4-d",
+    "n-a4-f"
+   ],
+   "japan": "j-a4-c",
+   "cm": [
+    "cm-a4-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "n-a4-d",
+   "headlines": [
+    "アケメネス朝が滅亡",
+    "インドにマウリヤ朝",
+    "ローマがアッピア街道"
+   ],
+   "preview": "明日は、アレクサンドロスの急死をお伝えします。"
+  },
+  {
+   "no": 32,
+   "year": -323,
+   "dateLabel": "紀元前323年ごろの世界",
+   "top": "e-a4-c",
+   "regional": [
+    "n-a4-g",
+    "n-a4-h"
+   ],
+   "japan": "j-a4-d",
+   "cm": [
+    "cm-a4-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アレクサンドロスが急死",
+    "メロエが鉄で栄える",
+    "タイにインドのガラス玉"
+   ],
+   "preview": "明日は、ローマとカルタゴのポエニ戦争をお伝えします。"
+  },
+  {
+   "no": 33,
+   "year": -264,
+   "dateLabel": "紀元前264年ごろの世界",
+   "top": "n-a4-i",
+   "regional": [
+    "e-a4-e",
+    "n-a4-j"
+   ],
+   "japan": "e-a4-k",
+   "cm": [
+    "cm-a4-e",
+    "cm-a4-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ポエニ戦争が始まる",
+    "アショーカ王が即位",
+    "秦が都江堰を築く"
+   ],
+   "preview": "明日は、秦王政による中国の統一をお伝えします。"
+  },
+  {
+   "no": 34,
+   "year": -221,
+   "dateLabel": "紀元前221年ごろの世界",
+   "top": "e-a4-f",
+   "regional": [
+    "n-a4-k",
+    "n-a4-l"
+   ],
+   "japan": "j-a4-e",
+   "cm": [
+    "cm-a4-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "秦が中国を統一",
+    "地球の大きさを測る",
+    "仏教がスリランカへ"
+   ],
+   "preview": "明日は特集番組です。今週のニュースを振り返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 36,
+   "year": -216,
+   "dateLabel": "紀元前216年ごろの世界",
+   "top": "e-a4-g",
+   "regional": [
+    "e-a4-h",
+    "n-a4-m"
+   ],
+   "japan": "j-a4-f",
+   "cm": [
+    "cm-a4-h"
+   ],
+   "bulletin": "e-a4-h",
+   "followUpOf": null,
+   "headlines": [
+    "ハンニバルがカンネーで大勝",
+    "陳勝・呉広が反乱",
+    "冒頓単于が匈奴を統一"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 37,
+   "year": -202,
+   "dateLabel": "紀元前202年ごろの世界",
+   "top": "e-a4-j",
+   "regional": [
+    "e-a4-i",
+    "n-a4-n"
+   ],
+   "japan": "j-a4-g",
+   "cm": [
+    "cm-a4-i"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-a4-h",
+   "headlines": [
+    "劉邦が漢を開く",
+    "ザマでハンニバル敗れる",
+    "アルキメデスが死去"
+   ],
+   "preview": "明日は、匈奴の冒頓単于と漢の高祖の対決をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "アレクサンドロスとヘレニズム",
+   "theme": "東方遠征の道のりと、遠征後にギリシアの文化と科学がアレクサンドリアなどで発展した流れ",
+   "events": [
+    "n-a4-d",
+    "e-a4-b",
+    "e-a4-c",
+    "n-a4-k",
+    "e-a4-d"
+   ]
+  },
+  {
+   "title": "始皇帝の統一と秦の滅亡",
+   "theme": "商鞅の改革から統一、陳勝・呉広の乱、漢の成立まで、秦の興亡を150年でたどる",
+   "events": [
+    "e-a4-a",
+    "n-a4-j",
+    "e-a4-f",
+    "e-a4-h",
+    "e-a4-j"
+   ]
+  }
+ ],
+ "notes": "速報は2本。第2回のアレクサンドロスの出陣→第3回の続報はアケメネス朝の滅亡。第7回の陳勝・呉広の乱→第8回の続報は劉邦による漢の成立（秦の滅亡は前206年）。政治・戦争は12/24でちょうど半分。e-a4-h（陳勝・呉広の乱）の分野は「社会」とした。第6回（no.34）は特集の前日。日本の弥生時代の実年代は年代観により幅がある。"
+}

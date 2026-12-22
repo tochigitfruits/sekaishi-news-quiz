@@ -1,0 +1,605 @@
+{
+ "stage": "c18a",
+ "events": [
+  {
+   "id": "e-c18a-spain",
+   "year": 1701,
+   "yearLabel": "1701年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "スペイン継承戦争が始まる",
+   "place": {
+    "name": "マドリード",
+    "lat": 40.42,
+    "lon": -3.7
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18a-prussia",
+   "year": 1701,
+   "yearLabel": "1701年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "プロイセン王国が成立",
+   "place": {
+    "name": "ケーニヒスベルク",
+    "lat": 54.71,
+    "lon": 20.51
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-ashanti",
+   "year": 1701,
+   "yearLabel": "1701年ごろ",
+   "region": "africa",
+   "field": "政治",
+   "headline": "アシャンティ王国、デンキラから自立",
+   "place": {
+    "name": "クマシ",
+    "lat": 6.69,
+    "lon": -1.62
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-peter",
+   "year": 1703,
+   "yearLabel": "1703年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ピョートル1世、ペテルブルクを建設",
+   "place": {
+    "name": "ペテルブルク",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-brazilgold",
+   "year": 1705,
+   "yearLabel": "18世紀初め",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ブラジル内陸で金の採掘が盛んに",
+   "place": {
+    "name": "オウロ・プレト",
+    "lat": -20.39,
+    "lon": -43.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-aurang",
+   "year": 1707,
+   "yearLabel": "1707年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "アウラングゼーブ死去、ムガル帝国が揺らぐ",
+   "place": {
+    "name": "アフマドナガル",
+    "lat": 19.09,
+    "lon": 74.74
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-mapsurvey",
+   "year": 1708,
+   "yearLabel": "1708年",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "康熙帝、宣教師に全国の測量を命じる",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18a-dingtax",
+   "year": 1712,
+   "yearLabel": "1712年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "康熙帝、人頭税の額を固定",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-utrecht",
+   "year": 1713,
+   "yearLabel": "1713年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ユトレヒト条約、スペイン継承戦争が終わる",
+   "place": {
+    "name": "ユトレヒト",
+    "lat": 52.09,
+    "lon": 5.12
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-neworleans",
+   "year": 1718,
+   "yearLabel": "1718年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "フランス、ニューオーリンズを建設",
+   "place": {
+    "name": "ニューオーリンズ",
+    "lat": 29.95,
+    "lon": -90.07
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18a-afghan",
+   "year": 1722,
+   "yearLabel": "1722年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "アフガン勢力、イスファハーンを占領",
+   "place": {
+    "name": "イスファハーン",
+    "lat": 32.65,
+    "lon": 51.67
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-kinkyo",
+   "year": 1724,
+   "yearLabel": "1724年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "清の雍正帝、キリスト教の布教を禁止",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18a-kyakhta",
+   "year": 1727,
+   "yearLabel": "1727年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "清とロシアがキャフタ条約",
+   "place": {
+    "name": "キャフタ",
+    "lat": 50.35,
+    "lon": 106.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-printing",
+   "year": 1727,
+   "yearLabel": "1727年",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "イスタンブルでトルコ語の印刷が始まる",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-georgia",
+   "year": 1732,
+   "yearLabel": "1732年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "北アメリカにジョージア植民地",
+   "place": {
+    "name": "サヴァナ",
+    "lat": 32.08,
+    "lon": -81.09
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-linnaeus",
+   "year": 1735,
+   "yearLabel": "1735年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "リンネ、『自然の体系』で生物を分類",
+   "place": {
+    "name": "ライデン",
+    "lat": 52.16,
+    "lon": 4.49
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-nader",
+   "year": 1739,
+   "yearLabel": "1739年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "ナーディル=シャー、デリーを略奪",
+   "place": {
+    "name": "デリー",
+    "lat": 28.65,
+    "lon": 77.23
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18a-austria",
+   "year": 1740,
+   "yearLabel": "1740年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "オーストリア継承戦争が始まる",
+   "place": {
+    "name": "シュレジエン（ブレスラウ）",
+    "lat": 51.11,
+    "lon": 17.03
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18a-batavia",
+   "year": 1740,
+   "yearLabel": "1740年",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "バタヴィアで華人の虐殺事件",
+   "place": {
+    "name": "バタヴィア",
+    "lat": -6.13,
+    "lon": 106.81
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18a-wahhab",
+   "year": 1744,
+   "yearLabel": "1744年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ワッハーブ派とサウード家が手を結ぶ",
+   "place": {
+    "name": "ディルイーヤ",
+    "lat": 24.73,
+    "lon": 46.57
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18a-durrani",
+   "year": 1747,
+   "yearLabel": "1747年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "ナーディル死後、アフガンに新王朝",
+   "place": {
+    "name": "カンダハール",
+    "lat": 31.61,
+    "lon": 65.71
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c18a-ako",
+   "year": 1703,
+   "yearLabel": "1703年1月（元禄15年12月）",
+   "headline": "赤穂浪士、吉良邸に討ち入る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18a-sonezaki",
+   "year": 1703,
+   "yearLabel": "1703年",
+   "headline": "近松門左衛門『曽根崎心中』が初演",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18a-shotoku",
+   "year": 1709,
+   "yearLabel": "1709年",
+   "headline": "新井白石が幕府の政治を支える",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18a-kyoho",
+   "year": 1716,
+   "yearLabel": "1716年",
+   "headline": "徳川吉宗が8代将軍に",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c18a-kikin",
+   "year": 1732,
+   "yearLabel": "1732年",
+   "headline": "享保の飢饉、西日本で大凶作",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18a-satsumaimo",
+   "year": 1735,
+   "yearLabel": "1735年",
+   "headline": "青木昆陽、サツマイモの栽培を勧める",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18a-kujikata",
+   "year": 1742,
+   "yearLabel": "1742年",
+   "headline": "裁判の基準、公事方御定書が定まる",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c18a-kakitsubata",
+   "topic": "尾形光琳「燕子花図屛風」",
+   "region": "japan",
+   "yearLabel": "18世紀初め",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18a-darby",
+   "topic": "ダービー、コークスで鉄をつくる",
+   "region": "europe",
+   "yearLabel": "1709年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18a-newcomen",
+   "topic": "ニューコメンの蒸気機関",
+   "region": "europe",
+   "yearLabel": "1712年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18a-kangxidict",
+   "topic": "『康熙字典』",
+   "region": "east-asia",
+   "yearLabel": "1716年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18a-watteau",
+   "topic": "ヴァトー「シテール島への巡礼」",
+   "region": "europe",
+   "yearLabel": "1717年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18a-tulipera",
+   "topic": "オスマン帝国のチューリップ時代",
+   "region": "west-asia",
+   "yearLabel": "1718〜30年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18a-bach",
+   "topic": "バッハ「ブランデンブルク協奏曲」",
+   "region": "europe",
+   "yearLabel": "1721年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18a-handel",
+   "topic": "ヘンデル「メサイア」",
+   "region": "europe",
+   "yearLabel": "1742年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18a-sanssouci",
+   "topic": "サンスーシ宮殿",
+   "region": "europe",
+   "yearLabel": "1747年完成",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 207,
+   "year": 1701,
+   "dateLabel": "西暦1701年ごろの世界",
+   "top": "e-c18a-spain",
+   "regional": [
+    "n-c18a-ashanti",
+    "n-c18a-brazilgold"
+   ],
+   "japan": "j-c18a-ako",
+   "cm": [
+    "cm-c18a-kakitsubata"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "スペイン継承戦争",
+    "アシャンティ王国が自立",
+    "ブラジルで金採掘"
+   ],
+   "preview": "明日は、プロイセン王国の成立をお伝えします。"
+  },
+  {
+   "no": 208,
+   "year": 1701,
+   "dateLabel": "西暦1701年ごろの世界",
+   "top": "e-c18a-prussia",
+   "regional": [
+    "e-c18a-aurang",
+    "n-c18a-mapsurvey"
+   ],
+   "japan": "j-c18a-sonezaki",
+   "cm": [
+    "cm-c18a-darby"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "プロイセン王国が成立",
+    "アウラングゼーブ死去",
+    "清、全国を測量"
+   ],
+   "preview": "明日は、ロシアの新しい都ペテルブルクの建設をお伝えします。"
+  },
+  {
+   "no": 209,
+   "year": 1703,
+   "dateLabel": "西暦1703年ごろの世界",
+   "top": "e-c18a-peter",
+   "regional": [
+    "n-c18a-dingtax",
+    "n-c18a-neworleans"
+   ],
+   "japan": "j-c18a-shotoku",
+   "cm": [
+    "cm-c18a-newcomen"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ペテルブルク建設",
+    "清、人頭税を固定",
+    "ニューオーリンズ建設"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 211,
+   "year": 1713,
+   "dateLabel": "西暦1713年ごろの世界",
+   "top": "e-c18a-utrecht",
+   "regional": [
+    "n-c18a-afghan",
+    "e-c18a-kinkyo"
+   ],
+   "japan": "e-c18a-kyoho",
+   "cm": [
+    "cm-c18a-kangxidict",
+    "cm-c18a-watteau"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ユトレヒト条約",
+    "イスファハーン陥落",
+    "清、布教を禁止"
+   ],
+   "preview": "明日は、清とロシアのキャフタ条約をお伝えします。"
+  },
+  {
+   "no": 212,
+   "year": 1727,
+   "dateLabel": "西暦1727年ごろの世界",
+   "top": "e-c18a-kyakhta",
+   "regional": [
+    "n-c18a-printing",
+    "e-c18a-georgia"
+   ],
+   "japan": "j-c18a-kikin",
+   "cm": [
+    "cm-c18a-tulipera",
+    "cm-c18a-bach"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "キャフタ条約",
+    "イスタンブルで印刷",
+    "ジョージア植民地"
+   ],
+   "preview": "明日は、生き物の分類を考えたリンネの本をお伝えします。"
+  },
+  {
+   "no": 213,
+   "year": 1735,
+   "dateLabel": "西暦1735年ごろの世界",
+   "top": "n-c18a-linnaeus",
+   "regional": [
+    "e-c18a-nader",
+    "n-c18a-batavia"
+   ],
+   "japan": "j-c18a-satsumaimo",
+   "cm": [
+    "cm-c18a-handel"
+   ],
+   "bulletin": "e-c18a-nader",
+   "followUpOf": null,
+   "headlines": [
+    "リンネの分類学",
+    "速報 デリー略奪",
+    "バタヴィアで虐殺"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 214,
+   "year": 1747,
+   "dateLabel": "西暦1747年ごろの世界",
+   "top": "n-c18a-durrani",
+   "regional": [
+    "e-c18a-austria",
+    "n-c18a-wahhab"
+   ],
+   "japan": "j-c18a-kujikata",
+   "cm": [
+    "cm-c18a-sanssouci"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c18a-nader",
+   "headlines": [
+    "アフガンに新王朝",
+    "オーストリア継承戦争",
+    "ワッハーブ派の同盟"
+   ],
+   "preview": "明日は、北アメリカで雷の正体を確かめた実験をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "王位をめぐる戦争と大国の顔ぶれ",
+   "theme": "スペイン継承戦争からオーストリア継承戦争まで、ロシアとプロイセンが加わって大国の顔ぶれが変わる流れをまとめる。",
+   "events": [
+    "e-c18a-spain",
+    "e-c18a-prussia",
+    "e-c18a-peter",
+    "e-c18a-utrecht",
+    "e-c18a-austria"
+   ]
+  },
+  {
+   "title": "揺らぐイスラームの帝国",
+   "theme": "ムガル・サファヴィー・オスマンの3帝国が、18世紀前半にそれぞれどう変わったかを比べる。",
+   "events": [
+    "e-c18a-aurang",
+    "n-c18a-afghan",
+    "e-c18a-nader",
+    "n-c18a-durrani",
+    "n-c18a-printing"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：アシャンティの自立（フェイアセの戦い、1701年ごろ）／ブラジルの金（1690年代に発見、18世紀初めに急増、代表年1705年）／ミュテフェッリカの印刷所（許可1727年、最初の本1729年）／ワッハーブ派とサウード家の同盟（1744年、1745年説あり）／赤穂浪士の討ち入りは元禄15年12月14日（西暦1703年1月30日）。速報はep213のナーディル=シャーのデリー略奪→ep214でナーディル死後のドゥッラーニー朝。"
+}

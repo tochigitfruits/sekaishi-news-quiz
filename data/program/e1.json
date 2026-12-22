@@ -1,0 +1,672 @@
+{
+ "stage": "e1",
+ "events": [
+  {
+   "id": "e-e1-a",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "サライェヴォ事件、大戦が始まる",
+   "place": {
+    "name": "サライェヴォ",
+    "lat": 43.86,
+    "lon": 18.41
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-b",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "マルヌの戦い、西部戦線は塹壕戦へ",
+   "place": {
+    "name": "マルヌ川（パリ東方）",
+    "lat": 48.95,
+    "lon": 3.1
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e1-a",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "フォード社、日給5ドル制を始める",
+   "place": {
+    "name": "ハイランドパーク（デトロイト）",
+    "lat": 42.41,
+    "lon": -83.1
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-b",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "インド兵、ヨーロッパの戦場へ",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-c",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "パナマ運河が開通",
+   "place": {
+    "name": "パナマ運河",
+    "lat": 9.08,
+    "lon": -79.68
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-d",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "オスマン帝国、連合国へのジハードを宣言",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e1-d",
+   "year": 1915,
+   "yearLabel": "1915年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "日本、中国に二十一か条の要求",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-e",
+   "year": 1915,
+   "yearLabel": "1915〜1916年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "フサイン＝マクマホン協定が結ばれる",
+   "place": {
+    "name": "メッカ",
+    "lat": 21.42,
+    "lon": 39.83
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e1-e",
+   "year": 1915,
+   "yearLabel": "1915〜16年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "アインシュタイン、一般相対性理論を発表",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e1-f",
+   "year": 1916,
+   "yearLabel": "1916年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "英仏、サイクス＝ピコ協定を結ぶ",
+   "place": {
+    "name": "シリア（ダマスクス）",
+    "lat": 33.51,
+    "lon": 36.29
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e1-f",
+   "year": 1916,
+   "yearLabel": "1915〜18年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "総力戦、女性が軍需工場で働く",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-g",
+   "year": 1916,
+   "yearLabel": "1916年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "アメリカ、フィリピンに将来の独立を約束",
+   "place": {
+    "name": "マニラ",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-h",
+   "year": 1916,
+   "yearLabel": "1916年",
+   "region": "central-asia",
+   "field": "社会",
+   "headline": "中央アジアで徴用令に反対する反乱",
+   "place": {
+    "name": "タシケント",
+    "lat": 41.31,
+    "lon": 69.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e1-g",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ロシア革命、帝政が倒れソヴィエト政権へ",
+   "place": {
+    "name": "ペトログラード",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-h",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ドイツ、無制限潜水艦作戦を始める",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-i",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "アメリカがドイツに宣戦",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-j",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "イギリス、バルフォア宣言を出す",
+   "place": {
+    "name": "エルサレム",
+    "lat": 31.78,
+    "lon": 35.22
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e1-i",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "メキシコ、土地改革を定めた憲法を制定",
+   "place": {
+    "name": "ケレタロ",
+    "lat": 20.59,
+    "lon": -100.39
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-j",
+   "year": 1917,
+   "yearLabel": "1910年代後半",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "中国で紡績業など民族工業が伸びる",
+   "place": {
+    "name": "上海",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-k",
+   "year": 1917,
+   "yearLabel": "1916〜18年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "東アフリカの戦線、多くの運搬人を動員",
+   "place": {
+    "name": "ダルエスサラーム",
+    "lat": -6.79,
+    "lon": 39.28
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-e1-k",
+   "year": 1918,
+   "yearLabel": "1918年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ブレスト＝リトフスク条約でロシアが離脱",
+   "place": {
+    "name": "ブレスト＝リトフスク",
+    "lat": 52.1,
+    "lon": 23.7
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e1-l",
+   "year": 1918,
+   "yearLabel": "1918年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ドイツ革命、休戦協定で大戦終わる",
+   "place": {
+    "name": "キール",
+    "lat": 54.32,
+    "lon": 10.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e1-l",
+   "year": 1918,
+   "yearLabel": "1918〜20年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "「スペインかぜ」が世界で大流行",
+   "place": {
+    "name": "カンザス州（米軍の訓練所）",
+    "lat": 39.06,
+    "lon": -96.79
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e1-m",
+   "year": 1918,
+   "yearLabel": "1918年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "魯迅『狂人日記』、口語の小説が誕生",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e1-a",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "headline": "宝塚少女歌劇が初公演",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e1-c",
+   "year": 1914,
+   "yearLabel": "1914年",
+   "headline": "日本、ドイツに宣戦し青島を攻略",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e1-b",
+   "year": 1915,
+   "yearLabel": "1915年",
+   "headline": "全国中等学校優勝野球大会が始まる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e1-c",
+   "year": 1916,
+   "yearLabel": "1916年",
+   "headline": "吉野作造が民本主義を説く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e1-d",
+   "year": 1917,
+   "yearLabel": "1915〜18年",
+   "headline": "大戦景気で「成金」が生まれる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e1-e",
+   "year": 1917,
+   "yearLabel": "1917年",
+   "headline": "石井・ランシング協定を結ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e1-f",
+   "year": 1918,
+   "yearLabel": "1918年",
+   "headline": "シベリア出兵を宣言",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e1-g",
+   "year": 1918,
+   "yearLabel": "1918年",
+   "headline": "米騒動が広がり、原敬内閣が成立",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e1-a",
+   "topic": "チャップリン、放浪者の姿で映画に登場",
+   "region": "americas",
+   "yearLabel": "1914年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e1-b",
+   "topic": "電気式の交通信号機（クリーヴランド）",
+   "region": "americas",
+   "yearLabel": "1914年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e1-c",
+   "topic": "カフカ『変身』",
+   "region": "europe",
+   "yearLabel": "1915年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e1-d",
+   "topic": "芥川龍之介「羅生門」",
+   "region": "japan",
+   "yearLabel": "1915年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e1-e",
+   "topic": "ダダの運動、チューリヒのキャバレー・ヴォルテール",
+   "region": "europe",
+   "yearLabel": "1916年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e1-f",
+   "topic": "初のジャズのレコード（オリジナル・ディキシーランド・ジャス・バンド）",
+   "region": "americas",
+   "yearLabel": "1917年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e1-g",
+   "topic": "デュシャン『泉』",
+   "region": "europe",
+   "yearLabel": "1917年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e1-h",
+   "topic": "ホルスト、組曲『惑星』初演",
+   "region": "europe",
+   "yearLabel": "1918年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e1-i",
+   "topic": "トレンチコート、塹壕の兵士の外套",
+   "region": "europe",
+   "yearLabel": "1914〜18年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 288,
+   "year": 1914,
+   "dateLabel": "西暦1914年ごろの世界",
+   "top": "e-e1-a",
+   "regional": [
+    "n-e1-a",
+    "n-e1-b"
+   ],
+   "japan": "j-e1-a",
+   "cm": [
+    "cm-e1-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "サライェヴォ事件、大戦へ",
+    "フォードが日給5ドルに",
+    "インド兵が西部戦線へ"
+   ],
+   "preview": "明日はマルヌの戦いなどをお伝えします。"
+  },
+  {
+   "no": 289,
+   "year": 1914,
+   "dateLabel": "西暦1914年ごろの世界",
+   "top": "e-e1-b",
+   "regional": [
+    "n-e1-c",
+    "n-e1-d"
+   ],
+   "japan": "e-e1-c",
+   "cm": [
+    "cm-e1-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "マルヌの戦い、塹壕戦へ",
+    "パナマ運河が開通",
+    "オスマン帝国がジハード宣言"
+   ],
+   "preview": "明日は日本の二十一か条の要求などをお伝えします。"
+  },
+  {
+   "no": 290,
+   "year": 1915,
+   "dateLabel": "西暦1915年ごろの世界",
+   "top": "e-e1-d",
+   "regional": [
+    "e-e1-e",
+    "n-e1-e"
+   ],
+   "japan": "j-e1-b",
+   "cm": [
+    "cm-e1-c",
+    "cm-e1-d"
+   ],
+   "bulletin": "e-e1-e",
+   "followUpOf": null,
+   "headlines": [
+    "日本が二十一か条の要求",
+    "一般相対性理論が発表",
+    "中等学校野球が始まる"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 291,
+   "year": 1916,
+   "dateLabel": "西暦1916年ごろの世界",
+   "top": "e-e1-f",
+   "regional": [
+    "n-e1-f",
+    "n-e1-g"
+   ],
+   "japan": "j-e1-c",
+   "cm": [
+    "cm-e1-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e1-e",
+   "headlines": [
+    "英仏が中東分割を密約",
+    "女性が軍需工場へ",
+    "フィリピンに独立の約束"
+   ],
+   "preview": "明日はメキシコの新しい憲法などをお伝えします。"
+  },
+  {
+   "no": 292,
+   "year": 1917,
+   "dateLabel": "西暦1917年ごろの世界",
+   "top": "n-e1-i",
+   "regional": [
+    "e-e1-h",
+    "n-e1-h"
+   ],
+   "japan": "j-e1-d",
+   "cm": [
+    "cm-e1-f"
+   ],
+   "bulletin": "e-e1-h",
+   "followUpOf": null,
+   "headlines": [
+    "メキシコで新憲法",
+    "中央アジアで反乱",
+    "大戦景気で成金"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 293,
+   "year": 1917,
+   "dateLabel": "西暦1917年ごろの世界",
+   "top": "e-e1-i",
+   "regional": [
+    "e-e1-g",
+    "e-e1-j"
+   ],
+   "japan": "j-e1-e",
+   "cm": [
+    "cm-e1-g"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e1-h",
+   "headlines": [
+    "アメリカが参戦",
+    "ロシアで革命、帝政倒れる",
+    "英がバルフォア宣言"
+   ],
+   "preview": "明日は特集です。今週のニュースをふり返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 295,
+   "year": 1918,
+   "dateLabel": "西暦1918年ごろの世界",
+   "top": "e-e1-k",
+   "regional": [
+    "n-e1-j",
+    "n-e1-k"
+   ],
+   "japan": "j-e1-f",
+   "cm": [
+    "cm-e1-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ロシアが単独講和",
+    "中国の民族工業が成長",
+    "東アフリカで運搬人動員"
+   ],
+   "preview": "明日はドイツ革命と休戦などをお伝えします。"
+  },
+  {
+   "no": 296,
+   "year": 1918,
+   "dateLabel": "西暦1918年ごろの世界",
+   "top": "e-e1-l",
+   "regional": [
+    "n-e1-l",
+    "n-e1-m"
+   ],
+   "japan": "j-e1-g",
+   "cm": [
+    "cm-e1-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "独で革命、大戦が終わる",
+    "スペインかぜが大流行",
+    "魯迅が『狂人日記』"
+   ],
+   "preview": "明日は朝鮮の三・一独立運動などをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "総力戦、植民地も巻き込んで",
+   "theme": "大戦で女性やインド・アフリカ・中央アジアの人々が動員され、戦後の社会と民族運動につながった",
+   "events": [
+    "n-e1-f",
+    "n-e1-b",
+    "n-e1-k",
+    "n-e1-h"
+   ]
+  },
+  {
+   "title": "スペインかぜ、世界を回る",
+   "theme": "兵士の移動とともに広がったインフルエンザの大流行を、ほかの時代の疫病と比べる",
+   "events": [
+    "n-e1-l",
+    "e-e1-l"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。n-e1-d：スルタンのジハード宣言は1914年11月14日とされる。n-e1-e：一般相対性理論の発表は1915年11月、論文は1916年。n-e1-j・n-e1-k：年はおおよそ（期間の代表年）。n-e1-l：流行の発生地は学説が分かれる。最初に記録の多い発生地の一つ（米カンザス州の訓練所、1918年3月）を地図の位置にしたが、起源と断定しない。n-e1-m：『狂人日記』は1918年5月の『新青年』に掲載。j-e1-g：米騒動は1918年7〜9月、原敬内閣は9月。ep293の翌日（294）は特集のため速報は290と292に置いた。"
+}

@@ -1,0 +1,605 @@
+{
+ "stage": "d2",
+ "events": [
+  {
+   "id": "e-d2-february",
+   "year": 1848,
+   "yearLabel": "1848年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリで二月革命",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d2-a",
+   "year": 1848,
+   "yearLabel": "1848年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "カリフォルニアで金を発見",
+   "place": {
+    "name": "コロマ（サッターの製材所）",
+    "lat": 38.8,
+    "lon": -120.89
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-b",
+   "year": 1850,
+   "yearLabel": "1850年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "イラン、バーブを処刑し教徒を弾圧",
+   "place": {
+    "name": "タブリーズ",
+    "lat": 38.08,
+    "lon": 46.29
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-taiping",
+   "year": 1851,
+   "yearLabel": "1851年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "洪秀全、太平天国を建てる",
+   "place": {
+    "name": "金田村",
+    "lat": 23.43,
+    "lon": 110.08
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d2-c",
+   "year": 1851,
+   "yearLabel": "1851年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ロンドンで第1回万国博覧会",
+   "place": {
+    "name": "ロンドン（ハイドパーク）",
+    "lat": 51.5,
+    "lon": -0.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-d",
+   "year": 1852,
+   "yearLabel": "1852年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "『アンクル・トムの小屋』が出版",
+   "place": {
+    "name": "ボストン",
+    "lat": 42.36,
+    "lon": -71.06
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-tianjing",
+   "year": 1853,
+   "yearLabel": "1853年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "太平天国、南京を都に",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d2-crimea",
+   "year": 1853,
+   "yearLabel": "1853年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "クリミア戦争が始まる",
+   "place": {
+    "name": "セヴァストーポリ",
+    "lat": 44.6,
+    "lon": 33.52
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d2-e",
+   "year": 1853,
+   "yearLabel": "1853年",
+   "region": "south-asia",
+   "field": "科学技術",
+   "headline": "インドで最初の鉄道が開業",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-f",
+   "year": 1854,
+   "yearLabel": "1854年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "ナイティンゲール、スクタリの病院へ",
+   "place": {
+    "name": "スクタリ（ユスキュダル）",
+    "lat": 41.02,
+    "lon": 29.02
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-g",
+   "year": 1855,
+   "yearLabel": "1855年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "シャム、英とボーリング条約を結ぶ",
+   "place": {
+    "name": "バンコク",
+    "lat": 13.75,
+    "lon": 100.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-h",
+   "year": 1855,
+   "yearLabel": "1855年",
+   "region": "africa",
+   "field": "科学技術",
+   "headline": "リヴィングストン、ヴィクトリア滝に到達",
+   "place": {
+    "name": "ヴィクトリア滝",
+    "lat": -17.92,
+    "lon": 25.86
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-arrow",
+   "year": 1856,
+   "yearLabel": "1856年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "アロー号事件、英仏が清と戦争",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d2-india",
+   "year": 1857,
+   "yearLabel": "1857年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "インド大反乱が起こる",
+   "place": {
+    "name": "メーラト",
+    "lat": 28.98,
+    "lon": 77.71
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d2-i",
+   "year": 1857,
+   "yearLabel": "1857年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ニューヨーク発の恐慌が世界に広がる",
+   "place": {
+    "name": "ニューヨーク",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-aigun",
+   "year": 1858,
+   "yearLabel": "1858年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "アイグン条約、黒竜江以北がロシア領に",
+   "place": {
+    "name": "アイグン",
+    "lat": 50.24,
+    "lon": 127.48
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d2-tianjin",
+   "year": 1858,
+   "yearLabel": "1858年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "天津条約が結ばれる",
+   "place": {
+    "name": "天津",
+    "lat": 39.13,
+    "lon": 117.2
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d2-j",
+   "year": 1858,
+   "yearLabel": "1858年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ムガル帝国が滅び、英国が直接統治へ",
+   "place": {
+    "name": "デリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-k",
+   "year": 1858,
+   "yearLabel": "1858年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "フランス、ベトナムのダナンを攻撃",
+   "place": {
+    "name": "ダナン",
+    "lat": 16.05,
+    "lon": 108.2
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-l",
+   "year": 1859,
+   "yearLabel": "1859年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ダーウィン『種の起源』を出版",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.5,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d2-m",
+   "year": 1859,
+   "yearLabel": "1859年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "スエズ運河の建設工事が始まる",
+   "place": {
+    "name": "ポートサイド",
+    "lat": 31.26,
+    "lon": 32.3
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-d2-a",
+   "year": 1849,
+   "yearLabel": "1849年",
+   "headline": "牛痘による種痘が長崎に伝わる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d2-b",
+   "year": 1851,
+   "yearLabel": "1851年",
+   "headline": "ジョン万次郎、アメリカから帰国",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-perry",
+   "year": 1853,
+   "yearLabel": "1853年",
+   "headline": "ペリー、浦賀に来航",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d2-kanagawa",
+   "year": 1854,
+   "yearLabel": "1854年",
+   "headline": "日米和親条約を結ぶ",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d2-c",
+   "year": 1856,
+   "yearLabel": "1856年",
+   "headline": "アメリカ総領事ハリス、下田に着任",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d2-harris",
+   "year": 1858,
+   "yearLabel": "1858年",
+   "headline": "日米修好通商条約に調印",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d2-d",
+   "year": 1859,
+   "yearLabel": "1859年",
+   "headline": "横浜・長崎・箱館で貿易が始まる",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d2-a",
+   "topic": "クールベ「オルナンの埋葬」",
+   "region": "europe",
+   "yearLabel": "1849〜1850年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d2-b",
+   "topic": "万国博覧会の会場、水晶宮（クリスタル・パレス）",
+   "region": "europe",
+   "yearLabel": "1851年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d2-c",
+   "topic": "シンガーの家庭用ミシン",
+   "region": "americas",
+   "yearLabel": "1851年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d2-d",
+   "topic": "ヴェルディの歌劇「椿姫」",
+   "region": "europe",
+   "yearLabel": "1853年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d2-e",
+   "topic": "オーティスの安全装置つきエレベーター",
+   "region": "americas",
+   "yearLabel": "1854年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d2-f",
+   "topic": "ベッセマーの製鋼法",
+   "region": "europe",
+   "yearLabel": "1856年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d2-g",
+   "topic": "歌川広重「名所江戸百景」",
+   "region": "japan",
+   "yearLabel": "1856〜1858年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d2-h",
+   "topic": "ミレー「落穂拾い」",
+   "region": "europe",
+   "yearLabel": "1857年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d2-i",
+   "topic": "ディケンズ『二都物語』",
+   "region": "europe",
+   "yearLabel": "1859年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 243,
+   "year": 1848,
+   "dateLabel": "西暦1848年ごろの世界",
+   "top": "e-d2-february",
+   "regional": [
+    "n-d2-a",
+    "n-d2-b"
+   ],
+   "japan": "j-d2-a",
+   "cm": [
+    "cm-d2-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "パリで二月革命",
+    "カリフォルニアで金発見",
+    "イランでバーブ処刑"
+   ],
+   "preview": "明日は中国で建てられた太平天国をお伝えします。"
+  },
+  {
+   "no": 244,
+   "year": 1851,
+   "dateLabel": "西暦1851年ごろの世界",
+   "top": "e-d2-taiping",
+   "regional": [
+    "n-d2-c",
+    "n-d2-d"
+   ],
+   "japan": "j-d2-b",
+   "cm": [
+    "cm-d2-b",
+    "cm-d2-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "洪秀全、太平天国を建国",
+    "ロンドン万国博覧会",
+    "『アンクル・トムの小屋』"
+   ],
+   "preview": "明日は太平天国が都とした南京の動きをお伝えします。"
+  },
+  {
+   "no": 246,
+   "year": 1853,
+   "dateLabel": "西暦1853年ごろの世界",
+   "top": "e-d2-tianjing",
+   "regional": [
+    "e-d2-crimea",
+    "n-d2-e"
+   ],
+   "japan": "e-d2-perry",
+   "cm": [
+    "cm-d2-d"
+   ],
+   "bulletin": "e-d2-crimea",
+   "followUpOf": null,
+   "headlines": [
+    "太平天国、南京を都に",
+    "速報 クリミア戦争",
+    "インドに最初の鉄道"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 247,
+   "year": 1855,
+   "dateLabel": "西暦1855年ごろの世界",
+   "top": "n-d2-f",
+   "regional": [
+    "n-d2-g",
+    "n-d2-h"
+   ],
+   "japan": "e-d2-kanagawa",
+   "cm": [
+    "cm-d2-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d2-crimea",
+   "headlines": [
+    "ナイティンゲールが看護",
+    "シャムがボーリング条約",
+    "リヴィングストンの探検"
+   ],
+   "preview": "明日は広州のアロー号事件をお伝えします。"
+  },
+  {
+   "no": 248,
+   "year": 1857,
+   "dateLabel": "西暦1857年ごろの世界",
+   "top": "e-d2-arrow",
+   "regional": [
+    "e-d2-india",
+    "n-d2-i"
+   ],
+   "japan": "j-d2-c",
+   "cm": [
+    "cm-d2-f",
+    "cm-d2-g"
+   ],
+   "bulletin": "e-d2-india",
+   "followUpOf": null,
+   "headlines": [
+    "アロー戦争が始まる",
+    "速報 インド大反乱",
+    "恐慌が世界へ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 249,
+   "year": 1858,
+   "dateLabel": "西暦1858年ごろの世界",
+   "top": "n-d2-j",
+   "regional": [
+    "e-d2-aigun",
+    "n-d2-k"
+   ],
+   "japan": "e-d2-harris",
+   "cm": [
+    "cm-d2-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d2-india",
+   "headlines": [
+    "ムガル帝国が滅亡",
+    "アイグン条約",
+    "仏がダナンを攻撃"
+   ],
+   "preview": "明日は清が英仏と結んだ天津条約をお伝えします。"
+  },
+  {
+   "no": 250,
+   "year": 1859,
+   "dateLabel": "西暦1859年ごろの世界",
+   "top": "e-d2-tianjin",
+   "regional": [
+    "n-d2-l",
+    "n-d2-m"
+   ],
+   "japan": "j-d2-d",
+   "cm": [
+    "cm-d2-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "天津条約が結ばれる",
+    "ダーウィン『種の起源』",
+    "スエズ運河の工事開始"
+   ],
+   "preview": "明日からは統一と改革の1860年代をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "太平天国と、内と外から揺らぐ清",
+   "theme": "大事件：太平天国の反乱とアロー戦争・ロシアの領土獲得が同時に進んだ清の危機",
+   "events": [
+    "e-d2-taiping",
+    "e-d2-tianjing",
+    "e-d2-arrow",
+    "e-d2-aigun",
+    "e-d2-tianjin"
+   ]
+  },
+  {
+   "title": "金・鉄道・恐慌、つながる世界経済",
+   "theme": "経済：ゴールドラッシュ、鉄道と運河の建設、1857年恐慌が示した世界経済の結びつき",
+   "events": [
+    "n-d2-a",
+    "n-d2-e",
+    "n-d2-i",
+    "n-d2-m",
+    "n-d2-c"
+   ]
+  }
+ ],
+ "notes": "n-d2-f（ナイティンゲール）はクリミア戦争の速報の続報として、スクタリの陸軍病院での看護を取り上げる。n-d2-h（リヴィングストン）は探検・地理の発見として科学技術に分類した。n-d2-k はダナン攻撃が1858年、サイゴン占領が1859年。n-d2-i（1857年恐慌）は世界で最初の世界的な恐慌とする説明が多いが、表現は台本で確かめる。インドの大反乱の速報は、次回のムガル帝国の滅亡とイギリス直接統治（1858年）を続報にする。"
+}

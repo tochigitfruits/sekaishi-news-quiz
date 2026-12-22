@@ -1,0 +1,693 @@
+{
+ "stage": "c18c",
+ "events": [
+  {
+   "id": "e-c18c-bastille",
+   "year": 1789,
+   "yearLabel": "1789年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリの民衆、バスティーユ牢獄を襲う",
+   "place": {
+    "name": "パリ",
+    "lat": 48.85,
+    "lon": 2.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-haitirev",
+   "year": 1791,
+   "yearLabel": "1791年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "サン=ドマングで奴隷たちが蜂起",
+   "place": {
+    "name": "カパイシャン",
+    "lat": 19.76,
+    "lon": -72.2
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-macartney",
+   "year": 1793,
+   "yearLabel": "1793年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "イギリス使節マカートニー、乾隆帝に会う",
+   "place": {
+    "name": "熱河（承徳）",
+    "lat": 40.97,
+    "lon": 117.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-cape",
+   "year": 1795,
+   "yearLabel": "1795年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "イギリス、オランダのケープ植民地を占領",
+   "place": {
+    "name": "ケープタウン",
+    "lat": -33.92,
+    "lon": 18.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-jenner",
+   "year": 1796,
+   "yearLabel": "1796年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ジェンナー、牛痘による種痘を試す",
+   "place": {
+    "name": "バークリー",
+    "lat": 51.69,
+    "lon": -2.46
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-whitelotus",
+   "year": 1796,
+   "yearLabel": "1796年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "清で白蓮教徒の乱が起こる",
+   "place": {
+    "name": "湖北",
+    "lat": 31.0,
+    "lon": 112.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-egypt",
+   "year": 1798,
+   "yearLabel": "1798年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "ナポレオン、エジプトに遠征",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-rosetta",
+   "year": 1799,
+   "yearLabel": "1799年",
+   "region": "west-asia",
+   "field": "文化",
+   "headline": "エジプトでロゼッタ=ストーンが見つかる",
+   "place": {
+    "name": "ロゼッタ",
+    "lat": 31.4,
+    "lon": 30.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-tipu",
+   "year": 1799,
+   "yearLabel": "1799年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "マイソール王国のティプー=スルタン戦死",
+   "place": {
+    "name": "シュリーランガパトナ",
+    "lat": 12.42,
+    "lon": 76.68
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-voc",
+   "year": 1799,
+   "yearLabel": "1799年",
+   "region": "southeast-asia",
+   "field": "経済",
+   "headline": "オランダ東インド会社が解散",
+   "place": {
+    "name": "バタヴィア",
+    "lat": -6.13,
+    "lon": 106.81
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-nguyen",
+   "year": 1802,
+   "yearLabel": "1802年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "阮福暎、ベトナムを統一し阮朝を開く",
+   "place": {
+    "name": "フエ",
+    "lat": 16.46,
+    "lon": 107.59
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-louisiana",
+   "year": 1803,
+   "yearLabel": "1803年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "合衆国、フランスからルイジアナを買収",
+   "place": {
+    "name": "ニューオーリンズ",
+    "lat": 29.95,
+    "lon": -90.07
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-haiti",
+   "year": 1804,
+   "yearLabel": "1804年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "ハイチがフランスから独立",
+   "place": {
+    "name": "ゴナイーヴ",
+    "lat": 19.45,
+    "lon": -72.69
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18c-emperor",
+   "year": 1804,
+   "yearLabel": "1804年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ナポレオン、皇帝に",
+   "place": {
+    "name": "パリ",
+    "lat": 48.85,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-code",
+   "year": 1804,
+   "yearLabel": "1804年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ナポレオン法典（民法典）が公布",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-sokoto",
+   "year": 1804,
+   "yearLabel": "1804年",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "ウスマン=ダン=フォディオ、聖戦を始める",
+   "place": {
+    "name": "ソコト",
+    "lat": 13.06,
+    "lon": 5.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-muhammadali",
+   "year": 1805,
+   "yearLabel": "1805年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ムハンマド=アリー、エジプト総督に",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-blockade",
+   "year": 1806,
+   "yearLabel": "1806年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ナポレオン、大陸封鎖令を出す",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-hidalgo",
+   "year": 1810,
+   "yearLabel": "1810年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "メキシコでイダルゴが独立を呼びかける",
+   "place": {
+    "name": "ドローレス",
+    "lat": 21.16,
+    "lon": -100.93
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18c-raffles",
+   "year": 1811,
+   "yearLabel": "1811年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "イギリス、ジャワ島を占領",
+   "place": {
+    "name": "バタヴィア",
+    "lat": -6.13,
+    "lon": 106.81
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-russia",
+   "year": 1812,
+   "yearLabel": "1812年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ナポレオン、ロシア遠征に失敗",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-charter",
+   "year": 1813,
+   "yearLabel": "1813年",
+   "region": "south-asia",
+   "field": "経済",
+   "headline": "東インド会社のインド貿易独占が廃止",
+   "place": {
+    "name": "カルカッタ",
+    "lat": 22.57,
+    "lon": 88.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-vienna",
+   "year": 1814,
+   "yearLabel": "1814年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ウィーン会議が始まる",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18c-tambora",
+   "year": 1815,
+   "yearLabel": "1815年",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "タンボラ山が大噴火",
+   "place": {
+    "name": "タンボラ山",
+    "lat": -8.25,
+    "lon": 118.0
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c18c-igaku",
+   "year": 1790,
+   "yearLabel": "1790年",
+   "headline": "寛政異学の禁、朱子学を正学に",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-laxman",
+   "year": 1792,
+   "yearLabel": "1792年",
+   "headline": "ロシア使節ラクスマン、根室に来る",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c18c-kojikiden",
+   "year": 1798,
+   "yearLabel": "1798年",
+   "headline": "本居宣長『古事記伝』が完成",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18c-ino",
+   "year": 1800,
+   "yearLabel": "1800年",
+   "headline": "伊能忠敬、蝦夷地の測量に出発",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18c-rezanov",
+   "year": 1804,
+   "yearLabel": "1804年",
+   "headline": "ロシア使節レザノフ、長崎に来る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18c-phaeton",
+   "year": 1808,
+   "yearLabel": "1808年",
+   "headline": "フェートン号事件",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c18c-golovnin",
+   "year": 1811,
+   "yearLabel": "1811年",
+   "headline": "ゴローウニン事件が起こる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18c-hakkenden",
+   "year": 1814,
+   "yearLabel": "1814年",
+   "headline": "曲亭馬琴『南総里見八犬伝』刊行開始",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c18c-mozart",
+   "topic": "モーツァルト「魔笛」",
+   "region": "europe",
+   "yearLabel": "1791年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-sharaku",
+   "topic": "東洲斎写楽の役者絵",
+   "region": "japan",
+   "yearLabel": "1794年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-metre",
+   "topic": "メートル法の制定",
+   "region": "europe",
+   "yearLabel": "1795年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18c-utamaro",
+   "topic": "喜多川歌麿の美人大首絵",
+   "region": "japan",
+   "yearLabel": "1790年代",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-jacquard",
+   "topic": "ジャカールの紋織機",
+   "region": "europe",
+   "yearLabel": "1804年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18c-eroica",
+   "topic": "ベートーヴェン 交響曲第3番「英雄」",
+   "region": "europe",
+   "yearLabel": "1804年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-david",
+   "topic": "ダヴィド「ナポレオンの戴冠」",
+   "region": "europe",
+   "yearLabel": "1805〜07年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-appert",
+   "topic": "アペールの瓶詰",
+   "region": "europe",
+   "yearLabel": "1810年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18c-grimm",
+   "topic": "グリム兄弟の童話集",
+   "region": "europe",
+   "yearLabel": "1812年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18c-goya",
+   "topic": "ゴヤ「1808年5月3日」",
+   "region": "europe",
+   "yearLabel": "1814年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18c-hokusai",
+   "topic": "葛飾北斎『北斎漫画』",
+   "region": "japan",
+   "yearLabel": "1814年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 225,
+   "year": 1789,
+   "dateLabel": "西暦1789年ごろの世界",
+   "top": "e-c18c-bastille",
+   "regional": [
+    "n-c18c-haitirev",
+    "e-c18c-macartney"
+   ],
+   "japan": "j-c18c-igaku",
+   "cm": [
+    "cm-c18c-mozart"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "バスティーユ襲撃",
+    "サン=ドマングで蜂起",
+    "マカートニー、清へ"
+   ],
+   "preview": "明日は、清で起きた白蓮教徒の乱をお伝えします。"
+  },
+  {
+   "no": 226,
+   "year": 1796,
+   "dateLabel": "西暦1796年ごろの世界",
+   "top": "n-c18c-whitelotus",
+   "regional": [
+    "n-c18c-jenner",
+    "e-c18c-egypt"
+   ],
+   "japan": "e-c18c-laxman",
+   "cm": [
+    "cm-c18c-sharaku",
+    "cm-c18c-metre"
+   ],
+   "bulletin": "e-c18c-egypt",
+   "followUpOf": null,
+   "headlines": [
+    "白蓮教徒の乱",
+    "ジェンナーの種痘",
+    "速報 ナポレオン、エジプトへ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 227,
+   "year": 1799,
+   "dateLabel": "西暦1799年ごろの世界",
+   "top": "n-c18c-rosetta",
+   "regional": [
+    "n-c18c-cape",
+    "n-c18c-tipu"
+   ],
+   "japan": "j-c18c-kojikiden",
+   "cm": [
+    "cm-c18c-utamaro"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c18c-egypt",
+   "headlines": [
+    "ロゼッタ=ストーン発見",
+    "英、ケープを占領",
+    "ティプー=スルタン戦死"
+   ],
+   "preview": "明日は、アメリカ合衆国のルイジアナ買収をお伝えします。"
+  },
+  {
+   "no": 228,
+   "year": 1803,
+   "dateLabel": "西暦1803年ごろの世界",
+   "top": "n-c18c-louisiana",
+   "regional": [
+    "n-c18c-voc",
+    "e-c18c-emperor"
+   ],
+   "japan": "j-c18c-ino",
+   "cm": [
+    "cm-c18c-jacquard"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ルイジアナを買収",
+    "オランダ東インド会社解散",
+    "ナポレオン、皇帝に"
+   ],
+   "preview": "明日は、カリブ海のハイチの独立をお伝えします。"
+  },
+  {
+   "no": 229,
+   "year": 1804,
+   "dateLabel": "西暦1804年ごろの世界",
+   "top": "e-c18c-haiti",
+   "regional": [
+    "n-c18c-code",
+    "n-c18c-sokoto"
+   ],
+   "japan": "j-c18c-rezanov",
+   "cm": [
+    "cm-c18c-eroica"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ハイチが独立",
+    "ナポレオン法典",
+    "西アフリカで聖戦"
+   ],
+   "preview": "明日は、エジプトの新しい総督ムハンマド=アリーをお伝えします。"
+  },
+  {
+   "no": 230,
+   "year": 1805,
+   "dateLabel": "西暦1805年ごろの世界",
+   "top": "n-c18c-muhammadali",
+   "regional": [
+    "e-c18c-nguyen",
+    "e-c18c-blockade"
+   ],
+   "japan": "e-c18c-phaeton",
+   "cm": [
+    "cm-c18c-david"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ムハンマド=アリー総督に",
+    "ベトナムに阮朝",
+    "大陸封鎖令"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 232,
+   "year": 1810,
+   "dateLabel": "西暦1810年ごろの世界",
+   "top": "n-c18c-hidalgo",
+   "regional": [
+    "e-c18c-russia",
+    "n-c18c-raffles"
+   ],
+   "japan": "j-c18c-golovnin",
+   "cm": [
+    "cm-c18c-appert",
+    "cm-c18c-grimm"
+   ],
+   "bulletin": "e-c18c-russia",
+   "followUpOf": null,
+   "headlines": [
+    "メキシコ独立の叫び",
+    "速報 ロシア遠征失敗",
+    "イギリス、ジャワ占領"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 233,
+   "year": 1814,
+   "dateLabel": "西暦1814年ごろの世界",
+   "top": "e-c18c-vienna",
+   "regional": [
+    "n-c18c-charter",
+    "n-c18c-tambora"
+   ],
+   "japan": "j-c18c-hakkenden",
+   "cm": [
+    "cm-c18c-goya",
+    "cm-c18c-hokusai"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c18c-russia",
+   "headlines": [
+    "ウィーン会議",
+    "インド貿易独占廃止",
+    "タンボラ山噴火"
+   ],
+   "preview": "明日は、ウィーン会議のあとのヨーロッパと世界をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "フランス革命の波、大西洋をこえて",
+   "theme": "バスティーユ襲撃からハイチの独立、メキシコの独立運動まで、革命の考えが大西洋の両岸に広がる流れをたどる。",
+   "events": [
+    "e-c18c-bastille",
+    "n-c18c-haitirev",
+    "e-c18c-haiti",
+    "n-c18c-code",
+    "n-c18c-hidalgo"
+   ]
+  },
+  {
+   "title": "ナポレオンと世界",
+   "theme": "エジプト遠征・ルイジアナ売却・大陸封鎖・ロシア遠征が、ヨーロッパの外にまで及ぼした影響をまとめる。",
+   "events": [
+    "e-c18c-egypt",
+    "n-c18c-rosetta",
+    "n-c18c-louisiana",
+    "e-c18c-blockade",
+    "e-c18c-russia",
+    "e-c18c-vienna"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：オランダ東インド会社の解散（1799年12月31日）／ソコトの聖戦（1804年開始、カリフ国の成立は1809年ごろ）／東インド会社の特許状法（1813年、中国貿易の独占は1833年まで残る）／ジャカールの織機（1801年発表、1804年ごろ特許）／白蓮教徒の乱（1796〜1804年）。速報は2本：ep226のエジプト遠征→ep227でロゼッタ=ストーン発見、ep232のロシア遠征失敗→ep233でウィーン会議。"
+}

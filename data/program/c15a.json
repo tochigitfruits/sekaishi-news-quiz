@@ -1,0 +1,593 @@
+{
+ "stage": "c15a",
+ "events": [
+  {
+   "id": "e-c15a-ankara",
+   "year": 1402,
+   "yearLabel": "1402年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "ティムール、アンカラでオスマン軍を破る",
+   "place": {
+    "name": "アンカラ",
+    "lat": 39.93,
+    "lon": 32.86
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-yongle",
+   "year": 1402,
+   "yearLabel": "1402年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "燕王が帝位を奪い、永楽帝となる",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-zhenghe",
+   "year": 1405,
+   "yearLabel": "1405年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "鄭和の艦隊、南海遠征に出発",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-timur",
+   "year": 1405,
+   "yearLabel": "1405年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "ティムール、明への遠征の途中で死去",
+   "place": {
+    "name": "オトラル",
+    "lat": 42.85,
+    "lon": 68.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-constance",
+   "year": 1414,
+   "yearLabel": "1414年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "コンスタンツ公会議が開かれる",
+   "place": {
+    "name": "コンスタンツ",
+    "lat": 47.66,
+    "lon": 9.17
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-ceuta",
+   "year": 1415,
+   "yearLabel": "1415年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "ポルトガル、北アフリカのセウタを攻め取る",
+   "place": {
+    "name": "セウタ",
+    "lat": 35.89,
+    "lon": -5.32
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-beijing",
+   "year": 1421,
+   "yearLabel": "1421年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "永楽帝、都を北京に移す",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-joan",
+   "year": 1429,
+   "yearLabel": "1429年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ジャンヌ=ダルク、オルレアンを解放",
+   "place": {
+    "name": "オルレアン",
+    "lat": 47.9,
+    "lon": 1.91
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-hangul",
+   "year": 1446,
+   "yearLabel": "1446年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "朝鮮の世宗、訓民正音を公布",
+   "place": {
+    "name": "漢城",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c15a-tumu",
+   "year": 1449,
+   "yearLabel": "1449年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "土木の変、明の皇帝がオイラトに捕らわれる",
+   "place": {
+    "name": "土木堡",
+    "lat": 40.38,
+    "lon": 115.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c15a-a",
+   "year": 1402,
+   "yearLabel": "1402年ごろ",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "フス、プラハで教会の改革を説く",
+   "place": {
+    "name": "プラハ",
+    "lat": 50.08,
+    "lon": 14.42
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-b",
+   "year": 1411,
+   "yearLabel": "1411年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "マラッカ王、明を訪れ港市として発展",
+   "place": {
+    "name": "マラッカ",
+    "lat": 2.19,
+    "lon": 102.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-c",
+   "year": 1408,
+   "yearLabel": "1408年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "大百科事典『永楽大典』が完成",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-d",
+   "year": 1428,
+   "yearLabel": "1420年代後半",
+   "region": "central-asia",
+   "field": "科学技術",
+   "headline": "ウルグ=ベク、サマルカンドに天文台",
+   "place": {
+    "name": "サマルカンド",
+    "lat": 39.67,
+    "lon": 67.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-e",
+   "year": 1428,
+   "yearLabel": "1428年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "黎利、明軍を退け黎朝を開く",
+   "place": {
+    "name": "タンロン（ハノイ）",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-f",
+   "year": 1428,
+   "yearLabel": "1428年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "アステカ、三都市同盟で勢力広げる",
+   "place": {
+    "name": "テノチティトラン",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-g",
+   "year": 1434,
+   "yearLabel": "1434年",
+   "region": "africa",
+   "field": "交易",
+   "headline": "ポルトガル船、ボジャドール岬を越える",
+   "place": {
+    "name": "ボジャドール岬",
+    "lat": 26.13,
+    "lon": -14.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-h",
+   "year": 1434,
+   "yearLabel": "1434年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "銀行家メディチ家のコジモ、フィレンツェの実権握る",
+   "place": {
+    "name": "フィレンツェ",
+    "lat": 43.77,
+    "lon": 11.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-i",
+   "year": 1439,
+   "yearLabel": "1439年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "フィレンツェ公会議、東西教会の合同を決める",
+   "place": {
+    "name": "フィレンツェ",
+    "lat": 43.77,
+    "lon": 11.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-j",
+   "year": 1443,
+   "yearLabel": "1443年",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "ティムール朝の使節、ヴィジャヤナガルを訪問",
+   "place": {
+    "name": "ハンピ",
+    "lat": 15.33,
+    "lon": 76.46
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c15a-k",
+   "year": 1444,
+   "yearLabel": "1444年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "ポルトガル、アフリカ西岸の人々を連れ去り売買",
+   "place": {
+    "name": "アフリカ西岸（アルギン付近）",
+    "lat": 20.6,
+    "lon": -16.4
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c15a-a",
+   "year": 1401,
+   "yearLabel": "1400年ごろ",
+   "headline": "世阿弥、能の芸論『風姿花伝』を書き始める",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c15a-kango",
+   "year": 1404,
+   "yearLabel": "1404年",
+   "headline": "室町幕府と明の勘合貿易が始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c15a-b",
+   "year": 1419,
+   "yearLabel": "1419年",
+   "headline": "朝鮮軍が対馬を攻める（応永の外寇）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15a-c",
+   "year": 1428,
+   "yearLabel": "1428年",
+   "headline": "近江や京都の周辺で正長の土一揆が起こる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c15a-ryukyu",
+   "year": 1429,
+   "yearLabel": "1429年",
+   "headline": "尚巴志、沖縄島を統一し琉球王国へ",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c15a-d",
+   "year": 1441,
+   "yearLabel": "1441年",
+   "headline": "将軍足利義教が殺される（嘉吉の変）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c15a-e",
+   "year": 1443,
+   "yearLabel": "1443年",
+   "headline": "対馬の宗氏と朝鮮が嘉吉条約を結ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c15a-a",
+   "topic": "フィレンツェ洗礼堂の扉のコンクール（ギベルティとブルネレスキ）",
+   "region": "europe",
+   "yearLabel": "1401年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15a-b",
+   "topic": "鄭和の宝船（大型の木造船）",
+   "region": "east-asia",
+   "yearLabel": "1405年〜",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c15a-c",
+   "topic": "ランブール兄弟『ベリー公のいとも豪華なる時祷書』",
+   "region": "europe",
+   "yearLabel": "1412〜1416年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15a-d",
+   "topic": "ブルネレスキ、フィレンツェ大聖堂のドームに着工",
+   "region": "europe",
+   "yearLabel": "1420年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c15a-e",
+   "topic": "グーリ=アミール廟の青いタイルの丸屋根（サマルカンド）",
+   "region": "central-asia",
+   "yearLabel": "1404年ごろ完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15a-f",
+   "topic": "ファン=アイク兄弟『ヘントの祭壇画』",
+   "region": "europe",
+   "yearLabel": "1432年完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c15a-g",
+   "topic": "朝鮮の測雨器（雨量計）",
+   "region": "east-asia",
+   "yearLabel": "1441年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c15a-h",
+   "topic": "フラ=アンジェリコ『受胎告知』（サン=マルコ修道院）",
+   "region": "europe",
+   "yearLabel": "1440年代",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 153,
+   "year": 1402,
+   "dateLabel": "西暦1402年ごろの世界",
+   "top": "e-c15a-yongle",
+   "regional": [
+    "e-c15a-ankara",
+    "n-c15a-a"
+   ],
+   "japan": "j-c15a-a",
+   "cm": [
+    "cm-c15a-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "燕王が即位、永楽帝に",
+    "ティムールがオスマン軍破る",
+    "フスが教会改革を説く"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  },
+  {
+   "no": 155,
+   "year": 1405,
+   "dateLabel": "西暦1405年ごろの世界",
+   "top": "e-c15a-timur",
+   "regional": [
+    "e-c15a-zhenghe",
+    "e-c15a-constance"
+   ],
+   "japan": "e-c15a-kango",
+   "cm": [
+    "cm-c15a-b"
+   ],
+   "bulletin": "e-c15a-zhenghe",
+   "followUpOf": null,
+   "headlines": [
+    "ティムールが遠征中に死去",
+    "鄭和の艦隊が出発",
+    "コンスタンツ公会議"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 156,
+   "year": 1411,
+   "dateLabel": "西暦1411年ごろの世界",
+   "top": "n-c15a-b",
+   "regional": [
+    "e-c15a-ceuta",
+    "n-c15a-c"
+   ],
+   "japan": "j-c15a-b",
+   "cm": [
+    "cm-c15a-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c15a-zhenghe",
+   "headlines": [
+    "マラッカ王が明を訪問",
+    "ポルトガルがセウタ攻略",
+    "『永楽大典』が完成"
+   ],
+   "preview": "明日は、永楽帝が都を北京に移した話題をお伝えします。"
+  },
+  {
+   "no": 157,
+   "year": 1421,
+   "dateLabel": "西暦1421年ごろの世界",
+   "top": "e-c15a-beijing",
+   "regional": [
+    "n-c15a-d",
+    "n-c15a-e"
+   ],
+   "japan": "j-c15a-c",
+   "cm": [
+    "cm-c15a-d",
+    "cm-c15a-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "明が都を北京に移す",
+    "サマルカンドに天文台",
+    "ベトナムに黎朝"
+   ],
+   "preview": "明日は、フランスの少女ジャンヌ=ダルクの話題をお伝えします。"
+  },
+  {
+   "no": 158,
+   "year": 1429,
+   "dateLabel": "西暦1429年ごろの世界",
+   "top": "e-c15a-joan",
+   "regional": [
+    "n-c15a-f",
+    "n-c15a-g"
+   ],
+   "japan": "e-c15a-ryukyu",
+   "cm": [
+    "cm-c15a-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "オルレアンが解放される",
+    "アステカが三都市同盟",
+    "ボジャドール岬を越える"
+   ],
+   "preview": "明日は、朝鮮で新しい文字が公布された話題をお伝えします。"
+  },
+  {
+   "no": 159,
+   "year": 1446,
+   "dateLabel": "西暦1446年ごろの世界",
+   "top": "e-c15a-hangul",
+   "regional": [
+    "n-c15a-h",
+    "n-c15a-j"
+   ],
+   "japan": "j-c15a-d",
+   "cm": [
+    "cm-c15a-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "世宗が訓民正音を公布",
+    "メディチ家が実権握る",
+    "使節がヴィジャヤナガルへ"
+   ],
+   "preview": "明日は、明の皇帝がモンゴル高原の勢力に捕らえられた事件をお伝えします。"
+  },
+  {
+   "no": 160,
+   "year": 1449,
+   "dateLabel": "西暦1449年ごろの世界",
+   "top": "e-c15a-tumu",
+   "regional": [
+    "n-c15a-i",
+    "n-c15a-k"
+   ],
+   "japan": "j-c15a-e",
+   "cm": [
+    "cm-c15a-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "土木の変、皇帝捕らわる",
+    "東西教会の合同を決定",
+    "アフリカの人々が売買される"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "鄭和の大航海と朝貢の海",
+   "theme": "交易路：インド洋をめぐる鄭和の艦隊と、マラッカなど港市の発展、朝貢による結びつき",
+   "events": [
+    "e-c15a-zhenghe",
+    "n-c15a-b",
+    "e-c15a-yongle"
+   ]
+  },
+  {
+   "title": "ポルトガル、アフリカの海へ",
+   "theme": "大航海の前ぶれ：セウタ攻略からアフリカ西岸の探検、人の売買の始まりまで",
+   "events": [
+    "e-c15a-ceuta",
+    "n-c15a-g",
+    "n-c15a-k"
+   ]
+  }
+ ],
+ "notes": "新規11件はすべて未確認。迷う点：フスがベツレヘム礼拝堂の説教者になったのは1402年。マラッカ王（パラメスワラ）の明訪問は1411年とされる（マラッカの成立は1400年ごろ）。ウルグ=ベクの天文台は1420年代（1424〜1429年ごろ）。アステカの三都市同盟は1428年。フィレンツェ公会議の合同宣言は1439年（東方では受け入れられず）。ティムール朝の使節アブドゥッラッザークのヴィジャヤナガル訪問は1443年。ポルトガルのラゴスでのアフリカの人々の売買は1444年（台本では中立に事実だけを書く）。日本：『風姿花伝』の最初の部分は1400年ごろ（年はyearを1401としたがラベルは「1400年ごろ」）。嘉吉条約は1443年（癸亥約条）。ep153のあとに特集回154が入るため、速報は鄭和の出航（ep155）にし、続報をマラッカの発展（ep156）にした。"
+}

@@ -1,0 +1,596 @@
+{
+ "stage": "e8",
+ "events": [
+  {
+   "id": "e-e8-a",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ベルリンの壁が開かれる",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-b",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "マルタ会談、米ソ首脳が冷戦の終わりを宣言",
+   "place": {
+    "name": "マルタ島（マルサシュロック港）",
+    "lat": 35.84,
+    "lon": 14.54
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-c",
+   "year": 1990,
+   "yearLabel": "1990年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "イラク、クウェートに侵攻",
+   "place": {
+    "name": "クウェート",
+    "lat": 29.37,
+    "lon": 47.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-d",
+   "year": 1990,
+   "yearLabel": "1990年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "東西ドイツが統一",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-e",
+   "year": 1991,
+   "yearLabel": "1991年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "湾岸戦争、多国籍軍がイラクを攻撃",
+   "place": {
+    "name": "ペルシア湾岸（イラク南部）",
+    "lat": 30.5,
+    "lon": 47.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-f",
+   "year": 1991,
+   "yearLabel": "1991年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ソ連が解体、独立国家共同体へ",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e8-h",
+   "year": 1993,
+   "yearLabel": "1993年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "マーストリヒト条約が発効、EUが発足",
+   "place": {
+    "name": "マーストリヒト",
+    "lat": 50.85,
+    "lon": 5.69
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e8-a",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "天安門広場の民主化運動、武力で鎮圧",
+   "place": {
+    "name": "北京（天安門広場）",
+    "lat": 39.9,
+    "lon": 116.39
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-b",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ソ連軍、アフガニスタンから撤退完了",
+   "place": {
+    "name": "カブール",
+    "lat": 34.53,
+    "lon": 69.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-c",
+   "year": 1990,
+   "yearLabel": "1990年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "ハッブル宇宙望遠鏡を打ち上げ",
+   "place": {
+    "name": "ケネディ宇宙センター",
+    "lat": 28.57,
+    "lon": -80.65
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-d",
+   "year": 1991,
+   "yearLabel": "1991年",
+   "region": "south-asia",
+   "field": "経済",
+   "headline": "インド、経済の自由化へ転換",
+   "place": {
+    "name": "ニューデリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-e",
+   "year": 1992,
+   "yearLabel": "1992年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "リオデジャネイロで地球サミット",
+   "place": {
+    "name": "リオデジャネイロ",
+    "lat": -22.91,
+    "lon": -43.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-f",
+   "year": 1992,
+   "yearLabel": "1992年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "中国、「社会主義市場経済」を掲げる",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-g",
+   "year": 1993,
+   "yearLabel": "1993年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "オスロ合意、パレスチナ暫定自治へ",
+   "place": {
+    "name": "イェリコ",
+    "lat": 31.86,
+    "lon": 35.46
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-h",
+   "year": 1994,
+   "yearLabel": "1994年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "北米自由貿易協定（NAFTA）が発効",
+   "place": {
+    "name": "メキシコシティ",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-i",
+   "year": 1994,
+   "yearLabel": "1994年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "南アフリカで全人種選挙、マンデラが大統領に",
+   "place": {
+    "name": "プレトリア",
+    "lat": -25.75,
+    "lon": 28.19
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-j",
+   "year": 1995,
+   "yearLabel": "1995年",
+   "region": "europe",
+   "field": "交易",
+   "headline": "世界貿易機関（WTO）が発足",
+   "place": {
+    "name": "ジュネーヴ",
+    "lat": 46.2,
+    "lon": 6.14
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-k",
+   "year": 1995,
+   "yearLabel": "1990年代半ば",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "インターネットの利用が世界に広がる",
+   "place": {
+    "name": "サンフランシスコ湾岸",
+    "lat": 37.39,
+    "lon": -122.08
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-l",
+   "year": 1997,
+   "yearLabel": "1997年",
+   "region": "southeast-asia",
+   "field": "経済",
+   "headline": "タイから広がったアジア通貨危機",
+   "place": {
+    "name": "バンコク",
+    "lat": 13.76,
+    "lon": 100.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-m",
+   "year": 1997,
+   "yearLabel": "1997年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "香港がイギリスから中国に返還",
+   "place": {
+    "name": "香港",
+    "lat": 22.32,
+    "lon": 114.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e8-n",
+   "year": 1998,
+   "yearLabel": "1998年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "北アイルランドで和平合意",
+   "place": {
+    "name": "ベルファスト",
+    "lat": 54.6,
+    "lon": -5.93
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e8-a",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "headline": "昭和が終わり、平成が始まる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e8-b",
+   "year": 1989,
+   "yearLabel": "1989年",
+   "headline": "バブル景気、株価が当時の最高値に",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e8-c",
+   "year": 1991,
+   "yearLabel": "1991年ごろ",
+   "headline": "地価や株価が下がり、バブル経済が崩れる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e8-g",
+   "year": 1992,
+   "yearLabel": "1992年",
+   "headline": "PKO協力法が成立、自衛隊がカンボジアへ",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e8-d",
+   "year": 1993,
+   "yearLabel": "1993年",
+   "headline": "冷夏でコメ不足、緊急輸入へ",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e8-e",
+   "year": 1995,
+   "yearLabel": "1995年",
+   "headline": "阪神・淡路大震災",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e8-f",
+   "year": 1997,
+   "yearLabel": "1997年",
+   "headline": "温暖化防止の京都議定書を採択",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e8-a",
+   "topic": "ワールド=ワイド=ウェブ（WWW）の提案",
+   "region": "europe",
+   "yearLabel": "1989年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e8-b",
+   "topic": "壁の開放を祝う、ベルリンでのベートーヴェン「交響曲第9番」の演奏",
+   "region": "europe",
+   "yearLabel": "1989年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e8-c",
+   "topic": "デジタル方式の携帯電話が始まる",
+   "region": "europe",
+   "yearLabel": "1991年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e8-d",
+   "topic": "バルセロナ・オリンピック",
+   "region": "europe",
+   "yearLabel": "1992年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e8-e",
+   "topic": "英仏海峡トンネルが開通",
+   "region": "europe",
+   "yearLabel": "1994年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e8-f",
+   "topic": "DVDの登場",
+   "region": "japan",
+   "yearLabel": "1996年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e8-g",
+   "topic": "ビルバオ・グッゲンハイム美術館が開館（設計：フランク=ゲーリー）",
+   "region": "europe",
+   "yearLabel": "1997年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e8-h",
+   "topic": "明石海峡大橋が開通",
+   "region": "japan",
+   "yearLabel": "1998年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 349,
+   "year": 1989,
+   "dateLabel": "西暦1989年ごろの世界",
+   "top": "e-e8-a",
+   "regional": [
+    "n-e8-a",
+    "n-e8-b"
+   ],
+   "japan": "j-e8-a",
+   "cm": [
+    "cm-e8-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ベルリンの壁が開く",
+    "天安門の民主化運動を鎮圧",
+    "ソ連軍がアフガン撤退完了"
+   ],
+   "preview": "明日は特集です。次の通常回では、地中海のマルタ島沖で開かれた米ソ首脳会談をお伝えします。"
+  },
+  {
+   "no": 351,
+   "year": 1989,
+   "dateLabel": "西暦1989年ごろの世界",
+   "top": "e-e8-b",
+   "regional": [
+    "e-e8-c",
+    "n-e8-c"
+   ],
+   "japan": "j-e8-b",
+   "cm": [
+    "cm-e8-b"
+   ],
+   "bulletin": "e-e8-c",
+   "followUpOf": null,
+   "headlines": [
+    "マルタ会談で冷戦終結宣言",
+    "イラクがクウェートに侵攻",
+    "ハッブル望遠鏡を打ち上げ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 352,
+   "year": 1991,
+   "dateLabel": "西暦1991年ごろの世界",
+   "top": "e-e8-e",
+   "regional": [
+    "e-e8-d",
+    "n-e8-d"
+   ],
+   "japan": "j-e8-c",
+   "cm": [
+    "cm-e8-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e8-c",
+   "headlines": [
+    "湾岸戦争、多国籍軍が攻撃",
+    "東西ドイツが統一",
+    "インドが経済の自由化へ"
+   ],
+   "preview": "明日は、ソ連の解体をお伝えします。"
+  },
+  {
+   "no": 353,
+   "year": 1991,
+   "dateLabel": "西暦1991年ごろの世界",
+   "top": "e-e8-f",
+   "regional": [
+    "n-e8-e",
+    "n-e8-f"
+   ],
+   "japan": "e-e8-g",
+   "cm": [
+    "cm-e8-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ソ連が解体、CISへ",
+    "リオで地球サミット",
+    "中国が市場経済を掲げる"
+   ],
+   "preview": "明日は、ヨーロッパ連合（EU）の誕生をお伝えします。"
+  },
+  {
+   "no": 354,
+   "year": 1993,
+   "dateLabel": "西暦1993年ごろの世界",
+   "top": "e-e8-h",
+   "regional": [
+    "n-e8-g",
+    "n-e8-h"
+   ],
+   "japan": "j-e8-d",
+   "cm": [
+    "cm-e8-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "EUが発足",
+    "オスロ合意に調印",
+    "NAFTAが発効"
+   ],
+   "preview": "明日は、南アフリカで初めて行われた全人種選挙をお伝えします。"
+  },
+  {
+   "no": 355,
+   "year": 1994,
+   "dateLabel": "西暦1994年ごろの世界",
+   "top": "n-e8-i",
+   "regional": [
+    "n-e8-j",
+    "n-e8-k"
+   ],
+   "japan": "j-e8-e",
+   "cm": [
+    "cm-e8-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "マンデラが大統領に",
+    "WTOが発足",
+    "インターネットが広がる"
+   ],
+   "preview": "明日は、タイから広がった通貨危機をお伝えします。"
+  },
+  {
+   "no": 356,
+   "year": 1997,
+   "dateLabel": "西暦1997年ごろの世界",
+   "top": "n-e8-l",
+   "regional": [
+    "n-e8-m",
+    "n-e8-n"
+   ],
+   "japan": "j-e8-f",
+   "cm": [
+    "cm-e8-g",
+    "cm-e8-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アジア通貨危機が広がる",
+    "香港が中国に返還",
+    "北アイルランド和平合意"
+   ],
+   "preview": "明日は特集です。次の通常回では、21世紀の最初の年の世界をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "冷戦の終わりと世界の再編",
+   "theme": "ベルリンの壁の開放からマルタ会談、ドイツ統一、ソ連の解体まで、数年で世界の枠組みが変わった流れ",
+   "events": [
+    "e-e8-a",
+    "e-e8-b",
+    "e-e8-d",
+    "e-e8-f",
+    "n-e8-b"
+   ]
+  },
+  {
+   "title": "広がる自由貿易と地域統合",
+   "theme": "EU、NAFTA、WTOの発足と、資金が国境をこえて動くことで起きたアジア通貨危機",
+   "events": [
+    "e-e8-h",
+    "n-e8-h",
+    "n-e8-j",
+    "n-e8-l"
+   ]
+  }
+ ],
+ "notes": "速報は1回（第351回のイラクのクウェート侵攻→第352回トップが湾岸戦争）。第350回・第357回が特集なので、その前の回には速報を置かない。確認が必要な点：ソ連軍のアフガニスタン撤退完了は1989年2月。天安門事件は1989年6月4日（台本は事実のみを中立に書く）。ハッブル宇宙望遠鏡は1990年4月打ち上げ。インドの経済自由化は1991年7月からの改革。「社会主義市場経済」は1992年の鄧小平の南方視察（南巡講話）と同年10月の党大会で打ち出された。オスロ合意は1993年9月にワシントンで調印（地図はパレスチナの暫定自治が先に始まったイェリコ）。NAFTAは1994年1月発効（地図の場所はメキシコシティとしたが、3か国の協定）。南アフリカの全人種選挙は1994年4月、マンデラの大統領就任は5月（アパルトヘイト諸法の廃止は1991年）。インターネットの一般への普及は1990年代半ばのおおよその時期で、1つの出来事ではない。北アイルランド和平合意（ベルファスト合意）は1998年4月。対立はカトリック系とプロテスタント系の住民の間の帰属をめぐるもので、宗教の分野に入れたが政治の面も強い。日経平均の1989年末の最高値は2024年に更新されたため「当時の最高値」とした。ユーロの導入（1999年）はe9のユーロ紙幣・硬貨の流通（2002年）で扱う。"
+}

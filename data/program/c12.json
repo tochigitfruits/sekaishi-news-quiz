@@ -1,0 +1,610 @@
+{
+ "stage": "c12",
+ "events": [
+  {
+   "id": "e-c12-a",
+   "year": 1115,
+   "yearLabel": "1115年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "女真の完顔阿骨打、金を建てる",
+   "place": {
+    "name": "会寧",
+    "lat": 45.51,
+    "lon": 126.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-b",
+   "year": 1126,
+   "yearLabel": "1126〜1127年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "靖康の変、金軍が開封を落とし北宋滅ぶ",
+   "place": {
+    "name": "開封",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-c",
+   "year": 1132,
+   "yearLabel": "1132年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "遼の王族耶律大石、中央アジアに西遼を建てる",
+   "place": {
+    "name": "ベラサグン",
+    "lat": 42.75,
+    "lon": 75.25
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-d",
+   "year": 1142,
+   "yearLabel": "1142年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "南宋と金が紹興の和議を結ぶ",
+   "place": {
+    "name": "臨安（杭州）",
+    "lat": 30.27,
+    "lon": 120.15
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-h",
+   "year": 1187,
+   "yearLabel": "1187年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "サラディン、イェルサレムを奪い返す",
+   "place": {
+    "name": "イェルサレム",
+    "lat": 31.78,
+    "lon": 35.23
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-i",
+   "year": 1189,
+   "yearLabel": "1189〜1192年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "第3回十字軍が出発",
+   "place": {
+    "name": "アッコン",
+    "lat": 32.92,
+    "lon": 35.07
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c12-a",
+   "year": 1113,
+   "yearLabel": "12世紀前半",
+   "region": "southeast-asia",
+   "field": "宗教",
+   "headline": "アンコール=ワットの造営が始まる",
+   "place": {
+    "name": "アンコール",
+    "lat": 13.41,
+    "lon": 103.87
+   },
+   "status": "未確認",
+   "note": "スールヤヴァルマン2世（1113年即位）の時代に造られた。ヒンドゥー教の寺院として建てられた。"
+  },
+  {
+   "id": "n-c12-b",
+   "year": 1122,
+   "yearLabel": "1122年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ヴォルムス協約、叙任権闘争が収まる",
+   "place": {
+    "name": "ヴォルムス",
+    "lat": 49.63,
+    "lon": 8.36
+   },
+   "status": "未確認",
+   "note": "皇帝ハインリヒ5世と教皇カリクストゥス2世の取り決め。"
+  },
+  {
+   "id": "n-c12-c",
+   "year": 1130,
+   "yearLabel": "1130年ごろから",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "トレドでアラビア語の書物をラテン語に",
+   "place": {
+    "name": "トレド",
+    "lat": 39.86,
+    "lon": -4.02
+   },
+   "status": "未確認",
+   "note": "12世紀ルネサンスの一面。翻訳活動が盛んになった年は資料で差がある。"
+  },
+  {
+   "id": "n-c12-d",
+   "year": 1150,
+   "yearLabel": "12世紀半ばごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "メキシコ高原の都トゥーラが衰える",
+   "place": {
+    "name": "トゥーラ",
+    "lat": 20.06,
+    "lon": -99.34
+   },
+   "status": "未確認",
+   "note": "トルテカの都とされる。衰えた年代には幅がある。"
+  },
+  {
+   "id": "n-c12-e",
+   "year": 1150,
+   "yearLabel": "12世紀",
+   "region": "europe",
+   "field": "経済",
+   "headline": "シャンパーニュの大市がにぎわう",
+   "place": {
+    "name": "トロワ",
+    "lat": 48.3,
+    "lon": 4.08
+   },
+   "status": "未確認",
+   "note": "北イタリアとフランドルの商人が出会う定期市。最盛期は12〜13世紀。"
+  },
+  {
+   "id": "n-c12-f",
+   "year": 1160,
+   "yearLabel": "1160年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "南宋、紙幣「会子」を発行",
+   "place": {
+    "name": "臨安（杭州）",
+    "lat": 30.27,
+    "lon": 120.15
+   },
+   "status": "未確認",
+   "note": "民間の手形を1160年に国の発行に改めたとされる。"
+  },
+  {
+   "id": "n-c12-g",
+   "year": 1158,
+   "yearLabel": "1158年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "皇帝、ボローニャの学生に特権を認める",
+   "place": {
+    "name": "ボローニャ",
+    "lat": 44.49,
+    "lon": 11.34
+   },
+   "status": "未確認",
+   "note": "フリードリヒ1世の勅令。1155年とする資料もある。大学の自治の始まりの一つとされる。"
+  },
+  {
+   "id": "n-c12-h",
+   "year": 1160,
+   "yearLabel": "12世紀",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "スーフィーの教団が生まれ、各地に広がる",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認",
+   "note": "カーディリー教団（ジーラーニー、1166年没）などが早い例とされる。"
+  },
+  {
+   "id": "n-c12-i",
+   "year": 1169,
+   "yearLabel": "1169年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "サラディン、エジプトでアイユーブ朝を開く",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "未確認",
+   "note": "宰相になったのが1169年、ファーティマ朝を終わらせたのが1171年。どちらを始まりとするかは資料で差がある。"
+  },
+  {
+   "id": "n-c12-j",
+   "year": 1159,
+   "yearLabel": "1159年",
+   "region": "europe",
+   "field": "交易",
+   "headline": "北ドイツにリューベックが築かれる",
+   "place": {
+    "name": "リューベック",
+    "lat": 53.87,
+    "lon": 10.69
+   },
+   "status": "未確認",
+   "note": "1143年の建設の後、1159年にハインリヒ獅子公が再建した。のちのハンザの中心。"
+  },
+  {
+   "id": "n-c12-k",
+   "year": 1170,
+   "yearLabel": "12世紀ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "キルワ、東アフリカの金の交易で栄える",
+   "place": {
+    "name": "キルワ=キシワニ",
+    "lat": -8.96,
+    "lon": 39.51
+   },
+   "status": "未確認",
+   "note": "南のジンバブエ方面の金を扱った。最盛期は13〜14世紀ともされる。"
+  },
+  {
+   "id": "n-c12-l",
+   "year": 1175,
+   "yearLabel": "12世紀後半",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "朱熹、新しい儒学をまとめる",
+   "place": {
+    "name": "福建（武夷山）",
+    "lat": 27.75,
+    "lon": 118.03
+   },
+   "status": "未確認",
+   "note": "朱子学。1175年は鵝湖の会、『四書集注』の完成は1190年ごろとされる。"
+  },
+  {
+   "id": "n-c12-m",
+   "year": 1186,
+   "yearLabel": "1180年代",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "アンコール朝の王、各地に病院を建てる",
+   "place": {
+    "name": "アンコール",
+    "lat": 13.44,
+    "lon": 103.86
+   },
+   "status": "未確認",
+   "note": "ジャヤヴァルマン7世（1181年即位）。病院の碑文は1186年ごろとされる。"
+  },
+  {
+   "id": "n-c12-n",
+   "year": 1192,
+   "yearLabel": "1192年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "ゴール朝、タラーインの戦いで勝つ",
+   "place": {
+    "name": "タラーイン",
+    "lat": 29.8,
+    "lon": 76.9
+   },
+   "status": "未確認",
+   "note": "前年の戦いでは敗れていた。この勝利で北インドへの進出が進んだ。"
+  },
+  {
+   "id": "n-c12-o",
+   "year": 1194,
+   "yearLabel": "1194年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ホラズム=シャー朝、セルジューク朝を倒す",
+   "place": {
+    "name": "ホラズム（ウルゲンチ）",
+    "lat": 42.33,
+    "lon": 59.15
+   },
+   "status": "未確認",
+   "note": "大セルジューク朝最後の君主トゥグリル3世がレイ近くで敗死した。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c12-a",
+   "year": 1120,
+   "yearLabel": "1120年ごろ",
+   "headline": "『今昔物語集』がまとめられる",
+   "kind": "暮らし",
+   "status": "未確認",
+   "note": "成立年ははっきりしない。"
+  },
+  {
+   "id": "j-c12-b",
+   "year": 1124,
+   "yearLabel": "1124年",
+   "headline": "奥州平泉に中尊寺金色堂ができる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c12-e",
+   "year": 1156,
+   "yearLabel": "1156年",
+   "headline": "保元の乱、武士の力で争いが決着",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c12-c",
+   "year": 1159,
+   "yearLabel": "1159年",
+   "headline": "平治の乱、平清盛が勝つ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c12-f",
+   "year": 1167,
+   "yearLabel": "1167年",
+   "headline": "平清盛、武士として初めて太政大臣に",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c12-g",
+   "year": 1185,
+   "yearLabel": "1185年",
+   "headline": "壇ノ浦の戦い、平氏が滅ぶ",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c12-d",
+   "year": 1192,
+   "yearLabel": "1192年",
+   "headline": "源頼朝、征夷大将軍となる",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c12-a",
+   "topic": "北宋の皇帝徽宗の絵（院体画）",
+   "region": "east-asia",
+   "yearLabel": "12世紀初め",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c12-b",
+   "topic": "羅針盤を使った航海の記録（朱彧『萍洲可談』）",
+   "region": "east-asia",
+   "yearLabel": "12世紀初め",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c12-c",
+   "topic": "張択端「清明上河図」",
+   "region": "east-asia",
+   "yearLabel": "12世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c12-d",
+   "topic": "サン=ドニ修道院の聖堂（ゴシック様式の始まり）",
+   "region": "europe",
+   "yearLabel": "1140年代",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c12-e",
+   "topic": "吟遊詩人トルバドゥールの恋愛詩",
+   "region": "europe",
+   "yearLabel": "12世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c12-f",
+   "topic": "パリのノートルダム大聖堂の着工",
+   "region": "europe",
+   "yearLabel": "1163年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c12-g",
+   "topic": "イブン=ルシュドのアリストテレス注釈",
+   "region": "europe",
+   "yearLabel": "12世紀後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c12-h",
+   "topic": "『ニーベルンゲンの歌』",
+   "region": "europe",
+   "yearLabel": "1200年ごろ",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 118,
+   "year": 1115,
+   "dateLabel": "西暦1115年ごろの世界",
+   "top": "e-c12-a",
+   "regional": [
+    "n-c12-a",
+    "n-c12-b"
+   ],
+   "japan": "j-c12-a",
+   "cm": [
+    "cm-c12-a",
+    "cm-c12-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "女真の金が建国",
+    "アンコール=ワット造営",
+    "ヴォルムス協約"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは北宋の滅亡をお伝えします"
+  },
+  {
+   "no": 120,
+   "year": 1126,
+   "dateLabel": "西暦1126年ごろの世界",
+   "top": "e-c12-b",
+   "regional": [
+    "e-c12-c",
+    "n-c12-c"
+   ],
+   "japan": "j-c12-b",
+   "cm": [
+    "cm-c12-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "靖康の変、北宋が滅ぶ",
+    "耶律大石、西遼を建てる",
+    "トレドで翻訳が進む"
+   ],
+   "preview": "明日は南宋と金の和議をお伝えします"
+  },
+  {
+   "no": 121,
+   "year": 1142,
+   "dateLabel": "西暦1142年ごろの世界",
+   "top": "e-c12-d",
+   "regional": [
+    "n-c12-d",
+    "n-c12-e"
+   ],
+   "japan": "e-c12-e",
+   "cm": [
+    "cm-c12-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "南宋と金が和議",
+    "トゥーラが衰える",
+    "シャンパーニュの大市"
+   ],
+   "preview": "明日は南宋の紙幣と、ヨーロッパの大学をお伝えします"
+  },
+  {
+   "no": 122,
+   "year": 1160,
+   "dateLabel": "西暦1160年ごろの世界",
+   "top": "n-c12-f",
+   "regional": [
+    "n-c12-g",
+    "n-c12-h"
+   ],
+   "japan": "j-c12-c",
+   "cm": [
+    "cm-c12-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "南宋、紙幣「会子」発行",
+    "ボローニャの学生に特権",
+    "スーフィー教団広がる"
+   ],
+   "preview": "明日はエジプトの新しい王朝をお伝えします"
+  },
+  {
+   "no": 123,
+   "year": 1169,
+   "dateLabel": "西暦1169年ごろの世界",
+   "top": "n-c12-i",
+   "regional": [
+    "n-c12-j",
+    "n-c12-k"
+   ],
+   "japan": "e-c12-f",
+   "cm": [
+    "cm-c12-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アイユーブ朝が始まる",
+    "リューベック築かれる",
+    "キルワが栄える"
+   ],
+   "preview": "明日は南宋の新しい儒学をお伝えします"
+  },
+  {
+   "no": 124,
+   "year": 1175,
+   "dateLabel": "西暦1175年ごろの世界",
+   "top": "n-c12-l",
+   "regional": [
+    "e-c12-h",
+    "n-c12-m"
+   ],
+   "japan": "e-c12-g",
+   "cm": [
+    "cm-c12-g"
+   ],
+   "bulletin": "e-c12-h",
+   "followUpOf": null,
+   "headlines": [
+    "朱熹、新しい儒学",
+    "速報　イェルサレム奪回",
+    "アンコールの王が病院"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 125,
+   "year": 1189,
+   "dateLabel": "西暦1189年ごろの世界",
+   "top": "e-c12-i",
+   "regional": [
+    "n-c12-n",
+    "n-c12-o"
+   ],
+   "japan": "j-c12-d",
+   "cm": [
+    "cm-c12-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c12-h",
+   "headlines": [
+    "第3回十字軍が出発",
+    "ゴール朝、北インドへ",
+    "ホラズム、セルジューク倒す"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは十字軍のコンスタンティノープル占領をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "サラディンと十字軍",
+   "theme": "アイユーブ朝の成立からイェルサレム奪回、第3回十字軍と講和までを、両方の側から中立に振り返る。",
+   "events": [
+    "n-c12-i",
+    "e-c12-h",
+    "e-c12-i"
+   ]
+  },
+  {
+   "title": "12世紀ルネサンスと大学",
+   "theme": "科学技術と社会。トレドの翻訳、イブン=ルシュド、ボローニャの学生、シャンパーニュの大市から、学問と商業がヨーロッパで動き出す様子を見る。",
+   "events": [
+    "n-c12-c",
+    "n-c12-g",
+    "n-c12-e",
+    "n-c12-j"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。迷う点：アイユーブ朝の始まり（1169年／1171年）、ボローニャへの特権の年（1155年／1158年）、トゥーラ衰退の年代、キルワの繁栄の時期（12世紀か13〜14世紀か）、会子の国営化の年、ジャヤヴァルマン7世の病院の年代、トレドの翻訳活動の年。118回と125回の次は特集（119回、126回）のため、予告は特集の案内と次の通常回の内容を併記した。"
+}

@@ -1,0 +1,749 @@
+{
+ "stage": "a5",
+ "events": [
+  {
+   "id": "e-a5-a",
+   "year": -200,
+   "yearLabel": "前200年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "冒頓単于、漢の高祖を包囲",
+   "place": {
+    "name": "平城（今の大同）",
+    "lat": 40.08,
+    "lon": 113.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-a",
+   "year": -196,
+   "yearLabel": "前196年",
+   "region": "west-asia",
+   "field": "文化",
+   "headline": "ロゼッタ・ストーンの碑文が刻まれる",
+   "place": {
+    "name": "ロゼッタ（ラシード）",
+    "lat": 31.4,
+    "lon": 30.42
+   },
+   "status": "未確認",
+   "note": "プトレマイオス5世をたたえる布告。ヒエログリフ・民用文字・ギリシア文字で同じ内容が刻まれ、のちの解読の手がかりになった。"
+  },
+  {
+   "id": "n-a5-b",
+   "year": -180,
+   "yearLabel": "前2世紀",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ローマで大土地経営（ラティフンディア）広がる",
+   "place": {
+    "name": "イタリア南部",
+    "lat": 41.0,
+    "lon": 15.0
+   },
+   "status": "未確認",
+   "note": "ポエニ戦争後に奴隷を使う大土地経営が広がった。年号は目安。"
+  },
+  {
+   "id": "e-a5-b",
+   "year": -146,
+   "yearLabel": "前146年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "カルタゴ滅亡、ローマが焼き払う",
+   "place": {
+    "name": "カルタゴ",
+    "lat": 36.85,
+    "lon": 10.32
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-c",
+   "year": -155,
+   "yearLabel": "前2世紀中ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "メナンドロス王、仏僧と問答",
+   "place": {
+    "name": "サーガラ（シアールコート）",
+    "lat": 32.49,
+    "lon": 74.53
+   },
+   "status": "未確認",
+   "note": "ギリシア系の王。問答は『ミリンダ王の問い』として伝わる。在位年代は前155〜前130年ごろなど諸説。"
+  },
+  {
+   "id": "n-a5-d",
+   "year": -160,
+   "yearLabel": "前2世紀中ごろ",
+   "region": "central-asia",
+   "field": "社会",
+   "headline": "大月氏、匈奴に追われ西へ移る",
+   "place": {
+    "name": "イリ川流域",
+    "lat": 43.9,
+    "lon": 81.3
+   },
+   "status": "未確認",
+   "note": "月氏は匈奴に敗れて西へ移り、のちにアム川流域に入った。移動の年代は前170〜前130年ごろと幅がある。"
+  },
+  {
+   "id": "e-a5-c",
+   "year": -141,
+   "yearLabel": "前141年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "漢の武帝が即位",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a5-d",
+   "year": -139,
+   "yearLabel": "前139年ごろ",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "張騫、大月氏へ出発",
+   "place": {
+    "name": "大月氏（アム川流域）",
+    "lat": 37.5,
+    "lon": 67.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a5-e",
+   "year": -133,
+   "yearLabel": "前133年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ティベリウス=グラックス、土地改革へ",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-e",
+   "year": -126,
+   "yearLabel": "前126年",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "張騫が帰国、西域の様子を伝える",
+   "place": {
+    "name": "西域（タリム盆地）",
+    "lat": 40.0,
+    "lon": 84.0
+   },
+   "status": "未確認",
+   "note": "張騫の報告をきっかけに、漢と西方の国々の行き来が広がった。"
+  },
+  {
+   "id": "e-a5-f",
+   "year": -108,
+   "yearLabel": "前108年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "漢、朝鮮に楽浪郡など4郡を置く",
+   "place": {
+    "name": "楽浪郡（平壌付近）",
+    "lat": 39.02,
+    "lon": 125.75
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-f",
+   "year": -100,
+   "yearLabel": "前2〜前1世紀",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "天体の動きを計算する歯車の機械",
+   "place": {
+    "name": "アンティキティラ島",
+    "lat": 35.87,
+    "lon": 23.3
+   },
+   "status": "未確認",
+   "note": "アンティキティラ島の機械。前1世紀前半の沈没船から見つかり、製作年は前2世紀〜前1世紀で諸説。"
+  },
+  {
+   "id": "n-a5-g",
+   "year": -73,
+   "yearLabel": "前73年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "剣闘士スパルタクスが反乱",
+   "place": {
+    "name": "カプア",
+    "lat": 41.08,
+    "lon": 14.25
+   },
+   "status": "未確認",
+   "note": "反乱は前71年にクラッススらにしずめられた。"
+  },
+  {
+   "id": "n-a5-h",
+   "year": -119,
+   "yearLabel": "前119年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "漢、塩と鉄を国の専売に",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "未確認",
+   "note": "武帝の財政策。のち前81年の塩鉄会議で是非が議論された。"
+  },
+  {
+   "id": "n-a5-i",
+   "year": -64,
+   "yearLabel": "前64年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ポンペイウス、シリアを属州に",
+   "place": {
+    "name": "アンティオキア",
+    "lat": 36.2,
+    "lon": 36.16
+   },
+   "status": "未確認",
+   "note": "セレウコス朝が滅んだ。翌前63年にはイェルサレムも攻め落とした。"
+  },
+  {
+   "id": "e-a5-h",
+   "year": -44,
+   "yearLabel": "前44年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "独裁官カエサル、暗殺される",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-j",
+   "year": -53,
+   "yearLabel": "前53年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "パルティア、カルラエでローマ軍を破る",
+   "place": {
+    "name": "カルラエ",
+    "lat": 36.86,
+    "lon": 39.03
+   },
+   "status": "未確認",
+   "note": "三頭政治の一人クラッススが戦死した。"
+  },
+  {
+   "id": "n-a5-k",
+   "year": -51,
+   "yearLabel": "前51年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "匈奴の呼韓邪単于、漢に従う",
+   "place": {
+    "name": "陰山付近",
+    "lat": 41.3,
+    "lon": 110.0
+   },
+   "status": "未確認",
+   "note": "匈奴は東西に分かれて争い、呼韓邪単于は漢の皇帝に朝見した（前51年）。"
+  },
+  {
+   "id": "n-a5-l",
+   "year": -33,
+   "yearLabel": "前33年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "王昭君、匈奴の単于に嫁ぐ",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "未確認",
+   "note": "元帝の宮女。呼韓邪単于に嫁いだ。"
+  },
+  {
+   "id": "e-a5-i",
+   "year": -31,
+   "yearLabel": "前31年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "アクティウムの海戦、オクタウィアヌス勝利",
+   "place": {
+    "name": "アクティウム",
+    "lat": 38.95,
+    "lon": 20.73
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-m",
+   "year": -30,
+   "yearLabel": "前1世紀",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "インド洋に季節風の交易路",
+   "place": {
+    "name": "アリカメドゥ",
+    "lat": 11.9,
+    "lon": 79.82
+   },
+   "status": "未確認",
+   "note": "季節風を利用したエジプトとインドの直接の航海は前1世紀に盛んになったとされる。年号は目安。"
+  },
+  {
+   "id": "e-a5-j",
+   "year": -30,
+   "yearLabel": "前30年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "プトレマイオス朝エジプト滅亡",
+   "place": {
+    "name": "アレクサンドリア",
+    "lat": 31.2,
+    "lon": 29.92
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-a5-k",
+   "year": -27,
+   "yearLabel": "前27年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "オクタウィアヌス、アウグストゥスに",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-a5-n",
+   "year": -100,
+   "yearLabel": "前1世紀ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "メキシコ高原にテオティワカンの町",
+   "place": {
+    "name": "テオティワカン",
+    "lat": 19.69,
+    "lon": -98.84
+   },
+   "status": "未確認",
+   "note": "都市の発展は前1世紀ごろから。大きなピラミッドは紀元後に造られた。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-a5-a",
+   "year": -200,
+   "yearLabel": "前2世紀ごろ",
+   "headline": "銅鐸を鳴らす祭り",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "近畿地方",
+    "lat": 34.7,
+    "lon": 135.5
+   },
+   "note": "銅鐸は弥生時代中期から後期に近畿を中心に使われた。年代は目安。"
+  },
+  {
+   "id": "j-a5-b",
+   "year": -150,
+   "yearLabel": "前2世紀ごろ",
+   "headline": "南の島の貝の腕輪、九州へ",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "沖縄・奄美の島々",
+    "lat": 26.3,
+    "lon": 127.8
+   },
+   "note": "ゴホウラなどの貝で作った腕輪が九州北部で使われた（貝の道）。年代は目安。"
+  },
+  {
+   "id": "j-a5-c",
+   "year": -130,
+   "yearLabel": "前2世紀ごろ",
+   "headline": "北海道は続縄文の時代",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "北海道",
+    "lat": 43.06,
+    "lon": 141.35
+   },
+   "note": "北海道では稲作が広がらず、狩りや漁の暮らしが続いた。"
+  },
+  {
+   "id": "j-a5-d",
+   "year": -100,
+   "yearLabel": "前1世紀ごろ",
+   "headline": "青森の垂柳に水田の跡",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "田舎館村（垂柳遺跡）",
+    "lat": 40.63,
+    "lon": 140.55
+   },
+   "note": "弥生時代中期の水田跡で、人の足跡も見つかっている。約2000年前とされる。"
+  },
+  {
+   "id": "j-a5-e",
+   "year": -70,
+   "yearLabel": "前1世紀ごろ",
+   "headline": "山の上に高地性集落",
+   "kind": "暮らし",
+   "status": "未確認",
+   "place": {
+    "name": "瀬戸内・近畿",
+    "lat": 34.5,
+    "lon": 134.0
+   },
+   "note": "見晴らしのよい山の上のムラ。争いと結びつける見方があるが諸説。年代は目安。"
+  },
+  {
+   "id": "j-a5-f",
+   "year": -52,
+   "yearLabel": "前52年ごろ",
+   "headline": "大阪の池上曽根に大きな建物",
+   "kind": "出来事",
+   "status": "未確認",
+   "place": {
+    "name": "和泉市・泉大津市（池上曽根遺跡）",
+    "lat": 34.5,
+    "lon": 135.43
+   },
+   "note": "柱の年輪年代測定で、柱材の伐採年が前52年とされた。"
+  },
+  {
+   "id": "e-a5-g",
+   "year": -50,
+   "yearLabel": "前1世紀ごろ",
+   "headline": "倭人、楽浪郡に使いを送る",
+   "kind": "出来事",
+   "status": "確認済み",
+   "place": {
+    "name": "九州北部",
+    "lat": 33.6,
+    "lon": 130.4
+   }
+  },
+  {
+   "id": "j-a5-g",
+   "year": -40,
+   "yearLabel": "前1世紀",
+   "headline": "福岡の須玖岡本に漢の鏡を納めた墓",
+   "kind": "出来事",
+   "status": "未確認",
+   "place": {
+    "name": "春日市（須玖岡本遺跡）",
+    "lat": 33.53,
+    "lon": 130.46
+   },
+   "note": "奴国の王の墓とされ、前漢の鏡が多く出ている。年代は目安。"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-a5-a",
+   "topic": "「サモトラケのニケ」（作者不明）",
+   "region": "europe",
+   "yearLabel": "前190年ごろ",
+   "kind": "芸術",
+   "note": "ルーヴル美術館所蔵。"
+  },
+  {
+   "id": "cm-a5-b",
+   "topic": "ペルガモンの大祭壇",
+   "region": "west-asia",
+   "yearLabel": "前2世紀前半",
+   "kind": "芸術",
+   "note": "ベルリンのペルガモン博物館所蔵。"
+  },
+  {
+   "id": "cm-a5-c",
+   "topic": "「ミロのヴィーナス」（作者不明）",
+   "region": "europe",
+   "yearLabel": "前2世紀後半",
+   "kind": "芸術",
+   "note": "ルーヴル美術館所蔵。"
+  },
+  {
+   "id": "cm-a5-d",
+   "topic": "大宛の汗血馬",
+   "region": "central-asia",
+   "yearLabel": "前2世紀末",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a5-e",
+   "topic": "司馬遷『史記』",
+   "region": "east-asia",
+   "yearLabel": "前1世紀初め",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a5-f",
+   "topic": "ローマのコンクリート",
+   "region": "europe",
+   "yearLabel": "前2〜前1世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-a5-g",
+   "topic": "カエサルのユリウス暦",
+   "region": "europe",
+   "yearLabel": "前46年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-a5-h",
+   "topic": "吹きガラスの技法",
+   "region": "west-asia",
+   "yearLabel": "前1世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-a5-i",
+   "topic": "ウェルギリウス『アエネイス』",
+   "region": "europe",
+   "yearLabel": "前1世紀後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-a5-j",
+   "topic": "アウグストゥスの「平和の祭壇」",
+   "region": "europe",
+   "yearLabel": "前13〜前9年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 38,
+   "year": -200,
+   "dateLabel": "紀元前200年ごろの世界",
+   "top": "e-a5-a",
+   "regional": [
+    "n-a5-a",
+    "n-a5-b"
+   ],
+   "japan": "j-a5-a",
+   "cm": [
+    "cm-a5-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "匈奴が漢の高祖を包囲",
+    "ロゼッタ・ストーン",
+    "ローマで大土地経営"
+   ],
+   "preview": "明日は、ローマに攻め落とされたカルタゴをお伝えします。"
+  },
+  {
+   "no": 39,
+   "year": -146,
+   "dateLabel": "紀元前146年ごろの世界",
+   "top": "e-a5-b",
+   "regional": [
+    "n-a5-c",
+    "n-a5-d"
+   ],
+   "japan": "j-a5-b",
+   "cm": [
+    "cm-a5-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カルタゴが滅亡",
+    "メナンドロス王の問答",
+    "大月氏が西へ移る"
+   ],
+   "preview": "明日は、漢の武帝の即位をお伝えします。"
+  },
+  {
+   "no": 40,
+   "year": -141,
+   "dateLabel": "紀元前141年ごろの世界",
+   "top": "e-a5-c",
+   "regional": [
+    "e-a5-d",
+    "e-a5-e"
+   ],
+   "japan": "j-a5-c",
+   "cm": [
+    "cm-a5-c"
+   ],
+   "bulletin": "e-a5-d",
+   "followUpOf": null,
+   "headlines": [
+    "漢の武帝が即位",
+    "張騫が西へ出発",
+    "グラックスの土地改革"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 41,
+   "year": -126,
+   "dateLabel": "紀元前126年ごろの世界",
+   "top": "n-a5-e",
+   "regional": [
+    "e-a5-f",
+    "n-a5-f"
+   ],
+   "japan": "j-a5-d",
+   "cm": [
+    "cm-a5-d"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-a5-d",
+   "headlines": [
+    "張騫が帰国",
+    "漢が朝鮮に4郡",
+    "歯車で天体を計算"
+   ],
+   "preview": "明日は特集番組です。今週のニュースを振り返り、クイズ大会もお届けします。"
+  },
+  {
+   "no": 43,
+   "year": -73,
+   "dateLabel": "紀元前73年ごろの世界",
+   "top": "n-a5-g",
+   "regional": [
+    "n-a5-h",
+    "n-a5-i"
+   ],
+   "japan": "j-a5-e",
+   "cm": [
+    "cm-a5-e",
+    "cm-a5-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "スパルタクスの反乱",
+    "漢が塩と鉄を専売",
+    "ポンペイウスがシリアへ"
+   ],
+   "preview": "明日は、ローマの独裁官カエサルの暗殺をお伝えします。"
+  },
+  {
+   "no": 44,
+   "year": -44,
+   "dateLabel": "紀元前44年ごろの世界",
+   "top": "e-a5-h",
+   "regional": [
+    "n-a5-j",
+    "n-a5-k"
+   ],
+   "japan": "j-a5-f",
+   "cm": [
+    "cm-a5-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カエサルが暗殺される",
+    "カルラエでローマ軍敗北",
+    "呼韓邪単于が漢へ"
+   ],
+   "preview": "明日は、匈奴に嫁いだ王昭君をお伝えします。"
+  },
+  {
+   "no": 45,
+   "year": -33,
+   "dateLabel": "紀元前33年ごろの世界",
+   "top": "n-a5-l",
+   "regional": [
+    "e-a5-i",
+    "n-a5-m"
+   ],
+   "japan": "e-a5-g",
+   "cm": [
+    "cm-a5-h"
+   ],
+   "bulletin": "e-a5-i",
+   "followUpOf": null,
+   "headlines": [
+    "王昭君が匈奴へ",
+    "アクティウムの海戦",
+    "インド洋に季節風の道"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 46,
+   "year": -30,
+   "dateLabel": "紀元前30年ごろの世界",
+   "top": "e-a5-j",
+   "regional": [
+    "e-a5-k",
+    "n-a5-n"
+   ],
+   "japan": "j-a5-g",
+   "cm": [
+    "cm-a5-i",
+    "cm-a5-j"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-a5-i",
+   "headlines": [
+    "プトレマイオス朝が滅亡",
+    "アウグストゥスの称号",
+    "テオティワカンの町"
+   ],
+   "preview": "明日からは紀元後の世界。ローマの平和と後漢の時代へ進みます。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "シルクロードのはじまり",
+   "theme": "大月氏の移動、張騫の旅、汗血馬、季節風の海の道まで、東西を結ぶ道が開かれていく流れ",
+   "events": [
+    "n-a5-d",
+    "e-a5-d",
+    "n-a5-e",
+    "e-a5-c",
+    "n-a5-m"
+   ]
+  },
+  {
+   "title": "ローマ、共和政から帝政へ",
+   "theme": "カルタゴ滅亡後の土地問題からグラックス兄弟、スパルタクス、カエサル、アウグストゥスまでの100年",
+   "events": [
+    "e-a5-b",
+    "n-a5-b",
+    "e-a5-e",
+    "n-a5-g",
+    "e-a5-h",
+    "e-a5-k"
+   ]
+  }
+ ],
+ "notes": "速報は2本。第3回の張騫の出発→第4回の続報は張騫の帰国（前126年）。第7回のアクティウムの海戦→第8回の続報はプトレマイオス朝の滅亡。第8回のテオティワカン（前100年ごろ）はトップと70年ほど離れる。第4回（no.41）は特集の前日。第5回の塩鉄専売（前119年）はトップ（前73年）より古いが各地のニュースとして扱う。日本の池上曽根遺跡の前52年は年輪年代による。"
+}

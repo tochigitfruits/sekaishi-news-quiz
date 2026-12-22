@@ -1,0 +1,604 @@
+{
+ "stage": "b4",
+ "events": [
+  {
+   "id": "e-b4-a",
+   "year": 527,
+   "yearLabel": "527年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ユスティニアヌス、ビザンツ皇帝に即位",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-b",
+   "year": 531,
+   "yearLabel": "531年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "ササン朝でホスロー1世が即位",
+   "place": {
+    "name": "クテシフォン",
+    "lat": 33.09,
+    "lon": 44.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-c",
+   "year": 534,
+   "yearLabel": "534年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "ベリサリウス、ヴァンダル王国を滅ぼす",
+   "place": {
+    "name": "カルタゴ",
+    "lat": 36.85,
+    "lon": 10.32
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-d",
+   "year": 537,
+   "yearLabel": "537年",
+   "region": "europe",
+   "field": "文化",
+   "headline": "ハギア＝ソフィア聖堂、再建される",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-f",
+   "year": 552,
+   "yearLabel": "552年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "突厥が柔然を破って独立",
+   "place": {
+    "name": "モンゴル高原",
+    "lat": 47.5,
+    "lon": 102.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-g",
+   "year": 555,
+   "yearLabel": "555年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ゴート戦争が終わり、東ゴート王国が滅ぶ",
+   "place": {
+    "name": "イタリア半島（ローマ）",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-h",
+   "year": 560,
+   "yearLabel": "560年ごろ",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "突厥とササン朝、エフタルを挟み撃ちにして滅ぼす",
+   "place": {
+    "name": "ソグディアナ（ブハラ付近）",
+    "lat": 39.77,
+    "lon": 64.42
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-i",
+   "year": 568,
+   "yearLabel": "568年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ランゴバルド人、北イタリアに王国を建てる",
+   "place": {
+    "name": "パヴィア",
+    "lat": 45.19,
+    "lon": 9.16
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-j",
+   "year": 581,
+   "yearLabel": "581年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "楊堅が隋を建てる",
+   "place": {
+    "name": "大興城（長安）",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b4-k",
+   "year": 589,
+   "yearLabel": "589年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "隋が陳を滅ぼし、中国を統一",
+   "place": {
+    "name": "建康",
+    "lat": 32.06,
+    "lon": 118.79
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-b4-a",
+   "year": 520,
+   "yearLabel": "6世紀前半",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "梁の武帝、仏教を厚く保護",
+   "place": {
+    "name": "建康",
+    "lat": 32.06,
+    "lon": 118.79
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-b",
+   "year": 529,
+   "yearLabel": "529年ごろ",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ベネディクト、モンテ=カッシーノに修道院",
+   "place": {
+    "name": "モンテ=カッシーノ",
+    "lat": 41.49,
+    "lon": 13.81
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-c",
+   "year": 532,
+   "yearLabel": "532年ごろ",
+   "region": "west-asia",
+   "field": "文化",
+   "headline": "アテネの学者たち、ササン朝の宮廷へ",
+   "place": {
+    "name": "クテシフォン",
+    "lat": 33.09,
+    "lon": 44.58
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-d",
+   "year": 541,
+   "yearLabel": "541〜542年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "地中海で疫病が大流行、都にも広がる",
+   "place": {
+    "name": "ペルシオン（エジプト）",
+    "lat": 31.04,
+    "lon": 32.55
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-e",
+   "year": 543,
+   "yearLabel": "540年代",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "ヌビアにキリスト教が伝わる",
+   "place": {
+    "name": "ファラス（ヌビア）",
+    "lat": 22.2,
+    "lon": 31.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-f",
+   "year": 550,
+   "yearLabel": "6世紀ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "テオティワカン、町の中心が焼かれ衰える",
+   "place": {
+    "name": "テオティワカン",
+    "lat": 19.69,
+    "lon": -98.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-g",
+   "year": 552,
+   "yearLabel": "552年ごろ",
+   "region": "europe",
+   "field": "経済",
+   "headline": "蚕の卵が伝わり、ビザンツで絹づくり",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-h",
+   "year": 560,
+   "yearLabel": "6世紀半ば〜後半",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "カンボジアで真臘が勢力を広げる",
+   "place": {
+    "name": "ワット・プー付近（メコン川中流）",
+    "lat": 14.85,
+    "lon": 105.82
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-i",
+   "year": 570,
+   "yearLabel": "570年ごろ",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "メッカでムハンマドが生まれる",
+   "place": {
+    "name": "メッカ",
+    "lat": 21.42,
+    "lon": 39.83
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-j",
+   "year": 568,
+   "yearLabel": "568年",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "突厥のソグド人使節、ビザンツへ",
+   "place": {
+    "name": "サマルカンド",
+    "lat": 39.65,
+    "lon": 66.96
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b4-k",
+   "year": 575,
+   "yearLabel": "575年ごろ",
+   "region": "south-asia",
+   "field": "科学技術",
+   "headline": "ヴァラーハミヒラ、天文学の書をまとめる",
+   "place": {
+    "name": "ウッジャイン",
+    "lat": 23.18,
+    "lon": 75.78
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-b4-e",
+   "year": 538,
+   "yearLabel": "538年",
+   "headline": "百済から日本に仏教が伝わる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-b4-a",
+   "year": 527,
+   "yearLabel": "527年",
+   "headline": "筑紫の磐井、朝廷に背いて戦う",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b4-b",
+   "year": 535,
+   "yearLabel": "6世紀前半",
+   "headline": "朝廷の直轄地・屯倉が各地に置かれる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b4-c",
+   "year": 550,
+   "yearLabel": "6世紀ごろ",
+   "headline": "小さな古墳が集まる群集墳が広がる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b4-d",
+   "year": 560,
+   "yearLabel": "5〜6世紀",
+   "headline": "かまどのある竪穴住居が広まる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b4-e",
+   "year": 574,
+   "yearLabel": "574年（伝承）",
+   "headline": "厩戸皇子（聖徳太子）が生まれる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b4-f",
+   "year": 587,
+   "yearLabel": "587年",
+   "headline": "蘇我馬子、物部守屋を滅ぼす",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-b4-a",
+   "topic": "『ローマ法大全』の編纂",
+   "region": "europe",
+   "yearLabel": "529〜534年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b4-b",
+   "topic": "サン・ヴィターレ聖堂のモザイク「ユスティニアヌスと随臣たち」",
+   "region": "europe",
+   "yearLabel": "547年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b4-c",
+   "topic": "昭明太子の詩文集『文選』",
+   "region": "east-asia",
+   "yearLabel": "530年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b4-d",
+   "topic": "チャトランガ（チェスや将棋の祖先とされる盤上遊戯）",
+   "region": "south-asia",
+   "yearLabel": "6世紀ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b4-f",
+   "topic": "バーミヤンの大仏",
+   "region": "central-asia",
+   "yearLabel": "6世紀後半ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b4-h",
+   "topic": "ササン朝の狩猟文銀皿",
+   "region": "west-asia",
+   "yearLabel": "6世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b4-i",
+   "topic": "ボエティウス『哲学の慰め』",
+   "region": "europe",
+   "yearLabel": "524年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b4-j",
+   "topic": "シナイ山の聖カタリナ修道院のイコン「全能者キリスト」",
+   "region": "west-asia",
+   "yearLabel": "6世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b4-l",
+   "topic": "隋の新しい都・大興城の碁盤目の町割り",
+   "region": "east-asia",
+   "yearLabel": "582年〜",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 74,
+   "year": 527,
+   "dateLabel": "西暦527年ごろの世界",
+   "top": "e-b4-a",
+   "regional": [
+    "n-b4-a",
+    "e-b4-b"
+   ],
+   "japan": "j-b4-a",
+   "cm": [
+    "cm-b4-i",
+    "cm-b4-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ユスティニアヌスが即位",
+    "梁の武帝が仏教を保護",
+    "ササン朝にホスロー1世"
+   ],
+   "preview": "明日は、北アフリカのヴァンダル王国の行方をお伝えします"
+  },
+  {
+   "no": 75,
+   "year": 534,
+   "dateLabel": "西暦534年ごろの世界",
+   "top": "e-b4-c",
+   "regional": [
+    "n-b4-b",
+    "n-b4-c"
+   ],
+   "japan": "j-b4-b",
+   "cm": [
+    "cm-b4-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ヴァンダル王国が滅ぶ",
+    "ベネディクトが修道院を開く",
+    "アテネの学者がササン朝へ"
+   ],
+   "preview": "明日は、ハギア＝ソフィア聖堂の完成をお伝えします"
+  },
+  {
+   "no": 76,
+   "year": 537,
+   "dateLabel": "西暦537年ごろの世界",
+   "top": "e-b4-d",
+   "regional": [
+    "n-b4-d",
+    "n-b4-e"
+   ],
+   "japan": "e-b4-e",
+   "cm": [
+    "cm-b4-j"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ハギア＝ソフィアが再建",
+    "地中海で疫病が大流行",
+    "ヌビアにキリスト教"
+   ],
+   "preview": "明日は特集番組をお送りします"
+  },
+  {
+   "no": 78,
+   "year": 552,
+   "dateLabel": "西暦552年ごろの世界",
+   "top": "n-b4-g",
+   "regional": [
+    "e-b4-f",
+    "n-b4-f"
+   ],
+   "japan": "j-b4-c",
+   "cm": [
+    "cm-b4-b"
+   ],
+   "bulletin": "e-b4-f",
+   "followUpOf": null,
+   "headlines": [
+    "ビザンツで絹づくりが始まる",
+    "速報　突厥が柔然から独立",
+    "テオティワカンが衰える"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 79,
+   "year": 560,
+   "dateLabel": "西暦560年ごろの世界",
+   "top": "e-b4-h",
+   "regional": [
+    "e-b4-g",
+    "n-b4-h"
+   ],
+   "japan": "j-b4-d",
+   "cm": [
+    "cm-b4-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b4-f",
+   "headlines": [
+    "続報　突厥がエフタルを滅ぼす",
+    "東ゴート王国が滅ぶ",
+    "カンボジアで真臘が台頭"
+   ],
+   "preview": "明日は、北イタリアに入ったランゴバルド人の話題をお伝えします"
+  },
+  {
+   "no": 80,
+   "year": 568,
+   "dateLabel": "西暦568年ごろの世界",
+   "top": "e-b4-i",
+   "regional": [
+    "n-b4-i",
+    "e-b4-j"
+   ],
+   "japan": "j-b4-e",
+   "cm": [
+    "cm-b4-h",
+    "cm-b4-l"
+   ],
+   "bulletin": "e-b4-j",
+   "followUpOf": null,
+   "headlines": [
+    "ランゴバルド王国が成立",
+    "メッカでムハンマド誕生",
+    "速報　楊堅が隋を建てる"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 81,
+   "year": 589,
+   "dateLabel": "西暦589年ごろの世界",
+   "top": "e-b4-k",
+   "regional": [
+    "n-b4-j",
+    "n-b4-k"
+   ],
+   "japan": "j-b4-f",
+   "cm": [
+    "cm-b4-d"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b4-j",
+   "headlines": [
+    "続報　隋が中国を統一",
+    "突厥の使節がビザンツへ",
+    "インドの天文学の書"
+   ],
+   "preview": "明日は、アラビア半島で始まった新しい宗教の話題をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "ユスティニアヌスの疫病",
+   "theme": "541年にエジプトから広がった疫病が、ビザンツ帝国の再征服や人々の暮らしにどう影響したかを見る",
+   "events": [
+    "n-b4-d",
+    "e-b4-a",
+    "e-b4-g",
+    "e-b4-i"
+   ]
+  },
+  {
+   "title": "絹と突厥、ユーラシアをつなぐ道",
+   "theme": "突厥の台頭とエフタルの滅亡、ソグド人の使節、ビザンツでの絹づくりから、草原と交易路のつながりを見る",
+   "events": [
+    "n-b4-g",
+    "e-b4-f",
+    "e-b4-h",
+    "n-b4-j",
+    "e-b4-b"
+   ]
+  }
+ ],
+ "notes": "n-b4-c 529年にアテネの哲学の学校が閉じられ、ダマスキオスらがホスロー1世の宮廷に身を寄せた（532年ごろ）とされる。n-b4-d いわゆるユスティニアヌスのペスト。541年にエジプトのペルシオンで始まり、542年にコンスタンティノープルに達した。n-b4-e ヌビアへの布教は540年代〜570年代に行われた。n-b4-f テオティワカンの中心部の焼失は550年ごろとする説が多いが、6世紀後半〜7世紀とする説もある。n-b4-g 修道士が蚕の卵をビザンツに持ち込んだのは552〜553年ごろとされる。n-b4-h 真臘の台頭と扶南の衰えは6世紀後半〜7世紀初め。n-b4-i ムハンマドの生年は570年ごろ（諸説）。n-b4-k ヴァラーハミヒラの『パンチャシッダーンティカー』は575年ごろとされる。j-b4-e 厩戸皇子の生年574年は伝承による。e-b4-e は書紀の552年説との違いを台本で扱う。"
+}

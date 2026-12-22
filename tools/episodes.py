@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""台本データの道具。アプリのフォルダ（index.html がある所）で実行する。
+
+  python3 tools/episodes.py number <時代のファイル>   文番号 n を振り直す
+  python3 tools/episodes.py check  [時代のファイル…]   点検する（省略時は全部）
+  python3 tools/episodes.py index                      data/episodes/index.json を作り直す
+  python3 tools/episodes.py yomi                       読み上げ用の文を CSV に書き出す（exports/yomi.csv）
+  python3 tools/episodes.py prompts                    絵のプロンプトを20枚ずつの txt に書き出す（prompts/）
+  python3 tools/episodes.py all                        number → check → index → yomi → prompts
+"""
+import json, sys, os, re, csv, glob
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = os.path.join(ROOT, 'data')
+ERAS = [('kodai', '古代'), ('c01-06', '1〜6世紀'), ('c07-12', '7〜12世紀'), ('c13-15', '13〜15世紀'),
+        ('c16-18', '16〜18世紀'), ('c19', '19世紀'), ('c20', '20世紀以降')]
+ERA_KEY = {name: key for key, name in ERAS}
+REGULAR = ['opening', 'recap', 'top', 'local', 'local', 'cm', 'link', 'japan', 'quiz', 'preview']
+NEWS = {'top', 'local', 'bulletin', 'japan', 'special'}
+YOMI_OK = re.compile(r'^[\u3041-\u309f\u30a0-\u30ffー\s、。，．・「」『』！？!?（）()〜]+$')
+
+def load(p): return json.load(open(p, encoding='utf-8'))
+def save(o, p):
+    with open(p, 'w', encoding='utf-8') as f: json.dump(o, f, ensure_ascii=False, indent=1); f.write('\n')
+
+def table():
+    return {r['no']: r for r in load(os.path.join(D, 'program', 'table.json'))}
+def plan():
+    """番組表の各回の出来事ID（トップ・各地・日本）"""
+    out = {}
+    for p in glob.glob(os.path.join(D, 'program', '*.json')):
+        if os.path.basename(p) in ('skeleton.json', 'table.json'): continue
+        g = load(p)
+        for e in g['episodes']:
+            out[e['no']] = {'top': e['top'], 'regional': e['regional'], 'japan': e['japan'], 'bulletin': e.get('bulletin'), 'followUpOf': e.get('followUpOf'), 'stage': g['stage']}
+    return out
+def era_file(key): return os.path.join(D, 'episodes', f'{key}.json')
+def era_of(row):
+    ix = {s['id']: s for s in load(os.path.join(D, 'stages', 'index.json'))['stages']}
+    return ERA_KEY[ix[row['stage']]['era']]
+
+def ensure_files():
+    for key, name in ERAS:
+        p = era_file(key)
+        if not os.path.exists(p): save({'era': name, 'key': key, 'shapes': {}, 'sources': {}, 'episodes': {}}, p)
+
+def number(path):
+    g = load(path)
+    for no, ep in g['episodes'].items():
+        n = 0
+        for s in ep['segments']:
+            for ln in s['lines']:
+                n += 1; ln['n'] = n
+    save(g, path)
+
+def episode_status(ep):
+    st = [s.get('status') for s in ep['segments'] if s.get('status')]
+    if '確認中' in st: return '確認中'
+    if '諸説あり' in st: return '諸説あり'
+    return '確認済み'
+
+def check(path, T=None, P=None, quiz_ids=None):
+    T = T or table(); P = P or plan()
+    E, W = [], []
+    g = load(path); key = g.get('key')
+    srcs = {**load(os.path.join(D, 'sources.json'))['items'], **g.get('sources', {})}
+    common = load(os.path.join(D, 'episodes', 'shapes-common.json'))['shapes']
+    shapes = {**common, **g.get('shapes', {})}
+    for sid in g.get('sources', {}):
+        if not sid.startswith(key + '-'): E.append(f'資料ID {sid} は「{key}-」で始める')
+        s = g['sources'][sid]
+        if not s.get('url', '').startswith('http') or not s.get('title') or not s.get('site'): E.append(f'資料 {sid} に title/site/url がない')
+    for sid in g.get('shapes', {}):
+        if not sid.startswith(key + '-'): E.append(f'形ID {sid} は「{key}-」で始める')
+        if len(g['shapes'][sid].get('poly', [])) < 3: E.append(f'形 {sid} の poly が3点未満')
+    if quiz_ids is None:
+        quiz_ids = {}
+        for p in glob.glob(os.path.join(D, 'stages', '*.json')):
+            if p.endswith('index.json'): continue
+            st = load(p)
+            for q in st['main']['questions'] + [b['question'] for b in st['bulletins']] + st['connections']: quiz_ids[q['id']] = q
+    for no_s, ep in g['episodes'].items():
+        no = int(no_s); tag = f'第{no}回'
+        row = T.get(no)
+        if not row: E.append(f'{tag} 番組表にない'); continue
+        if era_of(row) != key: E.append(f'{tag} は {era_of(row)}.json に書く')
+        want = 'special' if row['type'] == '特集' else 'regular'
+        if ep.get('type') != want: E.append(f'{tag} type は {want}')
+        if ep.get('no') != no: E.append(f'{tag} no が違う')
+        if not re.match(r'^(紀元前|西暦)[0-9〜]+年ごろの世界$', ep.get('dateLabel', '')): E.append(f'{tag} dateLabel の形')
+        if len(ep.get('headlines', [])) != 3: E.append(f'{tag} headlines は3本')
+        kinds = [s['kind'] for s in ep['segments']]
+        if want == 'regular':
+            k2 = ['local' if k == 'bulletin' else k for k in kinds]
+            k2 = [k for i, k in enumerate(k2) if not (k == 'cm' and i > 0 and k2[i - 1] == 'cm')]
+            if k2 != REGULAR: E.append(f'{tag} 構成が違う：{kinds}')
+            pl = P.get(no, {})
+            ev = [s.get('event') for s in ep['segments'] if s['kind'] in ('top', 'local', 'bulletin')]
+            if pl and ev[:1] != [pl['top']]: E.append(f'{tag} トップの出来事が番組表（{pl["top"]}）と違う')
+            if pl and sorted(ev[1:]) != sorted(pl['regional']): E.append(f'{tag} 各地の出来事が番組表（{pl["regional"]}）と違う')
+            jp = [s.get('event') for s in ep['segments'] if s['kind'] == 'japan']
+            if pl and jp != [pl['japan']]: E.append(f'{tag} 日本の話題が番組表（{pl["japan"]}）と違う')
+            if pl and pl.get('bulletin'):
+                b = [s for s in ep['segments'] if s['kind'] == 'bulletin']
+                if not b or b[0].get('event') != pl['bulletin']: E.append(f'{tag} 速報（{pl["bulletin"]}）がない')
+                pv = ' '.join(l['text'] for s in ep['segments'] if s['kind'] == 'preview' for l in s['lines'])
+                if '続報' not in pv: E.append(f'{tag} 予告に「続報」がない')
+            elif 'bulletin' in kinds: E.append(f'{tag} 番組表にない速報がある')
+            if pl and pl.get('followUpOf'):
+                top = [s for s in ep['segments'] if s['kind'] == 'top'][0]
+                if '続報' not in top.get('telop', '') + ''.join(l['text'] for l in top['lines'][:2]): W.append(f'{tag} トップが続報だと分かる言葉（続報）がない')
+        else:
+            if kinds[0] != 'opening' or kinds[-1] != 'preview' or 'review' not in kinds or 'quiztime' not in kinds or kinds.count('special') < 2:
+                E.append(f'{tag} 特集の構成が違う：{kinds}')
+            if ep.get('title') != row['special']: W.append(f'{tag} title が番組表の特集の題（{row["special"]}）と違う')
+        n = 0; total = 0
+        for s in ep['segments']:
+            if not s.get('lines'): E.append(f'{tag} {s["kind"]} に lines がない')
+            for ln in s.get('lines', []):
+                n += 1
+                if ln.get('n') != n: E.append(f'{tag} 文番号が {n} のはずが {ln.get("n")}（number を実行）'); break
+                if not ln.get('text') or not ln.get('yomi'): E.append(f'{tag} 文{n} text/yomi がない')
+                elif not YOMI_OK.match(ln['yomi']): E.append(f'{tag} 文{n} 読み上げ用にひらがな・カタカナ以外：{ln["yomi"]}')
+                total += len(ln.get('yomi', ''))
+            if s['kind'] in NEWS or s['kind'] in ('cm', 'link', 'review', 'recap') and s.get('sources'):
+                st = s.get('status')
+                if st not in ('確認済み', '確認中', '諸説あり'): E.append(f'{tag} {s["kind"]} の status')
+                ss = s.get('sources', [])
+                for x in ss:
+                    if x not in srcs: E.append(f'{tag} {s["kind"]} 資料 {x} がない')
+                cnt = sum(len(srcs.get(x, {}).get('works', [])) or 1 for x in ss)
+                if st in ('確認済み', '諸説あり') and cnt < 2: E.append(f'{tag} {s["kind"]} は資料2つ以上で確認済み・諸説あり')
+            if s['kind'] in ('top', 'local', 'bulletin', 'japan'):
+                if not 2 <= len(s['lines']) <= 6: W.append(f'{tag} {s["kind"]} の文が {len(s["lines"])} 本（目安3〜5）')
+                if not s.get('place') or not s.get('yearLabel'): E.append(f'{tag} {s["kind"]} に place / yearLabel がない')
+            if s['kind'] == 'cm' and s.get('voice') != 'cm': E.append(f'{tag} CM は voice:"cm"')
+            m = s.get('map') or {}
+            for k in ('red', 'yellow', 'realms'):
+                for x in m.get(k, []):
+                    if isinstance(x, str) and x not in shapes: E.append(f'{tag} {s["kind"]} 形 {x} がない')
+            if s['kind'] == 'quiz':
+                qs = s.get('questions', [])
+                if len(qs) != 3: E.append(f'{tag} プレゼントクイズは3問')
+                for q in qs:
+                    if len(q.get('choices', [])) != 4 or not 0 <= q.get('answer', -1) < 4: E.append(f'{tag} クイズの choices/answer')
+                    if not 1 <= q.get('line', 0) <= len(s['lines']): E.append(f'{tag} クイズの line')
+                    elif '今日の' not in s['lines'][q['line'] - 1]['text']: W.append(f'{tag} クイズの文に「今日の番組で」の形がない')
+            if s['kind'] == 'quiztime':
+                for qid in s.get('quizIds', []):
+                    if qid not in quiz_ids: E.append(f'{tag} クイズ大会の問題 {qid} がない')
+                    elif quiz_ids[qid]['type'] != 'choice': E.append(f'{tag} クイズ大会は4択の問題だけ：{qid}')
+        secs = total / 5.0
+        if not 150 <= secs <= 420: W.append(f'{tag} 読み上げの長さ 約{secs/60:.1f}分（目安4〜6分）')
+    return E, W
+
+def build_index():
+    T = table(); eps = []
+    got = {}
+    for key, name in ERAS:
+        g = load(era_file(key))
+        for no, ep in g['episodes'].items(): got[int(no)] = (key, ep)
+    for no, row in sorted(T.items()):
+        key = era_of(row); ep = got.get(no, (None, None))[1]
+        eps.append({'no': no, 'type': 'special' if row['type'] == '特集' else 'regular', 'era': key, 'stage': row['stage'],
+                    'dateLabel': ep['dateLabel'] if ep else row['date'], 'title': (ep.get('title') if ep and ep.get('title') else (ep['headlines'][0] if ep else (row['special'] or row['top'].split('：', 1)[-1].split('（')[0]))),
+                    'ready': bool(ep), 'status': episode_status(ep) if ep else None, 'lines': sum(len(s['lines']) for s in ep['segments']) if ep else 0})
+    save({'eras': [{'key': k, 'name': n, 'file': f'data/episodes/{k}.json'} for k, n in ERAS], 'episodes': eps}, os.path.join(D, 'episodes', 'index.json'))
+    print('index:', sum(e['ready'] for e in eps), '回が完成 / 365')
+
+def export_yomi():
+    os.makedirs(os.path.join(ROOT, 'exports'), exist_ok=True)
+    out = os.path.join(ROOT, 'exports', 'yomi.csv'); rows = 0
+    with open(out, 'w', encoding='utf-8-sig', newline='') as f:
+        w = csv.writer(f); w.writerow(['回', '文', 'ファイル名', '声', '読み上げ用の文', '表示用の文'])
+        for key, name in ERAS:
+            g = load(era_file(key))
+            for no in sorted(g['episodes'], key=int):
+                for s in g['episodes'][no]['segments']:
+                    for ln in s['lines']:
+                        w.writerow([no, ln['n'], f'audio/{int(no):03d}-{ln["n"]:03d}.mp3', 'cm' if s.get('voice') == 'cm' else 'anchor', ln['yomi'], ln['text']]); rows += 1
+    print('yomi:', rows, '文 →', out)
+
+def export_prompts():
+    items = load(os.path.join(D, 'episodes', 'prompts-base.json'))['prompts']
+    for key, name in ERAS:
+        g = load(era_file(key))
+        for no in sorted(g['episodes'], key=int):
+            for s in g['episodes'][no]['segments']:
+                if s.get('imagePrompt'): items.append({'id': f'{int(no):03d}-{s["kind"]}', 'use': f'第{no}回 {s.get("title", "")}', 'prompt': s['imagePrompt']})
+    d = os.path.join(ROOT, 'prompts'); os.makedirs(d, exist_ok=True)
+    for f in glob.glob(os.path.join(d, 'prompts-*.txt')): os.remove(f)
+    for i in range(0, len(items), 20):
+        with open(os.path.join(d, f'prompts-{i // 20 + 1:03d}.txt'), 'w', encoding='utf-8') as f:
+            for it in items[i:i + 20]:
+                f.write(f'# {it["id"]}（{it["use"]}）\n{it["prompt"]}\n\n')
+    print('prompts:', len(items), '枚 →', d)
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
+    ensure_files()
+    files = sys.argv[2:] or [era_file(k) for k, _ in ERAS]
+    if cmd in ('number', 'all'):
+        for p in files: number(p)
+    if cmd in ('check', 'all'):
+        T, P = table(), plan(); bad = 0
+        for p in files:
+            e, w = check(p, T, P)
+            print('==', os.path.relpath(p, ROOT)); [print('ERROR', x) for x in e]; [print('WARN', x) for x in w]; bad += len(e)
+        if bad: print('ERROR', bad, '件'); sys.exit(1) if cmd == 'check' else None
+    if cmd in ('index', 'all'): build_index()
+    if cmd in ('yomi', 'all'): export_yomi()
+    if cmd in ('prompts', 'all'): export_prompts()

@@ -1,0 +1,611 @@
+{
+ "stage": "c11",
+ "events": [
+  {
+   "id": "e-c11-a",
+   "year": 1004,
+   "yearLabel": "1004年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "宋と遼が澶淵の盟を結ぶ",
+   "place": {
+    "name": "澶州",
+    "lat": 35.76,
+    "lon": 115.03
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-b",
+   "year": 1054,
+   "yearLabel": "1054年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ローマとコンスタンティノープルの教会が分裂",
+   "place": {
+    "name": "コンスタンティノープル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-c",
+   "year": 1055,
+   "yearLabel": "1055年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "トゥグリル=ベク、バグダードに入る",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-d",
+   "year": 1066,
+   "yearLabel": "1066年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ノルマンディー公ウィリアム、イングランドを征服",
+   "place": {
+    "name": "ヘースティングズ",
+    "lat": 50.91,
+    "lon": 0.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-e",
+   "year": 1067,
+   "yearLabel": "1067年ごろ",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "ニザーム=アルムルク、バグダードに学院を開く",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-f",
+   "year": 1069,
+   "yearLabel": "1069年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "宋で王安石が新法を始める",
+   "place": {
+    "name": "開封",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-g",
+   "year": 1071,
+   "yearLabel": "1071年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "マンジケルトの戦い、ビザンツ皇帝が捕虜に",
+   "place": {
+    "name": "マンジケルト",
+    "lat": 39.14,
+    "lon": 42.54
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-h",
+   "year": 1077,
+   "yearLabel": "1077年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "カノッサの屈辱、皇帝が教皇に許しを請う",
+   "place": {
+    "name": "カノッサ",
+    "lat": 44.58,
+    "lon": 10.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-j",
+   "year": 1095,
+   "yearLabel": "1095年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "クレルモン宗教会議、教皇が十字軍を呼びかける",
+   "place": {
+    "name": "クレルモン",
+    "lat": 45.78,
+    "lon": 3.08
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c11-k",
+   "year": 1099,
+   "yearLabel": "1099年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "第1回十字軍、イェルサレムを占領",
+   "place": {
+    "name": "イェルサレム",
+    "lat": 31.78,
+    "lon": 35.23
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c11-a",
+   "year": 1001,
+   "yearLabel": "1001年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "ガズナ朝のマフムード、北インドに侵入",
+   "place": {
+    "name": "ペシャーワル",
+    "lat": 34.01,
+    "lon": 71.58
+   },
+   "status": "未確認",
+   "note": "1001年から1020年代にかけて、たびたび北インドに侵入した。"
+  },
+  {
+   "id": "n-c11-b",
+   "year": 1010,
+   "yearLabel": "11世紀ごろ",
+   "region": "europe",
+   "field": "経済",
+   "headline": "西ヨーロッパで三圃制の農業が広がる",
+   "place": {
+    "name": "パリ盆地",
+    "lat": 48.9,
+    "lon": 2.4
+   },
+   "status": "未確認",
+   "note": "重い犂とともに広がった長い過程で、特定の年の出来事ではない。"
+  },
+  {
+   "id": "n-c11-c",
+   "year": 1024,
+   "yearLabel": "1024年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "宋、紙幣「交子」を国が発行",
+   "place": {
+    "name": "成都",
+    "lat": 30.66,
+    "lon": 104.07
+   },
+   "status": "未確認",
+   "note": "1023年に交子を扱う役所を置き、1024年に発行したとされる。"
+  },
+  {
+   "id": "n-c11-d",
+   "year": 1025,
+   "yearLabel": "1025年ごろ",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "イブン=シーナー、『医学典範』をまとめる",
+   "place": {
+    "name": "ハマダーン",
+    "lat": 34.8,
+    "lon": 48.51
+   },
+   "status": "未確認",
+   "note": "完成年は1025年ごろとされる。のちにラテン語に訳され、ヨーロッパでも使われた。"
+  },
+  {
+   "id": "n-c11-e",
+   "year": 1025,
+   "yearLabel": "1025年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "チョーラ朝、シュリーヴィジャヤを攻める",
+   "place": {
+    "name": "クダ（マレー半島）",
+    "lat": 5.65,
+    "lon": 100.5
+   },
+   "status": "未確認",
+   "note": "南インドのラージェーンドラ1世による海を越えた遠征。"
+  },
+  {
+   "id": "n-c11-f",
+   "year": 1038,
+   "yearLabel": "1038年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "李元昊が皇帝を名乗り、西夏が成立",
+   "place": {
+    "name": "興慶（現在の銀川）",
+    "lat": 38.47,
+    "lon": 106.27
+   },
+   "status": "未確認",
+   "note": "西夏文字をつくらせたことでも知られる。"
+  },
+  {
+   "id": "n-c11-g",
+   "year": 1045,
+   "yearLabel": "1040年代",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "宋の畢昇、活字の印刷を考え出す",
+   "place": {
+    "name": "宋（開封付近）",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "未確認",
+   "note": "沈括『夢渓筆談』の記録による。粘土を焼いた活字。正確な年は不明。"
+  },
+  {
+   "id": "n-c11-h",
+   "year": 1044,
+   "yearLabel": "1044年",
+   "region": "southeast-asia",
+   "field": "宗教",
+   "headline": "パガン朝が興り、上座部仏教が広まる",
+   "place": {
+    "name": "パガン",
+    "lat": 21.17,
+    "lon": 94.86
+   },
+   "status": "未確認",
+   "note": "アノーヤターの即位が1044年。上座部仏教の受け入れは1056年ごろとされる。"
+  },
+  {
+   "id": "n-c11-i",
+   "year": 1050,
+   "yearLabel": "1050年ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "ミシシッピ川流域でカホキアが栄える",
+   "place": {
+    "name": "カホキア",
+    "lat": 38.66,
+    "lon": -90.06
+   },
+   "status": "未確認",
+   "note": "大きな土の基壇（マウンド）を持つ都市。最盛期は11〜12世紀とされる。"
+  },
+  {
+   "id": "n-c11-j",
+   "year": 1068,
+   "yearLabel": "1068年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "ガーナ王国の都にムスリム商人の町",
+   "place": {
+    "name": "クンビ=サレー",
+    "lat": 15.66,
+    "lon": -7.99
+   },
+   "status": "未確認",
+   "note": "アル=バクリーの地理書（1068年）の記述による。"
+  },
+  {
+   "id": "n-c11-k",
+   "year": 1087,
+   "yearLabel": "1087年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "宋、泉州に市舶司を置く",
+   "place": {
+    "name": "泉州",
+    "lat": 24.87,
+    "lon": 118.68
+   },
+   "status": "未確認",
+   "note": "泉州はこの後、南宋から元にかけて大きな貿易港となる。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c11-a",
+   "year": 1008,
+   "yearLabel": "1008年ごろ",
+   "headline": "紫式部の『源氏物語』が読まれる",
+   "kind": "暮らし",
+   "status": "未確認",
+   "note": "『紫式部日記』の1008年の記事から、このころには読まれていたとされる。"
+  },
+  {
+   "id": "j-c11-b",
+   "year": 1019,
+   "yearLabel": "1019年",
+   "headline": "刀伊の入寇、九州北部が襲われる",
+   "kind": "出来事",
+   "status": "未確認",
+   "note": "刀伊は女真の人々とされる。"
+  },
+  {
+   "id": "j-c11-c",
+   "year": 1051,
+   "yearLabel": "1051〜1062年",
+   "headline": "東北で前九年合戦が始まる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c11-d",
+   "year": 1053,
+   "yearLabel": "1053年",
+   "headline": "平等院鳳凰堂ができる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c11-e",
+   "year": 1069,
+   "yearLabel": "1069年",
+   "headline": "延久の荘園整理令が出される",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c11-f",
+   "year": 1083,
+   "yearLabel": "1083〜1087年",
+   "headline": "東北で後三年合戦が起きる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c11-i",
+   "year": 1086,
+   "yearLabel": "1086年",
+   "headline": "白河天皇が位を譲り、院政が始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c11-a",
+   "topic": "景徳鎮の磁器（年号「景徳」から名づけられたとされる）",
+   "region": "east-asia",
+   "yearLabel": "1004年ごろ〜",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c11-b",
+   "topic": "フィルドゥーシー『シャー=ナーメ（王書）』",
+   "region": "west-asia",
+   "yearLabel": "1010年完成",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c11-c",
+   "topic": "ロマネスク様式の教会",
+   "region": "europe",
+   "yearLabel": "11世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c11-d",
+   "topic": "北宋の山水画（范寛「谿山行旅図」）",
+   "region": "east-asia",
+   "yearLabel": "11世紀初め",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c11-e",
+   "topic": "バイユーのタペストリー",
+   "region": "europe",
+   "yearLabel": "1070年代",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c11-f",
+   "topic": "ウマル=ハイヤームらのジャラーリー暦",
+   "region": "west-asia",
+   "yearLabel": "1079年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c11-g",
+   "topic": "沈括『夢渓筆談』に書かれた磁石の針",
+   "region": "east-asia",
+   "yearLabel": "1088年ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c11-h",
+   "topic": "『ローランの歌』",
+   "region": "europe",
+   "yearLabel": "1100年ごろ",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 110,
+   "year": 1004,
+   "dateLabel": "西暦1004年ごろの世界",
+   "top": "e-c11-a",
+   "regional": [
+    "n-c11-a",
+    "n-c11-b"
+   ],
+   "japan": "j-c11-a",
+   "cm": [
+    "cm-c11-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "宋と遼が澶淵の盟",
+    "ガズナ朝、北インドへ",
+    "三圃制の農業広がる"
+   ],
+   "preview": "明日は宋で始まった紙のお金をお伝えします"
+  },
+  {
+   "no": 111,
+   "year": 1024,
+   "dateLabel": "西暦1024年ごろの世界",
+   "top": "n-c11-c",
+   "regional": [
+    "n-c11-d",
+    "n-c11-e"
+   ],
+   "japan": "j-c11-b",
+   "cm": [
+    "cm-c11-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "宋、紙幣「交子」を発行",
+    "『医学典範』まとまる",
+    "チョーラ朝、海を越え遠征"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは西夏の成立をお伝えします"
+  },
+  {
+   "no": 113,
+   "year": 1038,
+   "dateLabel": "西暦1038年ごろの世界",
+   "top": "n-c11-f",
+   "regional": [
+    "n-c11-g",
+    "n-c11-h"
+   ],
+   "japan": "j-c11-c",
+   "cm": [
+    "cm-c11-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "西夏が成立",
+    "宋で活字の印刷",
+    "パガン朝が興る"
+   ],
+   "preview": "明日はキリスト教会の東西分裂をお伝えします"
+  },
+  {
+   "no": 114,
+   "year": 1054,
+   "dateLabel": "西暦1054年ごろの世界",
+   "top": "e-c11-b",
+   "regional": [
+    "e-c11-c",
+    "n-c11-i"
+   ],
+   "japan": "j-c11-d",
+   "cm": [
+    "cm-c11-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "東西の教会が分裂",
+    "トゥグリル=ベク、バグダードへ",
+    "北米でカホキア栄える"
+   ],
+   "preview": "明日はイングランドの征服をお伝えします"
+  },
+  {
+   "no": 115,
+   "year": 1066,
+   "dateLabel": "西暦1066年ごろの世界",
+   "top": "e-c11-d",
+   "regional": [
+    "e-c11-e",
+    "e-c11-f"
+   ],
+   "japan": "j-c11-e",
+   "cm": [
+    "cm-c11-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ノルマン人、イングランド征服",
+    "バグダードに新しい学院",
+    "王安石が新法を始める"
+   ],
+   "preview": "明日はビザンツ帝国とセルジューク朝の戦いをお伝えします"
+  },
+  {
+   "no": 116,
+   "year": 1071,
+   "dateLabel": "西暦1071年ごろの世界",
+   "top": "e-c11-g",
+   "regional": [
+    "e-c11-j",
+    "n-c11-j"
+   ],
+   "japan": "j-c11-f",
+   "cm": [
+    "cm-c11-f"
+   ],
+   "bulletin": "e-c11-j",
+   "followUpOf": null,
+   "headlines": [
+    "マンジケルトの戦い",
+    "速報　教皇、遠征呼びかけ",
+    "ガーナの都に商人の町"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 117,
+   "year": 1099,
+   "dateLabel": "西暦1099年ごろの世界",
+   "top": "e-c11-k",
+   "regional": [
+    "e-c11-h",
+    "n-c11-k"
+   ],
+   "japan": "e-c11-i",
+   "cm": [
+    "cm-c11-g",
+    "cm-c11-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c11-j",
+   "headlines": [
+    "十字軍、イェルサレム占領",
+    "カノッサの屈辱",
+    "宋、泉州に市舶司"
+   ],
+   "preview": "明日は中国東北部の新しい国、金の成立をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "十字軍への道",
+   "theme": "東西教会の分裂、セルジューク朝の進出、マンジケルトの敗戦、カノッサの屈辱、クレルモン宗教会議、イェルサレム占領を因果の矢印でつなぐ。",
+   "events": [
+    "e-c11-b",
+    "e-c11-c",
+    "e-c11-g",
+    "e-c11-h",
+    "e-c11-j",
+    "e-c11-k"
+   ]
+  },
+  {
+   "title": "宋の経済：紙幣・印刷・港",
+   "theme": "経済と科学技術。交子、活字印刷、王安石の新法、泉州の市舶司から、宋の豊かさを支えたしくみを見る。",
+   "events": [
+    "n-c11-c",
+    "n-c11-g",
+    "e-c11-f",
+    "n-c11-k",
+    "e-c11-a"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。迷う点：交子の発行年（1023年／1024年）、『医学典範』の完成年、畢昇の活字の年（1040年代とだけ伝わる）、パガン朝の上座部仏教受容の年、カホキアの最盛期の年代、ガーナの都の記述は1068年の地理書による。三圃制の広がりは特定の年の出来事ではない。111回の次は特集（112回）のため、予告は特集の案内と次の通常回の内容を併記した。117回では1077年のカノッサを各地のニュースとして後から扱う形になる。"
+}

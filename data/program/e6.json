@@ -1,0 +1,674 @@
+{
+ "stage": "e6",
+ "events": [
+  {
+   "id": "e-e6-a",
+   "year": 1955,
+   "yearLabel": "1955年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "バンドンでアジア=アフリカ会議",
+   "place": {
+    "name": "バンドン",
+    "lat": -6.92,
+    "lon": 107.61
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-b",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "フルシチョフ、スターリンを批判",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-c",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ハンガリーで反ソ暴動、ソ連軍が介入",
+   "place": {
+    "name": "ブダペスト",
+    "lat": 47.5,
+    "lon": 19.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-f",
+   "year": 1960,
+   "yearLabel": "1960年",
+   "region": "africa",
+   "field": "政治",
+   "headline": "アフリカで17か国が独立",
+   "place": {
+    "name": "ラゴス",
+    "lat": 6.45,
+    "lon": 3.39
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-g",
+   "year": 1961,
+   "yearLabel": "1961年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ベオグラードで非同盟諸国首脳会議",
+   "place": {
+    "name": "ベオグラード",
+    "lat": 44.79,
+    "lon": 20.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-h",
+   "year": 1961,
+   "yearLabel": "1961年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "東ドイツ、ベルリンに壁を築く",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-i",
+   "year": 1962,
+   "yearLabel": "1962年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "キューバ危機",
+   "place": {
+    "name": "ハバナ",
+    "lat": 23.11,
+    "lon": -82.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-j",
+   "year": 1963,
+   "yearLabel": "1963年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "米英ソ、部分的核実験禁止条約に調印",
+   "place": {
+    "name": "モスクワ",
+    "lat": 55.75,
+    "lon": 37.62
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-k",
+   "year": 1967,
+   "yearLabel": "1967年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ヨーロッパ共同体（EC）が発足",
+   "place": {
+    "name": "ブリュッセル",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-l",
+   "year": 1968,
+   "yearLabel": "1968年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "「プラハの春」、軍事介入で止められる",
+   "place": {
+    "name": "プラハ",
+    "lat": 50.08,
+    "lon": 14.44
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e6-a",
+   "year": 1955,
+   "yearLabel": "1955年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカ南部でバス=ボイコット運動",
+   "place": {
+    "name": "モンゴメリー",
+    "lat": 32.38,
+    "lon": -86.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-b",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "エジプト、スエズ運河の国有化を宣言",
+   "place": {
+    "name": "スエズ運河（イスマイリア）",
+    "lat": 30.6,
+    "lon": 32.27
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-c",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "中国、「百花斉放・百家争鳴」を呼びかけ",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-d",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "第2次中東戦争（スエズ戦争）が起こる",
+   "place": {
+    "name": "ポートサイド",
+    "lat": 31.26,
+    "lon": 32.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-e",
+   "year": 1957,
+   "yearLabel": "1957年",
+   "region": "central-asia",
+   "field": "科学技術",
+   "headline": "ソ連、人工衛星スプートニク1号を打ち上げ",
+   "place": {
+    "name": "バイコヌール",
+    "lat": 45.92,
+    "lon": 63.34
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-f",
+   "year": 1958,
+   "yearLabel": "1958年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "中国、「大躍進」政策を始める",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-g",
+   "year": 1960,
+   "yearLabel": "1960年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "産油国が石油輸出国機構（OPEC）を結成",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-h",
+   "year": 1961,
+   "yearLabel": "1961年",
+   "region": "central-asia",
+   "field": "科学技術",
+   "headline": "ガガーリン、人類初の宇宙飛行",
+   "place": {
+    "name": "バイコヌール",
+    "lat": 45.92,
+    "lon": 63.34
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-i",
+   "year": 1965,
+   "yearLabel": "1965年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "アメリカ、北ベトナムへの爆撃を開始",
+   "place": {
+    "name": "ハノイ",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-j",
+   "year": 1964,
+   "yearLabel": "1964年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカで公民権法が成立",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-k",
+   "year": 1966,
+   "yearLabel": "1966年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "中国でプロレタリア文化大革命が始まる",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-l",
+   "year": 1967,
+   "yearLabel": "1967年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "第3次中東戦争、6日間で停戦",
+   "place": {
+    "name": "エルサレム",
+    "lat": 31.78,
+    "lon": 35.22
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-m",
+   "year": 1969,
+   "yearLabel": "1969年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "アポロ11号、人類初の月面着陸",
+   "place": {
+    "name": "ケネディ宇宙センター",
+    "lat": 28.57,
+    "lon": -80.65
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e6-n",
+   "year": 1969,
+   "yearLabel": "1969年",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "ラバトで初のイスラーム諸国首脳会議",
+   "place": {
+    "name": "ラバト",
+    "lat": 34.02,
+    "lon": -6.84
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e6-a",
+   "year": 1955,
+   "yearLabel": "1950年代後半",
+   "headline": "神武景気、「三種の神器」が家庭へ",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e6-d",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "headline": "日ソ共同宣言、国交を回復",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e6-e",
+   "year": 1956,
+   "yearLabel": "1956年",
+   "headline": "日本、国際連合に加盟",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e6-b",
+   "year": 1960,
+   "yearLabel": "1960年",
+   "headline": "国民所得倍増計画が決まる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e6-c",
+   "year": 1961,
+   "yearLabel": "1961年",
+   "headline": "農業基本法が成立",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e6-d",
+   "year": 1964,
+   "yearLabel": "1964年",
+   "headline": "東海道新幹線が開業、東京オリンピック開幕",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e6-e",
+   "year": 1967,
+   "yearLabel": "1967年",
+   "headline": "公害対策基本法が成立",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e6-f",
+   "year": 1968,
+   "yearLabel": "1968年",
+   "headline": "GNPが資本主義国で第2位に",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e6-a",
+   "topic": "ロックンロールの流行（エルヴィス=プレスリー）",
+   "region": "americas",
+   "yearLabel": "1950年代半ば",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e6-b",
+   "topic": "トランジスタラジオが広まる",
+   "region": "japan",
+   "yearLabel": "1950年代後半",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e6-c",
+   "topic": "インスタントラーメンの登場",
+   "region": "japan",
+   "yearLabel": "1958年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e6-d",
+   "topic": "新首都ブラジリアの建築（設計：オスカー=ニーマイヤーら）",
+   "region": "americas",
+   "yearLabel": "1960年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e6-e",
+   "topic": "ビートルズがレコードデビュー",
+   "region": "europe",
+   "yearLabel": "1962年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e6-f",
+   "topic": "ポップ=アート：ウォーホル「キャンベル・スープの缶」",
+   "region": "americas",
+   "yearLabel": "1962年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e6-g",
+   "topic": "ミニスカートの流行",
+   "region": "europe",
+   "yearLabel": "1960年代後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e6-h",
+   "topic": "超音速旅客機コンコルドが初飛行",
+   "region": "europe",
+   "yearLabel": "1969年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e6-i",
+   "topic": "研究用のコンピュータ網ARPANETが始まる",
+   "region": "americas",
+   "yearLabel": "1969年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 332,
+   "year": 1955,
+   "dateLabel": "西暦1955年ごろの世界",
+   "top": "e-e6-a",
+   "regional": [
+    "n-e6-a",
+    "e-e6-b"
+   ],
+   "japan": "j-e6-a",
+   "cm": [
+    "cm-e6-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "バンドンでアジア=アフリカ会議",
+    "米南部でバス=ボイコット運動",
+    "フルシチョフがスターリン批判"
+   ],
+   "preview": "明日は、ハンガリーの首都ブダペストで起きた市民の立ち上がりをお伝えします。"
+  },
+  {
+   "no": 333,
+   "year": 1956,
+   "dateLabel": "西暦1956年ごろの世界",
+   "top": "e-e6-c",
+   "regional": [
+    "n-e6-b",
+    "n-e6-c"
+   ],
+   "japan": "e-e6-d",
+   "cm": [
+    "cm-e6-b"
+   ],
+   "bulletin": "n-e6-b",
+   "followUpOf": null,
+   "headlines": [
+    "ハンガリーで反ソ暴動",
+    "エジプトがスエズ運河を国有化",
+    "中国が「百花斉放」を呼びかけ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 334,
+   "year": 1956,
+   "dateLabel": "西暦1956年ごろの世界",
+   "top": "n-e6-d",
+   "regional": [
+    "n-e6-e",
+    "n-e6-f"
+   ],
+   "japan": "e-e6-e",
+   "cm": [
+    "cm-e6-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "n-e6-b",
+   "headlines": [
+    "スエズ運河めぐり中東戦争",
+    "ソ連が人工衛星を打ち上げ",
+    "中国で「大躍進」始まる"
+   ],
+   "preview": "明日は、アフリカで相次いだ独立をお伝えします。"
+  },
+  {
+   "no": 335,
+   "year": 1960,
+   "dateLabel": "西暦1960年ごろの世界",
+   "top": "e-e6-f",
+   "regional": [
+    "n-e6-g",
+    "e-e6-g"
+   ],
+   "japan": "j-e6-b",
+   "cm": [
+    "cm-e6-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アフリカで17か国が独立",
+    "産油国がOPECを結成",
+    "非同盟諸国の首脳が集まる"
+   ],
+   "preview": "明日は特集です。次の通常回では、分断の続くベルリンの動きをお伝えします。"
+  },
+  {
+   "no": 337,
+   "year": 1961,
+   "dateLabel": "西暦1961年ごろの世界",
+   "top": "e-e6-h",
+   "regional": [
+    "n-e6-h",
+    "e-e6-i"
+   ],
+   "japan": "j-e6-c",
+   "cm": [
+    "cm-e6-e"
+   ],
+   "bulletin": "e-e6-i",
+   "followUpOf": null,
+   "headlines": [
+    "東ドイツがベルリンに壁",
+    "ガガーリンが宇宙飛行",
+    "キューバめぐり米ソが対立"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 338,
+   "year": 1963,
+   "dateLabel": "西暦1963年ごろの世界",
+   "top": "e-e6-j",
+   "regional": [
+    "n-e6-j",
+    "n-e6-i"
+   ],
+   "japan": "j-e6-d",
+   "cm": [
+    "cm-e6-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e6-i",
+   "headlines": [
+    "部分的核実験禁止条約に調印",
+    "アメリカで公民権法が成立",
+    "米が北ベトナム爆撃を開始"
+   ],
+   "preview": "明日は、ヨーロッパの統合の新しい一歩をお伝えします。"
+  },
+  {
+   "no": 339,
+   "year": 1967,
+   "dateLabel": "西暦1967年ごろの世界",
+   "top": "e-e6-k",
+   "regional": [
+    "n-e6-k",
+    "n-e6-l"
+   ],
+   "japan": "j-e6-e",
+   "cm": [
+    "cm-e6-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ヨーロッパ共同体が発足",
+    "中国で文化大革命",
+    "第3次中東戦争が起こる"
+   ],
+   "preview": "明日は、チェコスロヴァキアで進んだ改革の行方をお伝えします。"
+  },
+  {
+   "no": 340,
+   "year": 1968,
+   "dateLabel": "西暦1968年ごろの世界",
+   "top": "e-e6-l",
+   "regional": [
+    "n-e6-m",
+    "n-e6-n"
+   ],
+   "japan": "j-e6-f",
+   "cm": [
+    "cm-e6-h",
+    "cm-e6-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "「プラハの春」に軍事介入",
+    "アポロ11号が月面着陸",
+    "イスラーム諸国が首脳会議"
+   ],
+   "preview": "明日は、アメリカがドルと金の交換をやめると発表したニュースをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "宇宙開発競争の始まり",
+   "theme": "スプートニク、ガガーリン、アポロ11号までの米ソの宇宙開発競争と、冷戦のもとでの科学技術の発展",
+   "events": [
+    "n-e6-e",
+    "n-e6-h",
+    "n-e6-m"
+   ]
+  },
+  {
+   "title": "新しい国々と非同盟の声",
+   "theme": "アジア=アフリカ会議からアフリカの年、非同盟諸国首脳会議まで、独立した国々が東西どちらにも属さない立場で発言を強めた流れ",
+   "events": [
+    "e-e6-a",
+    "n-e6-b",
+    "e-e6-f",
+    "e-e6-g",
+    "n-e6-n"
+   ]
+  }
+ ],
+ "notes": "確認が必要な点：スエズ運河国有化は1956年7月、第2次中東戦争は同年10月末（ハンガリー事件と同時期）。百花斉放は1956年5月に提起、1957年に反右派闘争へ転じる。OPECは1960年9月バグダードで5か国が結成。北爆は1965年2月に始まり3月から本格化。文化大革命の開始は1966年（5月の通知、8月の決定など起点の取り方が複数）。イスラーム諸国首脳会議はアル=アクサー=モスク放火事件を受けて1969年9月ラバトで開催、機構（OIC）の憲章採択は1972年。モンゴメリーのバス=ボイコットは1955年12月〜1956年12月。日本の「三種の神器」は1950年代後半の家電を指す呼び方、GNP第2位は1968年（西ドイツを抜く）。分野：文化大革命は政治運動の面も強いが社会として扱った。キューバ革命（1959年）は採らず、キューバ危機の台本で背景として触れる。"
+}

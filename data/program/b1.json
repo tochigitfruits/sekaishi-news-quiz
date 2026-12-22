@@ -1,0 +1,700 @@
+{
+ "stage": "b1",
+ "events": [
+  {
+   "id": "e-b1-a",
+   "year": 25,
+   "yearLabel": "25年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "劉秀が即位し、後漢が始まる",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-c",
+   "year": 64,
+   "yearLabel": "64年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ローマで大火、ネロがキリスト教徒を迫害",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-d",
+   "year": 79,
+   "yearLabel": "79年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ヴェスヴィオ火山が噴火、ポンペイが埋もれる",
+   "place": {
+    "name": "ポンペイ",
+    "lat": 40.75,
+    "lon": 14.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-e",
+   "year": 96,
+   "yearLabel": "96年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ネルウァ即位、五賢帝の時代が始まる",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-f",
+   "year": 97,
+   "yearLabel": "97年",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "班超、部下の甘英を大秦へ送る",
+   "place": {
+    "name": "亀茲（クチャ）",
+    "lat": 41.72,
+    "lon": 82.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-g",
+   "year": 105,
+   "yearLabel": "105年",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "蔡倫、改良した紙を皇帝に献上",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-h",
+   "year": 116,
+   "yearLabel": "116年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "トラヤヌス、ペルシア湾に達する",
+   "place": {
+    "name": "クテシフォン",
+    "lat": 33.09,
+    "lon": 44.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-i",
+   "year": 122,
+   "yearLabel": "122年ごろ",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ハドリアヌス、ブリタニアに長城を築かせる",
+   "place": {
+    "name": "ハドリアヌスの長城（ハウスステッズ付近）",
+    "lat": 55.01,
+    "lon": -2.33
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-j",
+   "year": 166,
+   "yearLabel": "166年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "大秦王安敦の使いを名乗る一行、日南郡に着く",
+   "place": {
+    "name": "日南郡（ベトナム中部）",
+    "lat": 16.47,
+    "lon": 107.58
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-k",
+   "year": 166,
+   "yearLabel": "166年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "後漢で党錮の禁、宦官が官僚を弾圧",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-b1-l",
+   "year": 184,
+   "yearLabel": "184年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "黄巾の乱が起きる",
+   "place": {
+    "name": "鉅鹿（張角の拠点）",
+    "lat": 37.22,
+    "lon": 115.03
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-b1-a",
+   "year": 8,
+   "yearLabel": "8年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "王莽が漢の位を奪い、新を建てる",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-b",
+   "year": 30,
+   "yearLabel": "30年ごろ",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "イエス、エルサレムで処刑される",
+   "place": {
+    "name": "エルサレム",
+    "lat": 31.78,
+    "lon": 35.23
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-c",
+   "year": 40,
+   "yearLabel": "40年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "徴姉妹、後漢の支配に反乱",
+   "place": {
+    "name": "交趾（今のハノイ付近）",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-d",
+   "year": 60,
+   "yearLabel": "1世紀半ばごろ",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "季節風を使うインド洋交易が栄える",
+   "place": {
+    "name": "ムジリス（インド南西岸）",
+    "lat": 10.17,
+    "lon": 76.21
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-e",
+   "year": 67,
+   "yearLabel": "1世紀後半ごろ",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "仏教が中国に伝わる",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-f",
+   "year": 70,
+   "yearLabel": "70年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "ローマ軍がエルサレム神殿を破壊",
+   "place": {
+    "name": "エルサレム",
+    "lat": 31.78,
+    "lon": 35.23
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-g",
+   "year": 88,
+   "yearLabel": "88年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "後漢、塩と鉄の専売をやめる",
+   "place": {
+    "name": "洛陽",
+    "lat": 34.62,
+    "lon": 112.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-h",
+   "year": 100,
+   "yearLabel": "1世紀ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "アクスム王国、紅海の交易で栄える",
+   "place": {
+    "name": "アクスム",
+    "lat": 14.13,
+    "lon": 38.72
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-i",
+   "year": 100,
+   "yearLabel": "1世紀ごろ",
+   "region": "americas",
+   "field": "文化",
+   "headline": "ペルーの海岸でモチェ文化が栄える",
+   "place": {
+    "name": "太陽と月のワカ（トルヒーヨ付近）",
+    "lat": -8.13,
+    "lon": -78.99
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-j",
+   "year": 130,
+   "yearLabel": "2世紀前半ごろ",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "クシャーナ朝のカニシカ王、仏教を保護",
+   "place": {
+    "name": "プルシャプラ（今のペシャワール）",
+    "lat": 34.01,
+    "lon": 71.58
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-k",
+   "year": 150,
+   "yearLabel": "150年ごろ",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "プトレマイオス、天動説の天文書を著す",
+   "place": {
+    "name": "アレクサンドリア",
+    "lat": 31.2,
+    "lon": 29.92
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-l",
+   "year": 150,
+   "yearLabel": "2世紀ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "テオティワカン、大都市に発展",
+   "place": {
+    "name": "テオティワカン",
+    "lat": 19.69,
+    "lon": -98.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-b1-m",
+   "year": 165,
+   "yearLabel": "165年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "疫病がローマ帝国に広がる",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.89,
+    "lon": 12.49
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-b1-b",
+   "year": 57,
+   "yearLabel": "57年",
+   "headline": "倭の奴国の使い、光武帝から印を授かる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-b1-a",
+   "year": 1,
+   "yearLabel": "紀元前後ごろ",
+   "headline": "百余りの小国の倭人、楽浪郡に使い",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-b",
+   "year": 50,
+   "yearLabel": "1世紀ごろ",
+   "headline": "登呂の村、水田と高床倉庫で米づくり",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-c",
+   "year": 100,
+   "yearLabel": "1〜2世紀ごろ",
+   "headline": "近畿で大きな銅鐸を使うまつり",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-d",
+   "year": 107,
+   "yearLabel": "107年",
+   "headline": "倭国王帥升ら、後漢に生口を献上",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-e",
+   "year": 120,
+   "yearLabel": "1〜2世紀ごろ",
+   "headline": "吉野ヶ里の環濠集落が大きくなる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-f",
+   "year": 150,
+   "yearLabel": "2世紀ごろ",
+   "headline": "山の上に見張りの村（高地性集落）",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-b1-g",
+   "year": 170,
+   "yearLabel": "2世紀後半",
+   "headline": "倭国が乱れ、争いが続く",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-b1-a",
+   "topic": "コロッセウム（フラウィウス円形闘技場）の完成",
+   "region": "europe",
+   "yearLabel": "80年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b1-b",
+   "topic": "パンテオンの再建と大きなコンクリートのドーム",
+   "region": "europe",
+   "yearLabel": "125年ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b1-c",
+   "topic": "ガンダーラ美術の仏像（ギリシア風の顔立ち）",
+   "region": "south-asia",
+   "yearLabel": "1〜2世紀",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-b1-d",
+   "topic": "張衡の地動儀（地震を知らせる器械）",
+   "region": "east-asia",
+   "yearLabel": "132年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b1-e",
+   "topic": "大プリニウス『博物誌』",
+   "region": "europe",
+   "yearLabel": "77年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b1-f",
+   "topic": "班固らの歴史書『漢書』",
+   "region": "east-asia",
+   "yearLabel": "1世紀後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b1-g",
+   "topic": "許慎の字書『説文解字』",
+   "region": "east-asia",
+   "yearLabel": "100年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b1-h",
+   "topic": "ローマの水道橋ポン・デュ・ガール",
+   "region": "europe",
+   "yearLabel": "1世紀半ばごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b1-j",
+   "topic": "マルクス=アウレリウス『自省録』",
+   "region": "europe",
+   "yearLabel": "170年代",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b1-k",
+   "topic": "吹きガラスの器、地中海に広まる",
+   "region": "west-asia",
+   "yearLabel": "1世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-b1-l",
+   "topic": "漢の絹織物、遠くローマで人気に",
+   "region": "east-asia",
+   "yearLabel": "1世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-b1-n",
+   "topic": "ガレノスの医学",
+   "region": "europe",
+   "yearLabel": "2世紀後半",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 47,
+   "year": 8,
+   "dateLabel": "西暦8年ごろの世界",
+   "top": "n-b1-a",
+   "regional": [
+    "n-b1-b",
+    "n-b1-c"
+   ],
+   "japan": "j-b1-a",
+   "cm": [
+    "cm-b1-k",
+    "cm-b1-l"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "王莽が新を建てる",
+    "イエスが処刑される",
+    "徴姉妹が反乱"
+   ],
+   "preview": "明日は、中国で新しい王朝が始まる話題をお伝えします"
+  },
+  {
+   "no": 48,
+   "year": 25,
+   "dateLabel": "西暦25年ごろの世界",
+   "top": "e-b1-a",
+   "regional": [
+    "n-b1-d",
+    "e-b1-c"
+   ],
+   "japan": "e-b1-b",
+   "cm": [
+    "cm-b1-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "劉秀が即位、後漢が始まる",
+    "季節風でインド洋交易",
+    "ネロがキリスト教徒を迫害"
+   ],
+   "preview": "明日は特集番組をお送りします"
+  },
+  {
+   "no": 50,
+   "year": 70,
+   "dateLabel": "西暦70年ごろの世界",
+   "top": "n-b1-f",
+   "regional": [
+    "n-b1-e",
+    "e-b1-d"
+   ],
+   "japan": "j-b1-b",
+   "cm": [
+    "cm-b1-e",
+    "cm-b1-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "エルサレム神殿が破壊される",
+    "仏教が中国に伝わる",
+    "ポンペイが火山灰に埋もれる"
+   ],
+   "preview": "明日は、後漢から西へ向かった使いの話題をお伝えします"
+  },
+  {
+   "no": 51,
+   "year": 97,
+   "dateLabel": "西暦97年ごろの世界",
+   "top": "e-b1-f",
+   "regional": [
+    "e-b1-e",
+    "n-b1-g"
+   ],
+   "japan": "j-b1-c",
+   "cm": [
+    "cm-b1-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "班超が甘英を大秦へ送る",
+    "ローマで五賢帝の時代へ",
+    "後漢が塩と鉄の専売をやめる"
+   ],
+   "preview": "明日は、紙の改良についてお伝えします"
+  },
+  {
+   "no": 52,
+   "year": 105,
+   "dateLabel": "西暦105年ごろの世界",
+   "top": "e-b1-g",
+   "regional": [
+    "n-b1-h",
+    "e-b1-h"
+   ],
+   "japan": "j-b1-d",
+   "cm": [
+    "cm-b1-g"
+   ],
+   "bulletin": "e-b1-h",
+   "followUpOf": null,
+   "headlines": [
+    "蔡倫が紙を献上",
+    "アクスムが紅海交易で栄える",
+    "速報　ローマ軍がペルシア湾へ"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 53,
+   "year": 122,
+   "dateLabel": "西暦122年ごろの世界",
+   "top": "e-b1-i",
+   "regional": [
+    "n-b1-j",
+    "n-b1-i"
+   ],
+   "japan": "j-b1-e",
+   "cm": [
+    "cm-b1-b",
+    "cm-b1-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b1-h",
+   "headlines": [
+    "続報　ハドリアヌスが長城を築く",
+    "カニシカ王が仏教を保護",
+    "ペルーでモチェ文化"
+   ],
+   "preview": "明日は、アレクサンドリアの天文学者の話題をお伝えします"
+  },
+  {
+   "no": 54,
+   "year": 150,
+   "dateLabel": "西暦150年ごろの世界",
+   "top": "n-b1-k",
+   "regional": [
+    "n-b1-l",
+    "e-b1-k"
+   ],
+   "japan": "j-b1-f",
+   "cm": [
+    "cm-b1-d"
+   ],
+   "bulletin": "e-b1-k",
+   "followUpOf": null,
+   "headlines": [
+    "プトレマイオスの天文書",
+    "テオティワカンが大都市に",
+    "速報　後漢で党錮の禁"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 55,
+   "year": 184,
+   "dateLabel": "西暦184年ごろの世界",
+   "top": "e-b1-l",
+   "regional": [
+    "n-b1-m",
+    "e-b1-j"
+   ],
+   "japan": "j-b1-g",
+   "cm": [
+    "cm-b1-j",
+    "cm-b1-n"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-b1-k",
+   "headlines": [
+    "続報　黄巾の乱が起きる",
+    "ローマ帝国に疫病広がる",
+    "大秦王の使いが日南郡へ"
+   ],
+   "preview": "明日は特集で、この週のニュースをふり返ります"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "海と陸の道でつながる東西",
+   "theme": "甘英の旅、季節風のインド洋交易、紅海のアクスム、大秦王の使いなど、ローマと漢を結んだ交易路をたどる",
+   "events": [
+    "e-b1-f",
+    "n-b1-d",
+    "n-b1-h",
+    "e-b1-j",
+    "cm-b1-l"
+   ]
+  },
+  {
+   "title": "キリスト教と仏教が広がる",
+   "theme": "イエスの処刑から迫害の中で広がるキリスト教と、カニシカ王の保護を受けて中国へ伝わる仏教を並べて見る",
+   "events": [
+    "n-b1-b",
+    "e-b1-c",
+    "n-b1-f",
+    "n-b1-e",
+    "n-b1-j"
+   ]
+  }
+ ],
+ "notes": "n-b1-e 仏教の中国伝来は明帝の求法説話（67年ごろ）による伝承で、年は確定しない。n-b1-g 和帝即位の88年に塩鉄専売を廃止したとする理解だが、要確認。n-b1-j カニシカ王の即位年は諸説（78年・127年ごろなど）。127年ごろ説を採り2世紀前半とした。n-b1-l テオティワカンの太陽のピラミッドの完成時期は1〜2世紀で諸説。n-b1-m アントニヌスの疫病（天然痘説）は165〜180年ごろ。j-b1-a は『漢書』地理志の記事（紀元前1世紀ごろ）で、年代はおおよそ。ep54の速報（党錮の禁）と ep55の続報（黄巾の乱）は18年離れるため、台本では『宦官と官僚の争いで乱れた後漢』として続報の形にする。"
+}

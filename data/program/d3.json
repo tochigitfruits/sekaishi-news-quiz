@@ -1,0 +1,676 @@
+{
+ "stage": "d3",
+ "events": [
+  {
+   "id": "e-d3-a",
+   "year": 1860,
+   "yearLabel": "1860年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "清、英仏と北京条約を結ぶ",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-a",
+   "year": 1860,
+   "yearLabel": "1860年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "朝鮮で崔済愚が東学を開く",
+   "place": {
+    "name": "慶州",
+    "lat": 35.84,
+    "lon": 129.21
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-b",
+   "year": 1861,
+   "yearLabel": "1861年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "清、外交を扱う総理衙門を設ける",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d3-c",
+   "year": 1861,
+   "yearLabel": "1861年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "イタリア王国が成立",
+   "place": {
+    "name": "トリノ",
+    "lat": 45.07,
+    "lon": 7.69
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d3-d",
+   "year": 1861,
+   "yearLabel": "1861年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ロシア皇帝、農奴解放令を出す",
+   "place": {
+    "name": "サンクトペテルブルク",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d3-e",
+   "year": 1861,
+   "yearLabel": "1861〜1865年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "アメリカで南北戦争が始まる",
+   "place": {
+    "name": "サムター要塞（チャールストン）",
+    "lat": 32.75,
+    "lon": -79.87
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d3-g",
+   "year": 1862,
+   "yearLabel": "1862年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ビスマルク、プロイセン首相に",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-b",
+   "year": 1862,
+   "yearLabel": "1862年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "サイゴン条約、仏がコーチシナ東部を得る",
+   "place": {
+    "name": "サイゴン",
+    "lat": 10.78,
+    "lon": 106.7
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-c",
+   "year": 1862,
+   "yearLabel": "1862年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "ホームステッド法、西部の入植を促す",
+   "place": {
+    "name": "グレートプレーンズ（ネブラスカ）",
+    "lat": 41.5,
+    "lon": -99.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-f",
+   "year": 1863,
+   "yearLabel": "1863年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "リンカン、奴隷解放宣言を出す",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-d",
+   "year": 1863,
+   "yearLabel": "1863年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ロンドンで世界初の地下鉄が開業",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.52,
+    "lon": -0.12
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-j",
+   "year": 1863,
+   "yearLabel": "1861〜1865年ごろ",
+   "region": "south-asia",
+   "field": "経済",
+   "headline": "綿花ブーム、インド産綿花の輸出急増",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-e",
+   "year": 1864,
+   "yearLabel": "1864年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "赤十字のジュネーヴ条約が結ばれる",
+   "place": {
+    "name": "ジュネーヴ",
+    "lat": 46.2,
+    "lon": 6.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-f",
+   "year": 1864,
+   "yearLabel": "1864年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "天京が陥落、太平天国が滅ぶ",
+   "place": {
+    "name": "南京（天京）",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-g",
+   "year": 1865,
+   "yearLabel": "1865年",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "上海に江南製造局、洋務運動が進む",
+   "place": {
+    "name": "上海",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-h",
+   "year": 1865,
+   "yearLabel": "1865年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ロシア、タシケントを占領",
+   "place": {
+    "name": "タシケント",
+    "lat": 41.3,
+    "lon": 69.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-i",
+   "year": 1865,
+   "yearLabel": "1865年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "憲法修正第13条、奴隷制を廃止",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-i",
+   "year": 1866,
+   "yearLabel": "1866年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "普墺戦争、プロイセンがオーストリアを破る",
+   "place": {
+    "name": "ケーニヒグレーツ",
+    "lat": 50.21,
+    "lon": 15.83
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-k",
+   "year": 1866,
+   "yearLabel": "1866年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "大西洋横断の海底電信ケーブル開通",
+   "place": {
+    "name": "ハーツ・コンテント（ニューファンドランド）",
+    "lat": 47.88,
+    "lon": -53.37
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-j",
+   "year": 1867,
+   "yearLabel": "1867年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "オーストリア＝ハンガリー帝国が成立",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-l",
+   "year": 1867,
+   "yearLabel": "1867年",
+   "region": "africa",
+   "field": "経済",
+   "headline": "南アフリカでダイヤモンドを発見",
+   "place": {
+    "name": "ホープタウン",
+    "lat": -29.62,
+    "lon": 24.08
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-l",
+   "year": 1869,
+   "yearLabel": "1869年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "スエズ運河が開通",
+   "place": {
+    "name": "スエズ",
+    "lat": 29.97,
+    "lon": 32.55
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d3-m",
+   "year": 1869,
+   "yearLabel": "1869年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "アメリカ大陸横断鉄道が完成",
+   "place": {
+    "name": "プロモントリー・サミット",
+    "lat": 41.62,
+    "lon": -112.55
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d3-n",
+   "year": 1869,
+   "yearLabel": "1869年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "メンデレーエフ、元素の周期表を発表",
+   "place": {
+    "name": "サンクトペテルブルク",
+    "lat": 59.94,
+    "lon": 30.31
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-d3-a",
+   "year": 1860,
+   "yearLabel": "1860年",
+   "headline": "桜田門外の変、大老井伊直弼が殺害",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d3-b",
+   "year": 1862,
+   "yearLabel": "1862年",
+   "headline": "生麦事件、薩摩藩士がイギリス人を殺傷",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-h",
+   "year": 1863,
+   "yearLabel": "1863〜1864年",
+   "headline": "薩英戦争と下関砲撃、列強の力を知る",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d3-c",
+   "year": 1864,
+   "yearLabel": "1864年",
+   "headline": "禁門の変、長州藩が京都で敗れる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d3-d",
+   "year": 1865,
+   "yearLabel": "1860年代",
+   "headline": "横浜から生糸の輸出が伸びる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d3-e",
+   "year": 1866,
+   "yearLabel": "1866年",
+   "headline": "薩摩藩と長州藩が同盟を結ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d3-k",
+   "year": 1867,
+   "yearLabel": "1867〜1868年",
+   "headline": "大政奉還、王政復古の大号令",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d3-f",
+   "year": 1869,
+   "yearLabel": "1868〜1869年",
+   "headline": "戊辰戦争、箱館で終わる",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d3-a",
+   "topic": "ユゴー『レ・ミゼラブル』",
+   "region": "europe",
+   "yearLabel": "1862年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d3-b",
+   "topic": "マネ「草上の昼食」",
+   "region": "europe",
+   "yearLabel": "1863年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d3-c",
+   "topic": "ペダル付き自転車（ミショー型）",
+   "region": "europe",
+   "yearLabel": "1860年代",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d3-d",
+   "topic": "パストゥールの低温殺菌法",
+   "region": "europe",
+   "yearLabel": "1860年代半ば",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d3-e",
+   "topic": "キャロル『不思議の国のアリス』",
+   "region": "europe",
+   "yearLabel": "1865年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d3-f",
+   "topic": "トルストイ『戦争と平和』",
+   "region": "europe",
+   "yearLabel": "1865〜1869年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d3-g",
+   "topic": "ヨハン・シュトラウス2世「美しく青きドナウ」",
+   "region": "europe",
+   "yearLabel": "1867年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d3-h",
+   "topic": "ノーベルのダイナマイト",
+   "region": "europe",
+   "yearLabel": "1867年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d3-i",
+   "topic": "ヴェルヌ『海底二万里』",
+   "region": "europe",
+   "yearLabel": "1869〜1870年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 251,
+   "year": 1860,
+   "dateLabel": "西暦1860年ごろの世界",
+   "top": "e-d3-a",
+   "regional": [
+    "e-d3-c",
+    "n-d3-b"
+   ],
+   "japan": "j-d3-a",
+   "cm": [
+    "cm-d3-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "清、英仏と北京条約",
+    "イタリア王国が成立",
+    "仏、コーチシナ東部を得る"
+   ],
+   "preview": "明日はロシアの農奴解放令をお伝えします。"
+  },
+  {
+   "no": 253,
+   "year": 1861,
+   "dateLabel": "西暦1861年ごろの世界",
+   "top": "e-d3-d",
+   "regional": [
+    "e-d3-b",
+    "e-d3-e"
+   ],
+   "japan": "j-d3-b",
+   "cm": [
+    "cm-d3-b"
+   ],
+   "bulletin": "e-d3-e",
+   "followUpOf": null,
+   "headlines": [
+    "ロシアで農奴解放令",
+    "清が総理衙門を設置",
+    "速報 南北戦争始まる"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 254,
+   "year": 1863,
+   "dateLabel": "西暦1863年ごろの世界",
+   "top": "e-d3-f",
+   "regional": [
+    "e-d3-g",
+    "n-d3-a"
+   ],
+   "japan": "e-d3-h",
+   "cm": [
+    "cm-d3-c"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d3-e",
+   "headlines": [
+    "奴隷解放宣言",
+    "ビスマルクが首相に",
+    "朝鮮で東学が生まれる"
+   ],
+   "preview": "明日はロンドンで開業した地下鉄をお伝えします。"
+  },
+  {
+   "no": 255,
+   "year": 1864,
+   "dateLabel": "西暦1864年ごろの世界",
+   "top": "n-d3-d",
+   "regional": [
+    "n-d3-f",
+    "n-d3-c"
+   ],
+   "japan": "j-d3-c",
+   "cm": [
+    "cm-d3-d"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ロンドンに地下鉄",
+    "太平天国が滅亡",
+    "ホームステッド法"
+   ],
+   "preview": "明日は赤十字のジュネーヴ条約をお伝えします。"
+  },
+  {
+   "no": 256,
+   "year": 1865,
+   "dateLabel": "西暦1865年ごろの世界",
+   "top": "n-d3-e",
+   "regional": [
+    "n-d3-g",
+    "n-d3-h"
+   ],
+   "japan": "j-d3-d",
+   "cm": [
+    "cm-d3-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "赤十字のジュネーヴ条約",
+    "江南製造局を設立",
+    "ロシア、タシケント占領"
+   ],
+   "preview": "明日はアメリカの奴隷制廃止をお伝えします。"
+  },
+  {
+   "no": 257,
+   "year": 1865,
+   "dateLabel": "西暦1865年ごろの世界",
+   "top": "n-d3-i",
+   "regional": [
+    "e-d3-i",
+    "n-d3-j"
+   ],
+   "japan": "j-d3-e",
+   "cm": [
+    "cm-d3-f"
+   ],
+   "bulletin": "e-d3-i",
+   "followUpOf": null,
+   "headlines": [
+    "米、奴隷制を廃止",
+    "速報 普墺戦争",
+    "インド綿花の輸出急増"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 258,
+   "year": 1867,
+   "dateLabel": "西暦1867年ごろの世界",
+   "top": "e-d3-j",
+   "regional": [
+    "n-d3-k",
+    "n-d3-l"
+   ],
+   "japan": "e-d3-k",
+   "cm": [
+    "cm-d3-g",
+    "cm-d3-h"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d3-i",
+   "headlines": [
+    "二重帝国が成立",
+    "大西洋に電信ケーブル",
+    "南アでダイヤモンド発見"
+   ],
+   "preview": "明日はスエズ運河の開通をお伝えします。"
+  },
+  {
+   "no": 260,
+   "year": 1869,
+   "dateLabel": "西暦1869年ごろの世界",
+   "top": "e-d3-l",
+   "regional": [
+    "n-d3-m",
+    "n-d3-n"
+   ],
+   "japan": "j-d3-f",
+   "cm": [
+    "cm-d3-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "スエズ運河が開通",
+    "大陸横断鉄道が完成",
+    "周期表の発表"
+   ],
+   "preview": "明日からはドイツ帝国の成立と1870年代をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "南北戦争と世界の綿花",
+   "theme": "交易：アメリカ南部の綿花が途絶え、インドやエジプトの綿花が求められた。戦後の奴隷制廃止まで",
+   "events": [
+    "e-d3-e",
+    "e-d3-f",
+    "n-d3-j",
+    "n-d3-i",
+    "e-d3-l"
+   ]
+  },
+  {
+   "title": "国づくりの10年：イタリア・ドイツ・日本",
+   "theme": "政治：統一や体制の作り直しが各地で同時に進んだ1860年代の比較",
+   "events": [
+    "e-d3-c",
+    "e-d3-g",
+    "e-d3-i",
+    "e-d3-j",
+    "e-d3-d"
+   ]
+  }
+ ],
+ "notes": "n-d3-j（インドの綿花ブーム）は南北戦争で米国南部の綿花輸出が減ったことと結びつけて説明されることが多いが、因果の書き方は台本で確かめる。n-d3-k は1858年にも一時開通したが短期間で使えなくなり、長く使えたのは1866年から。n-d3-l は1866〜1867年に見つかったとする資料がある。n-d3-f の天京陥落は1864年7月。n-d3-a の東学の創始は1860年。ep254 の東学（1860年）は回の代表年より前の出来事を「一方そのころ」で紹介する形になる。"
+}

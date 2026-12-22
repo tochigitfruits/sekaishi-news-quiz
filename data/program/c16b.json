@@ -1,0 +1,683 @@
+{
+ "stage": "c16b",
+ "events": [
+  {
+   "id": "e-c16b-augsburg",
+   "year": 1555,
+   "yearLabel": "1555年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "アウクスブルクの和議が結ばれる",
+   "place": {
+    "name": "アウクスブルク",
+    "lat": 48.37,
+    "lon": 10.9
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-akbar",
+   "year": 1556,
+   "yearLabel": "1556年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "ムガル帝国でアクバルが即位",
+   "place": {
+    "name": "カラーナウル",
+    "lat": 32.03,
+    "lon": 75.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-macau",
+   "year": 1557,
+   "yearLabel": "1557年ごろ",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "ポルトガル人、マカオに住むことを認められる",
+   "place": {
+    "name": "マカオ",
+    "lat": 22.2,
+    "lon": 113.55
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-talikota",
+   "year": 1565,
+   "yearLabel": "1565年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "ヴィジャヤナガル王国、デカンの連合軍に大敗",
+   "place": {
+    "name": "タリコータ",
+    "lat": 16.47,
+    "lon": 76.31
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-galleon",
+   "year": 1565,
+   "yearLabel": "1565年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "太平洋を東へ戻る航路が開かれる",
+   "place": {
+    "name": "アカプルコ",
+    "lat": 16.85,
+    "lon": -99.88
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-haikin",
+   "year": 1567,
+   "yearLabel": "1567年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "明、海禁をゆるめ民間の海外交易を許す",
+   "place": {
+    "name": "月港（漳州）",
+    "lat": 24.45,
+    "lon": 117.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-ayutthaya",
+   "year": 1569,
+   "yearLabel": "1569年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "タウングー朝のビルマ軍、アユタヤを落とす",
+   "place": {
+    "name": "アユタヤ",
+    "lat": 14.35,
+    "lon": 100.57
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-lepanto",
+   "year": 1571,
+   "yearLabel": "1571年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "レパントの海戦、オスマン海軍が敗れる",
+   "place": {
+    "name": "レパント沖",
+    "lat": 38.3,
+    "lon": 21.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-manila",
+   "year": 1571,
+   "yearLabel": "1571年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "スペイン、マニラを建設",
+   "place": {
+    "name": "マニラ",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-potosi",
+   "year": 1574,
+   "yearLabel": "1570年代",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "ポトシ銀山、水銀アマルガム法で増産",
+   "place": {
+    "name": "ポトシ",
+    "lat": -19.58,
+    "lon": -65.75
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-ibadat",
+   "year": 1575,
+   "yearLabel": "1575年",
+   "region": "south-asia",
+   "field": "宗教",
+   "headline": "アクバル、諸宗教の学者を集めて討論",
+   "place": {
+    "name": "ファテープル=シークリー",
+    "lat": 27.09,
+    "lon": 77.66
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-observatory",
+   "year": 1577,
+   "yearLabel": "1577年",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "イスタンブルに天文台が完成",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-alcacer",
+   "year": 1578,
+   "yearLabel": "1578年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "アルカセル=キビールの戦い、ポルトガル王戦死",
+   "place": {
+    "name": "クサル・エル・ケビール",
+    "lat": 35.0,
+    "lon": -5.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-portugal",
+   "year": 1580,
+   "yearLabel": "1580年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "スペイン王、ポルトガル王を兼ねる",
+   "place": {
+    "name": "リスボン",
+    "lat": 38.72,
+    "lon": -9.14
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-ichijo",
+   "year": 1580,
+   "yearLabel": "16世紀後半",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "明で税を銀で納める一条鞭法が広まる",
+   "place": {
+    "name": "江南",
+    "lat": 31.2,
+    "lon": 120.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c16b-dutch",
+   "year": 1581,
+   "yearLabel": "1581年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ネーデルラント北部7州が独立を宣言",
+   "place": {
+    "name": "ハーグ",
+    "lat": 52.08,
+    "lon": 4.3
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-yermak",
+   "year": 1582,
+   "yearLabel": "1582年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "イェルマーク、シビル=ハン国の都を落とす",
+   "place": {
+    "name": "イスケル",
+    "lat": 58.05,
+    "lon": 68.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c16b-roanoke",
+   "year": 1585,
+   "yearLabel": "1585年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "イギリス人、ロアノーク島に入植を試みる",
+   "place": {
+    "name": "ロアノーク島",
+    "lat": 35.9,
+    "lon": -75.7
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-armada",
+   "year": 1588,
+   "yearLabel": "1588年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "スペインの無敵艦隊、イギリスに敗れる",
+   "place": {
+    "name": "ドーバー海峡",
+    "lat": 50.99,
+    "lon": 1.9
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-tondibi",
+   "year": 1591,
+   "yearLabel": "1591年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "モロッコ軍、ソンガイ王国を破る",
+   "place": {
+    "name": "トンディビ（ガオ近く）",
+    "lat": 16.27,
+    "lon": -0.03
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c16b-imjin",
+   "year": 1592,
+   "yearLabel": "1592年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "豊臣秀吉の軍が朝鮮に攻め込む",
+   "place": {
+    "name": "釜山",
+    "lat": 35.1,
+    "lon": 129.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-banten",
+   "year": 1596,
+   "yearLabel": "1596年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "オランダ船隊、ジャワ島のバンテンに着く",
+   "place": {
+    "name": "バンテン",
+    "lat": -6.03,
+    "lon": 106.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c16b-nantes",
+   "year": 1598,
+   "yearLabel": "1598年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ナントの王令、ユグノー戦争が終わる",
+   "place": {
+    "name": "ナント",
+    "lat": 47.22,
+    "lon": -1.55
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c16b-isfahan",
+   "year": 1598,
+   "yearLabel": "1598年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "アッバース1世、イスファハーンを都に",
+   "place": {
+    "name": "イスファハーン",
+    "lat": 32.65,
+    "lon": 51.67
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c16b-teppo",
+   "year": 1555,
+   "yearLabel": "16世紀半ば",
+   "headline": "鉄砲の国内生産が堺や国友で進む",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16b-gifu",
+   "year": 1567,
+   "yearLabel": "1567年",
+   "headline": "織田信長、美濃を取り岐阜を拠点に",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16b-nagasaki",
+   "year": 1571,
+   "yearLabel": "1571年",
+   "headline": "長崎の港が開かれ、ポルトガル船が来る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c16b-azuchi",
+   "year": 1576,
+   "yearLabel": "1576年",
+   "headline": "織田信長、安土城を築き始める",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c16b-tensho",
+   "year": 1582,
+   "yearLabel": "1582年",
+   "headline": "天正遣欧使節、長崎を出発",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c16b-honnoji",
+   "year": 1582,
+   "yearLabel": "1582年",
+   "headline": "本能寺の変、織田信長が倒れる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c16b-hideyoshi",
+   "year": 1590,
+   "yearLabel": "1590年",
+   "headline": "豊臣秀吉、北条氏を降して全国を統一",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c16b-sekigahara",
+   "year": 1600,
+   "yearLabel": "1600年",
+   "headline": "関ヶ原の戦い",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c16b-sometsuke",
+   "topic": "景徳鎮の染付磁器、ポルトガル船でヨーロッパへ",
+   "region": "east-asia",
+   "yearLabel": "16世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16b-babel",
+   "topic": "ブリューゲル「バベルの塔」",
+   "region": "europe",
+   "yearLabel": "1563年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16b-suleymaniye",
+   "topic": "スレイマン=モスク（設計：ミマール=スィナン）",
+   "region": "west-asia",
+   "yearLabel": "1557年完成",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16b-mercator",
+   "topic": "メルカトルの世界地図",
+   "region": "europe",
+   "yearLabel": "1569年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c16b-fatehpur",
+   "topic": "アクバルの都ファテープル=シークリー",
+   "region": "south-asia",
+   "yearLabel": "1570年代",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16b-gregorian",
+   "topic": "グレゴリオ暦の採用",
+   "region": "europe",
+   "yearLabel": "1582年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c16b-potato",
+   "topic": "ジャガイモ、アメリカ大陸からヨーロッパへ",
+   "region": "americas",
+   "yearLabel": "16世紀後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16b-karajishi",
+   "topic": "狩野永徳「唐獅子図屛風」",
+   "region": "japan",
+   "yearLabel": "16世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c16b-wabicha",
+   "topic": "千利休のわび茶",
+   "region": "japan",
+   "yearLabel": "16世紀後半",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c16b-globe",
+   "topic": "シェークスピアの劇とグローブ座",
+   "region": "europe",
+   "yearLabel": "1599年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 180,
+   "year": 1555,
+   "dateLabel": "西暦1555年ごろの世界",
+   "top": "e-c16b-augsburg",
+   "regional": [
+    "n-c16b-akbar",
+    "n-c16b-macau"
+   ],
+   "japan": "j-c16b-teppo",
+   "cm": [
+    "cm-c16b-sometsuke"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "アウクスブルクの和議",
+    "インドでアクバル即位",
+    "マカオにポルトガル人"
+   ],
+   "preview": "明日は、明が民間の海外交易を許したニュースをお伝えします。"
+  },
+  {
+   "no": 181,
+   "year": 1567,
+   "dateLabel": "西暦1567年ごろの世界",
+   "top": "n-c16b-haikin",
+   "regional": [
+    "n-c16b-talikota",
+    "n-c16b-ayutthaya"
+   ],
+   "japan": "j-c16b-gifu",
+   "cm": [
+    "cm-c16b-babel",
+    "cm-c16b-suleymaniye"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "明、海禁をゆるめる",
+    "デカンで大きな戦い",
+    "ビルマ軍、アユタヤ占領"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 183,
+   "year": 1571,
+   "dateLabel": "西暦1571年ごろの世界",
+   "top": "e-lepanto",
+   "regional": [
+    "e-manila",
+    "n-c16b-galleon"
+   ],
+   "japan": "j-c16b-nagasaki",
+   "cm": [
+    "cm-c16b-mercator"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "レパントの海戦",
+    "スペイン、マニラ建設",
+    "太平洋の帰り航路"
+   ],
+   "preview": "明日は、南アメリカの銀山の新しい技術をお伝えします。"
+  },
+  {
+   "no": 184,
+   "year": 1574,
+   "dateLabel": "西暦1574年ごろの世界",
+   "top": "n-c16b-potosi",
+   "regional": [
+    "n-c16b-ibadat",
+    "n-c16b-alcacer"
+   ],
+   "japan": "j-c16b-azuchi",
+   "cm": [
+    "cm-c16b-fatehpur"
+   ],
+   "bulletin": "n-c16b-alcacer",
+   "followUpOf": null,
+   "headlines": [
+    "ポトシ銀山で増産",
+    "アクバルの宗教討論",
+    "速報 ポルトガル王戦死"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 185,
+   "year": 1580,
+   "dateLabel": "西暦1580年ごろの世界",
+   "top": "e-portugal",
+   "regional": [
+    "n-c16b-observatory",
+    "e-ichijo"
+   ],
+   "japan": "e-c16b-tensho",
+   "cm": [
+    "cm-c16b-gregorian"
+   ],
+   "bulletin": null,
+   "followUpOf": "n-c16b-alcacer",
+   "headlines": [
+    "スペイン王、ポルトガル王に",
+    "イスタンブルに天文台",
+    "明、税を銀で"
+   ],
+   "preview": "明日は、ネーデルラント北部の独立宣言をお伝えします。"
+  },
+  {
+   "no": 186,
+   "year": 1581,
+   "dateLabel": "西暦1581年ごろの世界",
+   "top": "e-c16b-dutch",
+   "regional": [
+    "n-c16b-yermak",
+    "n-c16b-roanoke"
+   ],
+   "japan": "j-c16b-honnoji",
+   "cm": [
+    "cm-c16b-potato"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ネーデルラント独立宣言",
+    "ロシア人、シベリアへ",
+    "ロアノーク島に入植"
+   ],
+   "preview": "明日は、スペインの無敵艦隊の戦いをお伝えします。"
+  },
+  {
+   "no": 187,
+   "year": 1588,
+   "dateLabel": "西暦1588年ごろの世界",
+   "top": "e-armada",
+   "regional": [
+    "n-c16b-tondibi",
+    "e-c16b-imjin"
+   ],
+   "japan": "e-c16b-hideyoshi",
+   "cm": [
+    "cm-c16b-karajishi",
+    "cm-c16b-wabicha"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "無敵艦隊が敗れる",
+    "ソンガイ王国が敗れる",
+    "秀吉の軍が朝鮮へ"
+   ],
+   "preview": "明日は、フランスの宗教戦争の終わりをお伝えします。"
+  },
+  {
+   "no": 188,
+   "year": 1598,
+   "dateLabel": "西暦1598年ごろの世界",
+   "top": "e-c16b-nantes",
+   "regional": [
+    "n-c16b-banten",
+    "n-c16b-isfahan"
+   ],
+   "japan": "j-c16b-sekigahara",
+   "cm": [
+    "cm-c16b-globe"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ナントの王令",
+    "オランダ船、ジャワへ",
+    "イスファハーンが都に"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "太平洋を渡った銀",
+   "theme": "ポトシの銀がアカプルコとマニラを経て明へ流れ、明の税のしくみまで変えた流れを、地図の矢印でたどる。",
+   "events": [
+    "n-c16b-potosi",
+    "n-c16b-galleon",
+    "e-manila",
+    "n-c16b-haikin",
+    "e-ichijo"
+   ]
+  },
+  {
+   "title": "宗教と国家、16世紀の選択",
+   "theme": "ドイツ・フランス・ネーデルラントの宗派争いと、アクバルの諸宗教の討論を並べ、国が宗教とどう向き合ったかを比べる。",
+   "events": [
+    "e-c16b-augsburg",
+    "e-c16b-nantes",
+    "e-c16b-dutch",
+    "n-c16b-ibadat"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：マカオ居住の許可（1553〜1557年で諸説、1557年とした）／ポトシのアマルガム法（副王トレドのもとで1572〜1574年ごろ、1574年とした）／イスタンブル天文台（1575〜1577年建設、1580年に取り壊し）／アクバルの即位地はカラーナウル（パンジャーブ）／ロアノーク島の入植は1585年（第2次は1587年）。ep184の速報（アルカセル=キビール）からep185のトップ（スペイン王がポルトガル王位を継ぐ）につなぐ。ep181とep188の次の回は特集。"
+}

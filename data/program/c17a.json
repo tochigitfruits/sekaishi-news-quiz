@@ -1,0 +1,684 @@
+{
+ "stage": "c17a",
+ "events": [
+  {
+   "id": "e-c17a-ricci",
+   "year": 1602,
+   "yearLabel": "1602年",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "マテオ=リッチ、北京で世界地図を刊行",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17a-voc",
+   "year": 1602,
+   "yearLabel": "1602年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "オランダ東インド会社が設立される",
+   "place": {
+    "name": "アムステルダム",
+    "lat": 52.37,
+    "lon": 4.9
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17a-jamestown",
+   "year": 1607,
+   "yearLabel": "1607年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "イギリス、ジェームズタウンに植民地",
+   "place": {
+    "name": "ジェームズタウン",
+    "lat": 37.21,
+    "lon": -76.78
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-galileo",
+   "year": 1609,
+   "yearLabel": "1609年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ガリレイ、望遠鏡で天体を観測",
+   "place": {
+    "name": "パドヴァ",
+    "lat": 45.41,
+    "lon": 11.88
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-surat",
+   "year": 1612,
+   "yearLabel": "1612年",
+   "region": "south-asia",
+   "field": "交易",
+   "headline": "イギリス東インド会社、スーラトに商館",
+   "place": {
+    "name": "スーラト",
+    "lat": 21.17,
+    "lon": 72.83
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17a-nurhaci",
+   "year": 1616,
+   "yearLabel": "1616年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "ヌルハチ、女真を統一して後金を建てる",
+   "place": {
+    "name": "ヘトアラ",
+    "lat": 41.72,
+    "lon": 124.93
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17a-thirty",
+   "year": 1618,
+   "yearLabel": "1618年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ベーメンで反乱、三十年戦争が始まる",
+   "place": {
+    "name": "プラハ",
+    "lat": 50.08,
+    "lon": 14.44
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17a-batavia",
+   "year": 1619,
+   "yearLabel": "1619年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "オランダ、ジャワ島にバタヴィアを築く",
+   "place": {
+    "name": "バタヴィア",
+    "lat": -6.13,
+    "lon": 106.81
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17a-plymouth",
+   "year": 1620,
+   "yearLabel": "1620年",
+   "region": "americas",
+   "field": "宗教",
+   "headline": "メイフラワー号の人々、プリマスに上陸",
+   "place": {
+    "name": "プリマス",
+    "lat": 41.96,
+    "lon": -70.67
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-whitemountain",
+   "year": 1620,
+   "yearLabel": "1620年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "白山の戦い、ベーメンの反乱軍が敗れる",
+   "place": {
+    "name": "プラハ郊外",
+    "lat": 50.08,
+    "lon": 14.32
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-hormuz",
+   "year": 1622,
+   "yearLabel": "1622年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "サファヴィー朝、ポルトガルからホルムズを奪う",
+   "place": {
+    "name": "ホルムズ島",
+    "lat": 27.1,
+    "lon": 56.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-amboyna",
+   "year": 1623,
+   "yearLabel": "1623年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "アンボイナ事件、イギリス商館員が処刑される",
+   "place": {
+    "name": "アンボン島",
+    "lat": -3.7,
+    "lon": 128.18
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-nzinga",
+   "year": 1624,
+   "yearLabel": "1624年ごろ",
+   "region": "africa",
+   "field": "政治",
+   "headline": "アフリカ西岸のンドンゴでンジンガが女王に",
+   "place": {
+    "name": "ンドンゴ",
+    "lat": -9.3,
+    "lon": 14.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-peasants",
+   "year": 1628,
+   "yearLabel": "1628年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "陝西で飢饉、農民の反乱が広がる",
+   "place": {
+    "name": "陝西",
+    "lat": 36.0,
+    "lon": 109.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-brazil",
+   "year": 1630,
+   "yearLabel": "1630年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "オランダ、ブラジル北東部の砂糖地帯を占領",
+   "place": {
+    "name": "レシフェ",
+    "lat": -8.05,
+    "lon": -34.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-taj",
+   "year": 1632,
+   "yearLabel": "1632年",
+   "region": "south-asia",
+   "field": "文化",
+   "headline": "シャー=ジャハーン、タージ=マハルを着工",
+   "place": {
+    "name": "アーグラ",
+    "lat": 27.17,
+    "lon": 78.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17a-qing",
+   "year": 1636,
+   "yearLabel": "1636年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "ホンタイジ、国号を清と改める",
+   "place": {
+    "name": "瀋陽",
+    "lat": 41.8,
+    "lon": 123.43
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17a-baghdad",
+   "year": 1638,
+   "yearLabel": "1638年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン帝国、バグダードを奪い返す",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-okhotsk",
+   "year": 1639,
+   "yearLabel": "1639年",
+   "region": "central-asia",
+   "field": "交易",
+   "headline": "毛皮を求めるロシア人、オホーツク海に達する",
+   "place": {
+    "name": "オホーツク",
+    "lat": 59.36,
+    "lon": 143.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-malacca",
+   "year": 1641,
+   "yearLabel": "1641年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "オランダ、ポルトガルからマラッカを奪う",
+   "place": {
+    "name": "マラッカ",
+    "lat": 2.19,
+    "lon": 102.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c17a-purrev",
+   "year": 1642,
+   "yearLabel": "1642年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "イギリスで国王と議会の内戦が始まる",
+   "place": {
+    "name": "ノッティンガム",
+    "lat": 52.95,
+    "lon": -1.15
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17a-mingfall",
+   "year": 1644,
+   "yearLabel": "1644年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "李自成が北京を占領、明が滅ぶ",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c17a-queue",
+   "year": 1645,
+   "yearLabel": "1645年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "清、漢人の男性に辮髪を命じる",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17a-westphalia",
+   "year": 1648,
+   "yearLabel": "1648年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ウェストファリア条約、三十年戦争が終わる",
+   "place": {
+    "name": "ミュンスター",
+    "lat": 51.96,
+    "lon": 7.63
+   },
+   "status": "確認済み"
+  }
+ ],
+ "japan": [
+  {
+   "id": "e-c17a-edo",
+   "year": 1603,
+   "yearLabel": "1603年",
+   "headline": "徳川家康、征夷大将軍となり江戸幕府を開く",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c17a-hirado",
+   "year": 1609,
+   "yearLabel": "1609年",
+   "headline": "オランダ、平戸に商館を開く",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17a-keicho",
+   "year": 1613,
+   "yearLabel": "1613年",
+   "headline": "伊達政宗、支倉常長をヨーロッパへ送る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17a-osaka",
+   "year": 1615,
+   "yearLabel": "1615年",
+   "headline": "大坂夏の陣、豊臣氏が滅ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c17a-nihonmachi",
+   "year": 1620,
+   "yearLabel": "17世紀前半",
+   "headline": "東南アジア各地に日本町が栄える",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c17a-shimabara",
+   "year": 1637,
+   "yearLabel": "1637年",
+   "headline": "島原・天草一揆が起こる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c17a-sakoku",
+   "year": 1639,
+   "yearLabel": "1639年",
+   "headline": "幕府、ポルトガル船の来航を禁じる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c17a-kikin",
+   "year": 1642,
+   "yearLabel": "1642年",
+   "headline": "寛永の大飢饉が広がる",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c17a-kabuki",
+   "topic": "出雲阿国のかぶき踊り",
+   "region": "japan",
+   "yearLabel": "1603年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17a-quixote",
+   "topic": "セルバンテス『ドン=キホーテ』",
+   "region": "europe",
+   "yearLabel": "1605年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17a-rubens",
+   "topic": "ルーベンス「キリスト降架」",
+   "region": "europe",
+   "yearLabel": "1612〜14年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17a-tea",
+   "topic": "茶がオランダ船でヨーロッパへ",
+   "region": "europe",
+   "yearLabel": "1610年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17a-bacon",
+   "topic": "ベーコン『ノヴム=オルガヌム』",
+   "region": "europe",
+   "yearLabel": "1620年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17a-mughalart",
+   "topic": "ムガル帝国の細密画",
+   "region": "south-asia",
+   "yearLabel": "17世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17a-toshogu",
+   "topic": "日光東照宮の建て替え",
+   "region": "japan",
+   "yearLabel": "1636年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c17a-tulip",
+   "topic": "オランダのチューリップ熱",
+   "region": "europe",
+   "yearLabel": "1636〜37年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c17a-tiangong",
+   "topic": "宋応星『天工開物』",
+   "region": "east-asia",
+   "yearLabel": "1637年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c17a-nightwatch",
+   "topic": "レンブラント「夜警」",
+   "region": "europe",
+   "yearLabel": "1642年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 190,
+   "year": 1602,
+   "dateLabel": "西暦1602年ごろの世界",
+   "top": "e-c17a-voc",
+   "regional": [
+    "e-c17a-ricci",
+    "n-c17a-jamestown"
+   ],
+   "japan": "e-c17a-edo",
+   "cm": [
+    "cm-c17a-kabuki",
+    "cm-c17a-quixote"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "オランダ東インド会社",
+    "リッチの世界地図",
+    "ジェームズタウン建設"
+   ],
+   "preview": "明日は、望遠鏡で空をのぞいた学者のニュースをお伝えします。"
+  },
+  {
+   "no": 191,
+   "year": 1609,
+   "dateLabel": "西暦1609年ごろの世界",
+   "top": "n-c17a-galileo",
+   "regional": [
+    "n-c17a-surat",
+    "e-c17a-nurhaci"
+   ],
+   "japan": "j-c17a-hirado",
+   "cm": [
+    "cm-c17a-rubens"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ガリレイ、天体を観測",
+    "英、スーラトに商館",
+    "ヌルハチが後金を建国"
+   ],
+   "preview": "明日は、オランダがジャワ島に築いた拠点をお伝えします。"
+  },
+  {
+   "no": 192,
+   "year": 1619,
+   "dateLabel": "西暦1619年ごろの世界",
+   "top": "e-c17a-batavia",
+   "regional": [
+    "e-c17a-thirty",
+    "n-c17a-plymouth"
+   ],
+   "japan": "j-c17a-keicho",
+   "cm": [
+    "cm-c17a-tea"
+   ],
+   "bulletin": "e-c17a-thirty",
+   "followUpOf": null,
+   "headlines": [
+    "バタヴィア建設",
+    "速報 ベーメンで反乱",
+    "プリマスに上陸"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 193,
+   "year": 1620,
+   "dateLabel": "西暦1620年ごろの世界",
+   "top": "n-c17a-whitemountain",
+   "regional": [
+    "n-c17a-hormuz",
+    "n-c17a-amboyna"
+   ],
+   "japan": "j-c17a-osaka",
+   "cm": [
+    "cm-c17a-bacon"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c17a-thirty",
+   "headlines": [
+    "白山の戦い",
+    "ホルムズを奪う",
+    "アンボイナ事件"
+   ],
+   "preview": "明日は、明の陝西で広がる農民の反乱をお伝えします。"
+  },
+  {
+   "no": 194,
+   "year": 1628,
+   "dateLabel": "西暦1628年ごろの世界",
+   "top": "n-c17a-peasants",
+   "regional": [
+    "n-c17a-nzinga",
+    "n-c17a-brazil"
+   ],
+   "japan": "j-c17a-nihonmachi",
+   "cm": [
+    "cm-c17a-mughalart"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "陝西で農民反乱",
+    "ンジンガが女王に",
+    "オランダ、ブラジルへ"
+   ],
+   "preview": "明日は、後金が国号を清に改めたニュースをお伝えします。"
+  },
+  {
+   "no": 195,
+   "year": 1636,
+   "dateLabel": "西暦1636年ごろの世界",
+   "top": "e-c17a-qing",
+   "regional": [
+    "n-c17a-taj",
+    "n-c17a-baghdad"
+   ],
+   "japan": "e-c17a-shimabara",
+   "cm": [
+    "cm-c17a-toshogu",
+    "cm-c17a-tulip"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "後金、国号を清に",
+    "タージ=マハル着工",
+    "オスマン、バグダード奪回"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 197,
+   "year": 1642,
+   "dateLabel": "西暦1642年ごろの世界",
+   "top": "n-c17a-purrev",
+   "regional": [
+    "e-c17a-mingfall",
+    "n-c17a-okhotsk"
+   ],
+   "japan": "e-c17a-sakoku",
+   "cm": [
+    "cm-c17a-tiangong"
+   ],
+   "bulletin": "e-c17a-mingfall",
+   "followUpOf": null,
+   "headlines": [
+    "イギリスで内戦",
+    "速報 明が滅ぶ",
+    "ロシア人、太平洋岸へ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 198,
+   "year": 1645,
+   "dateLabel": "西暦1645年ごろの世界",
+   "top": "n-c17a-queue",
+   "regional": [
+    "e-c17a-westphalia",
+    "n-c17a-malacca"
+   ],
+   "japan": "j-c17a-kikin",
+   "cm": [
+    "cm-c17a-nightwatch"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c17a-mingfall",
+   "headlines": [
+    "清、辮髪を命じる",
+    "ウェストファリア条約",
+    "オランダ、マラッカ奪取"
+   ],
+   "preview": "明日は、イギリスが定めた航海法をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "明から清へ、王朝交代",
+   "theme": "飢饉と農民反乱で明が弱り、東北の女真が清を建てて北京に入るまでを、地図と年表でたどる。",
+   "events": [
+    "n-c17a-peasants",
+    "e-c17a-nurhaci",
+    "e-c17a-qing",
+    "e-c17a-mingfall",
+    "n-c17a-queue"
+   ]
+  },
+  {
+   "title": "東インド会社とアジアの海",
+   "theme": "オランダとイギリスの東インド会社が、香辛料と拠点をめぐってアジアの海で争ったようすをまとめる。",
+   "events": [
+    "e-c17a-voc",
+    "e-c17a-batavia",
+    "n-c17a-amboyna",
+    "n-c17a-surat",
+    "n-c17a-malacca"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：スーラト商館（1612〜1613年）／ンジンガの即位（1624年ごろ）／陝西の農民反乱（1627〜1628年から）／オホーツク海到達（モスクヴィチンの隊、1639年）／辮髪令は1645年（薙髪令）／茶のヨーロッパ到来（1610年ごろ）。速報は2本：ep192の三十年戦争→ep193で白山の戦い、ep197の明の滅亡→ep198で清の辮髪令。"
+}

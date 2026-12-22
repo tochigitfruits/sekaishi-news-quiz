@@ -1,0 +1,593 @@
+{
+ "stage": "e9",
+ "events": [
+  {
+   "id": "e-e9-a",
+   "year": 2001,
+   "yearLabel": "2001年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "アメリカで同時多発テロ",
+   "place": {
+    "name": "ニューヨーク",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-b",
+   "year": 2001,
+   "yearLabel": "2001年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "アメリカなど、アフガニスタンを攻撃",
+   "place": {
+    "name": "カーブル",
+    "lat": 34.53,
+    "lon": 69.17
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-c",
+   "year": 2003,
+   "yearLabel": "2003年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "イラク戦争が始まる",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-d",
+   "year": 2008,
+   "yearLabel": "2008年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "リーマン・ブラザーズが破綻、金融危機が世界へ",
+   "place": {
+    "name": "ニューヨーク",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-e",
+   "year": 2008,
+   "yearLabel": "2008年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "ワシントンで初のG20首脳会議",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-g",
+   "year": 2015,
+   "yearLabel": "2015年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "パリ協定が採択される",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e9-h",
+   "year": 2020,
+   "yearLabel": "2020年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "WHO、新型コロナを「パンデミック」と表明",
+   "place": {
+    "name": "ジュネーヴ（WHO本部）",
+    "lat": 46.23,
+    "lon": 6.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e9-a",
+   "year": 2001,
+   "yearLabel": "2001年",
+   "region": "central-asia",
+   "field": "宗教",
+   "headline": "アフガニスタンでバーミヤンの大仏が破壊",
+   "place": {
+    "name": "バーミヤン",
+    "lat": 34.83,
+    "lon": 67.83
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-b",
+   "year": 2001,
+   "yearLabel": "2001年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "中国が世界貿易機関（WTO）に加盟",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-c",
+   "year": 2002,
+   "yearLabel": "2002年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ユーロの紙幣と硬貨が流通を開始",
+   "place": {
+    "name": "フランクフルト",
+    "lat": 50.11,
+    "lon": 8.68
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-d",
+   "year": 2002,
+   "yearLabel": "2002年",
+   "region": "africa",
+   "field": "政治",
+   "headline": "アフリカ連合（AU）が発足",
+   "place": {
+    "name": "ダーバン",
+    "lat": -29.86,
+    "lon": 31.02
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-e",
+   "year": 2003,
+   "yearLabel": "2003年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "新型肺炎SARSが流行",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-f",
+   "year": 2004,
+   "yearLabel": "2004年",
+   "region": "southeast-asia",
+   "field": "社会",
+   "headline": "スマトラ島沖地震、インド洋に大津波",
+   "place": {
+    "name": "バンダ=アチェ",
+    "lat": 5.55,
+    "lon": 95.32
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-g",
+   "year": 2008,
+   "yearLabel": "2008年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "北京オリンピックが開幕",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-h",
+   "year": 2008,
+   "yearLabel": "2008年",
+   "region": "south-asia",
+   "field": "科学技術",
+   "headline": "インド、月探査機チャンドラヤーン1号を打ち上げ",
+   "place": {
+    "name": "シュリーハリコータ",
+    "lat": 13.72,
+    "lon": 80.23
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-i",
+   "year": 2010,
+   "yearLabel": "2010年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ギリシアの財政危機、ユーロ圏に波及",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-j",
+   "year": 2011,
+   "yearLabel": "2011年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "チュニジアから「アラブの春」が広がる",
+   "place": {
+    "name": "チュニス",
+    "lat": 36.81,
+    "lon": 10.18
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-k",
+   "year": 2013,
+   "yearLabel": "2013年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "中国が「一帯一路」構想を提唱",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-l",
+   "year": 2015,
+   "yearLabel": "2015年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "国連が持続可能な開発目標（SDGs）を採択",
+   "place": {
+    "name": "ニューヨーク（国連本部）",
+    "lat": 40.75,
+    "lon": -73.97
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-m",
+   "year": 2021,
+   "yearLabel": "2021年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "ジェイムズ=ウェッブ宇宙望遠鏡を打ち上げ",
+   "place": {
+    "name": "クールー（フランス領ギアナ）",
+    "lat": 5.16,
+    "lon": -52.65
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e9-n",
+   "year": 2023,
+   "yearLabel": "2023年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "インドの人口が世界一に（国連推計）",
+   "place": {
+    "name": "ニューデリー",
+    "lat": 28.61,
+    "lon": 77.21
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e9-a",
+   "year": 2001,
+   "yearLabel": "2001年",
+   "headline": "中央省庁が1府12省庁に再編",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e9-b",
+   "year": 2002,
+   "yearLabel": "2002年",
+   "headline": "サッカーW杯を日本と韓国が共同開催",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e9-c",
+   "year": 2005,
+   "yearLabel": "2005年",
+   "headline": "愛知で万博「愛・地球博」",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e9-d",
+   "year": 2008,
+   "yearLabel": "2008年ごろ",
+   "headline": "日本の総人口がピークに",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e9-f",
+   "year": 2011,
+   "yearLabel": "2011年",
+   "headline": "東日本大震災",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e9-e",
+   "year": 2013,
+   "yearLabel": "2013年",
+   "headline": "「和食」がユネスコ無形文化遺産に",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e9-f",
+   "year": 2021,
+   "yearLabel": "2021年",
+   "headline": "1年延期の東京オリンピック・パラリンピック",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e9-a",
+   "topic": "だれでも書き加えられるネット百科事典の誕生",
+   "region": "americas",
+   "yearLabel": "2001年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e9-b",
+   "topic": "カメラ付き携帯電話の普及",
+   "region": "japan",
+   "yearLabel": "2000年代初め",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e9-c",
+   "topic": "SNS（交流サイト）が広まる",
+   "region": "americas",
+   "yearLabel": "2000年代半ば",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e9-d",
+   "topic": "スマートフォンの普及が始まる",
+   "region": "americas",
+   "yearLabel": "2007年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e9-e",
+   "topic": "ドバイに高さ828mの超高層ビルが完成",
+   "region": "west-asia",
+   "yearLabel": "2010年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e9-f",
+   "topic": "東京スカイツリーが開業",
+   "region": "japan",
+   "yearLabel": "2012年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e9-g",
+   "topic": "オンライン会議と在宅勤務が広まる",
+   "region": "japan",
+   "yearLabel": "2020年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e9-h",
+   "topic": "文章や画像をつくる生成AIが話題に",
+   "region": "americas",
+   "yearLabel": "2020年代",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 358,
+   "year": 2001,
+   "dateLabel": "西暦2001年ごろの世界",
+   "top": "n-e9-b",
+   "regional": [
+    "e-e9-a",
+    "n-e9-a"
+   ],
+   "japan": "j-e9-a",
+   "cm": [
+    "cm-e9-a"
+   ],
+   "bulletin": "e-e9-a",
+   "followUpOf": null,
+   "headlines": [
+    "中国がWTOに加盟",
+    "アメリカで同時多発テロ",
+    "バーミヤンの大仏が破壊"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 359,
+   "year": 2001,
+   "dateLabel": "西暦2001年ごろの世界",
+   "top": "e-e9-b",
+   "regional": [
+    "n-e9-c",
+    "n-e9-d"
+   ],
+   "japan": "j-e9-b",
+   "cm": [
+    "cm-e9-b"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e9-a",
+   "headlines": [
+    "米などがアフガニスタン攻撃",
+    "ユーロ紙幣・硬貨が流通",
+    "アフリカ連合が発足"
+   ],
+   "preview": "明日は、イラクで始まった戦争をお伝えします。"
+  },
+  {
+   "no": 360,
+   "year": 2003,
+   "dateLabel": "西暦2003年ごろの世界",
+   "top": "e-e9-c",
+   "regional": [
+    "n-e9-e",
+    "n-e9-f"
+   ],
+   "japan": "j-e9-c",
+   "cm": [
+    "cm-e9-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "イラク戦争が始まる",
+    "新型肺炎SARSが流行",
+    "インド洋で大津波"
+   ],
+   "preview": "明日は、北京オリンピックの開幕をお伝えします。"
+  },
+  {
+   "no": 361,
+   "year": 2008,
+   "dateLabel": "西暦2008年ごろの世界",
+   "top": "n-e9-g",
+   "regional": [
+    "e-e9-d",
+    "n-e9-h"
+   ],
+   "japan": "j-e9-d",
+   "cm": [
+    "cm-e9-d"
+   ],
+   "bulletin": "e-e9-d",
+   "followUpOf": null,
+   "headlines": [
+    "北京オリンピックが開幕",
+    "米大手投資銀行が破綻",
+    "インドが月探査機打ち上げ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 362,
+   "year": 2008,
+   "dateLabel": "西暦2008年ごろの世界",
+   "top": "e-e9-e",
+   "regional": [
+    "n-e9-i",
+    "n-e9-j"
+   ],
+   "japan": "e-e9-f",
+   "cm": [
+    "cm-e9-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e9-d",
+   "headlines": [
+    "初のG20首脳会議",
+    "ギリシアで財政危機",
+    "「アラブの春」が広がる"
+   ],
+   "preview": "明日は、中国が打ち出した「一帯一路」の構想をお伝えします。"
+  },
+  {
+   "no": 363,
+   "year": 2013,
+   "dateLabel": "西暦2013年ごろの世界",
+   "top": "n-e9-k",
+   "regional": [
+    "e-e9-g",
+    "n-e9-l"
+   ],
+   "japan": "j-e9-e",
+   "cm": [
+    "cm-e9-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "中国が一帯一路を提唱",
+    "パリ協定が採択",
+    "国連がSDGsを採択"
+   ],
+   "preview": "明日は特集です。次の通常回では、世界に広がった新しい感染症をお伝えします。"
+  },
+  {
+   "no": 365,
+   "year": 2020,
+   "dateLabel": "西暦2020年ごろの世界",
+   "top": "e-e9-h",
+   "regional": [
+    "n-e9-m",
+    "n-e9-n"
+   ],
+   "japan": "j-e9-f",
+   "cm": [
+    "cm-e9-g",
+    "cm-e9-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "WHOがパンデミック表明",
+    "新しい宇宙望遠鏡を打ち上げ",
+    "インドが人口で世界一に"
+   ],
+   "preview": "1年間の放送は今回が最終回です。これまでの回は、いつでも見返すことができます。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "感染症と人類：SARSから新型コロナへ",
+   "theme": "SARSと新型コロナウイルス感染症の流行を軸に、交通の発達で病気が広がる速さが変わったことと、国際協力のしくみ（WHOなど）",
+   "events": [
+    "n-e9-e",
+    "e-e9-h"
+   ]
+  },
+  {
+   "title": "地球規模の課題と国際協力",
+   "theme": "温暖化対策のパリ協定、SDGs、大災害や金融危機への対応など、一国では解決できない課題に国々がどう取り組んできたか",
+   "events": [
+    "e-e9-g",
+    "n-e9-l",
+    "n-e9-f",
+    "e-e9-e"
+   ]
+  }
+ ],
+ "notes": "中立の方針：現在も続く紛争（2014年以降のウクライナ情勢、シリア内戦、2023年以降のパレスチナ情勢など）と存命の政治家の評価は扱わない。アラブの春は2010年12月のチュニジアから始まり2011年に広がった事実のみ、一帯一路は2013年に提唱された構想であることのみを書く。確認が必要な点：バーミヤン大仏の破壊は2001年3月。中国のWTO加盟は2001年12月。ユーロの紙幣・硬貨の流通開始は2002年1月（通貨としての導入は1999年）。AU発足は2002年7月（ダーバン）。SARSは2002年11月に広東省で発生、2003年に世界的に広がり同年7月に終息宣言。インド洋大津波は2004年12月26日。チャンドラヤーン1号は2008年10月。ギリシア危機は2009年10月の財政赤字の公表から2010年に表面化。SDGsは2015年9月採択。ジェイムズ=ウェッブ宇宙望遠鏡は2021年12月25日打ち上げ。インドの人口は国連の推計で2023年に中国を上回ったとされる（推計値であり時点は資料で確認）。日本の総人口は2008年ごろがピークとされる（資料により年の扱いが異なる）。第365回は全体の最終回なので、予告の代わりに最終回のあいさつにした。"
+}

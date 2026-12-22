@@ -1,0 +1,40 @@
+{
+ "note": "番組全体で使う絵のプロンプト。歴史上の人物・場面・美術作品は描かせない。",
+ "prompts": [
+  {
+   "id": "base-logo",
+   "use": "番組ロゴ（今はSVGで代用）",
+   "prompt": "Flat vector logo mark for a calm daily world-history news program: an antique desk globe on a stand with a single red band across its equator, deep green (#1e4a38) on pale green (#d6e9d0) background, no text, no gradients, no gloss, simple geometric shapes, centered, square."
+  },
+  {
+   "id": "base-studio",
+   "use": "スタジオ背景（今は色面で代用）",
+   "prompt": "Quiet modern news studio background with no people, soft pale green and deep green panels, a large blank wall screen, warm wooden desk edge at bottom, even soft lighting, photographic, 16:9, no logos, no text, no flags."
+  },
+  {
+   "id": "base-opening",
+   "use": "オープニングの背景",
+   "prompt": "Abstract animated-style still: a faint world map grid in deep green lines on pale green paper texture, a thin red horizontal band across the lower third, minimal, no text, 16:9."
+  },
+  {
+   "id": "base-cm-ancient",
+   "use": "古代のCMの雰囲気",
+   "prompt": "Close-up texture of sun-dried clay and reed stylus marks without legible signs, warm afternoon light, shallow depth of field, no people, no artifacts, 16:9."
+  },
+  {
+   "id": "base-cm-medieval",
+   "use": "中世のCMの雰囲気",
+   "prompt": "Soft-focus textures of handmade paper, silk thread and candle light on a wooden table, warm tones, no people, no artworks, no text, 16:9."
+  },
+  {
+   "id": "base-cm-early-modern",
+   "use": "近世のCMの雰囲気",
+   "prompt": "Still life of a brass navigation compass, rolled blank parchment and silver coins without designs on dark wood, warm side light, no people, no text, 16:9."
+  },
+  {
+   "id": "base-cm-modern",
+   "use": "近代・現代のCMの雰囲気",
+   "prompt": "Soft-focus still life of a vintage radio dial, telegraph key and a blank newspaper sheet, muted green tones, no people, no readable text, 16:9."
+  }
+ ]
+}

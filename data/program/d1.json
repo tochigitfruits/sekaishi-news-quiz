@@ -1,0 +1,675 @@
+{
+ "stage": "d1",
+ "events": [
+  {
+   "id": "n-d1-a",
+   "year": 1815,
+   "yearLabel": "1815年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ウィーン議定書調印、ウィーン体制へ",
+   "place": {
+    "name": "ウィーン",
+    "lat": 48.21,
+    "lon": 16.37
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-singapore",
+   "year": 1819,
+   "yearLabel": "1819年",
+   "region": "southeast-asia",
+   "field": "交易",
+   "headline": "ラッフルズ、シンガポールに商館",
+   "place": {
+    "name": "シンガポール",
+    "lat": 1.29,
+    "lon": 103.85
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d1-greece",
+   "year": 1821,
+   "yearLabel": "1821年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "ギリシア独立戦争が始まる",
+   "place": {
+    "name": "ペロポネソス半島",
+    "lat": 37.5,
+    "lon": 22.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d1-b",
+   "year": 1822,
+   "yearLabel": "1822年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "ブラジル、ポルトガルから独立",
+   "place": {
+    "name": "リオデジャネイロ",
+    "lat": -22.91,
+    "lon": -43.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-monroe",
+   "year": 1823,
+   "yearLabel": "1823年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "モンロー教書が出される",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d1-c",
+   "year": 1825,
+   "yearLabel": "1825年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "イギリスで蒸気機関車の鉄道が開業",
+   "place": {
+    "name": "ストックトン",
+    "lat": 54.57,
+    "lon": -1.32
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-d",
+   "year": 1825,
+   "yearLabel": "1825年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "エリー運河が開通、五大湖と大西洋結ぶ",
+   "place": {
+    "name": "オールバニ",
+    "lat": 42.65,
+    "lon": -73.75
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-e",
+   "year": 1829,
+   "yearLabel": "1829年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "インド総督ベンティンク、サティーを禁止",
+   "place": {
+    "name": "カルカッタ",
+    "lat": 22.57,
+    "lon": 88.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-july",
+   "year": 1830,
+   "yearLabel": "1830年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリで七月革命",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d1-f",
+   "year": 1830,
+   "yearLabel": "1830年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "フランス、アルジェリアに出兵",
+   "place": {
+    "name": "アルジェ",
+    "lat": 36.75,
+    "lon": 3.06
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-g",
+   "year": 1830,
+   "yearLabel": "1830年",
+   "region": "southeast-asia",
+   "field": "経済",
+   "headline": "オランダ、ジャワで強制栽培制度を開始",
+   "place": {
+    "name": "バタヴィア",
+    "lat": -6.2,
+    "lon": 106.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-h",
+   "year": 1830,
+   "yearLabel": "1830年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アメリカ、先住民強制移住法を制定",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-reform",
+   "year": 1832,
+   "yearLabel": "1832年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "イギリスで第1回選挙法改正",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.5,
+    "lon": -0.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d1-zollverein",
+   "year": 1834,
+   "yearLabel": "1834年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ドイツ関税同盟が発足",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d1-i",
+   "year": 1834,
+   "yearLabel": "1834年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "東インド会社の対中国貿易独占が終わる",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-j",
+   "year": 1835,
+   "yearLabel": "1835年ごろ〜",
+   "region": "africa",
+   "field": "社会",
+   "headline": "ブール人、ケープから内陸へ大移動",
+   "place": {
+    "name": "グラーフ・ライネ",
+    "lat": -32.25,
+    "lon": 24.53
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-k",
+   "year": 1838,
+   "yearLabel": "1838〜1842年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "第1次アフガン戦争が始まる",
+   "place": {
+    "name": "カーブル",
+    "lat": 34.53,
+    "lon": 69.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-l",
+   "year": 1839,
+   "yearLabel": "1839年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "林則徐、広州でアヘンを没収・廃棄",
+   "place": {
+    "name": "虎門",
+    "lat": 22.8,
+    "lon": 113.67
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-m",
+   "year": 1839,
+   "yearLabel": "1839年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "オスマン帝国、ギュルハネ勅令で改革へ",
+   "place": {
+    "name": "イスタンブル",
+    "lat": 41.01,
+    "lon": 28.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-opium",
+   "year": 1840,
+   "yearLabel": "1840年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "アヘン戦争が始まる",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d1-nanjing",
+   "year": 1842,
+   "yearLabel": "1842年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "南京条約、清が5港を開く",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d1-n",
+   "year": 1844,
+   "yearLabel": "1844年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "モールス、電信で遠くへ文字を送る",
+   "place": {
+    "name": "ワシントン〜ボルティモア",
+    "lat": 39.1,
+    "lon": -76.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d1-o",
+   "year": 1844,
+   "yearLabel": "1844年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "イランでバーブが新しい教えを説く",
+   "place": {
+    "name": "シーラーズ",
+    "lat": 29.61,
+    "lon": 52.53
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-cornlaw",
+   "year": 1846,
+   "yearLabel": "1846年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "イギリス、穀物法を廃止",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.5,
+    "lon": -0.13
+   },
+   "status": "確認済み"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-d1-a",
+   "year": 1821,
+   "yearLabel": "1821年",
+   "headline": "伊能忠敬の測量による日本全図が完成",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d1-b",
+   "year": 1823,
+   "yearLabel": "1823年",
+   "headline": "シーボルトが長崎に来る",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-uchiharai",
+   "year": 1825,
+   "yearLabel": "1825年",
+   "headline": "幕府、異国船打払令を出す",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d1-c",
+   "year": 1830,
+   "yearLabel": "1830年",
+   "headline": "おかげ参りが大流行",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d1-d",
+   "year": 1833,
+   "yearLabel": "1833〜1837年ごろ",
+   "headline": "天保の飢饉が広がる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d1-e",
+   "year": 1837,
+   "yearLabel": "1837年",
+   "headline": "大坂で大塩平八郎の乱",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d1-f",
+   "year": 1839,
+   "yearLabel": "1839年",
+   "headline": "蛮社の獄、渡辺崋山らを処罰",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d1-shinsui",
+   "year": 1842,
+   "yearLabel": "1842年",
+   "headline": "幕府、天保の薪水給与令を出す",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d1-a",
+   "topic": "グリム兄弟『子どもと家庭のための昔話集』",
+   "region": "europe",
+   "yearLabel": "1812〜1815年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d1-b",
+   "topic": "ベートーヴェン「交響曲第9番」初演",
+   "region": "europe",
+   "yearLabel": "1824年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d1-c",
+   "topic": "スティーヴンソン父子の蒸気機関車「ロケット号」",
+   "region": "europe",
+   "yearLabel": "1829年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d1-d",
+   "topic": "ドラクロワ「民衆を導く自由の女神」",
+   "region": "europe",
+   "yearLabel": "1830年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d1-e",
+   "topic": "葛飾北斎「冨嶽三十六景」",
+   "region": "japan",
+   "yearLabel": "1831年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d1-f",
+   "topic": "ショパンの練習曲「革命」",
+   "region": "europe",
+   "yearLabel": "1831年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d1-g",
+   "topic": "ディケンズ『オリヴァー・トゥイスト』",
+   "region": "europe",
+   "yearLabel": "1837〜1839年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-d1-h",
+   "topic": "ダゲールの写真術（ダゲレオタイプ）",
+   "region": "europe",
+   "yearLabel": "1839年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d1-i",
+   "topic": "エーテル麻酔を使った手術の公開",
+   "region": "americas",
+   "yearLabel": "1846年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 234,
+   "year": 1819,
+   "dateLabel": "西暦1819年ごろの世界",
+   "top": "n-d1-a",
+   "regional": [
+    "e-d1-singapore",
+    "n-d1-b"
+   ],
+   "japan": "j-d1-a",
+   "cm": [
+    "cm-d1-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ウィーン体制が始まる",
+    "シンガポールに英商館",
+    "ブラジルが独立"
+   ],
+   "preview": "明日はギリシアの独立戦争をお伝えします。"
+  },
+  {
+   "no": 235,
+   "year": 1823,
+   "dateLabel": "西暦1823年ごろの世界",
+   "top": "e-d1-greece",
+   "regional": [
+    "e-d1-monroe",
+    "n-d1-e"
+   ],
+   "japan": "j-d1-b",
+   "cm": [
+    "cm-d1-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ギリシア独立戦争",
+    "モンロー教書",
+    "インドでサティー禁止"
+   ],
+   "preview": "明日はイギリスで開業した蒸気機関車の鉄道をお伝えします。"
+  },
+  {
+   "no": 236,
+   "year": 1826,
+   "dateLabel": "西暦1826年ごろの世界",
+   "top": "n-d1-c",
+   "regional": [
+    "n-d1-d",
+    "n-d1-g"
+   ],
+   "japan": "e-d1-uchiharai",
+   "cm": [
+    "cm-d1-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "蒸気機関車の鉄道が開業",
+    "エリー運河が開通",
+    "ジャワで強制栽培"
+   ],
+   "preview": "明日はパリの七月革命をお伝えします。"
+  },
+  {
+   "no": 237,
+   "year": 1830,
+   "dateLabel": "西暦1830年ごろの世界",
+   "top": "e-d1-july",
+   "regional": [
+    "n-d1-f",
+    "n-d1-h"
+   ],
+   "japan": "j-d1-c",
+   "cm": [
+    "cm-d1-d",
+    "cm-d1-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "パリで七月革命",
+    "仏、アルジェリアに出兵",
+    "米、先住民強制移住法"
+   ],
+   "preview": "明日はイギリスの選挙法改正をお伝えします。"
+  },
+  {
+   "no": 239,
+   "year": 1833,
+   "dateLabel": "西暦1833年ごろの世界",
+   "top": "e-d1-reform",
+   "regional": [
+    "n-d1-i",
+    "n-d1-j"
+   ],
+   "japan": "j-d1-d",
+   "cm": [
+    "cm-d1-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "英で第1回選挙法改正",
+    "東インド会社の独占終了",
+    "ブール人の大移動"
+   ],
+   "preview": "明日はドイツ関税同盟の発足をお伝えします。"
+  },
+  {
+   "no": 240,
+   "year": 1836,
+   "dateLabel": "西暦1836年ごろの世界",
+   "top": "e-d1-zollverein",
+   "regional": [
+    "n-d1-k",
+    "n-d1-l"
+   ],
+   "japan": "j-d1-e",
+   "cm": [
+    "cm-d1-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ドイツ関税同盟が発足",
+    "第1次アフガン戦争",
+    "林則徐、アヘン没収"
+   ],
+   "preview": "明日はオスマン帝国の改革、タンジマートをお伝えします。"
+  },
+  {
+   "no": 241,
+   "year": 1840,
+   "dateLabel": "西暦1840年ごろの世界",
+   "top": "n-d1-m",
+   "regional": [
+    "e-d1-opium",
+    "n-d1-n"
+   ],
+   "japan": "j-d1-f",
+   "cm": [
+    "cm-d1-h"
+   ],
+   "bulletin": "e-d1-opium",
+   "followUpOf": null,
+   "headlines": [
+    "オスマン帝国が改革へ",
+    "速報 アヘン戦争始まる",
+    "モールスの電信"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 242,
+   "year": 1843,
+   "dateLabel": "西暦1843年ごろの世界",
+   "top": "e-d1-nanjing",
+   "regional": [
+    "n-d1-o",
+    "e-d1-cornlaw"
+   ],
+   "japan": "e-d1-shinsui",
+   "cm": [
+    "cm-d1-i"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d1-opium",
+   "headlines": [
+    "南京条約、清が5港開く",
+    "イランでバーブの教え",
+    "英、穀物法を廃止"
+   ],
+   "preview": "明日からは1848年の革命と、太平天国の時代をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "茶とアヘンと銀の三角貿易",
+   "theme": "交易：茶の輸入で流れ出た銀を取り戻そうとしたイギリスのインド産アヘン輸出と、清の銀流出・アヘン戦争への流れ",
+   "events": [
+    "e-d1-singapore",
+    "n-d1-i",
+    "n-d1-l",
+    "e-d1-opium",
+    "e-d1-nanjing"
+   ]
+  },
+  {
+   "title": "鉄道・運河・電信、縮まる距離",
+   "theme": "科学技術と交通：蒸気鉄道、運河、電信が人と物と情報の動きを速めた",
+   "events": [
+    "n-d1-c",
+    "n-d1-d",
+    "n-d1-n",
+    "e-d1-zollverein"
+   ]
+  }
+ ],
+ "notes": "アルジェリアは regions.json の区分（西アジア・北アフリカ）に従い west-asia とした。n-d1-j（ブール人の大移動）は1835年ごろから1840年代にかけての動きで、始まりの年は資料で幅がある。n-d1-k（第1次アフガン戦争）はイギリスの宣戦の表明が1838年、侵攻が1839年。n-d1-i は1833年の特許状法で決まり、1834年に独占が終わった。n-d1-n は1844年のワシントン〜ボルティモア間の公開通信。cm-d1-a は1812〜1815年刊でステージ開始年をまたぐ。ep241 のモールス（1844年）は回の代表年より少し後。"
+}

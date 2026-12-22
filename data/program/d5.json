@@ -1,0 +1,681 @@
+{
+ "stage": "d5",
+ "events": [
+  {
+   "id": "n-d5-a",
+   "year": 1890,
+   "yearLabel": "1890年",
+   "region": "americas",
+   "field": "社会",
+   "headline": "米国勢調査、フロンティアの消滅を示す",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-b",
+   "year": 1891,
+   "yearLabel": "1891年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "教皇レオ13世、回勅で労働問題を論じる",
+   "place": {
+    "name": "ローマ（ヴァチカン）",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-c",
+   "year": 1891,
+   "yearLabel": "1891〜1892年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "イランでタバコ・ボイコット運動",
+   "place": {
+    "name": "テヘラン",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-d",
+   "year": 1891,
+   "yearLabel": "1891年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "ロシア、シベリア鉄道の建設を始める",
+   "place": {
+    "name": "ウラジオストク",
+    "lat": 43.12,
+    "lon": 131.9
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-a",
+   "year": 1894,
+   "yearLabel": "1894年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "朝鮮で甲午農民戦争が起きる",
+   "place": {
+    "name": "全州",
+    "lat": 35.82,
+    "lon": 127.15
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-e",
+   "year": 1894,
+   "yearLabel": "1894年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "フランスでドレフュス事件",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-c",
+   "year": 1895,
+   "yearLabel": "1895年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "三国干渉、日本は遼東半島を返す",
+   "place": {
+    "name": "遼東半島（旅順）",
+    "lat": 38.81,
+    "lon": 121.26
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-f",
+   "year": 1895,
+   "yearLabel": "1895年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "レントゲン、X線を発見",
+   "place": {
+    "name": "ヴュルツブルク",
+    "lat": 49.79,
+    "lon": 9.95
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-d",
+   "year": 1896,
+   "yearLabel": "1896年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "アドワの戦い、エチオピアが独立を守る",
+   "place": {
+    "name": "アドワ",
+    "lat": 14.16,
+    "lon": 38.9
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-g",
+   "year": 1896,
+   "yearLabel": "1896年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "ボンベイでペストが流行",
+   "place": {
+    "name": "ボンベイ",
+    "lat": 18.94,
+    "lon": 72.84
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-h",
+   "year": 1896,
+   "yearLabel": "1896年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "フィリピン革命が始まる",
+   "place": {
+    "name": "マニラ",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-i",
+   "year": 1896,
+   "yearLabel": "1896年",
+   "region": "europe",
+   "field": "文化",
+   "headline": "アテネで第1回近代オリンピック",
+   "place": {
+    "name": "アテネ",
+    "lat": 37.98,
+    "lon": 23.73
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-e",
+   "year": 1898,
+   "yearLabel": "1898年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "列強、清の港湾を次々に租借",
+   "place": {
+    "name": "膠州湾",
+    "lat": 36.07,
+    "lon": 120.38
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d5-f",
+   "year": 1898,
+   "yearLabel": "1898年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "戊戌の変法、約100日で挫折",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d5-g",
+   "year": 1898,
+   "yearLabel": "1898年",
+   "region": "americas",
+   "field": "戦争",
+   "headline": "米西戦争、アメリカがスペインに勝つ",
+   "place": {
+    "name": "ハバナ",
+    "lat": 23.11,
+    "lon": -82.37
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-j",
+   "year": 1898,
+   "yearLabel": "1898年",
+   "region": "africa",
+   "field": "政治",
+   "headline": "ファショダ事件、英仏がスーダンで対立",
+   "place": {
+    "name": "ファショダ",
+    "lat": 9.88,
+    "lon": 32.12
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-h",
+   "year": 1899,
+   "yearLabel": "1899年",
+   "region": "americas",
+   "field": "交易",
+   "headline": "アメリカ、門戸開放を各国に求める",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d5-i",
+   "year": 1899,
+   "yearLabel": "1899〜1902年",
+   "region": "africa",
+   "field": "戦争",
+   "headline": "南アフリカ戦争が始まる",
+   "place": {
+    "name": "プレトリア",
+    "lat": -25.75,
+    "lon": 28.19
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-k",
+   "year": 1899,
+   "yearLabel": "1899年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "ドイツ、バグダード鉄道の敷設権を得る",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-l",
+   "year": 1899,
+   "yearLabel": "1899〜1902年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "フィリピン＝アメリカ戦争が始まる",
+   "place": {
+    "name": "マニラ",
+    "lat": 14.6,
+    "lon": 120.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-j",
+   "year": 1900,
+   "yearLabel": "1900〜1901年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "義和団事件、8か国の軍が北京を占領",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-d5-m",
+   "year": 1901,
+   "yearLabel": "1901年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "北京議定書、清が賠償と駐兵を認める",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-n",
+   "year": 1901,
+   "yearLabel": "1901年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "イラン、英国人に石油の採掘権",
+   "place": {
+    "name": "テヘラン",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-d5-o",
+   "year": 1904,
+   "yearLabel": "1904年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "英仏協商が結ばれる",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.5,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-d5-a",
+   "year": 1890,
+   "yearLabel": "1890年",
+   "headline": "第1回帝国議会が開かれる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d5-b",
+   "year": 1894,
+   "yearLabel": "1894年",
+   "headline": "日英通商航海条約、領事裁判権を撤廃",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-b",
+   "year": 1895,
+   "yearLabel": "1894〜1895年",
+   "headline": "日清戦争、下関条約で講和",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-d5-c",
+   "year": 1896,
+   "yearLabel": "1896年",
+   "headline": "明治三陸地震の大津波",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d5-d",
+   "year": 1897,
+   "yearLabel": "1897年",
+   "headline": "日本が金本位制を採用",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-d5-e",
+   "year": 1900,
+   "yearLabel": "1900年",
+   "headline": "津田梅子、女子英学塾を開く",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-d5-k",
+   "year": 1902,
+   "yearLabel": "1902年",
+   "headline": "日英同盟が結ばれる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "e-d5-l",
+   "year": 1904,
+   "yearLabel": "1904〜1905年",
+   "headline": "日露戦争が始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-d5-a",
+   "topic": "チャイコフスキーのバレエ「くるみ割り人形」",
+   "region": "europe",
+   "yearLabel": "1892年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-b",
+   "topic": "ドヴォルザーク「交響曲第9番（新世界より）」",
+   "region": "americas",
+   "yearLabel": "1893年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-c",
+   "topic": "ムンク「叫び」",
+   "region": "europe",
+   "yearLabel": "1893年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-d",
+   "topic": "リュミエール兄弟のシネマトグラフ",
+   "region": "europe",
+   "yearLabel": "1895年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d5-e",
+   "topic": "プッチーニの歌劇「ラ・ボエーム」",
+   "region": "europe",
+   "yearLabel": "1896年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-f",
+   "topic": "ゴーギャン「我々はどこから来たのか　我々は何者か　我々はどこへ行くのか」",
+   "region": "europe",
+   "yearLabel": "1897〜1898年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-g",
+   "topic": "解熱鎮痛薬アスピリン",
+   "region": "europe",
+   "yearLabel": "1899年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d5-h",
+   "topic": "パリ万博とアール・ヌーヴォー（ミュシャのポスター）",
+   "region": "europe",
+   "yearLabel": "1900年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-d5-i",
+   "topic": "ライト兄弟の飛行機「フライヤー号」",
+   "region": "americas",
+   "yearLabel": "1903年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-d5-j",
+   "topic": "チェーホフ『桜の園』",
+   "region": "europe",
+   "yearLabel": "1904年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 270,
+   "year": 1890,
+   "dateLabel": "西暦1890年ごろの世界",
+   "top": "n-d5-a",
+   "regional": [
+    "n-d5-b",
+    "n-d5-d"
+   ],
+   "japan": "j-d5-a",
+   "cm": [
+    "cm-d5-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "米でフロンティア消滅",
+    "教皇が労働問題で回勅",
+    "シベリア鉄道の建設開始"
+   ],
+   "preview": "明日はフランスのドレフュス事件をお伝えします。"
+  },
+  {
+   "no": 271,
+   "year": 1894,
+   "dateLabel": "西暦1894年ごろの世界",
+   "top": "n-d5-e",
+   "regional": [
+    "e-d5-a",
+    "n-d5-c"
+   ],
+   "japan": "j-d5-b",
+   "cm": [
+    "cm-d5-b",
+    "cm-d5-c"
+   ],
+   "bulletin": "e-d5-a",
+   "followUpOf": null,
+   "headlines": [
+    "ドレフュス事件",
+    "速報 朝鮮で農民が蜂起",
+    "イランでタバコ・ボイコット"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 272,
+   "year": 1895,
+   "dateLabel": "西暦1895年ごろの世界",
+   "top": "e-d5-c",
+   "regional": [
+    "n-d5-f",
+    "e-d5-d"
+   ],
+   "japan": "e-d5-b",
+   "cm": [
+    "cm-d5-d"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d5-a",
+   "headlines": [
+    "三国干渉、遼東半島返還",
+    "レントゲンがX線発見",
+    "アドワの戦い"
+   ],
+   "preview": "明日はアテネの近代オリンピックをお伝えします。"
+  },
+  {
+   "no": 274,
+   "year": 1896,
+   "dateLabel": "西暦1896年ごろの世界",
+   "top": "n-d5-i",
+   "regional": [
+    "n-d5-g",
+    "n-d5-h"
+   ],
+   "japan": "j-d5-c",
+   "cm": [
+    "cm-d5-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "第1回近代オリンピック",
+    "ボンベイでペスト流行",
+    "フィリピン革命始まる"
+   ],
+   "preview": "明日は列強による清の港の租借をお伝えします。"
+  },
+  {
+   "no": 275,
+   "year": 1898,
+   "dateLabel": "西暦1898年ごろの世界",
+   "top": "e-d5-e",
+   "regional": [
+    "e-d5-g",
+    "n-d5-j"
+   ],
+   "japan": "j-d5-d",
+   "cm": [
+    "cm-d5-f"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "列強が清の港を租借",
+    "米西戦争",
+    "ファショダ事件"
+   ],
+   "preview": "明日はフィリピンでのアメリカとの戦争をお伝えします。"
+  },
+  {
+   "no": 276,
+   "year": 1899,
+   "dateLabel": "西暦1899年ごろの世界",
+   "top": "n-d5-l",
+   "regional": [
+    "e-d5-f",
+    "n-d5-k"
+   ],
+   "japan": "j-d5-e",
+   "cm": [
+    "cm-d5-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "フィリピン＝アメリカ戦争",
+    "戊戌の変法が挫折",
+    "バグダード鉄道の敷設権"
+   ],
+   "preview": "明日はアメリカの門戸開放の呼びかけをお伝えします。"
+  },
+  {
+   "no": 277,
+   "year": 1900,
+   "dateLabel": "西暦1900年ごろの世界",
+   "top": "e-d5-h",
+   "regional": [
+    "e-d5-i",
+    "e-d5-j"
+   ],
+   "japan": "e-d5-k",
+   "cm": [
+    "cm-d5-h"
+   ],
+   "bulletin": "e-d5-j",
+   "followUpOf": null,
+   "headlines": [
+    "米国が門戸開放を要求",
+    "南アフリカ戦争",
+    "速報 義和団が北京へ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 278,
+   "year": 1902,
+   "dateLabel": "西暦1902年ごろの世界",
+   "top": "n-d5-m",
+   "regional": [
+    "n-d5-n",
+    "n-d5-o"
+   ],
+   "japan": "e-d5-l",
+   "cm": [
+    "cm-d5-i",
+    "cm-d5-j"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-d5-j",
+   "headlines": [
+    "北京議定書を結ぶ",
+    "イランの石油採掘権",
+    "英仏協商"
+   ],
+   "preview": "明日からは日露戦争の後のアジアをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "列強の中国分割",
+   "theme": "大事件：日清戦争の後、租借・勢力範囲の設定・義和団事件・北京議定書と進んだ清への圧力",
+   "events": [
+    "e-d5-c",
+    "e-d5-e",
+    "e-d5-f",
+    "e-d5-h",
+    "e-d5-j",
+    "n-d5-m"
+   ]
+  },
+  {
+   "title": "ペスト、再び世界へ",
+   "theme": "疫病：香港・インドに広がった第3次の流行と、細菌学による原因の解明",
+   "events": [
+    "n-d5-g"
+   ]
+  }
+ ],
+ "notes": "甲午農民戦争の速報は、次回の三国干渉（日清戦争後の展開）を続報にする。日清戦争そのものは「そのころ日本では」（e-d5-b）で扱う。n-d5-a は1890年の国勢調査の結果をもとに国勢調査局がフロンティアの消滅を述べたもので、発表を1891年とする書き方もある。n-d5-k の敷設権は1899年に仮の取り決め、1903年に正式な協定。n-d5-g のペストは1894年に香港で流行し、1896年にボンベイへ広がった。北里柴三郎とイェルサンの病原菌の発見（1894年）は特集で扱える。n-d5-l の終わりの年は1902年とするのが一般的だが、その後も戦闘が続いた地域がある。"
+}

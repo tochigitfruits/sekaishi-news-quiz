@@ -1,0 +1,676 @@
+{
+ "stage": "c18b",
+ "events": [
+  {
+   "id": "n-c18b-encyc",
+   "year": 1751,
+   "yearLabel": "1751年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "『百科全書』の刊行が始まる",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-franklin",
+   "year": 1752,
+   "yearLabel": "1752年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "フランクリン、凧の実験で雷は電気と示す",
+   "place": {
+    "name": "フィラデルフィア",
+    "lat": 39.95,
+    "lon": -75.17
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-sevenyears",
+   "year": 1756,
+   "yearLabel": "1756年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "七年戦争が始まる",
+   "place": {
+    "name": "ベルリン",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18b-plassey",
+   "year": 1757,
+   "yearLabel": "1757年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "プラッシーの戦い、クライヴが勝利",
+   "place": {
+    "name": "プラッシー",
+    "lat": 23.8,
+    "lon": 88.25
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18b-canton",
+   "year": 1757,
+   "yearLabel": "1757年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "清、ヨーロッパ船の来航を広州に限る",
+   "place": {
+    "name": "広州",
+    "lat": 23.13,
+    "lon": 113.26
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-dzungar",
+   "year": 1759,
+   "yearLabel": "1759年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "清、ジュンガルを倒し東トルキスタンへ",
+   "place": {
+    "name": "イリ",
+    "lat": 43.9,
+    "lon": 81.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-panipat",
+   "year": 1761,
+   "yearLabel": "1761年",
+   "region": "south-asia",
+   "field": "戦争",
+   "headline": "第3次パーニーパットの戦い、マラーター大敗",
+   "place": {
+    "name": "パーニーパット",
+    "lat": 29.39,
+    "lon": 76.97
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-paris63",
+   "year": 1763,
+   "yearLabel": "1763年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリ条約、イギリスが北アメリカで優位に",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18b-stamp",
+   "year": 1765,
+   "yearLabel": "1765年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "印紙法に植民地が反発",
+   "place": {
+    "name": "ボストン",
+    "lat": 42.36,
+    "lon": -71.06
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-diwani",
+   "year": 1765,
+   "yearLabel": "1765年",
+   "region": "south-asia",
+   "field": "経済",
+   "headline": "東インド会社、ベンガルの徴税権を得る",
+   "place": {
+    "name": "アラーハーバード",
+    "lat": 25.44,
+    "lon": 81.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-ayutthaya",
+   "year": 1767,
+   "yearLabel": "1767年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "ビルマ軍がアユタヤを破壊、王朝が滅ぶ",
+   "place": {
+    "name": "アユタヤ",
+    "lat": 14.35,
+    "lon": 100.57
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-watt",
+   "year": 1769,
+   "yearLabel": "1769年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "ワット、改良した蒸気機関の特許を取る",
+   "place": {
+    "name": "グラスゴー",
+    "lat": 55.86,
+    "lon": -4.25
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-famine",
+   "year": 1770,
+   "yearLabel": "1770年",
+   "region": "south-asia",
+   "field": "社会",
+   "headline": "ベンガルで大飢饉",
+   "place": {
+    "name": "ベンガル",
+    "lat": 23.5,
+    "lon": 88.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-torghut",
+   "year": 1771,
+   "yearLabel": "1771年",
+   "region": "central-asia",
+   "field": "社会",
+   "headline": "トルグートの人々、ヴォルガ川から清へ",
+   "place": {
+    "name": "イリ",
+    "lat": 43.9,
+    "lon": 81.3
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-teaparty",
+   "year": 1773,
+   "yearLabel": "1773年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "ボストン茶会事件",
+   "place": {
+    "name": "ボストン",
+    "lat": 42.36,
+    "lon": -71.06
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-siku",
+   "year": 1773,
+   "yearLabel": "1773年",
+   "region": "east-asia",
+   "field": "文化",
+   "headline": "乾隆帝、『四庫全書』の編纂を始める",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c18b-kainarji",
+   "year": 1774,
+   "yearLabel": "1774年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "キュチュク=カイナルジャ条約、ロシア黒海へ",
+   "place": {
+    "name": "キュチュク・カイナルジャ",
+    "lat": 44.0,
+    "lon": 27.6
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-declaration",
+   "year": 1776,
+   "yearLabel": "1776年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "13植民地が独立宣言",
+   "place": {
+    "name": "フィラデルフィア",
+    "lat": 39.95,
+    "lon": -75.17
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-smith",
+   "year": 1776,
+   "yearLabel": "1776年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "アダム=スミス、『国富論』を出版",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-chakri",
+   "year": 1782,
+   "yearLabel": "1782年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "ラーマ1世、バンコクに新王朝",
+   "place": {
+    "name": "バンコク",
+    "lat": 13.75,
+    "lon": 100.5
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c18b-paris83",
+   "year": 1783,
+   "yearLabel": "1783年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "パリ条約、イギリスが合衆国の独立を承認",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-korea",
+   "year": 1784,
+   "yearLabel": "1784年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "朝鮮でカトリックの信仰が広がり始める",
+   "place": {
+    "name": "漢城",
+    "lat": 37.57,
+    "lon": 126.98
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-constitution",
+   "year": 1787,
+   "yearLabel": "1787年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "合衆国憲法が制定される",
+   "place": {
+    "name": "フィラデルフィア",
+    "lat": 39.95,
+    "lon": -75.17
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c18b-sierra",
+   "year": 1787,
+   "yearLabel": "1787年",
+   "region": "africa",
+   "field": "社会",
+   "headline": "解放された黒人、シエラレオネに入植",
+   "place": {
+    "name": "フリータウン",
+    "lat": 8.48,
+    "lon": -13.23
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c18b-fuwake",
+   "year": 1754,
+   "yearLabel": "1754年",
+   "headline": "山脇東洋、京都で人体の解剖を観察",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18b-bussankai",
+   "year": 1757,
+   "yearLabel": "1757年",
+   "headline": "江戸で薬品会、各地の産物を展示",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18b-nishikie",
+   "year": 1765,
+   "yearLabel": "1765年",
+   "headline": "多色刷りの錦絵が生まれる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18b-tanuma",
+   "year": 1772,
+   "yearLabel": "1772年",
+   "headline": "田沼意次が老中に",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c18b-kaitai",
+   "year": 1774,
+   "yearLabel": "1774年",
+   "headline": "『解体新書』刊行",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c18b-elekiter",
+   "year": 1776,
+   "yearLabel": "1776年",
+   "headline": "平賀源内、エレキテルを復元",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18b-asama",
+   "year": 1783,
+   "yearLabel": "1783年",
+   "headline": "浅間山が大噴火、天明の飢饉が深刻に",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c18b-kansei",
+   "year": 1787,
+   "yearLabel": "1787年",
+   "headline": "松平定信、寛政の改革を始める",
+   "kind": "出来事",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c18b-koromu",
+   "topic": "曹雪芹『紅楼夢』",
+   "region": "east-asia",
+   "yearLabel": "18世紀半ば",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18b-jakuchu",
+   "topic": "伊藤若冲「動植綵絵」",
+   "region": "japan",
+   "yearLabel": "1757〜66年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18b-jenny",
+   "topic": "ハーグリーヴズのジェニー紡績機",
+   "region": "europe",
+   "yearLabel": "1764年ごろ",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18b-harrison",
+   "topic": "ハリソンの航海用時計",
+   "region": "europe",
+   "yearLabel": "1761年の試験航海",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18b-wedgwood",
+   "topic": "ウェッジウッドの陶器工場",
+   "region": "europe",
+   "yearLabel": "1769年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c18b-werther",
+   "topic": "ゲーテ『若きウェルテルの悩み』",
+   "region": "europe",
+   "yearLabel": "1774年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18b-gibbon",
+   "topic": "ギボン『ローマ帝国衰亡史』",
+   "region": "europe",
+   "yearLabel": "1776年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c18b-balloon",
+   "topic": "モンゴルフィエ兄弟の熱気球",
+   "region": "europe",
+   "yearLabel": "1783年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c18b-figaro",
+   "topic": "モーツァルト「フィガロの結婚」",
+   "region": "europe",
+   "yearLabel": "1786年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 215,
+   "year": 1752,
+   "dateLabel": "西暦1752年ごろの世界",
+   "top": "n-c18b-franklin",
+   "regional": [
+    "n-c18b-encyc",
+    "e-c18b-canton"
+   ],
+   "japan": "j-c18b-fuwake",
+   "cm": [
+    "cm-c18b-koromu"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "雷は電気だった",
+    "百科全書の刊行",
+    "清、貿易を広州に"
+   ],
+   "preview": "明日は、ヨーロッパで始まった七年戦争をお伝えします。"
+  },
+  {
+   "no": 216,
+   "year": 1756,
+   "dateLabel": "西暦1756年ごろの世界",
+   "top": "e-c18b-sevenyears",
+   "regional": [
+    "e-c18b-plassey",
+    "n-c18b-dzungar"
+   ],
+   "japan": "j-c18b-bussankai",
+   "cm": [
+    "cm-c18b-jakuchu"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "七年戦争が始まる",
+    "プラッシーの戦い",
+    "清、ジュンガルを倒す"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  },
+  {
+   "no": 218,
+   "year": 1761,
+   "dateLabel": "西暦1761年ごろの世界",
+   "top": "n-c18b-panipat",
+   "regional": [
+    "e-c18b-paris63",
+    "e-c18b-stamp"
+   ],
+   "japan": "j-c18b-nishikie",
+   "cm": [
+    "cm-c18b-jenny",
+    "cm-c18b-harrison"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "マラーター、大敗",
+    "パリ条約",
+    "印紙法に反発"
+   ],
+   "preview": "明日は、イギリス東インド会社がベンガルで得た権利をお伝えします。"
+  },
+  {
+   "no": 219,
+   "year": 1765,
+   "dateLabel": "西暦1765年ごろの世界",
+   "top": "n-c18b-diwani",
+   "regional": [
+    "n-c18b-ayutthaya",
+    "n-c18b-watt"
+   ],
+   "japan": "j-c18b-tanuma",
+   "cm": [
+    "cm-c18b-wedgwood"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "会社がベンガル徴税権",
+    "アユタヤ朝が滅ぶ",
+    "ワットの蒸気機関"
+   ],
+   "preview": "明日は、ベンガルを襲った大飢饉をお伝えします。"
+  },
+  {
+   "no": 220,
+   "year": 1770,
+   "dateLabel": "西暦1770年ごろの世界",
+   "top": "n-c18b-famine",
+   "regional": [
+    "n-c18b-torghut",
+    "e-c18b-teaparty"
+   ],
+   "japan": "e-c18b-kaitai",
+   "cm": [
+    "cm-c18b-werther"
+   ],
+   "bulletin": "e-c18b-teaparty",
+   "followUpOf": null,
+   "headlines": [
+    "ベンガル大飢饉",
+    "トルグート、清へ",
+    "速報 ボストン茶会事件"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 221,
+   "year": 1776,
+   "dateLabel": "西暦1776年ごろの世界",
+   "top": "e-c18b-declaration",
+   "regional": [
+    "n-c18b-smith",
+    "n-c18b-siku"
+   ],
+   "japan": "j-c18b-elekiter",
+   "cm": [
+    "cm-c18b-gibbon"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c18b-teaparty",
+   "headlines": [
+    "13植民地が独立宣言",
+    "国富論が出版",
+    "四庫全書の編纂"
+   ],
+   "preview": "明日は、タイのバンコクに開かれた新しい王朝をお伝えします。"
+  },
+  {
+   "no": 222,
+   "year": 1782,
+   "dateLabel": "西暦1782年ごろの世界",
+   "top": "e-c18b-chakri",
+   "regional": [
+    "n-c18b-kainarji",
+    "e-c18b-paris83"
+   ],
+   "japan": "j-c18b-asama",
+   "cm": [
+    "cm-c18b-balloon"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "バンコクに新王朝",
+    "ロシア、黒海へ",
+    "合衆国の独立承認"
+   ],
+   "preview": "明日は、アメリカ合衆国の憲法づくりをお伝えします。"
+  },
+  {
+   "no": 223,
+   "year": 1787,
+   "dateLabel": "西暦1787年ごろの世界",
+   "top": "e-c18b-constitution",
+   "regional": [
+    "n-c18b-korea",
+    "n-c18b-sierra"
+   ],
+   "japan": "j-c18b-kansei",
+   "cm": [
+    "cm-c18b-figaro"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "合衆国憲法が制定",
+    "朝鮮にカトリック",
+    "シエラレオネに入植"
+   ],
+   "preview": "明日は特集です。この1週間のニュースを、まとめて振り返ります。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "七年戦争は世界戦争",
+   "theme": "ヨーロッパ・インド・北アメリカで同時に戦われた英仏の争いと、その勝敗がアメリカ独立へつながる流れを地図で示す。",
+   "events": [
+    "e-c18b-sevenyears",
+    "e-c18b-plassey",
+    "e-c18b-paris63",
+    "e-c18b-stamp",
+    "n-c18b-diwani"
+   ]
+  },
+  {
+   "title": "啓蒙思想とアメリカの独立",
+   "theme": "百科全書・国富論などの新しい考え方と、印紙法から合衆国憲法までの動きを並べる。",
+   "events": [
+    "n-c18b-encyc",
+    "n-c18b-smith",
+    "e-c18b-teaparty",
+    "e-c18b-declaration",
+    "e-c18b-constitution"
+   ]
+  }
+ ],
+ "notes": "新規はすべて未確認。迷う年号：清のジュンガル征服（1755〜1757年、東トルキスタン平定は1759年、代表年1759年）／ワットの特許（1769年）／ベンガル大飢饉（1769〜1770年）／朝鮮のカトリック（李承薫の受洗1784年）／シエラレオネ入植（1787年）／平賀源内らの薬品会（1757年）／錦絵の誕生（1765年）。速報はep220のボストン茶会事件→ep221で独立宣言。プラッシーの戦いはep216の次が特集のため速報にしていない。"
+}

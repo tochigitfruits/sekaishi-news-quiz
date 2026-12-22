@@ -1,0 +1,596 @@
+{
+ "stage": "e7",
+ "events": [
+  {
+   "id": "e-e7-a",
+   "year": 1971,
+   "yearLabel": "1971年",
+   "region": "americas",
+   "field": "経済",
+   "headline": "アメリカ、ドルと金の交換を停止",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-b",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "第4次中東戦争が始まる",
+   "place": {
+    "name": "シナイ半島（スエズ運河付近）",
+    "lat": 30.5,
+    "lon": 32.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-c",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "アラブ産油国の石油戦略、石油危機へ",
+   "place": {
+    "name": "クウェート",
+    "lat": 29.37,
+    "lon": 47.98
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-e",
+   "year": 1975,
+   "yearLabel": "1975年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ランブイエで第1回先進国首脳会議",
+   "place": {
+    "name": "ランブイエ",
+    "lat": 48.64,
+    "lon": 1.83
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-f",
+   "year": 1979,
+   "yearLabel": "1979年",
+   "region": "west-asia",
+   "field": "政治",
+   "headline": "イラン革命、国王が国外へ",
+   "place": {
+    "name": "テヘラン",
+    "lat": 35.69,
+    "lon": 51.39
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-g",
+   "year": 1979,
+   "yearLabel": "1979年",
+   "region": "central-asia",
+   "field": "戦争",
+   "headline": "ソ連軍、アフガニスタンに侵攻",
+   "place": {
+    "name": "カブール",
+    "lat": 34.53,
+    "lon": 69.17
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-e7-h",
+   "year": 1980,
+   "yearLabel": "1980年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "イラン=イラク戦争が始まる",
+   "place": {
+    "name": "シャトル=アラブ川（国境付近）",
+    "lat": 30.4,
+    "lon": 48.2
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-e7-a",
+   "year": 1970,
+   "yearLabel": "1970年",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "エジプトでアスワン=ハイダムが完成",
+   "place": {
+    "name": "アスワン",
+    "lat": 23.97,
+    "lon": 32.88
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-b",
+   "year": 1972,
+   "yearLabel": "1972年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ストックホルムで国連人間環境会議",
+   "place": {
+    "name": "ストックホルム",
+    "lat": 59.33,
+    "lon": 18.07
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-c",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "region": "europe",
+   "field": "交易",
+   "headline": "イギリスなど3か国がECに加盟",
+   "place": {
+    "name": "ブリュッセル",
+    "lat": 50.85,
+    "lon": 4.35
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-d",
+   "year": 1971,
+   "yearLabel": "1971年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "バングラデシュがパキスタンから独立",
+   "place": {
+    "name": "ダッカ",
+    "lat": 23.81,
+    "lon": 90.41
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-e",
+   "year": 1972,
+   "yearLabel": "1972年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "ニクソン大統領が中国を訪問",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-f",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "ベトナム和平協定、米軍が撤退へ",
+   "place": {
+    "name": "ハノイ",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-g",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "region": "americas",
+   "field": "科学技術",
+   "headline": "宇宙ステーション「スカイラブ」打ち上げ",
+   "place": {
+    "name": "ケネディ宇宙センター",
+    "lat": 28.57,
+    "lon": -80.65
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-h",
+   "year": 1975,
+   "yearLabel": "1975年",
+   "region": "southeast-asia",
+   "field": "戦争",
+   "headline": "サイゴン陥落、ベトナム戦争が終わる",
+   "place": {
+    "name": "サイゴン（現ホーチミン）",
+    "lat": 10.78,
+    "lon": 106.7
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-i",
+   "year": 1978,
+   "yearLabel": "1978年",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "中国、改革・開放政策へ転換",
+   "place": {
+    "name": "北京",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-j",
+   "year": 1978,
+   "yearLabel": "1978年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ポーランド出身のローマ教皇が誕生",
+   "place": {
+    "name": "ヴァチカン",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-k",
+   "year": 1980,
+   "yearLabel": "1980年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "ポーランドで自主管理労組「連帯」",
+   "place": {
+    "name": "グダンスク",
+    "lat": 54.35,
+    "lon": 18.65
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-l",
+   "year": 1986,
+   "yearLabel": "1986年",
+   "region": "europe",
+   "field": "科学技術",
+   "headline": "チェルノブイリ原子力発電所で事故",
+   "place": {
+    "name": "チェルノブイリ",
+    "lat": 51.39,
+    "lon": 30.1
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-m",
+   "year": 1986,
+   "yearLabel": "1986年",
+   "region": "southeast-asia",
+   "field": "経済",
+   "headline": "ベトナム、ドイモイ（刷新）政策を開始",
+   "place": {
+    "name": "ハノイ",
+    "lat": 21.03,
+    "lon": 105.85
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-e7-n",
+   "year": 1987,
+   "yearLabel": "1987年",
+   "region": "americas",
+   "field": "政治",
+   "headline": "米ソ、中距離核戦力（INF）全廃条約に調印",
+   "place": {
+    "name": "ワシントン",
+    "lat": 38.9,
+    "lon": -77.04
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-e7-a",
+   "year": 1972,
+   "yearLabel": "1972年",
+   "headline": "沖縄が日本に復帰",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e7-b",
+   "year": 1972,
+   "yearLabel": "1972年",
+   "headline": "日中共同声明、国交が正常化",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e7-c",
+   "year": 1973,
+   "yearLabel": "1973年",
+   "headline": "円が変動相場制に移行",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-e7-d",
+   "year": 1974,
+   "yearLabel": "1974年度",
+   "headline": "日本、戦後初のマイナス成長",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-e7-d",
+   "year": 1978,
+   "yearLabel": "1978年",
+   "headline": "日中平和友好条約を結ぶ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e7-e",
+   "year": 1980,
+   "yearLabel": "1980年",
+   "headline": "自動車の生産台数が世界一に",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "j-e7-f",
+   "year": 1988,
+   "yearLabel": "1988年",
+   "headline": "青函トンネルと瀬戸大橋が開通",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-e7-a",
+   "topic": "大阪で日本万国博覧会、岡本太郎「太陽の塔」",
+   "region": "japan",
+   "yearLabel": "1970年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e7-b",
+   "topic": "マイクロプロセッサの登場",
+   "region": "americas",
+   "yearLabel": "1971年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e7-c",
+   "topic": "レゲエが世界へ（ボブ=マーリー）",
+   "region": "americas",
+   "yearLabel": "1970年代",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-e7-d",
+   "topic": "家庭用ビデオデッキの登場",
+   "region": "japan",
+   "yearLabel": "1970年代半ば",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e7-e",
+   "topic": "パリにポンピドゥー・センターが開館",
+   "region": "europe",
+   "yearLabel": "1977年",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-e7-f",
+   "topic": "持ち歩けるカセットプレーヤーの登場",
+   "region": "japan",
+   "yearLabel": "1979年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e7-g",
+   "topic": "コンパクトディスク（CD）が発売",
+   "region": "japan",
+   "yearLabel": "1982年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-e7-h",
+   "topic": "アフリカの飢餓救済のためのチャリティー・コンサート",
+   "region": "europe",
+   "yearLabel": "1985年",
+   "kind": "文化"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 341,
+   "year": 1971,
+   "dateLabel": "西暦1971年ごろの世界",
+   "top": "e-e7-a",
+   "regional": [
+    "n-e7-a",
+    "n-e7-b"
+   ],
+   "japan": "j-e7-a",
+   "cm": [
+    "cm-e7-a"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "米がドルと金の交換を停止",
+    "アスワン=ハイダムが完成",
+    "国連人間環境会議が開幕"
+   ],
+   "preview": "明日は、ヨーロッパ共同体の拡大をお伝えします。"
+  },
+  {
+   "no": 342,
+   "year": 1973,
+   "dateLabel": "西暦1973年ごろの世界",
+   "top": "n-e7-c",
+   "regional": [
+    "n-e7-d",
+    "n-e7-e"
+   ],
+   "japan": "j-e7-b",
+   "cm": [
+    "cm-e7-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ECが9か国に拡大",
+    "バングラデシュが独立",
+    "ニクソン大統領が訪中"
+   ],
+   "preview": "明日は特集です。次の通常回では、ベトナム戦争の和平協定をお伝えします。"
+  },
+  {
+   "no": 344,
+   "year": 1973,
+   "dateLabel": "西暦1973年ごろの世界",
+   "top": "n-e7-f",
+   "regional": [
+    "e-e7-b",
+    "n-e7-g"
+   ],
+   "japan": "j-e7-c",
+   "cm": [
+    "cm-e7-c"
+   ],
+   "bulletin": "e-e7-b",
+   "followUpOf": null,
+   "headlines": [
+    "ベトナム和平協定に調印",
+    "第4次中東戦争が始まる",
+    "スカイラブを打ち上げ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 345,
+   "year": 1973,
+   "dateLabel": "西暦1973年ごろの世界",
+   "top": "e-e7-c",
+   "regional": [
+    "e-e7-e",
+    "n-e7-h"
+   ],
+   "japan": "e-e7-d",
+   "cm": [
+    "cm-e7-d"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-e7-b",
+   "headlines": [
+    "産油国の石油戦略で危機",
+    "初の先進国首脳会議",
+    "サイゴン陥落、戦争終結"
+   ],
+   "preview": "明日は、イランで起きた革命と、中国の大きな方針転換をお伝えします。"
+  },
+  {
+   "no": 346,
+   "year": 1979,
+   "dateLabel": "西暦1979年ごろの世界",
+   "top": "e-e7-f",
+   "regional": [
+    "n-e7-i",
+    "n-e7-j"
+   ],
+   "japan": "j-e7-d",
+   "cm": [
+    "cm-e7-e"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "イラン革命、国王が国外へ",
+    "中国が改革・開放へ",
+    "ポーランド出身の教皇誕生"
+   ],
+   "preview": "明日は、アフガニスタンに入ったソ連軍の動きをお伝えします。"
+  },
+  {
+   "no": 347,
+   "year": 1979,
+   "dateLabel": "西暦1979年ごろの世界",
+   "top": "e-e7-g",
+   "regional": [
+    "e-e7-h",
+    "n-e7-k"
+   ],
+   "japan": "j-e7-e",
+   "cm": [
+    "cm-e7-f",
+    "cm-e7-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "ソ連軍がアフガニスタン侵攻",
+    "イラン=イラク戦争が始まる",
+    "ポーランドで「連帯」結成"
+   ],
+   "preview": "明日は、ソ連の原子力発電所で起きた事故をお伝えします。"
+  },
+  {
+   "no": 348,
+   "year": 1986,
+   "dateLabel": "西暦1986年ごろの世界",
+   "top": "n-e7-l",
+   "regional": [
+    "n-e7-m",
+    "n-e7-n"
+   ],
+   "japan": "j-e7-f",
+   "cm": [
+    "cm-e7-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "チェルノブイリ原発で事故",
+    "ベトナムがドイモイ開始",
+    "米ソがINF全廃条約に調印"
+   ],
+   "preview": "明日は、ベルリンの壁が開かれた日をお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "石油がゆさぶった世界経済",
+   "theme": "ドル=ショック、第1次・第2次石油危機からサミットの始まりまで、エネルギーと通貨をめぐる1970年代の世界経済の転換",
+   "events": [
+    "e-e7-a",
+    "e-e7-b",
+    "e-e7-c",
+    "e-e7-e",
+    "e-e7-f"
+   ]
+  },
+  {
+   "title": "アジアの改革と開放",
+   "theme": "中国の改革・開放、ベトナムのドイモイなど、社会主義の国々が市場の仕組みを取り入れていった流れと、日本との関係",
+   "events": [
+    "n-e7-e",
+    "n-e7-i",
+    "n-e7-m",
+    "n-e7-h"
+   ]
+  }
+ ],
+ "notes": "速報は1回（第344回の第4次中東戦争→第345回トップが石油危機）。第343回が特集なので第342回には速報を置かない。確認が必要な点：アスワン=ハイダムは1970年7月完成・1971年1月に完工式（どちらを年とするか）。バングラデシュは1971年3月に独立宣言、12月に独立が確定。ニクソン訪中は1972年2月（中華人民共和国の国連代表権は1971年10月、台本で触れる）。EC拡大は1973年1月（イギリス・アイルランド・デンマーク）。ベトナム和平協定は1973年1月パリで調印（地図の場所はハノイ、調印地はパリ）。スカイラブ打ち上げは1973年5月。改革・開放は1978年12月の中国共産党第11期3中全会を起点とする説明が一般的。「連帯」は1980年9月結成（8月のグダンスク協定を受けて）。チェルノブイリは当時ソ連（ウクライナ共和国）。ドイモイは1986年12月。日本の自動車生産台数が世界一になったのは1980年。第347回のトップ（1979年）は前の回と同じ年で、各地のニュースに1980年の出来事を入れた。アフリカの出来事は入れられなかった（候補：1976年ソウェト蜂起、1980年ジンバブエ独立）。"
+}

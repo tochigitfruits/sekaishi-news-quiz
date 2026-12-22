@@ -1,0 +1,600 @@
+{
+ "stage": "c14",
+ "events": [
+  {
+   "id": "e-c14-a",
+   "year": 1324,
+   "yearLabel": "1324年",
+   "region": "africa",
+   "field": "宗教",
+   "headline": "マリ王国のマンサ=ムーサ、メッカへ巡礼",
+   "place": {
+    "name": "カイロ（巡礼の途中）",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-c",
+   "year": 1339,
+   "yearLabel": "1339〜1453年",
+   "region": "europe",
+   "field": "戦争",
+   "headline": "英仏の百年戦争が始まる",
+   "place": {
+    "name": "北フランス（カンブレー周辺）",
+    "lat": 50.18,
+    "lon": 3.24
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-d",
+   "year": 1347,
+   "yearLabel": "1347〜1351年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "黒死病（ペスト）、ヨーロッパに広がる",
+   "place": {
+    "name": "シチリア島",
+    "lat": 37.6,
+    "lon": 14.0
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-e",
+   "year": 1351,
+   "yearLabel": "1351年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "元で紅巾の乱が起こる",
+   "place": {
+    "name": "黄河・淮河流域",
+    "lat": 33.0,
+    "lon": 115.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-f",
+   "year": 1368,
+   "yearLabel": "1368年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "朱元璋が明を建て、元は北へ退く",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-g",
+   "year": 1370,
+   "yearLabel": "1370年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "ティムール、サマルカンドを都に勢力を広げる",
+   "place": {
+    "name": "サマルカンド",
+    "lat": 39.65,
+    "lon": 66.96
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-h",
+   "year": 1381,
+   "yearLabel": "1381年",
+   "region": "europe",
+   "field": "社会",
+   "headline": "イングランドでワット=タイラーの乱",
+   "place": {
+    "name": "ロンドン",
+    "lat": 51.51,
+    "lon": -0.13
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c14-i",
+   "year": 1392,
+   "yearLabel": "1392年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "李成桂が高麗に代わり朝鮮を建てる",
+   "place": {
+    "name": "開京",
+    "lat": 37.97,
+    "lon": 126.55
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c14-a",
+   "year": 1309,
+   "yearLabel": "1309年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "教皇庁、南フランスのアヴィニョンへ移る",
+   "place": {
+    "name": "アヴィニョン",
+    "lat": 43.95,
+    "lon": 4.81
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-b",
+   "year": 1313,
+   "yearLabel": "1313年",
+   "region": "east-asia",
+   "field": "科学技術",
+   "headline": "王禎『農書』完成、木活字の作り方も記す",
+   "place": {
+    "name": "元の江南（旌徳）",
+    "lat": 30.29,
+    "lon": 118.54
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-c",
+   "year": 1325,
+   "yearLabel": "1325年（伝承）",
+   "region": "americas",
+   "field": "社会",
+   "headline": "アステカの人々、テノチティトランを築く",
+   "place": {
+    "name": "テノチティトラン",
+    "lat": 19.43,
+    "lon": -99.13
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-d",
+   "year": 1325,
+   "yearLabel": "1325年",
+   "region": "west-asia",
+   "field": "交易",
+   "headline": "イブン=バットゥータ、タンジールから旅立つ",
+   "place": {
+    "name": "タンジール",
+    "lat": 35.77,
+    "lon": -5.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-e",
+   "year": 1336,
+   "yearLabel": "1336年",
+   "region": "south-asia",
+   "field": "政治",
+   "headline": "南インドにヴィジャヤナガル王国が成立",
+   "place": {
+    "name": "ハンピ",
+    "lat": 15.33,
+    "lon": 76.46
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-f",
+   "year": 1344,
+   "yearLabel": "1344年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "黄河が決壊、元の各地で飢饉",
+   "place": {
+    "name": "黄河下流（山東・河南）",
+    "lat": 35.0,
+    "lon": 116.0
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-g",
+   "year": 1348,
+   "yearLabel": "1348年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "黒死病、カイロでも大流行",
+   "place": {
+    "name": "カイロ",
+    "lat": 30.04,
+    "lon": 31.24
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-h",
+   "year": 1351,
+   "yearLabel": "1351年",
+   "region": "southeast-asia",
+   "field": "政治",
+   "headline": "タイにアユタヤ朝が成立",
+   "place": {
+    "name": "アユタヤ",
+    "lat": 14.35,
+    "lon": 100.57
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-i",
+   "year": 1370,
+   "yearLabel": "1370年",
+   "region": "europe",
+   "field": "経済",
+   "headline": "ハンザ同盟、デンマークと和約しバルト海の商業握る",
+   "place": {
+    "name": "シュトラールズント",
+    "lat": 54.31,
+    "lon": 13.09
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-j",
+   "year": 1371,
+   "yearLabel": "1371年",
+   "region": "east-asia",
+   "field": "交易",
+   "headline": "明、民間の海外交易を禁じる（海禁）",
+   "place": {
+    "name": "南京",
+    "lat": 32.06,
+    "lon": 118.8
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-k",
+   "year": 1377,
+   "yearLabel": "1377年",
+   "region": "west-asia",
+   "field": "文化",
+   "headline": "イブン=ハルドゥーン、『歴史序説』を書く",
+   "place": {
+    "name": "マグリブ（現アルジェリア）",
+    "lat": 35.25,
+    "lon": 1.28
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-l",
+   "year": 1378,
+   "yearLabel": "1378年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "教会大分裂、ローマとアヴィニョンに教皇並び立つ",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.9,
+    "lon": 12.5
+   },
+   "status": "未確認"
+  },
+  {
+   "id": "n-c14-m",
+   "year": 1396,
+   "yearLabel": "1396年",
+   "region": "west-asia",
+   "field": "戦争",
+   "headline": "オスマン軍、ニコポリスで十字軍を破る",
+   "place": {
+    "name": "ニコポリス",
+    "lat": 43.7,
+    "lon": 24.9
+   },
+   "status": "未確認"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c14-a",
+   "year": 1325,
+   "yearLabel": "1325年",
+   "headline": "鎌倉幕府、建長寺の再建費用を得るため元へ船を送る（建長寺船）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c14-b",
+   "year": 1333,
+   "yearLabel": "1333年",
+   "headline": "鎌倉幕府が滅びる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c14-b",
+   "year": 1336,
+   "yearLabel": "1336年",
+   "headline": "朝廷が南北に分かれ、南北朝の争いが始まる",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c14-c",
+   "year": 1342,
+   "yearLabel": "1342年",
+   "headline": "足利尊氏・直義、天龍寺を建てる費用のため元へ船を送る（天龍寺船）",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c14-d",
+   "year": 1369,
+   "yearLabel": "1369年",
+   "headline": "明の使者、倭寇の取り締まりを求めて九州の懐良親王のもとへ",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c14-e",
+   "year": 1374,
+   "yearLabel": "1374年ごろ",
+   "headline": "観阿弥・世阿弥、将軍足利義満の前で猿楽を演じる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c14-j",
+   "year": 1392,
+   "yearLabel": "1392年",
+   "headline": "南北朝の合一",
+   "kind": "出来事",
+   "status": "確認済み"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c14-a",
+   "topic": "ダンテ『神曲』",
+   "region": "europe",
+   "yearLabel": "1307〜1321年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c14-b",
+   "topic": "ジョット『スクロヴェーニ礼拝堂の壁画』（パドヴァ）",
+   "region": "europe",
+   "yearLabel": "1305年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c14-c",
+   "topic": "トンブクトゥのジンガリベリ=モスク（泥れんがの建築）",
+   "region": "africa",
+   "yearLabel": "1327年ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c14-d",
+   "topic": "景徳鎮の青花（染付）磁器",
+   "region": "east-asia",
+   "yearLabel": "14世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c14-e",
+   "topic": "ボッカッチョ『デカメロン』",
+   "region": "europe",
+   "yearLabel": "1349〜1353年ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c14-f",
+   "topic": "アルハンブラ宮殿の獅子の中庭（グラナダ）",
+   "region": "europe",
+   "yearLabel": "1370年代ごろ",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c14-g",
+   "topic": "『三国志演義』『水滸伝』のもとになった語り物",
+   "region": "east-asia",
+   "yearLabel": "元末〜明初",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c14-h",
+   "topic": "チョーサー『カンタベリー物語』",
+   "region": "europe",
+   "yearLabel": "1387年ごろ〜",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c14-i",
+   "topic": "金閣（鹿苑寺の舎利殿）",
+   "region": "japan",
+   "yearLabel": "1397年",
+   "kind": "芸術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 145,
+   "year": 1310,
+   "dateLabel": "西暦1310年ごろの世界",
+   "top": "n-c14-a",
+   "regional": [
+    "n-c14-b",
+    "n-c14-c"
+   ],
+   "japan": "j-c14-a",
+   "cm": [
+    "cm-c14-a",
+    "cm-c14-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "教皇庁がアヴィニョンへ",
+    "元で『農書』が完成",
+    "テノチティトラン建設"
+   ],
+   "preview": "明日は、西アフリカから大量の金を携えて巡礼した王の話題をお伝えします。"
+  },
+  {
+   "no": 146,
+   "year": 1325,
+   "dateLabel": "西暦1325年ごろの世界",
+   "top": "e-c14-a",
+   "regional": [
+    "n-c14-d",
+    "e-c14-c"
+   ],
+   "japan": "j-c14-b",
+   "cm": [
+    "cm-c14-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "マリ王がメッカ巡礼",
+    "イブン=バットゥータ出発",
+    "英仏の百年戦争始まる"
+   ],
+   "preview": "明日は今週の特集をお伝えします。"
+  },
+  {
+   "no": 148,
+   "year": 1340,
+   "dateLabel": "西暦1340年ごろの世界",
+   "top": "n-c14-e",
+   "regional": [
+    "n-c14-f",
+    "e-c14-d"
+   ],
+   "japan": "e-c14-b",
+   "cm": [
+    "cm-c14-d"
+   ],
+   "bulletin": "e-c14-d",
+   "followUpOf": null,
+   "headlines": [
+    "ヴィジャヤナガル王国成立",
+    "黄河が決壊、元で飢饉",
+    "黒死病がヨーロッパへ"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 149,
+   "year": 1350,
+   "dateLabel": "西暦1350年ごろの世界",
+   "top": "n-c14-g",
+   "regional": [
+    "e-c14-e",
+    "n-c14-h"
+   ],
+   "japan": "j-c14-c",
+   "cm": [
+    "cm-c14-e"
+   ],
+   "bulletin": "e-c14-e",
+   "followUpOf": "e-c14-d",
+   "headlines": [
+    "黒死病、カイロでも流行",
+    "元で紅巾の乱",
+    "タイにアユタヤ朝"
+   ],
+   "preview": "明日はこの続報をお伝えします。"
+  },
+  {
+   "no": 150,
+   "year": 1368,
+   "dateLabel": "西暦1368年ごろの世界",
+   "top": "e-c14-f",
+   "regional": [
+    "e-c14-g",
+    "n-c14-i"
+   ],
+   "japan": "j-c14-d",
+   "cm": [
+    "cm-c14-f"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c14-e",
+   "headlines": [
+    "朱元璋が明を建てる",
+    "ティムールが台頭",
+    "ハンザ同盟が和約"
+   ],
+   "preview": "明日は、ローマとアヴィニョンに教皇が並び立った話題をお伝えします。"
+  },
+  {
+   "no": 151,
+   "year": 1378,
+   "dateLabel": "西暦1378年ごろの世界",
+   "top": "n-c14-l",
+   "regional": [
+    "n-c14-j",
+    "n-c14-k"
+   ],
+   "japan": "j-c14-e",
+   "cm": [
+    "cm-c14-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "教会大分裂が始まる",
+    "明が海禁を出す",
+    "『歴史序説』が書かれる"
+   ],
+   "preview": "明日は、高麗に代わって新しい王朝が開かれた話題をお伝えします。"
+  },
+  {
+   "no": 152,
+   "year": 1392,
+   "dateLabel": "西暦1392年ごろの世界",
+   "top": "e-c14-i",
+   "regional": [
+    "e-c14-h",
+    "n-c14-m"
+   ],
+   "japan": "e-c14-j",
+   "cm": [
+    "cm-c14-h",
+    "cm-c14-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "李成桂が朝鮮を建てる",
+    "ワット=タイラーの乱",
+    "ニコポリスの戦い"
+   ],
+   "preview": "明日は、15世紀初めの世界のニュースをお伝えします。"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "黒死病　ユーラシアを襲った疫病",
+   "theme": "疫病：黒死病の広がりと、人口減少が社会にもたらした変化（農民反乱など）",
+   "events": [
+    "e-c14-d",
+    "n-c14-g",
+    "e-c14-h"
+   ]
+  },
+  {
+   "title": "イブン=バットゥータの大旅行",
+   "theme": "交易路：イスラーム世界とインド洋・中国・西アフリカを結ぶ旅",
+   "events": [
+    "n-c14-d",
+    "e-c14-a"
+   ]
+  }
+ ],
+ "notes": "新規13件はすべて未確認。迷う点：テノチティトラン建設1325年は伝承（1345年とする説もある）。王禎『農書』は1313年完成とされる。黄河の決壊は1344年（白茅堤）。イブン=ハルドゥーン『歴史序説』は1377年に初稿。明の海禁は1371年の命令が最初とされ、その後くり返し出された。ニコポリスの戦い1396年。日本：観阿弥・世阿弥の今熊野での演能は1374年とも1375年ともいう。e-c14-cは1339年（百年戦争の開始は1337〜1339年で数え方に幅）。"
+}

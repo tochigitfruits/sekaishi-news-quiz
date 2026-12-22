@@ -1,0 +1,699 @@
+{
+ "stage": "c09",
+ "events": [
+  {
+   "id": "e-c09-a",
+   "year": 843,
+   "yearLabel": "843年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ヴェルダン条約、フランク王国が三つに",
+   "place": {
+    "name": "ヴェルダン",
+    "lat": 49.16,
+    "lon": 5.38
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-b",
+   "year": 870,
+   "yearLabel": "870年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "メルセン条約、中部フランクの北部を分割",
+   "place": {
+    "name": "メルセン",
+    "lat": 50.89,
+    "lon": 5.75
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-c",
+   "year": 875,
+   "yearLabel": "875〜884年",
+   "region": "east-asia",
+   "field": "戦争",
+   "headline": "唐で黄巣の乱、反乱軍が長安を占領",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.94
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-e",
+   "year": 907,
+   "yearLabel": "907年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "唐が滅び、朱全忠が後梁を建てる",
+   "place": {
+    "name": "開封",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-f",
+   "year": 911,
+   "yearLabel": "911年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ノルマン人の首領ロロ、ノルマンディー公に",
+   "place": {
+    "name": "ルーアン",
+    "lat": 49.44,
+    "lon": 1.1
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-g",
+   "year": 916,
+   "yearLabel": "916年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "耶律阿保機、契丹の皇帝となる",
+   "place": {
+    "name": "シラムレン流域（上京）",
+    "lat": 43.98,
+    "lon": 119.38
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-h",
+   "year": 936,
+   "yearLabel": "936年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "後晋、燕雲十六州を契丹に割譲",
+   "place": {
+    "name": "燕京（現在の北京）",
+    "lat": 39.9,
+    "lon": 116.4
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-j",
+   "year": 962,
+   "yearLabel": "962年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "オットー1世、ローマで皇帝の冠を受ける",
+   "place": {
+    "name": "ローマ",
+    "lat": 41.9,
+    "lon": 12.45
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "e-c09-k",
+   "year": 987,
+   "yearLabel": "987年",
+   "region": "europe",
+   "field": "政治",
+   "headline": "ユーグ=カペーが王に、カペー朝始まる",
+   "place": {
+    "name": "パリ",
+    "lat": 48.86,
+    "lon": 2.35
+   },
+   "status": "確認済み"
+  },
+  {
+   "id": "n-c09-a",
+   "year": 830,
+   "yearLabel": "830年ごろ",
+   "region": "west-asia",
+   "field": "科学技術",
+   "headline": "バグダードの「知恵の館」で翻訳が進む",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認",
+   "note": "カリフ、マームーンの時代。設立の年は資料で差があり、図書館としてはそれ以前からあったとする説もある。"
+  },
+  {
+   "id": "n-c09-b",
+   "year": 825,
+   "yearLabel": "9世紀前半",
+   "region": "southeast-asia",
+   "field": "宗教",
+   "headline": "ジャワでボロブドゥールが完成",
+   "place": {
+    "name": "ボロブドゥール",
+    "lat": -7.61,
+    "lon": 110.2
+   },
+   "status": "未確認",
+   "note": "シャイレーンドラ朝。完成を825年ごろとする説が多いが確定していない。"
+  },
+  {
+   "id": "n-c09-c",
+   "year": 810,
+   "yearLabel": "9世紀初め",
+   "region": "east-asia",
+   "field": "経済",
+   "headline": "唐で送金手形「飛銭」が広まる",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "未確認",
+   "note": "憲宗のころに記録がある。始まりの年は特定しにくい。"
+  },
+  {
+   "id": "n-c09-d",
+   "year": 840,
+   "yearLabel": "840年",
+   "region": "central-asia",
+   "field": "社会",
+   "headline": "ウイグル、キルギスに敗れ各地へ移る",
+   "place": {
+    "name": "オルドゥバリク",
+    "lat": 47.43,
+    "lon": 102.66
+   },
+   "status": "未確認",
+   "note": "一部はタリム盆地や河西に移り、のちの西ウイグル王国などをつくった。"
+  },
+  {
+   "id": "n-c09-e",
+   "year": 845,
+   "yearLabel": "845年",
+   "region": "east-asia",
+   "field": "宗教",
+   "headline": "唐の武宗、仏教を弾圧する",
+   "place": {
+    "name": "長安",
+    "lat": 34.27,
+    "lon": 108.95
+   },
+   "status": "未確認",
+   "note": "会昌の廃仏。842〜846年に及び、845年が最も激しかったとされる。"
+  },
+  {
+   "id": "n-c09-f",
+   "year": 869,
+   "yearLabel": "869〜883年",
+   "region": "west-asia",
+   "field": "社会",
+   "headline": "イラク南部でザンジュの乱が起きる",
+   "place": {
+    "name": "バスラ",
+    "lat": 30.5,
+    "lon": 47.8
+   },
+   "status": "未確認",
+   "note": "東アフリカから連れて来られた人々が中心の反乱とされる。"
+  },
+  {
+   "id": "n-c09-g",
+   "year": 884,
+   "yearLabel": "884年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "黄巣の乱しずまる、朱全忠が力を持つ",
+   "place": {
+    "name": "汴州（開封）",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "未確認",
+   "note": "朱全忠は882年に唐に降り、883年に宣武軍節度使となった。黄巣は884年に死んだ。"
+  },
+  {
+   "id": "n-c09-h",
+   "year": 875,
+   "yearLabel": "875年",
+   "region": "central-asia",
+   "field": "政治",
+   "headline": "サーマーン朝が自立、ブハラが栄える",
+   "place": {
+    "name": "ブハラ",
+    "lat": 39.77,
+    "lon": 64.42
+   },
+   "status": "未確認",
+   "note": "875年にアッバース朝からこの地方の統治を任されたとされる。ブハラを都としたのは892年ごろ。"
+  },
+  {
+   "id": "n-c09-i",
+   "year": 880,
+   "yearLabel": "9世紀ごろ",
+   "region": "africa",
+   "field": "交易",
+   "headline": "東アフリカ沿岸にムスリム商人の港町",
+   "place": {
+    "name": "東アフリカ沿岸（ラム諸島）",
+    "lat": -2.27,
+    "lon": 40.9
+   },
+   "status": "未確認",
+   "note": "スワヒリ文化の形成は長い時間をかけた過程で、特定の年の出来事ではない。"
+  },
+  {
+   "id": "n-c09-j",
+   "year": 909,
+   "yearLabel": "909年",
+   "region": "west-asia",
+   "field": "宗教",
+   "headline": "シーア派のファーティマ朝、カリフを名乗る",
+   "place": {
+    "name": "ラッカーダ（現在のチュニジア）",
+    "lat": 35.65,
+    "lon": 10.1
+   },
+   "status": "未確認",
+   "note": "969年にエジプトを征服し、カイロを建設した。"
+  },
+  {
+   "id": "n-c09-k",
+   "year": 910,
+   "yearLabel": "910年",
+   "region": "europe",
+   "field": "宗教",
+   "headline": "ブルゴーニュにクリュニー修道院が開かれる",
+   "place": {
+    "name": "クリュニー",
+    "lat": 46.43,
+    "lon": 4.66
+   },
+   "status": "未確認",
+   "note": "のちの教会改革運動の中心となる。"
+  },
+  {
+   "id": "n-c09-l",
+   "year": 960,
+   "yearLabel": "960年",
+   "region": "east-asia",
+   "field": "政治",
+   "headline": "趙匡胤が宋を建てる",
+   "place": {
+    "name": "開封",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "未確認",
+   "note": "979年に中国の大部分を統一した。"
+  },
+  {
+   "id": "n-c09-m",
+   "year": 946,
+   "yearLabel": "946年ごろ",
+   "region": "west-asia",
+   "field": "経済",
+   "headline": "ブワイフ朝、軍人に徴税権を与える",
+   "place": {
+    "name": "バグダード",
+    "lat": 33.31,
+    "lon": 44.36
+   },
+   "status": "未確認",
+   "note": "バグダード入城は946年（945年とする資料もある）。イクター制の始まりとされる。"
+  },
+  {
+   "id": "n-c09-n",
+   "year": 1000,
+   "yearLabel": "1000年ごろ",
+   "region": "americas",
+   "field": "社会",
+   "headline": "ノルマン人、北アメリカに達する",
+   "place": {
+    "name": "ランス=オ=メドー",
+    "lat": 51.6,
+    "lon": -55.53
+   },
+   "status": "未確認",
+   "note": "レイフ=エリクソンの航海はサガによる。遺跡の木材から1021年の伐採が確かめられたとする研究もある。"
+  },
+  {
+   "id": "n-c09-o",
+   "year": 973,
+   "yearLabel": "973年",
+   "region": "east-asia",
+   "field": "社会",
+   "headline": "宋、科挙に皇帝が行う殿試を加える",
+   "place": {
+    "name": "開封",
+    "lat": 34.8,
+    "lon": 114.31
+   },
+   "status": "未確認",
+   "note": "太祖のとき。殿試の制度化の年は資料で差がある。"
+  }
+ ],
+ "japan": [
+  {
+   "id": "j-c09-a",
+   "year": 806,
+   "yearLabel": "805〜806年",
+   "headline": "最澄と空海、唐から帰国",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c09-b",
+   "year": 838,
+   "yearLabel": "838年",
+   "headline": "最後となる遣唐使が出発",
+   "kind": "出来事",
+   "status": "未確認",
+   "note": "実際に唐へ渡った最後の遣唐使。"
+  },
+  {
+   "id": "j-c09-c",
+   "year": 866,
+   "yearLabel": "866年",
+   "headline": "藤原良房、摂政となる",
+   "kind": "出来事",
+   "status": "未確認",
+   "note": "858年から事実上の摂政だったとする見方もある。"
+  },
+  {
+   "id": "e-c09-d",
+   "year": 894,
+   "yearLabel": "894年",
+   "headline": "遣唐使の派遣を停止",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c09-d",
+   "year": 905,
+   "yearLabel": "905年",
+   "headline": "『古今和歌集』がまとめられる",
+   "kind": "暮らし",
+   "status": "未確認"
+  },
+  {
+   "id": "e-c09-i",
+   "year": 939,
+   "yearLabel": "939〜940年",
+   "headline": "平将門、関東で反乱を起こす",
+   "kind": "出来事",
+   "status": "確認済み"
+  },
+  {
+   "id": "j-c09-e",
+   "year": 969,
+   "yearLabel": "969年",
+   "headline": "安和の変、藤原氏の地位が固まる",
+   "kind": "出来事",
+   "status": "未確認"
+  },
+  {
+   "id": "j-c09-f",
+   "year": 985,
+   "yearLabel": "985年",
+   "headline": "源信『往生要集』、浄土の教えが広まる",
+   "kind": "暮らし",
+   "status": "未確認"
+  }
+ ],
+ "cm": [
+  {
+   "id": "cm-c09-a",
+   "topic": "白居易「長恨歌」",
+   "region": "east-asia",
+   "yearLabel": "806年",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c09-b",
+   "topic": "インドから伝わった数字とゼロ（フワーリズミーの計算書）",
+   "region": "west-asia",
+   "yearLabel": "9世紀前半",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c09-c",
+   "topic": "カロリング小文字体（読みやすい書体）",
+   "region": "europe",
+   "yearLabel": "9世紀",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c09-d",
+   "topic": "敦煌で見つかった『金剛般若経』の印刷本",
+   "region": "central-asia",
+   "yearLabel": "868年",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c09-e",
+   "topic": "『千夜一夜物語』のもとになった物語",
+   "region": "west-asia",
+   "yearLabel": "9世紀ごろ",
+   "kind": "文化"
+  },
+  {
+   "id": "cm-c09-f",
+   "topic": "ヴァイキングの船",
+   "region": "europe",
+   "yearLabel": "9〜10世紀",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c09-g",
+   "topic": "ラーズィーの医学書",
+   "region": "west-asia",
+   "yearLabel": "10世紀初め",
+   "kind": "技術"
+  },
+  {
+   "id": "cm-c09-h",
+   "topic": "五代の山水画（荊浩）",
+   "region": "east-asia",
+   "yearLabel": "10世紀前半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c09-i",
+   "topic": "コルドバのメスキータの拡張",
+   "region": "europe",
+   "yearLabel": "10世紀後半",
+   "kind": "芸術"
+  },
+  {
+   "id": "cm-c09-j",
+   "topic": "宋の大蔵経の印刷（開宝蔵）",
+   "region": "east-asia",
+   "yearLabel": "971〜983年",
+   "kind": "技術"
+  }
+ ],
+ "episodes": [
+  {
+   "no": 101,
+   "year": 830,
+   "dateLabel": "西暦830年ごろの世界",
+   "top": "n-c09-a",
+   "regional": [
+    "n-c09-b",
+    "n-c09-c"
+   ],
+   "japan": "j-c09-a",
+   "cm": [
+    "cm-c09-a",
+    "cm-c09-b"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "バグダードで翻訳進む",
+    "ボロブドゥールが完成",
+    "唐で送金手形「飛銭」"
+   ],
+   "preview": "明日はフランク王国の分裂をお伝えします"
+  },
+  {
+   "no": 102,
+   "year": 843,
+   "dateLabel": "西暦843年ごろの世界",
+   "top": "e-c09-a",
+   "regional": [
+    "n-c09-d",
+    "n-c09-e"
+   ],
+   "japan": "j-c09-b",
+   "cm": [
+    "cm-c09-c"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "フランク王国、三つに",
+    "ウイグル、キルギスに敗れる",
+    "唐で仏教弾圧"
+   ],
+   "preview": "明日はフランク王国の再分割をお伝えします"
+  },
+  {
+   "no": 103,
+   "year": 870,
+   "dateLabel": "西暦870年ごろの世界",
+   "top": "e-c09-b",
+   "regional": [
+    "e-c09-c",
+    "n-c09-f"
+   ],
+   "japan": "j-c09-c",
+   "cm": [
+    "cm-c09-d"
+   ],
+   "bulletin": "e-c09-c",
+   "followUpOf": null,
+   "headlines": [
+    "メルセン条約で再分割",
+    "速報　唐で黄巣の乱",
+    "イラク南部でザンジュの乱"
+   ],
+   "preview": "明日はこの続報をお伝えします"
+  },
+  {
+   "no": 104,
+   "year": 884,
+   "dateLabel": "西暦884年ごろの世界",
+   "top": "n-c09-g",
+   "regional": [
+    "n-c09-h",
+    "n-c09-i"
+   ],
+   "japan": "e-c09-d",
+   "cm": [
+    "cm-c09-e"
+   ],
+   "bulletin": null,
+   "followUpOf": "e-c09-c",
+   "headlines": [
+    "黄巣の乱しずまる",
+    "サーマーン朝が自立",
+    "東アフリカに港町"
+   ],
+   "preview": "明日は特集をお送りします。次回のニュースでは唐の滅亡をお伝えします"
+  },
+  {
+   "no": 106,
+   "year": 907,
+   "dateLabel": "西暦907年ごろの世界",
+   "top": "e-c09-e",
+   "regional": [
+    "e-c09-f",
+    "n-c09-j"
+   ],
+   "japan": "j-c09-d",
+   "cm": [
+    "cm-c09-f",
+    "cm-c09-g"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "唐が滅び、後梁が建つ",
+    "ノルマンディー公国できる",
+    "ファーティマ朝が成立"
+   ],
+   "preview": "明日は北方の新しい国、契丹をお伝えします"
+  },
+  {
+   "no": 107,
+   "year": 916,
+   "dateLabel": "西暦916年ごろの世界",
+   "top": "e-c09-g",
+   "regional": [
+    "e-c09-h",
+    "n-c09-k"
+   ],
+   "japan": "e-c09-i",
+   "cm": [
+    "cm-c09-h"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "耶律阿保機、契丹の皇帝に",
+    "燕雲十六州を契丹へ",
+    "クリュニー修道院できる"
+   ],
+   "preview": "明日は中国の新しい王朝、宋の成立をお伝えします"
+  },
+  {
+   "no": 108,
+   "year": 960,
+   "dateLabel": "西暦960年ごろの世界",
+   "top": "n-c09-l",
+   "regional": [
+    "e-c09-j",
+    "n-c09-m"
+   ],
+   "japan": "j-c09-e",
+   "cm": [
+    "cm-c09-i"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "趙匡胤が宋を建てる",
+    "オットー1世が皇帝に",
+    "ブワイフ朝、徴税権を軍人へ"
+   ],
+   "preview": "明日は西フランクの新しい王朝をお伝えします"
+  },
+  {
+   "no": 109,
+   "year": 987,
+   "dateLabel": "西暦987年ごろの世界",
+   "top": "e-c09-k",
+   "regional": [
+    "n-c09-n",
+    "n-c09-o"
+   ],
+   "japan": "j-c09-f",
+   "cm": [
+    "cm-c09-j"
+   ],
+   "bulletin": null,
+   "followUpOf": null,
+   "headlines": [
+    "カペー朝が始まる",
+    "ノルマン人、北米に到達",
+    "宋、科挙に殿試"
+   ],
+   "preview": "明日は宋と遼の和議をお伝えします"
+  }
+ ],
+ "specialIdeas": [
+  {
+   "title": "ヴァイキングの海と川",
+   "theme": "人の移動と交易。北の海から来たノルマン人がフランスに公国をつくり、北アメリカにまで達した動きを地図の矢印でたどる。",
+   "events": [
+    "e-c09-f",
+    "n-c09-n"
+   ]
+  },
+  {
+   "title": "唐の滅亡と東アジアの組みかえ",
+   "theme": "黄巣の乱から唐の滅亡、契丹の建国、燕雲十六州、宋の成立までを一続きで振り返り、日本の遣唐使停止とも結ぶ。",
+   "events": [
+    "e-c09-c",
+    "n-c09-g",
+    "e-c09-e",
+    "e-c09-g",
+    "e-c09-h",
+    "n-c09-l"
+   ]
+  }
+ ],
+ "notes": "新規の出来事は未確認。迷う点：知恵の館の設立年、ボロブドゥール完成年（825年ごろ説）、飛銭の始まりの年、サーマーン朝の成立年（875年／892年）、ブワイフ朝のバグダード入城（945年／946年）、殿試の制度化の年、ノルマン人の北米到達年。ウイグルの移動は社会とした。104回の次は特集（105回）のため、速報は103回（黄巣の乱）に置き、104回のトップを続報（乱の終息と朱全忠）とした。"
+}

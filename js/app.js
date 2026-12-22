@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.4.1';
+const APP_VERSION = '0.5.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -243,32 +243,9 @@ function mapSVG({ view, markers = [], events = [], arcs = [], label }) {
 }
 
 /* ---------- 画面：ホーム ---------- */
-async function viewHome() {
-  setBack(null); setClock(''); setTicker('');
-  await loadBase();
-  const done = Object.keys(store.data.stages).length;
-  const learned = Object.keys(store.data.learned).length;
-  render(`
-    <div class="stack">
-      <section class="home-title">
-        <div class="kicker">同じ時代、世界のどこかで</div>
-        <h1>クイズ！<br>世界史ニュース速報</h1>
-        <p>ひとつの地域の流れを追っていると、別の地域から速報が入ります。同じ時代に何が起き、どうつながったのかを確かめましょう。</p>
-      </section>
-      <nav class="menu" aria-label="メニュー">
-        <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>全${DB.index.stages.length}ステージ中 ${readyStages().length}ステージ公開中／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
-        <a class="btn" href="#/rush"><span class="menu-label">速報ラッシュ<small>速報問題だけを続けて復習</small></span><span aria-hidden="true">›</span></a>
-        <a class="btn" href="#/table"><span class="menu-label">世界年表<small>学んだ出来事 ${learned}件</small></span><span aria-hidden="true">›</span></a>
-        <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
-        <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
-      </nav>
-      <p class="small muted">バージョン ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
-    </div>`);
-}
-
 /* ---------- 画面：ステージ一覧 ---------- */
 async function viewStages() {
-  setBack(() => go('#/')); setClock('ステージ'); setTicker('');
+  setBack(() => go('#/quiz')); setClock('ステージ'); setTicker('');
   await loadBase();
   const byEra = DB.index.eras.map(era => {
     const list = DB.index.stages.filter(s => s.era === era);
@@ -751,7 +728,7 @@ function renderSummaryMap(panel, st) {
 /* ---------- 速報ラッシュ ---------- */
 const RUSH_N = 10;
 async function viewRush() {
-  setBack(() => go('#/')); setClock('速報ラッシュ'); setTicker('');
+  setBack(() => go('#/quiz')); setClock('速報ラッシュ'); setTicker('');
   await loadBase(); await loadAllStages(); await loadLand();
   const all = [];
   readyStages().forEach(s => DB.stages[s.id].bulletins.forEach(b => all.push({ st: DB.stages[s.id], b })));
@@ -789,7 +766,7 @@ function runRush(list) {
 
 /* ---------- 世界年表 ---------- */
 async function viewTable() {
-  setBack(() => go('#/')); setClock('世界年表'); setTicker('');
+  setBack(() => go('#/quiz')); setClock('世界年表'); setTicker('');
   await loadBase(); await loadAllStages();
   const learned = store.data.learned;
   const used = new Set(readyStages().flatMap(s => DB.stages[s.id].events));
@@ -836,6 +813,8 @@ function viewSettings() {
       <label class="setting"><span>動きを減らす<br><span class="small muted">速報テロップや文字の流れを止めます。</span></span>
         <span class="switch"><input type="checkbox" id="sMotion" ${s.reduceMotion ? 'checked' : ''}><span></span></span></label>
     </div>
+    <label class="setting"><span>番組の読み上げ<br><span class="small muted">音声ファイルがない文は端末の読み上げに切り替わります。</span></span>
+      <select id="sVoice" class="sel"><option value="auto">音声ファイル→端末の読み上げ</option><option value="tts">端末の読み上げだけ</option><option value="text">読み上げない（文字だけ）</option></select></label>
     <button class="btn btn-quiet" type="button" id="sTest">効果音を試す</button>
     <hr class="rule">
     <div class="stack-s"><h2>記録</h2><p class="small muted">記録はこの端末のブラウザ内だけに保存されます。</p>
@@ -845,6 +824,7 @@ function viewSettings() {
   document.getElementById('sSound').onchange = e => { s.sound = e.target.checked; store.save(); if (s.sound) sound.correct(); };
   document.getElementById('sMotion').onchange = e => { s.reduceMotion = e.target.checked; store.save(); applyMotionSetting(); };
   document.getElementById('sTest').onclick = () => sound.bulletin();
+  const sv = document.getElementById('sVoice'); sv.value = s.voiceMode || 'auto'; sv.onchange = e => { s.voiceMode = e.target.value; store.save(); };
   document.getElementById('sReset').onclick = () => {
     document.getElementById('resetArea').innerHTML = `<div class="confirm-bar stack-s" role="alertdialog"><p>ステージの成績と世界年表の記録をすべて消します。元に戻せません。</p>
       <div class="btn-row"><button class="btn btn-quiet" type="button" id="rNo">やめる</button><button class="btn btn-primary" type="button" id="rYes">消す</button></div></div>`;
@@ -871,15 +851,358 @@ async function viewAbout() {
   </div>`);
 }
 
+/* ========== ニュース番組 ========== */
+const TV = { index: null, eras: {}, common: null, borders: null };
+async function loadTV() {
+  if (!TV.index) {
+    const [index, common, borders] = await Promise.all([getJSON('data/episodes/index.json'), getJSON('data/episodes/shapes-common.json'), getJSON('data/borders.json')]);
+    Object.assign(TV, { index, common: common.shapes, borders: borders.d });
+  }
+  await loadLand();
+}
+async function loadEra(key) {
+  if (!TV.eras[key]) TV.eras[key] = await getJSON(`data/episodes/${key}.json`);
+  return TV.eras[key];
+}
+const tvStore = () => (store.data.tv ??= { watched: {}, lastDay: '' });
+const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const pad3 = n => String(n).padStart(3, '0');
+const readyEps = () => TV.index.episodes.filter(e => e.ready);
+function nextEpisode() {
+  const w = tvStore().watched;
+  return readyEps().find(e => !w[e.no]) || null;
+}
+function watchedToday() { return Object.values(tvStore().watched).filter(d => d === todayStr()).length; }
+
+/* ---- ホーム ---- */
+async function viewHome() {
+  setBack(null); setClock(''); setTicker('');
+  await loadBase(); await loadTV();
+  const nx = nextEpisode();
+  const seen = watchedToday();
+  const all = TV.index.episodes, ready = readyEps().length, done = Object.keys(tvStore().watched).length;
+  const card = nx ? `<a class="today" href="#/ep/${nx.no}">
+      <span class="today-k">${seen ? 'もう1本見る' : '今日の放送'}</span>
+      <span class="today-no">第${nx.no}回${nx.type === 'special' ? '　特集' : ''}</span>
+      <span class="today-d">${esc(nx.dateLabel)}</span>
+      <span class="today-t">${esc(nx.title)}</span>
+      <span class="today-go">${seen ? '続けて見る' : '放送を見る'}</span></a>`
+    : `<div class="today"><span class="today-k">今日の放送</span><span class="today-t">いま見られる回はすべて見終わりました。新しい回ができるまでお待ちください。</span></div>`;
+  render(`
+    <div class="stack">
+      <section class="home-title">
+        <div class="kicker">毎日5分、世界史のニュース</div>
+        <h1>世界史ニュース速報</h1>
+        <p>年代順に1日1回、世界の同じころの出来事をニュースでお伝えします。</p>
+      </section>
+      ${card}
+      ${seen ? `<p class="small muted">今日はすでに${seen}本見ました。1日1本が目安ですが、続けて見ることもできます。</p>` : ''}
+      <nav class="menu" aria-label="メニュー">
+        <a class="btn btn-primary" href="#/schedule"><span class="menu-label">番組表<small>全${all.length}回中 ${ready}回が完成／視聴 ${done}回</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn" href="#/quiz"><span class="menu-label">クイズコーナー<small>ステージ・速報ラッシュ・世界年表</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
+        <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
+      </nav>
+      <p class="small muted">バージョン ${APP_VERSION}。年号と因果関係は複数の資料で確認し、確認できていないものには「確認中」と表示しています。</p>
+    </div>`);
+}
+async function viewQuizCorner() {
+  setBack(() => go('#/')); setClock('クイズコーナー'); setTicker('');
+  await loadBase();
+  const done = Object.keys(store.data.stages).length, learned = Object.keys(store.data.learned).length;
+  render(`<div class="stack"><h1>クイズコーナー</h1>
+    <p>番組で見た時代を、問題で確かめます。</p>
+    <nav class="menu" aria-label="クイズコーナー">
+      <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>全${DB.index.stages.length}ステージ／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
+      <a class="btn" href="#/rush"><span class="menu-label">速報ラッシュ<small>速報問題だけを続けて復習</small></span><span aria-hidden="true">›</span></a>
+      <a class="btn" href="#/table"><span class="menu-label">世界年表<small>学んだ出来事 ${learned}件</small></span><span aria-hidden="true">›</span></a>
+    </nav></div>`);
+}
+
+/* ---- 番組表 ---- */
+async function viewSchedule() {
+  setBack(() => go('#/')); setClock('番組表'); setTicker('');
+  await loadTV();
+  const w = tvStore().watched;
+  const eraSel = sessionStorage.getItem('snq-era') || '';
+  const draw = (era) => {
+    const list = TV.index.episodes.filter(e => !era || e.era === era);
+    document.getElementById('schList').innerHTML = list.map(e => {
+      const st = e.ready ? (w[e.no] ? '<span class="sch-st seen">視聴済み</span>' : '<span class="sch-st new">見られます</span>') : '<span class="sch-st">準備中</span>';
+      const inner = `<span class="sch-no">第${e.no}回</span><span class="sch-main"><span class="sch-d">${esc(e.dateLabel)}${e.type === 'special' ? '　<b class="sch-sp">特集</b>' : ''}</span><span class="sch-t">${esc(e.title)}</span></span>${st}`;
+      return `<li>${e.ready ? `<a class="sch-row" href="#/ep/${e.no}">${inner}</a>` : `<div class="sch-row off">${inner}</div>`}</li>`;
+    }).join('');
+  };
+  render(`<div class="stack"><h1>番組表</h1>
+    <label class="small muted" for="schEra">時代</label>
+    <select id="schEra" class="sel"><option value="">すべて</option>${TV.index.eras.map(e => `<option value="${e.key}" ${e.key === eraSel ? 'selected' : ''}>${esc(e.name)}</option>`).join('')}</select>
+    <ol class="sch" id="schList"></ol></div>`);
+  draw(eraSel);
+  document.getElementById('schEra').onchange = e => { sessionStorage.setItem('snq-era', e.target.value); draw(e.target.value); };
+}
+
+/* ---- 地図（番組のテレビ画面） ---- */
+function fitAspect(v, aspect) {
+  let [lo1, la1, lo2, la2] = v;
+  const w = lo2 - lo1, h = la2 - la1;
+  if (w / h > aspect) { const a = (w / aspect - h) / 2; la1 -= a; la2 += a; } else { const a = (h * aspect - w) / 2; lo1 -= a; lo2 += a; }
+  return [lo1, la1, lo2, la2];
+}
+function shapeOf(ref, era) {
+  if (typeof ref !== 'string') return ref;
+  return era.shapes?.[ref] || TV.common[ref] || null;
+}
+function polyPath(poly) { return 'M' + poly.map(([lon, lat]) => `${(lon + 180).toFixed(2)} ${(90 - lat).toFixed(2)}`).join('L') + 'Z'; }
+function centroid(poly) { const n = poly.length; return [poly.reduce((a, p) => a + p[0], 0) / n, poly.reduce((a, p) => a + p[1], 0) / n]; }
+function mapLayers(m, era, vb) {
+  const w = vb[2], fs = w / 30, out = [];
+  const area = (ref, cls) => {
+    const s = shapeOf(ref, era); if (!s) return '';
+    if (s.poly) {
+      const [clon, clat] = centroid(s.poly);
+      const lab = cls === 'realm' ? `${s.label}（おおよその範囲）` : '';
+      return `<path class="ar ${cls}" d="${polyPath(s.poly)}"/>` + (lab ? `<text class="ar-lbl" x="${clon + 180}" y="${90 - clat}" font-size="${fs * 0.85}" stroke-width="${fs / 4}">${esc(lab)}</text>` : '');
+    }
+    const [x, y] = px(s.lat, s.lon);
+    return `<circle class="ar ${cls}" cx="${x}" cy="${y}" r="${s.r || 1}"/>`;
+  };
+  (m.realms || []).forEach(r => out.push(area(r, 'realm')));
+  (m.yellow || []).forEach(r => out.push(area(r, 'yel')));
+  (m.red || []).forEach(r => out.push(area(r, 'red')));
+  (m.arrows || []).forEach((a, i) => {
+    const [x1, y1] = [a.from[0] + 180, 90 - a.from[1]], [x2, y2] = [a.to[0] + 180, 90 - a.to[1]];
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - Math.hypot(x2 - x1, y2 - y1) * 0.18;
+    out.push(`<path class="tv-arrow" style="animation-delay:${0.3 + i * 0.5}s" d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" marker-end="url(#tvah)"/>`);
+    if (a.label) out.push(`<text class="ar-lbl arw" x="${mx}" y="${my - fs * 0.3}" font-size="${fs * 0.8}" stroke-width="${fs / 4}">${esc(a.label)}</text>`);
+  });
+  (m.pins || []).forEach(p => { const [x, y] = px(p.lat, p.lon); out.push(`<circle class="pin" cx="${x}" cy="${y}" r="${w / 120}"/><text class="ar-lbl" x="${x}" y="${y - w / 60}" font-size="${fs * 0.75}" stroke-width="${fs / 4}">${esc(p.label)}</text>`); });
+  return out.join('');
+}
+
+/* ---- 再生 ---- */
+const VOICE = { list: [], anchor: null, cm: null };
+function pickVoices() {
+  if (!('speechSynthesis' in window)) return;
+  const ja = speechSynthesis.getVoices().filter(v => /^ja/i.test(v.lang));
+  VOICE.list = ja;
+  VOICE.anchor = ja.find(v => /kyoko|o-ren|nanami|haruka/i.test(v.name)) || ja[0] || null;
+  VOICE.cm = ja.find(v => v !== VOICE.anchor) || VOICE.anchor;
+}
+if ('speechSynthesis' in window) { pickVoices(); speechSynthesis.onvoiceschanged = pickVoices; }
+
+async function viewEpisode(no) {
+  await loadBase(); await loadTV();
+  const meta = TV.index.episodes.find(e => e.no === no);
+  if (!meta || !meta.ready) { render(`<div class="stack"><h1>第${no}回は準備中です</h1><a class="btn btn-primary" href="#/schedule">番組表へ</a></div>`); return; }
+  const era = await loadEra(meta.era);
+  const ep = era.episodes[String(no)];
+  const srcAll = { ...DB.sources.items, ...(era.sources || {}) };
+  const qStages = [...new Set(ep.segments.flatMap(s => s.quizIds || []).map(id => id.split('-')[0]))];
+  await Promise.all(qStages.map(id => loadStage(id).catch(() => null)));
+  const set = store.data.settings;
+  set.voiceMode ??= 'auto'; set.rate ??= 1;
+  setTicker(''); setClock(`第${no}回`, ' ' + (ep.type === 'special' ? '特集' : '放送中'));
+  // 文を一列に並べる
+  const lines = [];
+  ep.segments.forEach((s, si) => s.lines.forEach((l, li) => lines.push({ ...l, si, li, voice: s.voice || 'anchor' })));
+  const stBadge = meta.status && meta.status !== '確認済み' ? statusBadge(meta.status) : '';
+  const quizHtml = (s, si) => s.kind === 'quiz' ? '' : s.kind === 'quiztime' ? `<ol class="qt">${s.quizIds.map((id, k) => { const q = findQuiz(id); if (!q) return ''; return `<li class="qt-q" data-qid="${esc(id)}"><p class="qt-p">${k + 1}．${esc(q.prompt)}</p><div class="qt-c">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}">${esc(c)}</button>`).join('')}</div><p class="qt-x" hidden></p></li>`; }).join('')}</ol>` : '';
+  const lineHtml = (l, s) => {
+    const q = s.kind === 'quiz' ? (s.questions || []).find(q => q.line === l.li + 1) : null;
+    return `<p class="sl" data-n="${l.n}" tabindex="-1"><span class="sl-n">${l.n}</span><span class="sl-t">${esc(l.text)}</span></p>` +
+      (q ? `<div class="pq" data-n="${l.n}">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}" data-ans="${q.answer}">${esc(c)}</button>`).join('')}<p class="qt-x" hidden>${esc(q.explain || '')}</p></div>` : '');
+  };
+  const segHtml = ep.segments.map((s, si) => {
+    const ls = lines.filter(l => l.si === si);
+    const st = s.status && s.status !== '確認済み' ? statusBadge(s.status) : '';
+    const src = (s.sources || []).map(id => srcAll[id]).filter(Boolean);
+    return `<section class="seg seg-${s.kind}" data-si="${si}"><h2 class="seg-h">${esc(s.title || '')}${s.yearLabel ? `<small>${esc(s.yearLabel)}</small>` : ''}${st}</h2>
+      ${ls.map(l => lineHtml(l, s)).join('')}${quizHtml(s, si)}
+      ${src.length ? `<details class="seg-src"><summary>出典</summary><ul>${src.map(x => `<li>${esc(x.site)}「${esc(x.title)}」${x.works ? `（${esc(x.works.join('・'))}）` : ''} <a href="${esc(x.url)}" target="_blank" rel="noopener">開く</a></li>`).join('')}</ul>${s.note ? `<p class="small muted">${esc(s.note)}</p>` : ''}</details>` : ''}</section>`;
+  }).join('');
+  render(`<div class="tvp">
+    <div class="tvp-screen" id="tvs">
+      <svg class="tvp-map" id="tvm" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><marker id="tvah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+        <rect class="sea" x="-360" y="-180" width="1080" height="540"/><path class="grat" d="${GRAT}"/><path class="land" d="${DB.land}"/><path class="border" d="${TV.borders}"/><g id="tvl"></g></svg>
+      <div class="tv-bug"><span class="tv-bug-mark"></span>世界史速報</div>
+      <div class="tv-era" id="tvEra">${esc(ep.dateLabel)}</div>
+      <div class="tv-seg" id="tvSeg"></div>
+      <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
+      <div class="tv-card" id="tvCard" hidden></div>
+      <div class="tv-lower" id="tvLower"><span class="tv-tag" id="tvTag"></span><span class="tv-label" id="tvTelop"></span></div>
+    </div>
+    <div class="tvp-script" id="scr">
+      <div class="tvp-head"><span class="tvp-no">第${no}回${ep.type === 'special' ? '　特集' : ''}</span><span class="tvp-d">${esc(ep.dateLabel)}</span>${stBadge}</div>
+      ${ep.title ? `<h1 class="tvp-title">${esc(ep.title)}</h1>` : ''}
+      ${segHtml}
+      <div class="tvp-end" id="tvEnd" hidden></div>
+    </div>
+    <div class="tvp-ctrl">
+      <button type="button" class="cb" id="cBack" aria-label="10秒戻る"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z" fill="currentColor"/></svg><span>10秒</span></button>
+      <button type="button" class="cb cb-main" id="cPlay" aria-label="再生"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path id="cPlayIcon" d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+      <label class="cb cb-rate"><span class="vh">速さ</span><select id="cRate">${[0.8, 1, 1.25, 1.5].map(r => `<option value="${r}" ${+set.rate === r ? 'selected' : ''}>${r}倍</option>`).join('')}</select></label>
+      <span class="cb-pos" id="cPos">1/${lines.length}</span>
+    </div></div>`);
+  document.body.classList.add('tv-mode');
+  setBack(() => { player.stop(); go('#/'); });
+  const tvs = document.getElementById('tvs'), svg = document.getElementById('tvm'), layer = document.getElementById('tvl');
+  const aspect = () => tvs.clientWidth / Math.max(1, tvs.clientHeight);
+  let curView = WORLD, raf = 0, curSeg = -1;
+  const setVB = v => svg.setAttribute('viewBox', viewBox(v).map(n => n.toFixed(3)).join(' '));
+  setVB(fitAspect(WORLD, aspect()));
+  const flyTo = (target, after) => {
+    cancelAnimationFrame(raf);
+    const to = fitAspect(target, aspect()), from = fitAspect(curView, aspect());
+    curView = target;
+    if (motionReduced()) { setVB(to); after && after(); return; }
+    const D = 1300, t0 = performance.now();
+    const fw = from[2] - from[0], tw = to[2] - to[0];
+    const fc = [(from[0] + from[2]) / 2, (from[1] + from[3]) / 2], tc = [(to[0] + to[2]) / 2, (to[1] + to[3]) / 2];
+    const ar = (to[3] - to[1]) / tw;
+    const tick = now => {
+      if (!svg.isConnected) return;
+      const t = Math.min(1, (now - t0) / D), k = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      const w = fw * Math.pow(tw / fw, k), h = w * ar, cx = fc[0] + (tc[0] - fc[0]) * k, cy = fc[1] + (tc[1] - fc[1]) * k;
+      setVB([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2]);
+      if (t < 1) raf = requestAnimationFrame(tick); else after && after();
+    };
+    raf = requestAnimationFrame(tick);
+  };
+  new ResizeObserver(() => setVB(fitAspect(curView, aspect()))).observe(tvs);
+  const SEGNAME = { opening: 'オープニング', recap: '前回のおさらい', top: 'トップニュース', local: '各地のニュース', bulletin: 'ニュース速報', cm: 'CM', link: '解説　つながり', japan: 'そのころ日本では', quiz: 'プレゼントクイズ', preview: '明日の予告', special: '特集', review: '今週の振り返り', quiztime: 'クイズ大会' };
+  const showSeg = (si) => {
+    if (si === curSeg) return; curSeg = si;
+    const s = ep.segments[si];
+    const m = s.map || null;
+    document.getElementById('tvSeg').textContent = SEGNAME[s.kind] || s.title || '';
+    document.getElementById('tvTag').textContent = s.kind === 'bulletin' ? '速報' : s.kind === 'cm' ? 'CM' : (s.region ? region(s.region).name.split('・')[0] : (SEGNAME[s.kind] || ''));
+    document.getElementById('tvTelop').textContent = s.telop || '';
+    const low = document.getElementById('tvLower');
+    low.classList.toggle('news', s.kind === 'bulletin'); low.classList.remove('in'); void low.offsetWidth; low.classList.add('in');
+    const card = document.getElementById('tvCard');
+    if (s.kind === 'cm' && s.card) { card.hidden = false; card.className = 'tv-card cm'; card.innerHTML = `<span class="tc-k">CM</span><b>${esc(s.card.title)}</b><span>${esc(s.card.sub || '')}</span><small>${esc(s.card.body || '')}</small>`; }
+    else if (s.kind === 'quiz' || s.kind === 'quiztime') { card.hidden = false; card.className = 'tv-card quiz'; card.innerHTML = `<span class="tc-k">${s.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}</span><b>下の原稿の答えを選んでください</b>`; }
+    else card.hidden = true;
+    document.getElementById('tvEra').textContent = s.yearLabel ? `${ep.dateLabel}　${s.yearLabel}` : ep.dateLabel;
+    layer.innerHTML = '';
+    const draw = () => { if (m) { const vb = viewBox(fitAspect(curView, aspect())); layer.innerHTML = mapLayers(m, era, vb); } };
+    const go2 = () => { if (m && m.view) flyTo(m.view === 'world' ? WORLD : m.view, draw); else draw(); };
+    if (s.kind === 'bulletin') {
+      sound.bulletin();
+      tvs.classList.remove('flash'); void tvs.offsetWidth; tvs.classList.add('flash');
+      setTimeout(go2, motionReduced() ? 0 : 1100);
+    } else go2();
+  };
+  // 原稿の強調
+  const scr = document.getElementById('scr');
+  const mark = (i) => {
+    scr.querySelectorAll('.sl.on').forEach(e => e.classList.remove('on'));
+    const el = scr.querySelector(`.sl[data-n="${lines[i].n}"]`);
+    if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'center', behavior: motionReduced() ? 'auto' : 'smooth' }); }
+    document.getElementById('cPos').textContent = `${i + 1}/${lines.length}`;
+    showSeg(lines[i].si);
+  };
+  // 読み上げの仕組み：音声ファイル → 端末の読み上げ → 文字だけ
+  const player = {
+    i: 0, playing: false, audio: null, timer: 0, token: 0, missing: new Set(),
+    rate() { return +document.getElementById('cRate').value || 1; },
+    est(i) { return Math.max(1.5, lines[i].yomi.replace(/\s/g, '').length / 7.5) / this.rate(); },
+    stopOut() {
+      this.token++; clearTimeout(this.timer);
+      if (this.audio) { this.audio.onended = this.audio.onerror = null; this.audio.pause(); this.audio = null; }
+      if ('speechSynthesis' in window) speechSynthesis.cancel();
+    },
+    say(i, offset = 0) {
+      this.stopOut(); const tk = this.token; this.i = i; mark(i);
+      const L = lines[i], done = () => { if (tk === this.token && this.playing) this.next(); };
+      const tts = () => {
+        if (tk !== this.token) return;
+        const mode = set.voiceMode;
+        if (mode !== 'text' && 'speechSynthesis' in window && (VOICE.anchor || VOICE.list.length || true)) {
+          const u = new SpeechSynthesisUtterance(L.yomi.replace(/\s+/g, ''));
+          u.lang = 'ja-JP'; u.rate = this.rate();
+          const v = L.voice === 'cm' ? VOICE.cm : VOICE.anchor; if (v) u.voice = v;
+          if (L.voice === 'cm' && VOICE.cm === VOICE.anchor) u.pitch = 1.25;
+          u.onend = done; u.onerror = () => { if (tk === this.token) this.timer = setTimeout(done, this.est(i) * 1000); };
+          speechSynthesis.speak(u);
+        } else this.timer = setTimeout(done, this.est(i) * 1000);
+      };
+      if (set.voiceMode === 'text' || set.voiceMode === 'tts' || this.missing.has(L.n)) return tts();
+      const a = new Audio(`audio/${pad3(no)}-${pad3(L.n)}.mp3`);
+      this.audio = a; a.playbackRate = this.rate();
+      a.onended = done;
+      a.onerror = () => { this.missing.add(L.n); if (this.audio === a) this.audio = null; tts(); };
+      a.onloadedmetadata = () => { if (offset) a.currentTime = Math.min(offset, a.duration - 0.2); };
+      a.play().catch(() => { if (this.audio === a) { this.missing.add(L.n); this.audio = null; tts(); } });
+    },
+    next() {
+      if (this.i + 1 >= lines.length) { this.playing = false; this.icon(); finish(); return; }
+      this.say(this.i + 1);
+    },
+    play() { sound.ensure(); this.playing = true; this.icon(); this.say(this.i); },
+    pause() { this.playing = false; this.stopOut(); this.icon(); },
+    stop() { this.playing = false; this.stopOut(); document.body.classList.remove('tv-mode'); },
+    back10() {
+      if (this.audio && this.audio.currentTime >= 10) { this.audio.currentTime -= 10; return; }
+      let acc = this.audio ? this.audio.currentTime : 0, j = this.i;
+      while (j > 0 && acc < 10) { j--; acc += this.est(j); }
+      this.say(j);
+      if (!this.playing) { this.stopOut(); mark(j); this.i = j; }
+    },
+    icon() { document.getElementById('cPlayIcon').setAttribute('d', this.playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); document.getElementById('cPlay').setAttribute('aria-label', this.playing ? '一時停止' : '再生'); }
+  };
+  const finish = () => {
+    tvStore().watched[no] = todayStr(); store.save();
+    const nx = nextEpisode();
+    const end = document.getElementById('tvEnd'); end.hidden = false;
+    end.innerHTML = `<p class="tvp-fin">第${no}回の放送は以上です。</p>
+      <div class="btn-row">${nx ? `<a class="btn btn-primary" href="#/ep/${nx.no}">もう1本見る（第${nx.no}回）</a>` : ''}<a class="btn btn-quiet" href="#/schedule">番組表へ</a></div>
+      <p class="small muted">新しい回は1日1本が目安です。過去の回は番組表からいつでも見返せます。</p>`;
+    end.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  };
+  document.getElementById('cPlay').onclick = () => player.playing ? player.pause() : player.play();
+  document.getElementById('cBack').onclick = () => player.back10();
+  document.getElementById('cRate').onchange = e => { set.rate = +e.target.value; store.save(); if (player.playing) { if (player.audio) player.audio.playbackRate = set.rate; else player.say(player.i); } };
+  scr.addEventListener('click', e => {
+    const b = e.target.closest('.qc');
+    if (b) {
+      const box = b.closest('.pq, .qt-q'); if (box.dataset.done) return; box.dataset.done = 1;
+      let ans, exp;
+      if (box.classList.contains('qt-q')) { const q = findQuiz(box.dataset.qid); ans = q.answer; exp = q.explain; }
+      else { ans = +b.dataset.ans; }
+      box.querySelectorAll('.qc').forEach(x => { x.disabled = true; if (+x.dataset.ci === ans) x.classList.add('is-correct'); });
+      const ok = +b.dataset.ci === ans; if (!ok) b.classList.add('is-wrong');
+      ok ? sound.correct() : sound.wrong();
+      const x = box.querySelector('.qt-x'); x.hidden = false; x.textContent = `${ok ? '正解' : '不正解'}。${exp || x.textContent}`;
+      return;
+    }
+    const l = e.target.closest('.sl');
+    if (l) { const i = lines.findIndex(x => x.n === +l.dataset.n); if (player.playing) player.say(i); else { player.i = i; mark(i); } }
+  });
+  mark(0);
+  window.__player = player;
+}
+function findQuiz(id) {
+  const sid = id.split('-')[0];
+  const st = DB.stages[sid]; if (!st) return null;
+  return [...st.main.questions, ...st.bulletins.map(b => b.question), ...st.connections].find(q => q.id === id) || null;
+}
+
 /* ---------- 画面の切り替え ---------- */
 function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
 async function route() {
   $telop.innerHTML = '';
+  window.__player?.stop(); window.__player = null; document.body.classList.remove('tv-mode');
   const h = location.hash || '#/';
+  const epm = h.match(/^#\/ep\/(\d+)$/);
   const m = h.match(/^#\/stage\/([\w-]+)$/);
   const rv = h.match(/^#\/review\/([\w-]+)$/);
   try {
-    if (m) await viewStageIntro(m[1]);
+    if (epm) await viewEpisode(+epm[1]);
+    else if (h === '#/schedule') await viewSchedule();
+    else if (h === '#/quiz') await viewQuizCorner();
+    else if (m) await viewStageIntro(m[1]);
     else if (rv) { await loadBase(); const st = await loadStage(rv[1]); setBack(() => go(`#/stage/${st.id}`)); setTicker(''); await viewSummary(st, null); }
     else if (h === '#/stages') await viewStages();
     else if (h === '#/rush') await viewRush();
