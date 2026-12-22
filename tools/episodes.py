@@ -157,8 +157,8 @@ def check(path, T=None, P=None, quiz_ids=None):
                 for qid in s.get('quizIds', []):
                     if qid not in quiz_ids: E.append(f'{tag} クイズ大会の問題 {qid} がない')
                     elif quiz_ids[qid]['type'] != 'choice': E.append(f'{tag} クイズ大会は4択の問題だけ：{qid}')
-        secs = total / 5.0
-        if not 150 <= secs <= 420: W.append(f'{tag} 読み上げの長さ 約{secs/60:.1f}分（目安4〜6分）')
+        secs = total / 7.5
+        if not 150 <= secs <= 420: W.append(f'{tag} 読み上げの長さ 約{secs/60:.1f}分（端末の読み上げで目安3〜6分）')
     return E, W
 
 IMG_REG = None
@@ -353,6 +353,7 @@ if __name__ == '__main__':
     files = sys.argv[2:] or [era_file(k) for k, _ in ERAS]
     if cmd in ('number', 'all'):
         for p in files: number(p)
+    if cmd in ('images', 'all'): assign_images()
     if cmd in ('check', 'all'):
         T, P = table(), plan(); bad = 0
         for p in files:
@@ -361,5 +362,4 @@ if __name__ == '__main__':
         if bad: print('ERROR', bad, '件'); sys.exit(1) if cmd == 'check' else None
     if cmd in ('index', 'all'): build_index()
     if cmd in ('yomi', 'all'): export_yomi()
-    if cmd in ('images', 'all'): assign_images()
     if cmd in ('prompts', 'all', 'images'): export_prompts()
