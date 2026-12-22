@@ -64,6 +64,17 @@ def episode_status(ep):
     if '諸説あり' in st: return '諸説あり'
     return '確認済み'
 
+def _too_new(s, ep, path):
+    """新しすぎる汎用の絵（images_generic.MINYEAR）をわざと外した回なら True"""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from images_generic import MINYEAR
+    except ImportError:
+        return False
+    key = os.path.basename(path).replace('.json', '')
+    rg = 'japan' if s['kind'] == 'japan' else s.get('region')
+    return ep.get('year', 9999) < MINYEAR.get((rg, key), -99999)
+
 def check(path, T=None, P=None, quiz_ids=None):
     T = T or table(); P = P or plan()
     E, W = [], []
@@ -219,7 +230,7 @@ def check2(ep, tag, E, W, srcs):
             if sp[0] == 0: E.append(f'{tag} {s["kind"]} のインタビューの前に、誰に聞いたかを言う文を置く')
             for i in sp:
                 if not s['lines'][i]['speaker'].get('title'): E.append(f'{tag} 話し手の title がない')
-        if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image'): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
+        if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image') and not _too_new(s, ep, path): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
         if s.get('image') and s['image'] not in IMG_REG: W.append(f'{tag} 絵 {s["image"]} が data/images.json にない')
         if s.get('photo'):
             ph = s['photo']
@@ -285,6 +296,10 @@ def assign_images():
     """絵の割り当て：通常のニュースは「地域×時代」の汎用の絵、速報は b-回、特集は s-回。data/images.json を作る"""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from images_generic import G, STYLE, MODERN
+    try:
+        from images_generic import MINYEAR
+    except ImportError:
+        MINYEAR = {}
     spp = os.path.join(D, 'images-special.json')
     SP = load(spp)['items'] if os.path.exists(spp) else {}
     T = table(); used = {}
@@ -305,6 +320,11 @@ def assign_images():
                 elif k == 'special': img = f's-{int(no):03d}'
                 elif k == 'japan': img = generic('japan', key)
                 elif k in ('top', 'local') and s.get('region'): img = generic(s['region'], key)
+                if img and img.startswith('g-'):
+                    rg, ek = img[2:].rsplit('-', 1) if not img.endswith(('c01-06', 'c07-12', 'c13-15', 'c16-18')) else (img[2:-7], img[-6:])
+                    if ep.get('year', 9999) < MINYEAR.get((rg, ek), -99999):
+                        img = None
+                        if 'image' in s: del s['image']; ch = True
                 if img:
                     if s.get('image') != img: s['image'] = img; ch = True
                     used.setdefault(img, []).append(int(no))

@@ -71,3 +71,10 @@ G = {
  ('americas','c20'): ('skyscrapers-highway', '20世紀以降のアメリカ大陸', 'Skyscrapers and a highway with cars at dusk; a television set glowing in a shop window in the foreground.'),
  ('japan','c20'): ('bullet-train-tower', '20世紀以降の日本', 'A high-speed train passing rice fields with a tall city tower in the distance; a transistor radio on a veranda in the foreground.'),
 }
+
+# 写っているものが新しすぎる絵は、この年より前の回には出さない（その回は絵なしで、場面の図か地図で放送する）
+# 新幹線の絵は2012年完成の東京スカイツリーが写る。コンテナ港の大型クレーンは1970年代から。
+MINYEAR = {
+ ('japan','c20'): 2012,
+ ('southeast-asia','c20'): 1970,
+}
