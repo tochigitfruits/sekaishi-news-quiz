@@ -504,14 +504,14 @@
    "cm": [
     "cm-b3-c"
    ],
-   "bulletin": "n-b3-a",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "長安陥落、西晋が滅ぶ",
-    "速報　キリスト教が公認",
+    "キリスト教が公認",
     "ソグド商人が混乱を伝える"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日はニケーア公会議、アリウス派を異端にをお伝えします。"
   },
   {
    "no": 66,
@@ -527,7 +527,7 @@
     "cm-b3-d"
    ],
    "bulletin": null,
-   "followUpOf": "n-b3-a",
+   "followUpOf": null,
    "headlines": [
     "続報　ニケーア公会議開く",
     "グプタ朝が興る",

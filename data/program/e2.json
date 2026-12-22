@@ -514,14 +514,14 @@
    "cm": [
     "cm-e2-e"
    ],
-   "bulletin": "e-e2-turkey",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ソ連が成立",
     "米が移民を制限",
     "関東大震災"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はトルコ、カリフ制を廃止をお伝えします。"
   },
   {
    "no": 303,
@@ -537,7 +537,7 @@
     "cm-e2-f"
    ],
    "bulletin": null,
-   "followUpOf": "e-e2-turkey",
+   "followUpOf": null,
    "headlines": [
     "トルコがカリフ制廃止",
     "ロカルノ条約に調印",

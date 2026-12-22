@@ -493,14 +493,14 @@
    "cm": [
     "cm-c13a-a"
    ],
-   "bulletin": "e-chinggis",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "十字軍、ビザンツの都占領",
-    "速報　チンギス=ハン即位",
+    "チンギス=ハン即位",
     "北インドに奴隷王朝"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日はチンギス=ハン、金への遠征を始めるをお伝えします。"
   },
   {
    "no": 128,
@@ -516,7 +516,7 @@
     "cm-c13a-b"
    ],
    "bulletin": null,
-   "followUpOf": "e-chinggis",
+   "followUpOf": null,
    "headlines": [
     "モンゴル、金へ遠征",
     "フランチェスコ会生まれる",

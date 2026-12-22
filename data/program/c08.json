@@ -603,14 +603,14 @@
    "cm": [
     "cm-c08-f"
    ],
-   "bulletin": "e-anshi",
+   "bulletin": null,
    "followUpOf": "e-talas",
    "headlines": [
     "製紙法、西方へ",
-    "速報　安史の乱が起きる",
+    "安史の乱が起きる",
     "コルドバに後ウマイヤ朝"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日はウイグルの援軍、長安・洛陽を奪回をお伝えします。"
   },
   {
    "no": 97,
@@ -626,7 +626,7 @@
     "cm-c08-g"
    ],
    "bulletin": null,
-   "followUpOf": "e-anshi",
+   "followUpOf": null,
    "headlines": [
     "ウイグル援軍、長安を奪回",
     "唐、塩の専売を始める",

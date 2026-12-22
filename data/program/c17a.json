@@ -535,14 +535,14 @@
    "cm": [
     "cm-c17a-tea"
    ],
-   "bulletin": "e-c17a-thirty",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "バタヴィア建設",
     "速報 ベーメンで反乱",
     "プリマスに上陸"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は白山の戦い、ベーメンの反乱軍が敗れるをお伝えします。"
   },
   {
    "no": 193,
@@ -558,7 +558,7 @@
     "cm-c17a-bacon"
    ],
    "bulletin": null,
-   "followUpOf": "e-c17a-thirty",
+   "followUpOf": null,
    "headlines": [
     "白山の戦い",
     "ホルムズを奪う",

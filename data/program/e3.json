@@ -623,14 +623,14 @@
     "cm-e3-g",
     "cm-e3-h"
    ],
-   "bulletin": "e-e3-xian",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "スペイン内戦が始まる",
     "パレスチナで大規模スト",
     "二・二六事件"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は盧溝橋事件、日中戦争へをお伝えします。"
   },
   {
    "no": 313,
@@ -647,7 +647,7 @@
     "cm-e3-j"
    ],
    "bulletin": null,
-   "followUpOf": "e-e3-xian",
+   "followUpOf": null,
    "headlines": [
     "盧溝橋事件、日中戦争へ",
     "ミュンヘン会談",

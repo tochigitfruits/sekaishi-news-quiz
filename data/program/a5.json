@@ -598,14 +598,14 @@
    "cm": [
     "cm-a5-c"
    ],
-   "bulletin": "e-a5-d",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "漢の武帝が即位",
     "張騫が西へ出発",
     "グラックスの土地改革"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は張騫が帰国、西域の様子を伝えるをお伝えします。"
   },
   {
    "no": 41,
@@ -621,7 +621,7 @@
     "cm-a5-d"
    ],
    "bulletin": null,
-   "followUpOf": "e-a5-d",
+   "followUpOf": null,
    "headlines": [
     "張騫が帰国",
     "漢が朝鮮に4郡",

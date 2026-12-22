@@ -520,14 +520,14 @@
     "cm-c18c-sharaku",
     "cm-c18c-metre"
    ],
-   "bulletin": "e-c18c-egypt",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "白蓮教徒の乱",
     "ジェンナーの種痘",
     "速報 ナポレオン、エジプトへ"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はエジプトでロゼッタ=ストーンが見つかるをお伝えします。"
   },
   {
    "no": 227,
@@ -543,7 +543,7 @@
     "cm-c18c-utamaro"
    ],
    "bulletin": null,
-   "followUpOf": "e-c18c-egypt",
+   "followUpOf": null,
    "headlines": [
     "ロゼッタ=ストーン発見",
     "英、ケープを占領",

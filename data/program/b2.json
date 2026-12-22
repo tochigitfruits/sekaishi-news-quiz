@@ -500,14 +500,14 @@
    "cm": [
     "cm-b2-e"
    ],
-   "bulletin": "e-b2-g",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "魏が蜀を滅ぼす",
-    "速報　ローマ皇帝が捕虜に",
+    "ローマ皇帝が捕虜に",
     "マヤの都市国家が栄える"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日は捕虜のローマ兵、ササン朝で橋とダムを築くをお伝えします。"
   },
   {
    "no": 61,
@@ -523,7 +523,7 @@
     "cm-b2-c"
    ],
    "bulletin": null,
-   "followUpOf": "e-b2-g",
+   "followUpOf": null,
    "headlines": [
     "続報　捕虜のローマ兵がダム建設",
     "司馬炎が晋を建てる",

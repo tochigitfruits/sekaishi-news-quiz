@@ -7,6 +7,8 @@
   python3 tools/episodes.py yomi                       読み上げ用の文を CSV に書き出す（exports/yomi.csv）
   python3 tools/episodes.py prompts                    絵のプロンプトを20枚ずつの txt に書き出す（prompts/）
   python3 tools/episodes.py all                        number → check → index → yomi → prompts
+  python3 tools/episodes.py brief  <始め> <終わり>        その範囲の回の番組表と出来事の材料を表示する（書く前に読む）
+  python3 tools/episodes.py merge  <下書き…>            data/episodes/drafts/ の下書きを時代のファイルへ移す
 """
 import json, sys, os, re, csv, glob
 
@@ -63,9 +65,10 @@ def check(path, T=None, P=None, quiz_ids=None):
     T = T or table(); P = P or plan()
     E, W = [], []
     g = load(path); key = g.get('key')
-    srcs = {**load(os.path.join(D, 'sources.json'))['items'], **g.get('sources', {})}
+    base = load(era_file(key)) if key and os.path.exists(era_file(key)) else {}
+    srcs = {**load(os.path.join(D, 'sources.json'))['items'], **base.get('sources', {}), **g.get('sources', {})}
     common = load(os.path.join(D, 'episodes', 'shapes-common.json'))['shapes']
-    shapes = {**common, **g.get('shapes', {})}
+    shapes = {**common, **base.get('shapes', {}), **g.get('shapes', {})}
     for sid in g.get('sources', {}):
         if not sid.startswith(key + '-'): E.append(f'資料ID {sid} は「{key}-」で始める')
         s = g['sources'][sid]
@@ -195,9 +198,51 @@ def export_prompts():
                 f.write(f'# {it["id"]}（{it["use"]}）\n{it["prompt"]}\n\n')
     print('prompts:', len(items), '枚 →', d)
 
+def brief(a, b):
+    T = table(); prog = {}
+    for p in glob.glob(os.path.join(D, 'program', '*.json')):
+        if os.path.basename(p) in ('skeleton.json', 'table.json'): continue
+        g = load(p); prog[g['stage']] = g
+    EV = load(os.path.join(D, 'events.json'))['items']; SR = load(os.path.join(D, 'sources.json'))['items']
+    LK = load(os.path.join(D, 'links.json'))['items']
+    def ev(g, i):
+        x = next((e for e in g['events'] + g['japan'] if e['id'] == i), None) or {}
+        old = EV.get(i)
+        out = dict(x)
+        if old:
+            out['text'] = old.get('text'); out['oldNote'] = old.get('note')
+            out['sources'] = {k: SR[k] for k in old.get('sources', []) if k in SR}
+        return out
+    for no in range(a, b + 1):
+        row = T[no]; g = prog[row['stage']]
+        print(f'===== 第{no}回 {row["type"]} {row["date"]}（ステージ {row["stage"]}、ファイル data/episodes/{era_of(row)}.json）')
+        if row['type'] == '特集':
+            print('特集の題:', row['special']); prev = [T[n] for n in range(no - 6, no)]
+            for r in prev: print('  直前の回', r['no'], r['top'], '/', r.get('regional'), '/', r.get('japan'))
+            print('  クイズ大会に使える4択の問題IDは data/stages/<ステージ>.json の main.questions・bulletins・connections（type=choice）')
+            continue
+        e = next(x for x in g['episodes'] if x['no'] == no)
+        print(json.dumps({k: e[k] for k in ('headlines', 'preview', 'bulletin', 'followUpOf')}, ensure_ascii=False))
+        for role, i in [('トップ', e['top'])] + [('各地', x) for x in e['regional']] + [('日本', e['japan'])]:
+            print(f'--- {role} {i}' + ('（速報）' if i == e.get('bulletin') else '') + ('（続報）' if role == 'トップ' and e.get('followUpOf') else ''))
+            print(json.dumps(ev(g, i), ensure_ascii=False))
+        for c in e['cm']: print('--- CM', json.dumps(next(x for x in g['cm'] if x['id'] == c), ensure_ascii=False))
+        rel = [k for k, l in LK.items() if {l['from'], l['to']} & set([e['top']] + e['regional'])]
+        for k in rel: print('--- 既存のつながり', k, json.dumps(LK[k], ensure_ascii=False))
+
+def merge(paths):
+    for p in paths:
+        d = load(p); key = d['key']; g = load(era_file(key))
+        for k in ('shapes', 'sources'): g.setdefault(k, {}).update(d.get(k, {}))
+        for no, ep in d['episodes'].items(): g['episodes'][no] = ep
+        g['episodes'] = dict(sorted(g['episodes'].items(), key=lambda x: int(x[0])))
+        save(g, era_file(key)); print('merge:', os.path.basename(p), '→', key, sorted(map(int, d['episodes'])))
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
     ensure_files()
+    if cmd == 'brief': brief(int(sys.argv[2]), int(sys.argv[3])); sys.exit()
+    if cmd == 'merge': merge(sys.argv[2:]); sys.exit()
     files = sys.argv[2:] or [era_file(k) for k, _ in ERAS]
     if cmd in ('number', 'all'):
         for p in files: number(p)

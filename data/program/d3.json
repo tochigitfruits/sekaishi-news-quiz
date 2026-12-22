@@ -593,14 +593,14 @@
    "cm": [
     "cm-d3-f"
    ],
-   "bulletin": "e-d3-i",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "米、奴隷制を廃止",
     "速報 普墺戦争",
     "インド綿花の輸出急増"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はオーストリア＝ハンガリー帝国が成立をお伝えします。"
   },
   {
    "no": 258,
@@ -617,7 +617,7 @@
     "cm-d3-h"
    ],
    "bulletin": null,
-   "followUpOf": "e-d3-i",
+   "followUpOf": null,
    "headlines": [
     "二重帝国が成立",
     "大西洋に電信ケーブル",

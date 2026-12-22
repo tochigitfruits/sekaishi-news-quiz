@@ -448,14 +448,14 @@
    "cm": [
     "cm-e5-b"
    ],
-   "bulletin": "e-e5-india",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "マーシャル＝プラン発表",
     "死海文書が見つかる",
     "六・三制が始まる"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はガンディー、デリーで暗殺されるをお伝えします。"
   },
   {
    "no": 326,
@@ -471,7 +471,7 @@
     "cm-e5-c"
    ],
    "bulletin": null,
-   "followUpOf": "e-e5-india",
+   "followUpOf": null,
    "headlines": [
     "ガンディーが暗殺される",
     "GATTが発効",

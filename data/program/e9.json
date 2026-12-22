@@ -492,14 +492,14 @@
    "cm": [
     "cm-e9-d"
    ],
-   "bulletin": "e-e9-d",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "北京オリンピックが開幕",
     "米大手投資銀行が破綻",
     "インドが月探査機打ち上げ"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はワシントンで初のG20首脳会議をお伝えします。"
   },
   {
    "no": 362,
@@ -515,7 +515,7 @@
     "cm-e9-e"
    ],
    "bulletin": null,
-   "followUpOf": "e-e9-d",
+   "followUpOf": null,
    "headlines": [
     "初のG20首脳会議",
     "ギリシアで財政危機",

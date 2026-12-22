@@ -500,14 +500,14 @@
    "cm": [
     "cm-b4-b"
    ],
-   "bulletin": "e-b4-f",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ビザンツで絹づくりが始まる",
-    "速報　突厥が柔然から独立",
+    "突厥が柔然から独立",
     "テオティワカンが衰える"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日は突厥とササン朝、エフタルを挟み撃ちにして滅ぼすをお伝えします。"
   },
   {
    "no": 79,
@@ -523,7 +523,7 @@
     "cm-b4-f"
    ],
    "bulletin": null,
-   "followUpOf": "e-b4-f",
+   "followUpOf": null,
    "headlines": [
     "続報　突厥がエフタルを滅ぼす",
     "東ゴート王国が滅ぶ",

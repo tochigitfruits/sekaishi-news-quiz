@@ -557,14 +557,14 @@
    "cm": [
     "cm-d4-e"
    ],
-   "bulletin": "e-d4-f",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "華北で大飢饉",
     "速報 露土戦争",
     "米で鉄道大ストライキ"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はベルリン会議、サン＝ステファノ条約を改めるをお伝えします。"
   },
   {
    "no": 265,
@@ -580,7 +580,7 @@
     "cm-d4-f"
    ],
    "bulletin": null,
-   "followUpOf": "e-d4-f",
+   "followUpOf": null,
    "headlines": [
     "ベルリン会議が開かれる",
     "オスマン、憲法を停止",

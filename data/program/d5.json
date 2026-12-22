@@ -513,14 +513,14 @@
     "cm-d5-b",
     "cm-d5-c"
    ],
-   "bulletin": "e-d5-a",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ドレフュス事件",
     "速報 朝鮮で農民が蜂起",
     "イランでタバコ・ボイコット"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は三国干渉、日本は遼東半島を返すをお伝えします。"
   },
   {
    "no": 272,
@@ -536,7 +536,7 @@
     "cm-d5-d"
    ],
    "bulletin": null,
-   "followUpOf": "e-d5-a",
+   "followUpOf": null,
    "headlines": [
     "三国干渉、遼東半島返還",
     "レントゲンがX線発見",

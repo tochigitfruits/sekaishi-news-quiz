@@ -505,14 +505,14 @@
    "cm": [
     "cm-e6-b"
    ],
-   "bulletin": "n-e6-b",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ハンガリーで反ソ暴動",
     "エジプトがスエズ運河を国有化",
     "中国が「百花斉放」を呼びかけ"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は第2次中東戦争（スエズ戦争）が起こるをお伝えします。"
   },
   {
    "no": 334,
@@ -528,7 +528,7 @@
     "cm-e6-c"
    ],
    "bulletin": null,
-   "followUpOf": "n-e6-b",
+   "followUpOf": null,
    "headlines": [
     "スエズ運河めぐり中東戦争",
     "ソ連が人工衛星を打ち上げ",

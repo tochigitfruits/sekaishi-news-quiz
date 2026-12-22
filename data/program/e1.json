@@ -528,14 +528,14 @@
     "cm-e1-c",
     "cm-e1-d"
    ],
-   "bulletin": "e-e1-e",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "日本が二十一か条の要求",
     "一般相対性理論が発表",
     "中等学校野球が始まる"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は英仏、サイクス＝ピコ協定を結ぶをお伝えします。"
   },
   {
    "no": 291,
@@ -551,7 +551,7 @@
     "cm-e1-e"
    ],
    "bulletin": null,
-   "followUpOf": "e-e1-e",
+   "followUpOf": null,
    "headlines": [
     "英仏が中東分割を密約",
     "女性が軍需工場へ",

@@ -594,14 +594,14 @@
    "cm": [
     "cm-b1-g"
    ],
-   "bulletin": "e-b1-h",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "蔡倫が紙を献上",
     "アクスムが紅海交易で栄える",
-    "速報　ローマ軍がペルシア湾へ"
+    "ローマ軍がペルシア湾へ"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日はハドリアヌス、ブリタニアに長城を築かせるをお伝えします。"
   },
   {
    "no": 53,
@@ -618,7 +618,7 @@
     "cm-b1-c"
    ],
    "bulletin": null,
-   "followUpOf": "e-b1-h",
+   "followUpOf": null,
    "headlines": [
     "続報　ハドリアヌスが長城を築く",
     "カニシカ王が仏教を保護",

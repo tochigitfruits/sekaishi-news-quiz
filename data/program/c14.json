@@ -500,14 +500,14 @@
    "cm": [
     "cm-c14-e"
    ],
-   "bulletin": "e-c14-e",
+   "bulletin": null,
    "followUpOf": "e-c14-d",
    "headlines": [
     "黒死病、カイロでも流行",
     "元で紅巾の乱",
     "タイにアユタヤ朝"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は朱元璋が明を建て、元は北へ退くをお伝えします。"
   },
   {
    "no": 150,
@@ -523,7 +523,7 @@
     "cm-c14-f"
    ],
    "bulletin": null,
-   "followUpOf": "e-c14-e",
+   "followUpOf": null,
    "headlines": [
     "朱元璋が明を建てる",
     "ティムールが台頭",

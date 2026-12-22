@@ -631,14 +631,14 @@
    "cm": [
     "cm-c07-e"
    ],
-   "bulletin": "e-c07-k",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ウマイヤ朝が開かれる",
-    "速報　都コンスタンティノープル包囲",
+    "都コンスタンティノープル包囲",
     "義浄が海の道でインドへ"
    ],
-   "preview": "明日はこの続報をお伝えします"
+   "preview": "明日は「ギリシアの火」でアラブ艦隊を退けるをお伝えします。"
   },
   {
    "no": 90,
@@ -655,7 +655,7 @@
     "cm-c07-h"
    ],
    "bulletin": null,
-   "followUpOf": "e-c07-k",
+   "followUpOf": null,
    "headlines": [
     "続報　ギリシアの火で包囲退く",
     "カルバラーの戦い",

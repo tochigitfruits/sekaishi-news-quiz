@@ -679,14 +679,14 @@
    "cm": [
     "cm-a4-h"
    ],
-   "bulletin": "e-a4-h",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "ハンニバルがカンネーで大勝",
     "陳勝・呉広が反乱",
     "冒頓単于が匈奴を統一"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は劉邦、項羽を破り漢を開くをお伝えします。"
   },
   {
    "no": 37,
@@ -702,7 +702,7 @@
     "cm-a4-i"
    ],
    "bulletin": null,
-   "followUpOf": "e-a4-h",
+   "followUpOf": null,
    "headlines": [
     "劉邦が漢を開く",
     "ザマでハンニバル敗れる",

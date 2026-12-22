@@ -623,14 +623,14 @@
     "cm-c15b-g",
     "cm-c15b-h"
    ],
-   "bulletin": "e-c15b-columbus",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "コンゴ王が洗礼を受ける",
     "コロンブスが大西洋横断",
     "ヘラートで文化が花開く"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はトルデシリャス条約で海外の勢力範囲を分けるをお伝えします。"
   },
   {
    "no": 170,
@@ -647,7 +647,7 @@
     "cm-c15b-j"
    ],
    "bulletin": null,
-   "followUpOf": "e-c15b-columbus",
+   "followUpOf": null,
    "headlines": [
     "トルデシリャス条約",
     "ガマがインドに着く",

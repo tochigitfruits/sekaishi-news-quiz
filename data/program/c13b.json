@@ -593,14 +593,14 @@
    "cm": [
     "cm-c13b-f"
    ],
-   "bulletin": "e-songfall",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "マルコ=ポーロが元の宮廷へ",
     "南宋の都が陥落",
     "北米南西部で大干ばつ"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日は元、泉州などに市舶司を置き海の交易を管理をお伝えします。"
   },
   {
    "no": 143,
@@ -616,7 +616,7 @@
     "cm-c13b-g"
    ],
    "bulletin": null,
-   "followUpOf": "e-songfall",
+   "followUpOf": null,
    "headlines": [
     "元、海の交易を管理",
     "スコータイ朝のタイ文字",

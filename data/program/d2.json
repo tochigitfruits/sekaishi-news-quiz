@@ -478,14 +478,14 @@
    "cm": [
     "cm-d2-d"
    ],
-   "bulletin": "e-d2-crimea",
+   "bulletin": null,
    "followUpOf": null,
    "headlines": [
     "太平天国、南京を都に",
     "速報 クリミア戦争",
     "インドに最初の鉄道"
    ],
-   "preview": "明日はこの続報をお伝えします。"
+   "preview": "明日はナイティンゲール、スクタリの病院へをお伝えします。"
   },
   {
    "no": 247,
@@ -501,7 +501,7 @@
     "cm-d2-e"
    ],
    "bulletin": null,
-   "followUpOf": "e-d2-crimea",
+   "followUpOf": null,
    "headlines": [
     "ナイティンゲールが看護",
     "シャムがボーリング条約",
