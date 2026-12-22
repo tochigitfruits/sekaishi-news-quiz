@@ -445,3 +445,15 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .seg-play{margin-left:8px;font-size:11px;font-weight:400;color:var(--c-muted)}
 @media (prefers-reduced-motion: reduce){.tv-tick span{animation:none;padding-left:8px}.tv-news{animation:none}.tv-img{transition:none}}
 .tv-spk[hidden],.tv-sil[hidden],.tv-news[hidden],.tv-img[hidden],.tv-card[hidden]{display:none!important}
+/* ---- 0.6.2 画面のカードを枠の中に収める ---- */
+.tvp-screen .tv-card{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;inset:12% 9% 25%;min-height:0}
+.tvp-screen .tv-card > *{flex:0 0 auto;max-width:100%}
+.tvp-screen .tv-card.photo{justify-content:flex-start;padding:6px 8px;gap:3px}
+.tvp-screen .tv-card.photo img{flex:1 1 0;min-height:0;width:100%;height:auto;max-height:none;object-fit:contain}
+.tvp-screen .tv-card.photo b{font-size:14px;line-height:1.3;text-align:center}
+.tvp-screen .tv-card.lineup{align-items:stretch;justify-content:center}
+.tvp-screen .tv-card.lineup .tc-k{align-self:flex-start}
+.tvp-screen .tv-card.fortune{gap:2px;padding:6px 10px}
+.tvp-screen .tv-card.fortune .tc-f{text-align:center}
+.tvp-screen .tv-card.fortune .tc-f b{font-size:14px}
+.tvp-screen .tv-card.fortune .tc-f small{font-size:10.5px;line-height:1.35}
