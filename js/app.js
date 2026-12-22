@@ -2,9 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.8.2';
+import { makeCaster, castOf } from './caster.js?v=0.8.3';
 
-const APP_VERSION = '0.8.2';
+const APP_VERSION = '0.8.3';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1237,7 +1237,7 @@ async function viewEpisode(no) {
   const loadItems = path => fetch(path).then(r => r.ok ? r.json() : {}).then(j => (j && j.items) || {}).catch(() => ({}));
   const PH = (TV.photos ||= await loadItems('data/photos.json'));
   const SCN = (TV.scenes ||= await loadItems('data/scenes.json'));
-  const CST = (TV.castCfg ||= await fetch('data/casters.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))); // キャスターの絵（無くても動く）
+  const CST = (TV.castCfg ||= await fetch('data/casters.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : {}).catch(() => ({}))); // キャスターの絵（無くても動く）
   if (TV.sceneMod === undefined) TV.sceneMod = Object.keys(SCN).length ? await import('./scenes.js').catch(() => null) : null;
   const photoOf = (s, si) => { const p = PH[`${no}-${si}`]; return p && p.file ? p : (s.photo || null); };
   // エンディングで流す「取材協力」（その回の資料。重複は1回）
