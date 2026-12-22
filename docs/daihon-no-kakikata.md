@@ -273,4 +273,4 @@ format 3 の回は、format 2 の決まりに次を足す（回の `"format": 3`
 - キャスターの文には読み手 `who` を持たせる。`f`＝女性（メイン：オープニング・ニュース・クイズ・提供・運勢・予告など）、`m`＝男性（解説「つながり」と「そのころ日本では」）。特集回の特集とオープニングは、2人が1文ずつ交互に読む（女性から）。
 - 街の声・中継の記者・CM の文には `who` を付けない。
 - `who` は `python3 tools/casters.py`（`tools/episodes.py all` でも実行）で付ける。台本を書くときは付けなくてよい。
-- 絵は casters/<id>/ に base・half・open・blink の4枚。data/casters.json の ready を true にし、寄りの範囲 close を決める。絵が無いキャスターは、スタジオのシルエットで代用する。
+- 絵は casters/<id>/ に base・half・open・blink の4枚。顔の中心（横・縦）を決めて `python3 tools/talk.py base.webp half.webp open.webp blink.webp 出力の頭 横 縦` で、寄り用と引き用のなめらかな動画（talk-close.webp・talk-wide.webp）と、同じ範囲の基本の絵（talk-close-base.webp・talk-wide-base.webp）を作る。data/casters.json の ready を true にし、face に顔の中心を書く。絵が無いキャスターは、スタジオのシルエットで代用する。
