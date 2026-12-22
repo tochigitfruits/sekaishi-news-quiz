@@ -989,19 +989,6 @@
    "score": 5.5,
    "checked": "2026-12-22"
   },
-  "43-8": {
-   "file": "photos/43-8.jpg",
-   "w": 800,
-   "h": 644,
-   "title": "ローマのコンクリート",
-   "author": "No machine-readable author provided. MM assumed (based on copyright claims).",
-   "license": "Public domain",
-   "page": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
-   "commonsFile": "OpusCaementiciumViaAppiaAntica.jpg",
-   "kind": "cm",
-   "score": 13.0,
-   "checked": "2026-12-22"
-  },
   "43-7": {
    "file": "photos/43-7.jpg",
    "w": 800,
@@ -1013,6 +1000,19 @@
    "commonsFile": "Genealogy of Ma Family WDL4661.jpg",
    "kind": "cm",
    "score": 4.5,
+   "checked": "2026-12-22"
+  },
+  "43-8": {
+   "file": "photos/43-8.jpg",
+   "w": 800,
+   "h": 644,
+   "title": "ローマのコンクリート",
+   "author": "No machine-readable author provided. MM assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+   "commonsFile": "OpusCaementiciumViaAppiaAntica.jpg",
+   "kind": "cm",
+   "score": 13.0,
    "checked": "2026-12-22"
   },
   "44-2": {
