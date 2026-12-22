@@ -116,11 +116,33 @@ def segments():
                     what = (s.get('card') or {}).get('title') if s['kind'] == 'cm' else s.get('telop')
                     yield f'{int(no)}-{si}', int(no), s, what or s.get('title') or ''
 
+def rekey(photos, report, rej):
+    """区切りの位置が台本の書き直しで動いたとき、題（what）と種類で区切りを探し直してキーを付け直す"""
+    where = {}
+    for k, no, s, what in segments():
+        where.setdefault((no, s['kind'], what), []).append(k)
+    moved = 0
+    for store in (photos['items'], report['items']):
+        new = {}
+        for k, v in store.items():
+            no = int(k.split('-')[0]); kind = v.get('kind'); what = v.get('title', v.get('what'))
+            cands = where.get((no, kind, what)) if kind else None
+            if not cands:  # 写真なしの記録は kind がないので、題だけで探す
+                cands = [kk for (n2, k2, w2), ks in where.items() if n2 == no and w2 == what for kk in ks]
+            nk = cands[0] if cands and k not in cands else k
+            if nk != k: moved += 1
+            new[nk] = v
+        store.clear(); store.update(new)
+    for k in list(rej):
+        pass
+    return moved
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--from', dest='a', type=int, default=1); ap.add_argument('--to', dest='b', type=int, default=365)
     ap.add_argument('--refresh', action='store_true', help='取り込み済みの区切りも探し直す')
     ap.add_argument('--retry-none', action='store_true', help='見つからなかった区切りも探し直す')
+    ap.add_argument('--rekey-only', action='store_true', help='キーの付け直しだけをする')
     ap.add_argument('--minutes', type=float, default=300, help='この時間を過ぎたら区切りのよい所で止める')
     o = ap.parse_args()
     t0 = time.time()
@@ -129,6 +151,10 @@ def main():
     rej = load(jp, {'items': {}}).get('items', {})
     photos['note'] = 'tools/fetch_photos.py が作る。写真はウィキメディア・コモンズの Public domain / CC0 のものだけ。外す写真は data/photos-reject.json に書く。'
     today = datetime.date.today().isoformat()
+    mv = rekey(photos, report, rej)
+    if mv: print('区切りの位置が動いたので、キーを付け直した：', mv)
+    if o.rekey_only:
+        save(photos, pp); save(report, rp); return
     # 外された写真を消す
     for k, files in rej.items():
         if k in photos['items'] and photos['items'][k]['commonsFile'] in files:
@@ -156,7 +182,8 @@ def main():
             report['items'][k] = {'what': what, 'none': why, 'seen': len(cs), 'pdcc0': len(ok), 'date': today}
             photos['items'].pop(k, None); print(k, what, '→ なし', why); continue
         sc, c = ranked[0]
-        dest = f'photos/{k}.jpg'
+        import hashlib
+        dest = f'photos/{k}-{hashlib.sha1(c["title"].encode()).hexdigest()[:8]}.jpg'
         try: w, h = download(c['thumb'], os.path.join(ROOT, dest))
         except Exception as e:
             report['items'][k] = {'what': what, 'none': f'画像の取り込みに失敗：{e}', 'date': today}; continue
