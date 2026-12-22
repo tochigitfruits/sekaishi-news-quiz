@@ -1,135 +1,11 @@
 // 場面の絵（ニュースの背景）。手で書いたSVGだけ。外部の画像・生成AIの画像は使わない。
 // sceneSvg(id, {time, ground}) は viewBox 0 0 1600 900 の全面の絵を文字列で返す。知らないIDなら null。
-// time: day / morning / evening / night、ground: grass / desert / snow / steppe / field / city / dirt / water
-// 人物は小さなシルエットだけ。文字・旗の文字・ロゴは描かない。
+// 部品は js/scenes-kit.js。描き込みを増やした場面は js/scenes-hd-*.js（同じIDを上書きする）。
 
-let UID = 0;
-const rnd = i => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
-const q = v => Math.round(v * 10) / 10;
-const R = (x, y, w, h, f, a = '') => `<rect x="${q(x)}" y="${q(y)}" width="${q(w)}" height="${q(h)}" fill="${f}"${a}/>`;
-const P = (d, f, a = '') => `<path d="${d}" fill="${f}"${a}/>`;
-const C = (x, y, r, f, a = '') => `<circle cx="${q(x)}" cy="${q(y)}" r="${q(r)}" fill="${f}"${a}/>`;
-const E = (x, y, rx, ry, f, a = '') => `<ellipse cx="${q(x)}" cy="${q(y)}" rx="${q(rx)}" ry="${q(ry)}" fill="${f}"${a}/>`;
-const L = (d, s, w, a = '') => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}"${a}/>`;
-const G = (x, y, s, inner, flip = false) => `<g transform="translate(${q(x)} ${q(y)}) scale(${flip ? -s : s} ${s})">${inner}</g>`;
-const rep = (n, fn) => Array.from({ length: n }, (_, i) => fn(i)).join('');
-const lg = (id, stops, h = false) => `<linearGradient id="${id}" x1="0" y1="0" x2="${h ? 1 : 0}" y2="${h ? 0 : 1}">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
-const op = v => ` opacity="${v}"`;
-
-/* ---------- 空・地面・遠景 ---------- */
-const SKY = {
-  day: { top: '#8db6cc', bot: '#e4ece6', sun: ['#fff8e2', 1270, 150, 44] },
-  morning: { top: '#a7c2d2', bot: '#f3d0aa', sun: ['#fff1d2', 300, 470, 58] },
-  evening: { top: '#5d6e98', bot: '#eea56c', sun: ['#ffdca4', 1250, 500, 66] },
-  night: { top: '#111a33', bot: '#38466e', moon: [1300, 150, 38] },
-};
-const GR = {
-  grass: ['#9fb47a', '#5f7746'], desert: ['#e2c48e', '#b58d57'], snow: ['#f3f6f8', '#c3ced8'],
-  steppe: ['#c4bd82', '#8e8a52'], field: ['#abbe74', '#6f8a4c'], city: ['#b9b2a4', '#857e71'],
-  dirt: ['#c9ad86', '#8f7456'], water: ['#8ab1c1', '#3f6c82'],
-};
-const FARC = {
-  day: ['#b4c7c4', '#98ad9f'], morning: ['#d0bdb4', '#b2a198'], evening: ['#a48d9b', '#7a6b82'], night: ['#3a4766', '#2c3855'],
-};
-const DUNEC = {
-  day: ['#e8d1a3', '#d8b981'], morning: ['#ecd0ae', '#d9b58e'], evening: ['#c99a86', '#a87b74'], night: ['#4a4a62', '#3a3a55'],
-};
-
-// なだらかな稜線（地面より奥）
-function ridge(y, amp, f, seed, step = 160) {
-  const pts = [];
-  for (let x = -step; x <= 1600 + step; x += step) {
-    const h = 0.5 + 0.3 * Math.sin(seed * 1.7 + x * 0.0042) + 0.2 * Math.sin(seed * 3.1 + x * 0.011);
-    pts.push([x, y - amp * h]);
-  }
-  let d = `M-200 900V${q(pts[0][1])}L${pts[0][0]} ${q(pts[0][1])}`;
-  for (let i = 1; i < pts.length - 1; i++) {
-    const mx = (pts[i][0] + pts[i + 1][0]) / 2, my = (pts[i][1] + pts[i + 1][1]) / 2;
-    d += `Q${pts[i][0]} ${q(pts[i][1])} ${q(mx)} ${q(my)}`;
-  }
-  return P(d + 'L1800 900Z', f);
-}
-// とがった山なみ（雪を付けられる）
-function peaks(base, hmax, f, seed, snow = null, n = 7) {
-  let d = `M-100 ${base}`, caps = '';
-  const w = 1800 / n;
-  for (let i = 0; i < n; i++) {
-    const x0 = -100 + i * w, px = x0 + w * (0.35 + 0.3 * rnd(seed + i)), py = base - hmax * (0.55 + 0.45 * rnd(seed * 7 + i));
-    const vx = x0 + w, vy = base - hmax * 0.25 * rnd(seed * 3 + i);
-    d += `L${q(px)} ${q(py)}L${q(vx)} ${q(vy)}`;
-    if (snow) {
-      const k = 0.22, lx = px - (px - x0) * k, rx = px + (vx - px) * k, ly = py + (base - py) * k * 0.9, ry = py + (vy - py) * k;
-      caps += P(`M${q(px)} ${q(py)}L${q(lx)} ${q(ly)}L${q((lx + px) / 2)} ${q(ly - 12)}L${q(px)} ${q(ly + 6)}L${q((rx + px) / 2)} ${q(ry - 10)}L${q(rx)} ${q(ry)}Z`, snow);
-    }
-  }
-  return P(d + `L1700 ${base}L1700 900L-100 900Z`, f) + caps;
-}
-const cloud = (x, y, s, f = '#ffffff', o = 0.75) => G(x, y, s, E(0, 0, 90, 26, f) + E(-40, -14, 46, 30, f) + E(30, -24, 54, 38, f) + E(78, -6, 40, 24, f), false).replace('<g ', `<g opacity="${o}" `);
-
-function far(kind, t, hz, seed = 1) {
-  const [c0, c1] = FARC[t];
-  switch (kind) {
-    case 'hills': return ridge(hz - 70, 120, c0, seed) + ridge(hz - 10, 80, c1, seed + 2);
-    case 'mountains': return peaks(hz - 30, 300, c0, seed) + ridge(hz - 10, 70, c1, seed + 1);
-    case 'snowpeaks': return peaks(hz - 20, 380, c0, seed, '#f4f6f8', 6) + ridge(hz, 60, c1, seed + 1);
-    case 'dunes': return ridge(hz - 20, 90, DUNEC[t][0], seed, 260) + ridge(hz + 10, 60, DUNEC[t][1], seed + 3, 300);
-    case 'karst': return rep(9, i => { const x = i * 190 + 40 * rnd(i + seed), h = 160 + 160 * rnd(i * 3 + seed), w = 70 + 40 * rnd(i * 5); return P(`M${q(x - w)} ${hz}C${q(x - w)} ${q(hz - h * 0.7)} ${q(x - w * 0.6)} ${q(hz - h)} ${q(x)} ${q(hz - h)}C${q(x + w * 0.6)} ${q(hz - h)} ${q(x + w)} ${q(hz - h * 0.7)} ${q(x + w)} ${hz}Z`, i % 2 ? c0 : c1); });
-    case 'forest': return ridge(hz - 40, 110, c1, seed) + rep(26, i => C(i * 64 + 20 * rnd(i), hz - 20 - 40 * rnd(i + 9), 46 + 20 * rnd(i + 3), i % 2 ? '#6f8a5c' : '#5f7a50', op(0.9)));
-    case 'city': return rep(18, i => { const w = 60 + 50 * rnd(i), h = 60 + 140 * rnd(i + 30); return R(i * 92 - 20, hz - h, w, h + 5, i % 2 ? c0 : c1); });
-    default: return '';
-  }
-}
-
-function frame(o, body, glow = '') {
-  const u = 'sc' + (++UID);
-  const t = o.time || 'day', g = o.ground || 'grass', hz = o.hz ?? 640;
-  const sk = SKY[t];
-  let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"><defs>${lg(u + 's', [[0, sk.top], [1, sk.bot]]).replace('y2="1"', 'y2="900" gradientUnits="userSpaceOnUse"')}${lg(u + 'g', [[0, GR[g][0]], [1, GR[g][1]]])}${(o.defs || (() => ''))(u)}</defs>`;
-  if (o.sky !== false) {
-    s += R(0, 0, 1600, 900, `url(#${u}s)`);
-    if (sk.sun) { const [c, x, y, r] = sk.sun; s += C(x, y, r * 2.4, c, op(0.22)) + C(x, y, r, c); }
-    if (sk.moon) { const [x, y, r] = sk.moon; s += rep(70, i => C(rnd(i) * 1600, rnd(i + 99) * 520, 1 + 1.6 * rnd(i + 7), '#fff', op(0.4 + 0.5 * rnd(i + 3)))) + C(x, y, r * 2, '#dfe6f5', op(0.15)) + C(x, y, r, '#eef1f6'); }
-    if (o.clouds !== false && t !== 'night') s += cloud(380, 170, 1.1) + cloud(1050, 250, 0.8, '#fff', 0.6);
-    if (o.far) s += far(o.far, t, hz, o.seed || 1);
-    if (g === 'water') {
-      s += R(0, hz, 1600, 900 - hz, `url(#${u}g)`) + rep(14, i => R(80 + rnd(i) * 1400, hz + 30 + i * 18, 60 + 120 * rnd(i + 4), 3, '#e9f2f5', op(0.35)));
-    } else if (g !== 'none') s += R(0, hz, 1600, 900 - hz, `url(#${u}g)`);
-  }
-  let b = typeof body === 'function' ? body(u) : body;
-  if (Array.isArray(b)) [b, glow] = b;
-  s += b;
-  if (t === 'evening') s += R(0, 0, 1600, 900, '#7a3f3a', op(0.08));
-  if (t === 'night') s += R(0, 0, 1600, 900, '#0b1230', op(0.3));
-  return s + glow + '</svg>';
-}
-
-/* ---------- 小物 ---------- */
-const person = (x, y, s = 1, f = '#3d3a3a') => C(x, y - 34 * s, 6 * s, f) + P(`M${q(x - 7 * s)} ${y}L${q(x - 5 * s)} ${q(y - 26 * s)}Q${x} ${q(y - 31 * s)} ${q(x + 5 * s)} ${q(y - 26 * s)}L${q(x + 7 * s)} ${y}Z`, f);
-const people = (pts, s = 1, f) => pts.map(([x, y], i) => person(x, y, s * (0.9 + 0.2 * rnd(i + x)), f)).join('');
-const palm = (x, y, s = 1, f = '#4f6b3c', t = '#7a6248') => G(x, y, s, P('M-6 0Q-2 -110 14 -210L22 -208Q8 -110 6 0Z', t) +
-  P('M18 -212Q-40 -240 -90 -190Q-40 -225 18 -206ZM18 -212Q80 -250 130 -195Q75 -228 18 -206ZM18 -212Q-20 -280 -60 -280Q-15 -262 16 -210ZM18 -212Q60 -285 100 -270Q55 -258 20 -210ZM18 -212Q-50 -200 -70 -140Q-40 -190 16 -206ZM18 -212Q90 -205 100 -140Q75 -190 20 -206Z', f));
-const tree = (x, y, s = 1, f = '#5f7d4a') => G(x, y, s, R(-6, -60, 12, 60, '#6b5240') + C(0, -92, 50, f) + C(-38, -70, 36, f) + C(38, -72, 38, f) + C(-12, -110, 30, '#fff', op(0.08)));
-const pine = (x, y, s = 1, f = '#3f5c44') => G(x, y, s, R(-6, -40, 12, 40, '#5a4535') + P('M0 -230L-44 -150H44ZM0 -190L-60 -100H60ZM0 -140L-76 -40H76Z', f));
-const jpine = (x, y, s = 1, f = '#3d5a3e') => G(x, y, s, P('M-8 0Q-14 -80 10 -140Q30 -170 20 -200L28 -200Q42 -165 20 -135Q0 -80 8 0Z', '#5b4636') + E(-30, -150, 62, 18, f) + E(44, -190, 56, 16, f) + E(10, -112, 52, 15, f) + E(-6, -210, 40, 13, f));
-const cypress = (x, y, s = 1, f = '#4e6340') => G(x, y, s, P('M0 -230Q30 -120 20 0H-20Q-30 -120 0 -230Z', f));
-const bush = (x, y, s = 1, f = '#4c6b3e') => G(x, y, s, C(-40, -30, 40, f) + C(10, -48, 52, f) + C(56, -26, 36, f) + R(-80, -30, 172, 30, f));
-const reeds = (x, y, s = 1, f = '#6a7d43') => G(x, y, s, rep(9, i => { const a = (i - 4) * 12, h = 110 + 60 * rnd(i + x), tx = i * 6 - 24 + a; return L(`M${i * 6 - 24} 0Q${q(i * 6 - 24 + a * 0.3)} ${q(-h / 2)} ${tx} ${q(-h)}`, f, 3) + P(`M${tx} ${q(-h)}l-16 -14q16 -8 32 0Z`, '#7f8f4a'); }));
-const camel = (x, y, s = 1, f = '#5a4636', flip = false) => G(x, y, s, P('M8 0L12 -62Q2 -72 8 -84Q24 -118 52 -110Q62 -136 82 -112Q96 -102 102 -96L120 -128Q126 -140 136 -138L144 -132L140 -125L130 -123L116 -86Q110 -70 102 -64L100 0H93L90 -58H34L28 0H21L20 -56L14 0Z', f), flip);
-const horse = (x, y, s = 1, f = '#4a3a30', flip = false, rider = false) => G(x, y, s, P('M12 0L16 -50Q8 -72 22 -82Q60 -92 100 -84L120 -112Q126 -120 136 -116L142 -102L132 -98L122 -78Q118 -62 110 -54L108 0H101L98 -50H42L34 0H27L27 -48L19 0ZM16 -78Q0 -70 2 -40L8 -42Q8 -64 20 -72Z', f) +
-  (rider ? C(66, -140, 9, f) + P('M54 -84L58 -124Q66 -132 76 -124L82 -84Z', f) : ''), flip);
-const gull = (x, y, s = 1) => L(`M${x - 14 * s} ${y}Q${x - 7 * s} ${y - 8 * s} ${x} ${y}Q${x + 7 * s} ${y - 8 * s} ${x + 14 * s} ${y}`, '#4a4a4a', 2.5);
-const smoke = (x, y, n = 8, dx = -40, dy = -30, c = '#d9d6d0') => rep(n, i => C(x + dx * i + 8 * rnd(i), y + dy * i * (1 - i * 0.04), 16 + i * 7, c, op(0.75 - i * 0.07)));
-// 反りのある屋根（東アジア）
-const eave = (cx, y, w, h, f) => P(`M${q(cx - w / 2)} ${y}Q${q(cx - w / 2 + w * 0.08)} ${q(y - h * 0.15)} ${q(cx - w / 2 + w * 0.2)} ${q(y - h)}H${q(cx + w / 2 - w * 0.2)}Q${q(cx + w / 2 - w * 0.08)} ${q(y - h * 0.15)} ${q(cx + w / 2)} ${y}Q${q(cx + w / 2 - w * 0.06)} ${q(y + 10)} ${q(cx + w / 2 - w * 0.12)} ${q(y + 8)}H${q(cx - w / 2 + w * 0.12)}Q${q(cx - w / 2 + w * 0.06)} ${q(y + 10)} ${q(cx - w / 2)} ${y}Z`, f);
-// アーチの穴の付いた面（evenodd）
-const arcade = (x0, x1, top, bot, aw, gap, ab, f, a = '') => {
-  let d = `M${x0} ${top}H${x1}V${bot}H${x0}Z`;
-  for (let x = x0 + gap; x + aw <= x1; x += aw + gap) d += `M${x} ${bot}V${ab}A${aw / 2} ${aw / 2} 0 0 1 ${x + aw} ${ab}V${bot}Z`;
-  return P(d, f, ' fill-rule="evenodd"' + a);
-};
-const house = (x, y, w, h, wall, roof, rh = 40) => R(x, y - h, w, h, wall) + P(`M${x - 8} ${y - h}L${x + w / 2} ${y - h - rh}L${x + w + 8} ${y - h}Z`, roof) + R(x + w * 0.4, y - h * 0.5, w * 0.2, h * 0.5, '#5a4a3c');
-const flatHouse = (x, y, w, h, wall) => R(x, y - h, w, h, wall) + R(x - 4, y - h - 6, w + 8, 8, wall) + R(x + w * 0.3, y - h * 0.45, w * 0.18, h * 0.45, '#6b5544') + R(x + w * 0.65, y - h * 0.8, w * 0.14, h * 0.16, '#6b5544');
-const pole = (x, y0, y1, c = '#5d4a3a', w = 8) => R(x - w / 2, y0, w, y1 - y0, c);
+import { rnd, q, R, P, C, E, L, G, rep, lg, op, SKY, GR, FARC, DUNEC, ridge, peaks, cloud, far, frame, person, people, palm, tree, pine, jpine, cypress, bush, reeds, camel, horse, gull, smoke, eave, arcade, house, flatHouse, pole } from './scenes-kit.js';
+import { HD as HDA } from './scenes-hd-a.js';
+import { HD as HDB } from './scenes-hd-b.js';
+import { HD as HDC } from './scenes-hd-c.js';
 
 /* ---------- 場面 ---------- */
 const S = {};
@@ -549,6 +425,11 @@ def('windmill', '風車', { far: 'hills', ground: 'field', hz: 640, seed: 50 }, 
   G(800, 350, 1, rep(4, i => `<g transform="rotate(${20 + i * 90})">${R(-10, -330, 20, 300, '#e8dcc0', op(0.9))}${rep(8, j => L(`M-36 ${-60 - j * 34}H36`, '#8a6a4e', 3))}${L('M-36 -320V-50M36 -320V-50', '#8a6a4e', 3)}</g>`) + C(0, 0, 16, '#4e4a48')) +
   house(180, 720, 120, 70, '#c9a07a', '#8a4b3a', 40) + house(1280, 720, 140, 80, '#d4b08a', '#8a4b3a', 44) + tree(1500, 720, 0.9));
 
+// 描き込みを増やした場面で上書きする。光は左上からにそろえるため、右から光を当てて描いた場面は左右を反転する（mirror）
+const MIRROR = new Set(['western-town', 'mosque', 'hall-meeting', 'bridge']);
+const flip = draw => u => { const b = draw(u); const w = x => `<g transform="matrix(-1 0 0 1 1600 0)">${x}</g>`; return Array.isArray(b) ? [w(b[0]), w(b[1] || '')] : w(b); };
+for (const [id, v] of Object.entries({ ...HDA, ...HDB, ...HDC })) S[id] = MIRROR.has(id) ? { ...v, draw: flip(v.draw) } : v;
+
 /* ---------- 公開する関数 ---------- */
 export const SCENES = Object.fromEntries(Object.entries(S).map(([id, s]) => [id, s.name]));
 
@@ -558,5 +439,6 @@ export function sceneSvg(id, opts = {}) {
   const o = { ...s.o };
   if (opts.time && SKY[opts.time]) o.time = opts.time;
   if (opts.ground && GR[opts.ground]) o.ground = opts.ground;
-  return frame(o, s.draw);
+  // 形の座標は 0.5 単位に丸めて軽くする（1600×900 の絵で、表示上は 0.3px 以下の差）
+  return frame(o, s.draw).replace(/ (d|points)="([^"]*)"/g, (m, k, v) => ` ${k}="${v.replace(/-?\d*\.\d+/g, n => String(Math.round(n * 2) / 2))}"`);
 }

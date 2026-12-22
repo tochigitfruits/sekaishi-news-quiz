@@ -2,9 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.9.0';
+import { makeCaster, castOf } from './caster.js?v=0.10.0';
 
-const APP_VERSION = '0.9.0';
+const APP_VERSION = '0.10.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -988,9 +988,9 @@ function nextEpisode() {
 }
 /* ---- 記念品 ---- */
 const TIER = {
-  gold: { rank: 3, name: '金', fill: '#e8b923', edge: '#9c7409', ribbon: '#b3261e', ink: '#4f3700' },
-  silver: { rank: 2, name: '銀', fill: '#d3d9de', edge: '#7c8892', ribbon: '#1e5bd8', ink: '#2f3b45' },
-  bronze: { rank: 1, name: '銅', fill: '#cf8c52', edge: '#874d1b', ribbon: '#1f8a3a', ink: '#45230a' },
+  gold: { rank: 3, name: '金', fill: '#e8b923', edge: '#9c7409', ribbon: '#b3261e', ink: '#4f3700', metal: ['#fff4c2', '#b98a12', '#6a4c05'] },
+  silver: { rank: 2, name: '銀', fill: '#d3d9de', edge: '#7c8892', ribbon: '#1e5bd8', ink: '#2f3b45', metal: ['#ffffff', '#9aa5ae', '#4f5a63'] },
+  bronze: { rank: 1, name: '銅', fill: '#cf8c52', edge: '#874d1b', ribbon: '#1f8a3a', ink: '#45230a', metal: ['#f6c9a0', '#9b5e2c', '#5a3011'] },
 };
 // その回の記念品：CMの品（なければ運勢のアイテム）から、回の番号で決まった1つ。新しい事実は作らない
 function souvenirOf(no, ep) {
@@ -1003,12 +1003,46 @@ function souvenirOf(no, ep) {
   return u.length ? u[no % u.length] : `${(ep.dateLabel || '').replace(/の世界$/, '')}の記念メダル`;
 }
 // メダルの形（リボンと円）。tier が無いときは空きの枠
+// 絵柄の決まり（docs/egara-no-kimari.md）に合わせ、光は左上から。リボンは布の折り目、メダルは縁の段・月桂樹・浮き出た字で立体にする
+const MEDAL_LEAF = (() => {
+  // 下から左右へ上っていく月桂樹の葉（左右対称）
+  let d = '';
+  for (let i = 0; i < 6; i++) for (const side of [1, -1]) {
+    const ang = 105 + i * 21, a = (side > 0 ? ang : 180 - ang) * Math.PI / 180, r = 11.3;
+    const x = 20 + Math.cos(a) * r, y = 32 + Math.sin(a) * r, rot = side > 0 ? ang + 25 : 155 - ang;
+    d += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="1.1" ry="2.3" transform="rotate(${rot.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+  }
+  return d;
+})();
 function medalSvg(tier) {
   const t = TIER[tier];
-  if (!t) return '<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><circle cx="20" cy="32" r="15" fill="none" stroke="#a3b0a6" stroke-width="2" stroke-dasharray="4 3"/></svg>';
-  return `<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><path d="M9 0h9l5 17h-9z" fill="${t.ribbon}"/><path d="M31 0h-9l-5 17h9z" fill="${t.ribbon}" opacity=".8"/>` +
-    `<circle cx="20" cy="32" r="16" fill="${t.fill}" stroke="${t.edge}" stroke-width="2"/><circle cx="20" cy="32" r="11.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>` +
-    `<text x="20" y="37" text-anchor="middle" font-size="13" font-weight="800" fill="${t.ink}">${t.name}</text></svg>`;
+  if (!t) return '<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><path d="M10 1h7l4 15h-7zM30 1h-7l-4 15h7z" fill="none" stroke="#b8c2bb" stroke-width="1.2" stroke-dasharray="3 2.5"/><circle cx="20" cy="32" r="15" fill="#eef1ee" fill-opacity=".6" stroke="#a3b0a6" stroke-width="2" stroke-dasharray="4 3"/><circle cx="20" cy="32" r="10.5" fill="none" stroke="#c4ccc6" stroke-width="1" stroke-dasharray="2 3"/></svg>';
+  const k = `md-${tier}`, [hi, lo, deep] = t.metal;
+  return `<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><defs>` +
+    `<linearGradient id="${k}-r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${t.ribbon}" stop-opacity=".75"/><stop offset=".45" stop-color="${t.ribbon}"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>` +
+    `<radialGradient id="${k}-m" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="${hi}"/><stop offset=".45" stop-color="${t.fill}"/><stop offset="1" stop-color="${lo}"/></radialGradient>` +
+    `<linearGradient id="${k}-e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${hi}"/><stop offset=".5" stop-color="${t.edge}"/><stop offset="1" stop-color="${deep}"/></linearGradient>` +
+    `<linearGradient id="${k}-f" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${hi}"/><stop offset=".55" stop-color="${t.fill}"/><stop offset="1" stop-color="${lo}"/></linearGradient></defs>` +
+    // リボン（後ろ側の帯 → 手前の帯。折り返しの影と白い縦じま）
+    `<path d="M22.5 0.5h7.5l-5 17.5h-7.2z" fill="url(#${k}-r)"/><path d="M26 0.5h1.4l-5 17.5h-1.4z" fill="#fff" opacity=".55"/>` +
+    `<path d="M10 0.5h7.5l4.7 17.5h-7.2z" fill="${t.ribbon}"/><path d="M10 0.5h2.2l4.7 17.5h-2.2z" fill="#fff" opacity=".22"/><path d="M13.2 0.5h1.4l4.7 17.5h-1.4z" fill="#fff" opacity=".55"/>` +
+    `<path d="M15.6 15.2h8.8l-.6 3h-7.6z" fill="#000" opacity=".28"/>` +
+    // つり輪
+    `<rect x="16.6" y="14.6" width="6.8" height="3.4" rx="1.7" fill="url(#${k}-e)"/><rect x="17.6" y="15.3" width="4.8" height="1" rx=".5" fill="${hi}" opacity=".8"/>` +
+    // 落ちる影・縁・面
+    `<circle cx="21" cy="33.4" r="16" fill="#000" opacity=".18"/>` +
+    `<circle cx="20" cy="32" r="16" fill="url(#${k}-e)"/><circle cx="20" cy="32" r="14.2" fill="url(#${k}-f)"/>` +
+    `<circle cx="20" cy="32" r="13.1" fill="url(#${k}-m)"/>` +
+    `<circle cx="20" cy="32" r="13.1" fill="none" stroke="${deep}" stroke-opacity=".35" stroke-width=".6"/>` +
+    // 月桂樹（浮き彫り：影を右下へ、光を左上へ）
+    `<g fill="${deep}" opacity=".35" transform="translate(.45 .45)">${MEDAL_LEAF}</g><g fill="${t.edge}" opacity=".85">${MEDAL_LEAF}</g><g fill="${hi}" opacity=".55" transform="translate(-.25 -.25) scale(1)">${MEDAL_LEAF}</g>` +
+    // 字（浮き出し）
+    `<text x="20.5" y="37.5" text-anchor="middle" font-size="12.5" font-weight="900" fill="${deep}" opacity=".45">${t.name}</text>` +
+    `<text x="19.7" y="36.7" text-anchor="middle" font-size="12.5" font-weight="900" fill="${hi}" opacity=".9">${t.name}</text>` +
+    `<text x="20" y="37" text-anchor="middle" font-size="12.5" font-weight="900" fill="${t.ink}">${t.name}</text>` +
+    // つや
+    `<path d="M9.2 27.5a11.6 11.6 0 0 1 9-8.4" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.4" stroke-linecap="round"/>` +
+    `<circle cx="11.6" cy="24.6" r="1" fill="#fff" opacity=".85"/></svg>`;
 }
 function giftHtml(no, aw) {
   if (!aw) return '';
@@ -1238,7 +1272,7 @@ async function viewEpisode(no) {
   const PH = (TV.photos ||= await loadItems('data/photos.json'));
   const SCN = (TV.scenes ||= await loadItems('data/scenes.json'));
   const CST = (TV.castCfg ||= await fetch('data/casters.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : {}).catch(() => ({}))); // キャスターの絵（無くても動く）
-  if (TV.sceneMod === undefined) TV.sceneMod = Object.keys(SCN).length ? await import('./scenes.js').catch(() => null) : null;
+  if (TV.sceneMod === undefined) TV.sceneMod = Object.keys(SCN).length ? await import(`./scenes.js?v=${APP_VERSION}`).catch(() => null) : null;
   const photoOf = (s, si) => { const p = PH[`${no}-${si}`]; return p && p.file ? p : (s.photo || null); };
   // エンディングで流す「取材協力」（その回の資料。重複は1回）
   const rollItems = [...new Set(ep.segments.flatMap(s => s.sources || []).map(id => srcAll[id]).filter(Boolean).map(x => `${x.site}「${x.title}」`))];
@@ -1299,7 +1333,7 @@ async function viewEpisode(no) {
       <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
       <div class="tv-card" id="tvCard" hidden></div>
       <div class="tv-quiz" id="tvQ" hidden role="group" aria-labelledby="tvQp"><span class="tq-k" id="tvQk"></span><p class="tq-p" id="tvQp" aria-live="polite"></p><ol class="tq-list" id="tvQl" aria-hidden="true"></ol><p class="tq-r" id="tvQr" aria-live="polite" hidden></p></div>
-      <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><circle cx="50" cy="36" r="21"/><path d="M8 122c0-32 19-52 42-52s42 20 42 52z"/><path class="sil2" d="M24 30c2-17 14-24 26-24s26 7 28 22c-10-6-44-6-54 2z"/></svg>
+      <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><defs><linearGradient id="silB" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#34493f"/><stop offset="1" stop-color="#121d18"/></linearGradient><radialGradient id="silH" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#3a5046"/><stop offset="1" stop-color="#16231d"/></radialGradient><linearGradient id="silN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1813"/><stop offset="1" stop-color="#1d2b24"/></linearGradient></defs><path d="M42.5 57h15l1.5 26h-18z" fill="url(#silN)"/><path d="M5 121c1-20 9-30 25-35l12-6h16l12 6c16 5 24 15 25 35z" fill="url(#silB)"/><path d="M42.5 77l7.5 20 7.5-20 4 2-7.5 25-4-4-4 4-7.5-25z" fill="#41574c"/><path d="M38 80l12 26-3 15h-8l-9-31z" fill="#1a2722" opacity=".9"/><path d="M62 80l-12 26 3 15h8l9-31z" fill="#0f1814" opacity=".9"/><path d="M30 92c4 2 6 6 6 10" fill="none" stroke="#0b130f" stroke-opacity=".6" stroke-width="1.2"/><path d="M70 92c-4 2-6 6-6 10" fill="none" stroke="#0b130f" stroke-opacity=".6" stroke-width="1.2"/><g class="ear"><ellipse cx="30.5" cy="44" rx="3.4" ry="5.8" fill="#22332b"/><ellipse cx="69.5" cy="44" rx="3.4" ry="5.8" fill="#16231d"/></g><path d="M50 17c11.5 0 20 8.5 20 22 0 14-8 26-20 26s-20-12-20-26c0-13.5 8.5-22 20-22z" fill="url(#silH)"/><path class="sil1" d="M29.5 40c-1-16 8.5-25 20.5-25s21 9 20.5 24c-2-6-5-9.5-8.5-10.5-6 3-17 3-24 0-4 2-6.5 6.5-8.5 11.5z" fill="#0d1612"/><path class="sil2" d="M30 39c0-16 8.5-24 20-24s20 8 20 24c0 12 2 26 6 36-5 3-12 2-16-2 2-8 3-18 2-27-2-9-6-13-12-14-6 1-10 5-12 14-1 9 0 19 2 27-4 4-11 5-16 2 4-10 6-24 6-36z" fill="#0d1612"/><g class="rimL" fill="none" stroke="#a9cbb9" stroke-linecap="round"><path d="M31.5 32c2-10 9-15 18-16" stroke-opacity=".55" stroke-width="1.4"/><path d="M8 116c1-14 8-24 22-29" stroke-opacity=".4" stroke-width="1.6"/></g><g class="rimR" fill="none" stroke="#a9cbb9" stroke-linecap="round"><path d="M68.5 32c-2-10-9-15-18-16" stroke-opacity=".55" stroke-width="1.4"/><path d="M92 116c-1-14-8-24-22-29" stroke-opacity=".4" stroke-width="1.6"/></g></svg>
       <div class="tv-tl"><div class="tv-clock" id="tvEra"><span class="ck-w" id="tvEraV"></span></div><div class="tv-place" id="tvPlace" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span id="tvPlaceT"></span></div></div>
       <div class="tv-tr"><div class="tv-seg" id="tvSeg"></div><div class="tv-live" id="tvLive" hidden><b>中継</b><span id="tvLiveP"></span></div><span class="tv-imgtag" id="tvImgTag" hidden></span><small class="tv-imgcr" id="tvImgCr" hidden></small></div>
       <div class="tv-bot">

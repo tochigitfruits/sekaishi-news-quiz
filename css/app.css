@@ -728,9 +728,10 @@ html.reduce-motion .tq-b{transition:none}
 .sl-rk{display:inline-block;margin-right:6px;font-size:11px;font-weight:700;background:#d9a441;color:#fff;padding:0 .45em;border-radius:3px}
 /* 街の声の2人目：名前の枠の色と、シルエットの形・向きを変える */
 .tv-spk.g2{border-left-color:#a5651a}
-.tv-sil .sil2{display:none}
+.tv-sil .sil2,.tv-sil .rimR{display:none}
 .tv-sil.alt{transform:scaleX(-1);right:auto;left:6%}
-.tv-sil.alt .sil2{display:inline}
+.tv-sil.alt .sil2,.tv-sil.alt .rimR{display:inline}
+.tv-sil.alt .sil1,.tv-sil.alt .rimL,.tv-sil.alt .ear{display:none}
 /* 運勢ランキング */
 .tvp-screen .tv-card.fortune.rk{inset:21% 3% 11%;padding:5px 8px;gap:3px;justify-content:flex-start}
 .tv-card .tc-rk{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:3px;flex:1 1 auto;min-height:0;text-align:left}
