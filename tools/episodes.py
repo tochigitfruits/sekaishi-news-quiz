@@ -9,6 +9,7 @@
   python3 tools/episodes.py all                        number → check → index → yomi → prompts
   python3 tools/episodes.py brief  <始め> <終わり>        その範囲の回の番組表と出来事の材料を表示する（書く前に読む）
   python3 tools/episodes.py merge  <下書き…>            data/episodes/drafts/ の下書きを時代のファイルへ移す
+  python3 tools/episodes.py images                     ニュースの区切りに絵を割り当て、data/images.json と prompts/ を作る
 """
 import json, sys, os, re, csv, glob
 
@@ -18,6 +19,8 @@ ERAS = [('kodai', '古代'), ('c01-06', '1〜6世紀'), ('c07-12', '7〜12世紀
         ('c16-18', '16〜18世紀'), ('c19', '19世紀'), ('c20', '20世紀以降')]
 ERA_KEY = {name: key for key, name in ERAS}
 REGULAR = ['opening', 'recap', 'top', 'local', 'local', 'cm', 'link', 'japan', 'quiz', 'preview']
+REGULAR2 = ['opening', 'recap', 'top', 'local', 'local', 'cm', 'link', 'japan', 'quiz', 'fortune', 'preview']
+PD_OK = re.compile(r'^(public domain|cc0|pd\b.*)', re.I)
 NEWS = {'top', 'local', 'bulletin', 'japan', 'special'}
 YOMI_OK = re.compile(r'^[\u3041-\u309f\u30a0-\u30ffー\s、。，．・「」『』！？!?（）()〜]+$')
 
@@ -96,7 +99,7 @@ def check(path, T=None, P=None, quiz_ids=None):
         if want == 'regular':
             k2 = ['local' if k == 'bulletin' else k for k in kinds]
             k2 = [k for i, k in enumerate(k2) if not (k == 'cm' and i > 0 and k2[i - 1] == 'cm')]
-            if k2 != REGULAR: E.append(f'{tag} 構成が違う：{kinds}')
+            if k2 != (REGULAR2 if ep.get('format') == 2 else REGULAR): E.append(f'{tag} 構成が違う：{kinds}')
             pl = P.get(no, {})
             ev = [s.get('event') for s in ep['segments'] if s['kind'] in ('top', 'local', 'bulletin')]
             if pl and ev[:1] != [pl['top']]: E.append(f'{tag} トップの出来事が番組表（{pl["top"]}）と違う')
@@ -115,7 +118,9 @@ def check(path, T=None, P=None, quiz_ids=None):
         else:
             if kinds[0] != 'opening' or kinds[-1] != 'preview' or 'review' not in kinds or 'quiztime' not in kinds or kinds.count('special') < 2:
                 E.append(f'{tag} 特集の構成が違う：{kinds}')
+            if ep.get('format') == 2 and (kinds[-2:] != ['fortune', 'preview'] or kinds[-3] != 'quiztime'): E.append(f'{tag} 特集は クイズ大会→きょうの運勢→予告 の順')
             if ep.get('title') != row['special']: W.append(f'{tag} title が番組表の特集の題（{row["special"]}）と違う')
+        if ep.get('format') == 2: check2(ep, tag, E, W, srcs)
         n = 0; total = 0
         for s in ep['segments']:
             if not s.get('lines'): E.append(f'{tag} {s["kind"]} に lines がない')
@@ -156,6 +161,45 @@ def check(path, T=None, P=None, quiz_ids=None):
         if not 150 <= secs <= 420: W.append(f'{tag} 読み上げの長さ 約{secs/60:.1f}分（目安4〜6分）')
     return E, W
 
+IMG_REG = None
+def check2(ep, tag, E, W, srcs):
+    """新しい形（format 2）の点検"""
+    global IMG_REG
+    if IMG_REG is None:
+        ip = os.path.join(D, 'images.json'); IMG_REG = load(ip).get('items', {}) if os.path.exists(ip) else {}
+    segs = ep['segments']; op = segs[0]
+    news = [s for s in segs if s['kind'] in ('top', 'local', 'japan', 'special')]
+    if op['kind'] == 'opening':
+        want = [s.get('telop') for s in news]
+        if op.get('lineup') != want: E.append(f'{tag} opening.lineup は速報を除くニュースの telop の並び：{want}')
+        tx = [l['text'] for l in op['lines']]
+        if not any('ラインナップ' in t for t in tx): E.append(f'{tag} オープニングに「きょうのラインナップです」がない')
+        if not tx or 'まずはこのニュースから' not in tx[-1]: E.append(f'{tag} オープニングの最後は「まずはこのニュースから。」')
+    for s in segs:
+        sp = [i for i, l in enumerate(s['lines']) if l.get('speaker')]
+        if sp:
+            if s['kind'] not in NEWS: E.append(f'{tag} {s["kind"]} にインタビューは入れない')
+            if sp[-1] - sp[0] + 1 != len(sp) or len(sp) > 2: E.append(f'{tag} {s["kind"]} のインタビューは1か所・2文まで')
+            if sp[0] == 0: E.append(f'{tag} {s["kind"]} のインタビューの前に、誰に聞いたかを言う文を置く')
+            for i in sp:
+                if not s['lines'][i]['speaker'].get('title'): E.append(f'{tag} 話し手の title がない')
+        if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image'): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
+        if s.get('image') and s['image'] not in IMG_REG: W.append(f'{tag} 絵 {s["image"]} が data/images.json にない')
+        if s['kind'] == 'cm' and s.get('photo'):
+            ph = s['photo']
+            for k in ('file', 'title', 'license', 'src', 'page'):
+                if not ph.get(k): E.append(f'{tag} CM の photo.{k} がない')
+            if ph.get('license') and not PD_OK.match(ph['license']): E.append(f'{tag} CM の写真は著作権の切れたもの（Public domain / CC0）だけ：{ph["license"]}')
+            if not ph.get('checked'): W.append(f'{tag} CM の写真が表示できることを確かめた日（checked）がない')
+        if s['kind'] == 'fortune':
+            f = s.get('fortune') or {}
+            for k in ('item', 'itemWhy', 'place', 'placeWhy'):
+                if not f.get(k): E.append(f'{tag} 運勢の fortune.{k} がない')
+            if not s.get('sources'): E.append(f'{tag} 運勢のアイテム・場所が実在した根拠（sources）がない')
+            for x in s.get('sources', []):
+                if x not in srcs: E.append(f'{tag} 運勢の資料 {x} がない')
+            if not any('遊びのコーナー' in l['text'] for l in s['lines']): E.append(f'{tag} 運勢に「遊びのコーナー」の一言がない')
+
 def build_index():
     T = table(); eps = []
     got = {}
@@ -183,7 +227,69 @@ def export_yomi():
                         w.writerow([no, ln['n'], f'audio/{int(no):03d}-{ln["n"]:03d}.mp3', 'cm' if s.get('voice') == 'cm' else 'anchor', ln['yomi'], ln['text']]); rows += 1
     print('yomi:', rows, '文 →', out)
 
+def assign_images():
+    """絵の割り当て：通常のニュースは「地域×時代」の汎用の絵、速報は b-回、特集は s-回。data/images.json を作る"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from images_generic import G, STYLE
+    spp = os.path.join(D, 'images-special.json')
+    SP = load(spp)['items'] if os.path.exists(spp) else {}
+    T = table(); used = {}
+    keys = [k for k, _ in ERAS]
+    def generic(region, key):
+        if (region, key) in G: return f'g-{region}-{key}'
+        i = keys.index(key)
+        for d in range(1, 7):
+            for j in (i - d, i + d):
+                if 0 <= j < len(keys) and (region, keys[j]) in G: return f'g-{region}-{keys[j]}'
+        return None
+    for key, name in ERAS:
+        g = load(era_file(key)); ch = False
+        for no, ep in g['episodes'].items():
+            for s in ep['segments']:
+                k = s['kind']; img = None
+                if k == 'bulletin': img = f'b-{int(no):03d}'
+                elif k == 'special': img = f's-{int(no):03d}'
+                elif k == 'japan': img = generic('japan', key)
+                elif k in ('top', 'local') and s.get('region'): img = generic(s['region'], key)
+                if img:
+                    if s.get('image') != img: s['image'] = img; ch = True
+                    used.setdefault(img, []).append(int(no))
+        if ch: save(g, era_file(key))
+    items = {}
+    for (region, key), (feat, label, desc) in G.items():
+        iid = f'g-{region}-{key}'
+        items[iid] = {'kind': 'generic', 'label': label, 'feature': feat, 'file': f'images/{iid}-{feat}.webp',
+                      'prompt': f'{desc} {STYLE}', 'episodes': sorted(set(used.get(iid, [])))}
+    for no, row in sorted(T.items()):
+        for pre, kind in (('s', 'special'), ('b', 'bulletin')):
+            iid = f'{pre}-{no:03d}'
+            if iid not in used: continue
+            sp = SP.get(iid, {})
+            feat = sp.get('feature') or f'{kind}-{no:03d}'
+            lab = sp.get('label') or (f'特集「{row["special"]}」' if kind == 'special' else f'第{no}回の速報')
+            items[iid] = {'kind': kind, 'label': lab, 'feature': feat, 'file': f'images/{iid}-{feat}.webp',
+                          'prompt': (sp['prompt'] + ' ' + STYLE) if sp.get('prompt') else '', 'episodes': [no]}
+    save({'note': '絵が届いたら images/ に file の名前で置く。ない絵は地図だけで放送する。', 'items': items}, os.path.join(D, 'images.json'))
+    print('images:', sum(1 for i in items.values() if i['kind'] == 'generic'), '汎用 /', sum(1 for i in items.values() if i['kind'] == 'special'), '特集 /', sum(1 for i in items.values() if i['kind'] == 'bulletin'), '速報')
+
 def export_prompts():
+    ip = os.path.join(D, 'images.json')
+    if not os.path.exists(ip): return
+    items = load(ip)['items']
+    order = {'generic': 0, 'special': 1, 'bulletin': 2}
+    lst = sorted(items.items(), key=lambda kv: (order[kv[1]['kind']], kv[0]))
+    d = os.path.join(ROOT, 'prompts'); os.makedirs(d, exist_ok=True)
+    for f in glob.glob(os.path.join(d, 'prompts-*.txt')): os.remove(f)
+    for i in range(0, len(lst), 20):
+        with open(os.path.join(d, f'prompts-{i // 20 + 1:03d}.txt'), 'w', encoding='utf-8') as f:
+            f.write('# 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。\n')
+            f.write('# 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。\n\n')
+            for iid, it in lst[i:i + 20]:
+                eps = it['episodes']; use = f'第{eps[0]}〜{eps[-1]}回のうち{len(eps)}回' if len(eps) > 1 else (f'第{eps[0]}回' if eps else '（未使用）')
+                f.write(f'## {iid}　{it["label"]}\nファイル名：{os.path.basename(it["file"])}\n使う回：{use}\n見分ける特徴：{it["feature"]}\n{it["prompt"] or "（プロンプト準備中）"}\n\n')
+    print('prompts:', len(lst), '枚 →', d)
+
+def _old_export_prompts():
     items = load(os.path.join(D, 'episodes', 'prompts-base.json'))['prompts']
     for key, name in ERAS:
         g = load(era_file(key))
@@ -255,4 +361,5 @@ if __name__ == '__main__':
         if bad: print('ERROR', bad, '件'); sys.exit(1) if cmd == 'check' else None
     if cmd in ('index', 'all'): build_index()
     if cmd in ('yomi', 'all'): export_yomi()
-    if cmd in ('prompts', 'all'): export_prompts()
+    if cmd in ('images', 'all'): assign_images()
+    if cmd in ('prompts', 'all', 'images'): export_prompts()

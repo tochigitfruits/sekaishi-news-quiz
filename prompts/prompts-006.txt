@@ -1,60 +1,123 @@
-# 093-cm（第93回 CM）
-Sunlit courtyard arcade of an early Islamic mosque with shimmering gold mosaic panels showing rivers, trees and fanciful buildings, no people, no writing, 16:9.
+# 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
+# 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-# 094-cm（第94回 CM）
-A Tang-era style riding outfit with narrow sleeves and trousers displayed on a wooden stand beside a saddled horse in a sunny courtyard, no people, no text, 16:9.
+## s-266　特集「スエズ運河とエジプトの借金」
+ファイル名：s-266-special-266.webp
+使う回：第266回
+見分ける特徴：special-266
+（プロンプト準備中）
 
-# 095-cm（第95回 CM）
-Wide view of a quiet desert cliff with many small cave openings at sunset, soft dust in the air, ochre and turquoise tones, no people, no paintings or statues visible, 16:9.
+## s-273　特集「列強の中国分割」
+ファイル名：s-273-special-273.webp
+使う回：第273回
+見分ける特徴：special-273
+（プロンプト準備中）
 
-# 096-cm（第96回 CM）
-A serene Korean Buddhist temple courtyard with stone stairways and wooden halls on a forested hillside at dawn, distant sea glimpsed beyond the hills, no people, no text, 16:9.
+## s-280　特集「日露戦争の後、アジアで広がる立憲と民族運動」
+ファイル名：s-280-special-280.webp
+使う回：第280回
+見分ける特徴：special-280
+（プロンプト準備中）
 
-# 097-cm（第97回 CM）
-Overgrown ruined city walls in spring with wild grass and blossoming trees, distant mountains and a river under a pale sky, ink-wash painting style, no people, no text, 16:9.
+## s-287　特集「石油と自動車の時代」
+ファイル名：s-287-special-287.webp
+使う回：第287回
+見分ける特徴：special-287
+（プロンプト準備中）
 
-# 099-cm（第99回 CM）
-A simple Tang-style tea setting on a low wooden table: a small brazier, a kettle, a stone tea grinder and a celadon bowl, steam rising, soft morning light, no people, no text, 16:9.
+## b-003　第3回の速報
+ファイル名：b-003-bulletin-003.webp
+使う回：第3回
+見分ける特徴：bulletin-003
+（プロンプト準備中）
 
-# 100-cm（第100回 CM）
-Interior of an early medieval octagonal stone chapel with round arches, two-story galleries and a domed ceiling, warm light through small windows, no people, no text, 16:9.
+## b-012　第12回の速報
+ファイル名：b-012-bulletin-012.webp
+使う回：第12回
+見分ける特徴：bulletin-012
+（プロンプト準備中）
 
-# 101-cm（第101回 CM）
-Moonlit Chinese palace garden in the Tang style with a willow tree, a quiet lotus pond and a lone pavilion, soft blue and gold tones, no people, no text, 16:9.
+## b-024　第24回の速報
+ファイル名：b-024-bulletin-024.webp
+使う回：第24回
+見分ける特徴：bulletin-024
+（プロンプト準備中）
 
-# 101-cm（第101回 CM）
-An old reed pen, an inkwell and a blank parchment sheet on a wooden desk lit by an oil lamp, warm tones, no writing, no numbers, no people, 16:9.
+## b-030　第30回の速報
+ファイル名：b-030-bulletin-030.webp
+使う回：第30回
+見分ける特徴：bulletin-030
+（プロンプト準備中）
 
-# 102-cm（第102回 CM）
-An open medieval parchment manuscript on a monastery desk with neat abstract lines suggesting handwriting, a quill and candle, soft daylight, no readable letters, no people, 16:9.
+## b-045　第45回の速報
+ファイル名：b-045-bulletin-045.webp
+使う回：第45回
+見分ける特徴：bulletin-045
+（プロンプト準備中）
 
-# 103-cm（第103回 CM）
-A long unrolled paper scroll with an abstract printed pattern resting beside a carved wooden printing block and a brush, warm lamp light, no readable characters, no people, 16:9.
+## b-054　第54回の速報
+ファイル名：b-054-bulletin-054.webp
+使う回：第54回
+見分ける特徴：bulletin-054
+（プロンプト準備中）
 
-# 104-cm（第104回 CM）
-A cozy palace room at night with oil lamps, cushions and patterned carpets, an open window showing stars over domed rooftops, warm amber light, no people, no text, 16:9.
+## b-057　第57回の速報
+ファイル名：b-057-bulletin-057.webp
+使う回：第57回
+見分ける特徴：bulletin-057
+（プロンプト準備中）
 
-# 106-cm（第106回 CM）
-A long wooden ship with a curved prow and a single square sail gliding on a calm northern fjord at dawn, misty mountains, no people, no symbols, no text, 16:9.
+## b-067　第67回の速報
+ファイル名：b-067-bulletin-067.webp
+使う回：第67回
+見分ける特徴：bulletin-067
+（プロンプト準備中）
 
-# 106-cm（第106回 CM）
-An old physician's study with shelves of manuscripts, glass flasks, a mortar and pestle and dried herbs on a wooden table, warm window light, no people, no writing, 16:9.
+## b-080　第80回の速報
+ファイル名：b-080-bulletin-080.webp
+使う回：第80回
+見分ける特徴：bulletin-080
+（プロンプト準備中）
 
-# 107-cm（第107回 CM）
-Monumental Chinese ink-style landscape of towering rocky peaks with a narrow cliff path and pine trees, monochrome ink wash tones on silk texture, no people, no seals or text, 16:9.
+## b-087　第87回の速報
+ファイル名：b-087-bulletin-087.webp
+使う回：第87回
+見分ける特徴：bulletin-087
+（プロンプト準備中）
 
-# 108-cm（第108回 CM）
-Interior of a vast medieval mosque hall with rows of red-and-white striped horseshoe arches on columns, soft light from above, warm stone colors, no people, no text, 16:9.
+## b-095　第95回の速報
+ファイル名：b-095-bulletin-095.webp
+使う回：第95回
+見分ける特徴：bulletin-095
+（プロンプト準備中）
 
-# 109-cm（第109回 CM）
-Stacks of carved wooden printing blocks and neatly bound paper volumes in a quiet workshop with paper screens, soft daylight, no readable characters, no people, 16:9.
+## b-103　第103回の速報
+ファイル名：b-103-bulletin-103.webp
+使う回：第103回
+見分ける特徴：bulletin-103
+（プロンプト準備中）
 
-# 110-cm（第110回 CM）
-Pale bluish-white porcelain bowls and vases on a simple wooden shelf beside a brick kiln in a misty Chinese river town, soft morning light, no people, no writing, 16:9.
+## b-116　第116回の速報
+ファイル名：b-116-bulletin-116.webp
+使う回：第116回
+見分ける特徴：bulletin-116
+（プロンプト準備中）
 
-# 111-cm（第111回 CM）
-An open illuminated Persian manuscript with colorful abstract floral borders and a small painted scene of horsemen in a landscape, resting on a carpet, warm lamplight, no readable text, no faces, 16:9.
+## b-124　第124回の速報
+ファイル名：b-124-bulletin-124.webp
+使う回：第124回
+見分ける特徴：bulletin-124
+（プロンプト準備中）
 
-# 113-cm（第113回 CM）
-Interior of a quiet stone church with thick walls, rounded arches and a barrel-vaulted ceiling, soft light from small windows, no people, no writing, 16:9.
+## b-134　第134回の速報
+ファイル名：b-134-bulletin-134.webp
+使う回：第134回
+見分ける特徴：bulletin-134
+（プロンプト準備中）
+
+## b-137　第137回の速報
+ファイル名：b-137-bulletin-137.webp
+使う回：第137回
+見分ける特徴：bulletin-137
+（プロンプト準備中）
 

@@ -1,60 +1,99 @@
-# 114-cm（第114回 CM）
-A towering misty mountain peak above dense trees and boulders, a tiny path at the bottom, in the mood of monochrome ink landscape on aged silk, no people's faces, no writing or seals, 16:9.
+# 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
+# 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-# 115-cm（第115回 CM）
-A long strip of linen with colorful wool embroidery of stylized ships and horses, unrolled across a wooden table in a medieval hall, soft daylight, no readable letters, no faces in detail, 16:9.
+## b-148　第148回の速報
+ファイル名：b-148-bulletin-148.webp
+使う回：第148回
+見分ける特徴：bulletin-148
+（プロンプト準備中）
 
-# 116-cm（第116回 CM）
-An astronomer's rooftop at dusk in a Persian city with brass astrolabes and stone instruments, a clear starry sky over domes, no people, no writing, 16:9.
+## b-155　第155回の速報
+ファイル名：b-155-bulletin-155.webp
+使う回：第155回
+見分ける特徴：bulletin-155
+（プロンプト準備中）
 
-# 117-cm（第117回 CM）
-A thin iron needle hanging from a silk thread above an old wooden table with a lodestone and brush, soft lamplight, no writing, no people, 16:9.
+## b-162　第162回の速報
+ファイル名：b-162-bulletin-162.webp
+使う回：第162回
+見分ける特徴：bulletin-162
+（プロンプト準備中）
 
-# 117-cm（第117回 CM）
-A medieval horn and sword resting on a rock in a misty Pyrenees mountain pass, dawn light, no people, no writing, 16:9.
+## b-173　第173回の速報
+ファイル名：b-173-bulletin-173.webp
+使う回：第173回
+見分ける特徴：bulletin-173
+（プロンプト準備中）
 
-# 118-cm（第118回 CM）
-A small songbird perched on a blossoming branch painted in delicate ink and soft color on aged silk, quiet palace garden mood, muted tones, no text, no seals, no people, 16:9.
+## b-184　第184回の速報
+ファイル名：b-184-bulletin-184.webp
+使う回：第184回
+見分ける特徴：bulletin-184
+（プロンプト準備中）
 
-# 118-cm（第118回 CM）
-A wooden sailing junk on a gray, cloudy sea with no sun or stars visible, a simple floating magnetic needle in a bowl of water on deck in the foreground, no people, no text, 16:9.
+## b-197　第197回の速報
+ファイル名：b-197-bulletin-197.webp
+使う回：第197回
+見分ける特徴：bulletin-197
+（プロンプト準備中）
 
-# 120-cm（第120回 CM）
-A long horizontal handscroll-style panorama of a bustling riverside town with an arched wooden bridge, boats and tiny distant crowds, painted in muted ink and color on silk, no readable text, no seals, no close-up faces, 16:9.
+## b-205　第205回の速報
+ファイル名：b-205-bulletin-205.webp
+使う回：第205回
+見分ける特徴：bulletin-205
+（プロンプト準備中）
 
-# 121-cm（第121回 CM）
-Interior of an early Gothic church choir with slender columns, pointed arches and ribbed vaults, tall stained-glass windows casting colored light on stone, no people, no text, 16:9.
+## b-213　第213回の速報
+ファイル名：b-213-bulletin-213.webp
+使う回：第213回
+見分ける特徴：bulletin-213
+（プロンプト準備中）
 
-# 122-cm（第122回 CM）
-A medieval castle courtyard in southern France in warm evening light, a lute resting on a stone bench beside climbing roses, no people, no text, 16:9.
+## b-220　第220回の速報
+ファイル名：b-220-bulletin-220.webp
+使う回：第220回
+見分ける特徴：bulletin-220
+（プロンプト準備中）
 
-# 123-cm（第123回 CM）
-A medieval construction site on a river island with wooden scaffolding and cranes rising around the first stone walls and pointed arches of a large cathedral, morning mist, no people in close view, no text, 16:9.
+## b-232　第232回の速報
+ファイル名：b-232-bulletin-232.webp
+使う回：第232回
+見分ける特徴：bulletin-232
+（プロンプト準備中）
 
-# 124-cm（第124回 CM）
-A quiet Andalusian study with a wooden desk, stacked handwritten manuscripts, an inkwell and a brass astrolabe, arched window with horseshoe arch and courtyard light, no people, no readable text, 16:9.
+## b-241　第241回の速報
+ファイル名：b-241-bulletin-241.webp
+使う回：第241回
+見分ける特徴：bulletin-241
+（プロンプト準備中）
 
-# 125-cm（第125回 CM）
-A dramatic medieval river valley at dusk with a castle on a cliff above a wide river, distant gleam of gold under dark water, no people, no text, 16:9.
+## b-248　第248回の速報
+ファイル名：b-248-bulletin-248.webp
+使う回：第248回
+見分ける特徴：bulletin-248
+（プロンプト準備中）
 
-# 127-cm（第127回 CM）
-Interior of a tall Gothic cathedral, sunlight streaming through deep blue and red stained glass windows with abstract geometric medallions, colored light falling on stone floor, no people, no readable text, 16:9.
+## b-253　第253回の速報
+ファイル名：b-253-bulletin-253.webp
+使う回：第253回
+見分ける特徴：bulletin-253
+（プロンプト準備中）
 
-# 128-cm（第128回 CM）
-A Chinese ink landscape in the Southern Song style on silk: a mountain path with pine trees and a small pavilion pushed to one corner, wide empty misty space, muted ink tones, no people's faces, no readable text or seals, 16:9.
+## b-261　第261回の速報
+ファイル名：b-261-bulletin-261.webp
+使う回：第261回
+見分ける特徴：bulletin-261
+（プロンプト準備中）
 
-# 129-cm（第129回 CM）
-A very tall fluted red sandstone minaret with projecting balconies rising above ruined arches of a medieval mosque in Delhi, clear blue sky, no people, no readable text, 16:9.
+## b-277　第277回の速報
+ファイル名：b-277-bulletin-277.webp
+使う回：第277回
+見分ける特徴：bulletin-277
+（プロンプト準備中）
 
-# 130-cm（第130回 CM）
-A round white felt yurt with a wooden lattice frame and open roof crown on a wide green steppe, horses and a wooden cart nearby, morning light, no people's faces, no readable text, 16:9.
-
-# 131-cm（第131回 CM）
-A round iron vessel with a short fuse resting on a wooden crate beside a medieval Chinese city wall at dusk, smoke drifting, no people, no readable text, 16:9.
-
-# 132-cm（第132回 CM）
-An open old handwritten book on a low wooden table inside a felt yurt, warm lamplight, a horse-head fiddle leaning nearby, steppe visible through the doorway, no readable text, no people's faces, 16:9.
-
-# 134-cm（第134回 CM）
-An elegant celadon maebyeong vase with gray-green glaze and inlaid white and black crane and cloud patterns, displayed on a dark wooden stand, soft studio light, no readable text, 16:9.
+## b-285　第285回の速報
+ファイル名：b-285-bulletin-285.webp
+使う回：第285回
+見分ける特徴：bulletin-285
+（プロンプト準備中）
 

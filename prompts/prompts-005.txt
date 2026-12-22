@@ -1,60 +1,123 @@
-# 075-cm（第75回 CM）
-Tall stacks of parchment codices on a marble table in a sunlit Byzantine hall with columns, warm gold light, no readable writing, no people, 16:9.
+# 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
+# 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-# 076-cm（第76回 CM）
-Close-up of warm melted beeswax and earth pigments on a wooden painting panel with small brushes, candlelight, no figures or faces, no text, 16:9.
+## s-126　特集「12世紀ルネサンスと大学」
+ファイル名：s-126-special-126.webp
+使う回：第126回
+見分ける特徴：special-126
+（プロンプト準備中）
 
-# 078-cm（第78回 CM）
-Abstract close-up of shimmering gold and green mosaic tiles on a curved church wall catching candlelight, no figures or faces, no text, 16:9.
+## s-133　特集「草原の道：モンゴルがつないだ東西」
+ファイル名：s-133-special-133.webp
+使う回：第133回
+見分ける特徴：special-133
+（プロンプト準備中）
 
-# 079-cm（第79回 CM）
-A tall sandstone cliff in a green mountain valley with large empty arched niches carved into the rock, morning light, no statues, no people, 16:9.
+## s-140　特集「モンゴルがつないだユーラシア」
+ファイル名：s-140-special-140.webp
+使う回：第140回
+見分ける特徴：special-140
+（プロンプト準備中）
 
-# 080-cm（第80回 CM）
-A shining round silver plate with gold highlights resting on dark velvet, decorated only with abstract leaf and wave patterns, soft museum lighting, no figures, no text, 16:9.
+## s-147　特集「黒死病　ユーラシアを襲った疫病」
+ファイル名：s-147-special-147.webp
+使う回：第147回
+見分ける特徴：special-147
+（プロンプト準備中）
 
-# 080-cm（第80回 CM）
-Aerial view of a vast walled square city laid out in a neat grid of wide avenues and walled blocks, early morning mist, painted in a soft classical style, no text, no people visible, 16:9.
+## s-154　特集「鄭和の大航海と朝貢の海」
+ファイル名：s-154-special-154.webp
+使う回：第154回
+見分ける特徴：special-154
+（プロンプト準備中）
 
-# 081-cm（第81回 CM）
-An old wooden game board with an eight by eight grid and simple carved wooden pieces shaped like elephants, horses and chariots, warm lamplight, no text, no people, 16:9.
+## s-161　特集「ポルトガル、アフリカの海へ」
+ファイル名：s-161-special-161.webp
+使う回：第161回
+見分ける特徴：special-161
+（プロンプト準備中）
 
-# 082-cm（第82回 CM）
-A long low stone arch bridge with two small open arches on each shoulder, spanning a calm river in a flat northern Chinese landscape, soft morning light, no people, no text, 16:9.
+## s-168　特集「大航海時代の幕開け」
+ファイル名：s-168-special-168.webp
+使う回：第168回
+見分ける特徴：special-168
+（プロンプト準備中）
 
-# 083-cm（第83回 CM）
-A desert night under a sky full of stars, a small campfire beside a tent of woven cloth, camels resting on sand dunes, warm and quiet mood, no people, no text, 16:9.
+## s-175　特集「銀が結ぶ世界　ポトシと石見」
+ファイル名：s-175-special-175.webp
+使う回：第175回
+見分ける特徴：special-175
+（プロンプト準備中）
 
-# 085-cm（第85回 CM）
-An ornate early medieval iron helmet with a full face mask, decorated with gilded bronze panels and red garnets, displayed on a dark background with soft museum lighting, no text, 16:9.
+## s-182　特集「太平洋を渡った銀」
+ファイル名：s-182-special-182.webp
+使う回：第182回
+見分ける特徴：special-182
+（プロンプト準備中）
 
-# 085-cm（第85回 CM）
-Ruins of an ancient red brick monastery complex with rows of small cells and courtyards under a bright sky in eastern India, no people, no text, 16:9.
+## s-189　特集「宗教と国家、16世紀の選択」
+ファイル名：s-189-special-189.webp
+使う回：第189回
+見分ける特徴：special-189
+（プロンプト準備中）
 
-# 086-cm（第86回 CM）
-A huge granite rock face carved with many figures of animals including life-size elephants, in warm sunlight on the south Indian coast, palm trees nearby, no people, no text, 16:9.
+## s-196　特集「明から清へ、王朝交代」
+ファイル名：s-196-special-196.webp
+使う回：第196回
+見分ける特徴：special-196
+（プロンプト準備中）
 
-# 087-cm（第87回 CM）
-A long unrolled ancient Chinese handscroll on silk lying on a wooden table, showing faint painted robed figures in a row, soft warm light, no readable text, no faces in detail, 16:9.
+## s-203　特集「海の覇者、オランダからイギリスへ」
+ファイル名：s-203-special-203.webp
+使う回：第203回
+見分ける特徴：special-203
+（プロンプト準備中）
 
-# 087-cm（第87回 CM）
-An old stitched book of handmade paper resting beside a traveler's walking staff and a small bundle, with a faint map of mountains and deserts in the background, warm light, no readable text, 16:9.
+## s-210　特集「王位をめぐる戦争と大国の顔ぶれ」
+ファイル名：s-210-special-210.webp
+使う回：第210回
+見分ける特徴：special-210
+（プロンプト準備中）
 
-# 088-cm（第88回 CM）
-An open handwritten manuscript book with elegant abstract calligraphic strokes in dark ink on parchment, resting on a carved wooden stand, soft lamplight, no readable letters, 16:9.
+## s-217　特集「七年戦争は世界戦争」
+ファイル名：s-217-special-217.webp
+使う回：第217回
+見分ける特徴：special-217
+（プロンプト準備中）
 
-# 089-cm（第89回 CM）
-A ceramic figure of a horse glazed in flowing green, amber-brown and cream colors, standing on a plain pedestal against a soft neutral background, museum lighting, no text, 16:9.
+## s-224　特集「啓蒙思想とアメリカの独立」
+ファイル名：s-224-special-224.webp
+使う回：第224回
+見分ける特徴：special-224
+（プロンプト準備中）
 
-# 090-cm（第90回 CM）
-An octagonal building with a large golden dome and walls covered in blue and white tile patterns, under a clear sky on a stone plaza, no people, no text, 16:9.
+## s-231　特集「フランス革命の波、大西洋をこえて」
+ファイル名：s-231-special-231.webp
+使う回：第231回
+見分ける特徴：special-231
+（プロンプト準備中）
 
-# 090-cm（第90回 CM）
-A stepped stone Maya temple rising out of green tropical forest, morning mist around it, no people, no text, 16:9.
+## s-238　特集「茶とアヘンと銀の三角貿易」
+ファイル名：s-238-special-238.webp
+使う回：第238回
+見分ける特徴：special-238
+（プロンプト準備中）
 
-# 092-cm（第92回 CM）
-Close-up of glossy glazed earthenware with green, amber and cream glaze drips flowing into each other, soft studio light, plain dark background, no people, no text, 16:9.
+## s-245　特集「太平天国と、内と外から揺らぐ清」
+ファイル名：s-245-special-245.webp
+使う回：第245回
+見分ける特徴：special-245
+（プロンプト準備中）
 
-# 093-cm（第93回 CM）
-A full moon over misty mountains and a quiet river at night, a small empty wooden boat with a wine jar, ink-wash painting style, no people, no text, 16:9.
+## s-252　特集「南北戦争と世界の綿花」
+ファイル名：s-252-special-252.webp
+使う回：第252回
+見分ける特徴：special-252
+（プロンプト準備中）
+
+## s-259　特集「国づくりの10年：イタリア・ドイツ・日本」
+ファイル名：s-259-special-259.webp
+使う回：第259回
+見分ける特徴：special-259
+（プロンプト準備中）
 

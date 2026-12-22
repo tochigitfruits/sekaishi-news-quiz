@@ -1,0 +1,2245 @@
+{
+ "note": "絵が届いたら images/ に file の名前で置く。ない絵は地図だけで放送する。",
+ "items": {
+  "g-west-asia-kodai": {
+   "kind": "generic",
+   "label": "古代の西アジア・エジプト",
+   "feature": "ziggurat-reed-boats",
+   "file": "images/g-west-asia-kodai-ziggurat-reed-boats.webp",
+   "prompt": "A mud-brick ziggurat beside a wide river with reed boats and date palms, irrigated barley fields; a white ibis standing in the shallow water in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    31,
+    32,
+    34,
+    37,
+    38,
+    39,
+    43,
+    44,
+    46
+   ]
+  },
+  "g-europe-kodai": {
+   "kind": "generic",
+   "label": "古代のヨーロッパ・地中海",
+   "feature": "marble-temple-olive",
+   "file": "images/g-europe-kodai-marble-temple-olive.webp",
+   "prompt": "A hilltop marble temple with columns above a Mediterranean harbor with oared galleys; an olive tree with a clay amphora leaning on its trunk in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    1,
+    5,
+    8,
+    9,
+    10,
+    12,
+    16,
+    17,
+    18,
+    19,
+    22,
+    24,
+    25,
+    26,
+    27,
+    29,
+    31,
+    33,
+    36,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46
+   ]
+  },
+  "g-east-asia-kodai": {
+   "kind": "generic",
+   "label": "古代の中国",
+   "feature": "bronze-cauldron-millet",
+   "file": "images/g-east-asia-kodai-bronze-cauldron-millet.webp",
+   "prompt": "A rammed-earth walled town on the Yellow River loess plain with millet fields; a large three-legged bronze cauldron on a stone platform in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    1,
+    3,
+    6,
+    8,
+    10,
+    12,
+    13,
+    16,
+    18,
+    20,
+    25,
+    26,
+    27,
+    29,
+    30,
+    33,
+    34,
+    36,
+    37,
+    40,
+    41,
+    43,
+    45
+   ]
+  },
+  "g-south-asia-kodai": {
+   "kind": "generic",
+   "label": "古代の南アジア",
+   "feature": "brick-bath-steps",
+   "file": "images/g-south-asia-kodai-brick-bath-steps.webp",
+   "prompt": "A planned city of baked brick on a river plain with a stepped water tank; a humped zebu ox resting beside the steps. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    2,
+    3,
+    5,
+    9,
+    11,
+    15,
+    17,
+    20,
+    23,
+    27,
+    29,
+    31,
+    33,
+    34,
+    39,
+    45
+   ]
+  },
+  "g-southeast-asia-kodai": {
+   "kind": "generic",
+   "label": "古代の東南アジア",
+   "feature": "bronze-drum-rice",
+   "file": "images/g-southeast-asia-kodai-bronze-drum-rice.webp",
+   "prompt": "A river village of stilt houses among green rice paddies; a large bronze drum with sun pattern on a wooden stand in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    4,
+    24,
+    32
+   ]
+  },
+  "g-central-asia-kodai": {
+   "kind": "generic",
+   "label": "古代の中央アジア・草原",
+   "feature": "steppe-horses-kurgan",
+   "file": "images/g-central-asia-kodai-steppe-horses-kurgan.webp",
+   "prompt": "Vast grassy steppe with grazing horses and felt tents; a round burial mound (kurgan) on the horizon with a single eagle overhead. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    4,
+    23,
+    36,
+    38,
+    39,
+    40,
+    41,
+    44
+   ]
+  },
+  "g-africa-kodai": {
+   "kind": "generic",
+   "label": "古代のアフリカ",
+   "feature": "nubian-pyramids-sand",
+   "file": "images/g-africa-kodai-nubian-pyramids-sand.webp",
+   "prompt": "Steep small pyramids of Nubia on golden sand near the upper Nile with acacia trees; a camel caravan far away and a red clay pot in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    6,
+    11,
+    16,
+    22,
+    25,
+    32
+   ]
+  },
+  "g-americas-kodai": {
+   "kind": "generic",
+   "label": "古代のアメリカ大陸",
+   "feature": "adobe-pyramid-desert",
+   "file": "images/g-americas-kodai-adobe-pyramid-desert.webp",
+   "prompt": "A stepped adobe platform mound in a coastal desert valley of Peru with a river oasis; a knotted cord bundle lying on a stone in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    2,
+    13,
+    15,
+    19,
+    26,
+    30,
+    46
+   ]
+  },
+  "g-japan-kodai": {
+   "kind": "generic",
+   "label": "古代の日本（縄文・弥生）",
+   "feature": "pit-dwellings-chestnut",
+   "file": "images/g-japan-kodai-pit-dwellings-chestnut.webp",
+   "prompt": "Thatched pit dwellings in a forest clearing with chestnut trees; a flame-shaped clay pot on a straw mat in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  "g-europe-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀のヨーロッパ",
+   "feature": "roman-aqueduct-road",
+   "file": "images/g-europe-c01-06-roman-aqueduct-road.webp",
+   "prompt": "A Roman stone aqueduct crossing a valley with a paved road and milestones; a laurel wreath hanging on a fence post in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    48,
+    50,
+    51,
+    52,
+    53,
+    55,
+    57,
+    58,
+    59,
+    61,
+    64,
+    65,
+    66,
+    68,
+    69,
+    71,
+    72,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80
+   ]
+  },
+  "g-west-asia-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の西アジア",
+   "feature": "desert-caravan-city",
+   "file": "images/g-west-asia-c01-06-desert-caravan-city.webp",
+   "prompt": "A caravan city of colonnaded streets at the edge of a desert with camels resting; a brass oil lamp on a ledge in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    47,
+    50,
+    54,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    71,
+    74,
+    75,
+    76,
+    80
+   ]
+  },
+  "g-east-asia-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の中国",
+   "feature": "han-watchtower-silk",
+   "file": "images/g-east-asia-c01-06-han-watchtower-silk.webp",
+   "prompt": "A Chinese walled city with wooden watchtowers on a rainy plain, mulberry trees and a cart road; bolts of silk on a cart in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    47,
+    48,
+    50,
+    51,
+    52,
+    55,
+    58,
+    60,
+    61,
+    62,
+    64,
+    65,
+    68,
+    69,
+    71,
+    72,
+    73,
+    74,
+    81
+   ]
+  },
+  "g-south-asia-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の南アジア",
+   "feature": "stupa-gateway-elephant",
+   "file": "images/g-south-asia-c01-06-stupa-gateway-elephant.webp",
+   "prompt": "A domed Buddhist stupa with carved stone gateways in a green landscape; a decorated elephant walking slowly in the distance and lotus flowers in a pond. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    48,
+    53,
+    59,
+    66,
+    72,
+    73,
+    81
+   ]
+  },
+  "g-southeast-asia-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の東南アジア",
+   "feature": "port-canoes-spice",
+   "file": "images/g-southeast-asia-c01-06-port-canoes-spice.webp",
+   "prompt": "A river-mouth port with outrigger boats and thatched warehouses; baskets of black pepper in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    47,
+    55,
+    57,
+    68,
+    79
+   ]
+  },
+  "g-central-asia-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の中央アジア",
+   "feature": "oasis-poplars-camels",
+   "file": "images/g-central-asia-c01-06-oasis-poplars-camels.webp",
+   "prompt": "An oasis town with mud walls and tall poplar trees between desert and snowy mountains; Bactrian camels with two humps in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    51,
+    65,
+    73,
+    78,
+    79,
+    81
+   ]
+  },
+  "g-africa-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀のアフリカ",
+   "feature": "stone-stele-highlands",
+   "file": "images/g-africa-c01-06-stone-stele-highlands.webp",
+   "prompt": "Green Ethiopian highlands with tall carved stone obelisks; a herd of cattle and a woven basket in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    52,
+    62,
+    67,
+    69,
+    75,
+    76
+   ]
+  },
+  "g-americas-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀のアメリカ大陸",
+   "feature": "jungle-temple-quetzal",
+   "file": "images/g-americas-c01-06-jungle-temple-quetzal.webp",
+   "prompt": "A white limestone temple pyramid rising above tropical rainforest; a green quetzal bird perched on a branch in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    53,
+    54,
+    60,
+    64,
+    67,
+    78
+   ]
+  },
+  "g-japan-c01-06": {
+   "kind": "generic",
+   "label": "1〜6世紀の日本",
+   "feature": "keyhole-mound-haniwa",
+   "file": "images/g-japan-c01-06-keyhole-mound-haniwa.webp",
+   "prompt": "A large keyhole-shaped burial mound covered with trees beside a moat; clay haniwa cylinders lined up on its slope. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81
+   ]
+  },
+  "g-europe-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀のヨーロッパ",
+   "feature": "castle-monastery-bell",
+   "file": "images/g-europe-c07-12-castle-monastery-bell.webp",
+   "prompt": "A stone monastery and a small castle on a wooded hill above farm fields; a bronze bell hanging in an open wooden frame in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    86,
+    89,
+    90,
+    92,
+    93,
+    94,
+    95,
+    96,
+    100,
+    102,
+    103,
+    106,
+    107,
+    108,
+    109,
+    110,
+    114,
+    115,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    125
+   ]
+  },
+  "g-west-asia-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の西アジア",
+   "feature": "round-city-dome",
+   "file": "images/g-west-asia-c07-12-round-city-dome.webp",
+   "prompt": "A domed city by a river with markets and palm gardens; a stack of paper sheets and an astrolabe on a carpet in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    82,
+    85,
+    86,
+    88,
+    89,
+    90,
+    95,
+    97,
+    101,
+    103,
+    106,
+    108,
+    111,
+    114,
+    115,
+    116,
+    117,
+    122,
+    123
+   ]
+  },
+  "g-east-asia-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の中国",
+   "feature": "chang-an-gate-lanterns",
+   "file": "images/g-east-asia-c07-12-chang-an-gate-lanterns.webp",
+   "prompt": "A broad avenue in a grand chessboard-planned capital with a large wooden gate tower; red paper lanterns and a camel caravan in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    82,
+    83,
+    85,
+    87,
+    88,
+    90,
+    92,
+    93,
+    94,
+    96,
+    97,
+    99,
+    101,
+    102,
+    104,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    115,
+    117,
+    118,
+    120,
+    121,
+    122,
+    124
+   ]
+  },
+  "g-south-asia-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の南アジア",
+   "feature": "rock-temple-carved",
+   "file": "images/g-south-asia-c07-12-rock-temple-carved.webp",
+   "prompt": "A Hindu temple carved from rock with tall towers in a dry landscape; a peacock on the temple steps in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    82,
+    85,
+    92,
+    99,
+    110,
+    125
+   ]
+  },
+  "g-southeast-asia-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の東南アジア",
+   "feature": "stone-stupa-terraces",
+   "file": "images/g-southeast-asia-c07-12-stone-stupa-terraces.webp",
+   "prompt": "A terraced stone temple with bell-shaped stupas among green volcanoes and mist; a water buffalo in a rice field in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    89,
+    100,
+    101,
+    111,
+    113,
+    118,
+    124
+   ]
+  },
+  "g-central-asia-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の中央アジア",
+   "feature": "caravanserai-minaret",
+   "file": "images/g-central-asia-c07-12-caravanserai-minaret.webp",
+   "prompt": "A brick caravanserai and a slender minaret on a dusty trade road; saddlebags of silk and a melon in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    86,
+    94,
+    96,
+    97,
+    100,
+    102,
+    104,
+    107,
+    113,
+    120,
+    125
+   ]
+  },
+  "g-africa-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀のアフリカ",
+   "feature": "sahel-mud-market",
+   "file": "images/g-africa-c07-12-sahel-mud-market.webp",
+   "prompt": "A savanna trading town with mud-brick walls and a market of salt slabs; a camel caravan arriving and a gold-weighing scale in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    83,
+    87,
+    99,
+    104,
+    116,
+    123
+   ]
+  },
+  "g-americas-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀のアメリカ大陸",
+   "feature": "highland-terraces-llama",
+   "file": "images/g-americas-c07-12-highland-terraces-llama.webp",
+   "prompt": "Andean mountain terraces with stone buildings; a llama carrying a small load in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    83,
+    88,
+    93,
+    109,
+    114,
+    121
+   ]
+  },
+  "g-japan-c07-12": {
+   "kind": "generic",
+   "label": "7〜12世紀の日本",
+   "feature": "heian-palace-cherry",
+   "file": "images/g-japan-c07-12-heian-palace-cherry.webp",
+   "prompt": "A vermilion-pillared palace hall with a gravel courtyard in a grid-planned capital; a blossoming cherry tree in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125
+   ]
+  },
+  "g-europe-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀のヨーロッパ",
+   "feature": "gothic-cathedral-market",
+   "file": "images/g-europe-c13-15-gothic-cathedral-market.webp",
+   "prompt": "A Gothic cathedral with flying buttresses above a busy market square; a cog ship sail visible on a river behind and wool bales in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    135,
+    136,
+    137,
+    138,
+    139,
+    142,
+    145,
+    146,
+    150,
+    151,
+    152,
+    153,
+    155,
+    158,
+    159,
+    160,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    170
+   ]
+  },
+  "g-west-asia-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の西アジア",
+   "feature": "tiled-mosque-bazaar",
+   "file": "images/g-west-asia-c13-15-tiled-mosque-bazaar.webp",
+   "prompt": "A mosque with blue tiled dome above a covered bazaar; a pile of pomegranates in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    130,
+    135,
+    138,
+    139,
+    141,
+    143,
+    144,
+    146,
+    149,
+    151,
+    152,
+    153,
+    163,
+    167
+   ]
+  },
+  "g-east-asia-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の中国",
+   "feature": "junk-ships-harbor",
+   "file": "images/g-east-asia-c13-15-junk-ships-harbor.webp",
+   "prompt": "A busy harbor with large Chinese junk ships with battened sails; blue-and-white porcelain jars on the pier in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    128,
+    129,
+    131,
+    134,
+    136,
+    138,
+    141,
+    142,
+    143,
+    145,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    156,
+    157,
+    159,
+    160,
+    165,
+    166
+   ]
+  },
+  "g-south-asia-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の南アジア",
+   "feature": "sultanate-tower-fort",
+   "file": "images/g-south-asia-c13-15-sultanate-tower-fort.webp",
+   "prompt": "A tall fluted red sandstone tower and fort walls on the plains; a horse with a colorful saddle cloth in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    127,
+    144,
+    148,
+    159,
+    170
+   ]
+  },
+  "g-southeast-asia-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の東南アジア",
+   "feature": "strait-port-spices",
+   "file": "images/g-southeast-asia-c13-15-strait-port-spices.webp",
+   "prompt": "A port on a narrow strait with many trading ships and wooden warehouses; sacks of cloves and nutmeg in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    143,
+    144,
+    149,
+    156,
+    157,
+    162,
+    164
+   ]
+  },
+  "g-central-asia-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の中央アジア・モンゴル",
+   "feature": "yurt-camp-relay",
+   "file": "images/g-central-asia-c13-15-yurt-camp-relay.webp",
+   "prompt": "A large camp of white yurts on the steppe with a relay rider galloping; a bow and quiver on a wooden rack in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    127,
+    129,
+    130,
+    132,
+    135,
+    136,
+    137,
+    139,
+    150,
+    155,
+    157,
+    169
+   ]
+  },
+  "g-africa-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀のアフリカ",
+   "feature": "mud-mosque-timbuktu",
+   "file": "images/g-africa-c13-15-mud-mosque-timbuktu.webp",
+   "prompt": "A great mud-brick mosque with wooden beams sticking out, by the Niger river; a manuscript book on a wooden stand in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    128,
+    131,
+    134,
+    141,
+    146,
+    156,
+    158,
+    160,
+    163,
+    165,
+    167,
+    169
+   ]
+  },
+  "g-americas-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀のアメリカ大陸",
+   "feature": "lake-city-causeway",
+   "file": "images/g-americas-c13-15-lake-city-causeway.webp",
+   "prompt": "A city of temples on an island in a highland lake connected by causeways, with floating gardens; canoes carrying maize in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    132,
+    142,
+    145,
+    158,
+    164,
+    166,
+    169,
+    170
+   ]
+  },
+  "g-japan-c13-15": {
+   "kind": "generic",
+   "label": "13〜15世紀の日本",
+   "feature": "samurai-gate-zen",
+   "file": "images/g-japan-c13-15-samurai-gate-zen.webp",
+   "prompt": "A wooden Zen temple gate and a raked gravel garden with pine trees; a straw-thatched farmhouse and a rice field in the background, a tea bowl on a bench in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170
+   ]
+  },
+  "g-europe-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀のヨーロッパ",
+   "feature": "galleon-port-clock",
+   "file": "images/g-europe-c16-18-galleon-port-clock.webp",
+   "prompt": "A European harbor town with tall-masted galleons and brick warehouses; a brass globe and a pocket watch on a desk by a window in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    172,
+    174,
+    176,
+    177,
+    179,
+    180,
+    183,
+    185,
+    186,
+    187,
+    188,
+    190,
+    191,
+    192,
+    193,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    204,
+    206,
+    207,
+    208,
+    209,
+    211,
+    213,
+    214,
+    215,
+    216,
+    218,
+    219,
+    221,
+    222,
+    225,
+    226,
+    228,
+    229,
+    230,
+    233
+   ]
+  },
+  "g-west-asia-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の西アジア",
+   "feature": "ottoman-domes-minarets",
+   "file": "images/g-west-asia-c16-18-ottoman-domes-minarets.webp",
+   "prompt": "A skyline of large domed mosques with pencil-thin minarets over a strait; tulips in a garden in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    171,
+    173,
+    177,
+    178,
+    185,
+    188,
+    193,
+    195,
+    202,
+    206,
+    211,
+    212,
+    214,
+    222,
+    226,
+    227,
+    230
+   ]
+  },
+  "g-east-asia-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の中国",
+   "feature": "forbidden-roofs-tea",
+   "file": "images/g-east-asia-c16-18-forbidden-roofs-tea.webp",
+   "prompt": "Golden-tiled palace roofs of a great walled capital; chests of tea leaves and porcelain plates in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    171,
+    173,
+    179,
+    180,
+    181,
+    185,
+    187,
+    190,
+    191,
+    194,
+    195,
+    198,
+    200,
+    201,
+    202,
+    204,
+    205,
+    208,
+    209,
+    211,
+    212,
+    215,
+    221,
+    223,
+    225,
+    226
+   ]
+  },
+  "g-south-asia-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の南アジア",
+   "feature": "marble-tomb-garden",
+   "file": "images/g-south-asia-c16-18-marble-tomb-garden.webp",
+   "prompt": "A white marble domed mausoleum reflected in a long garden pool; bolts of printed cotton cloth in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    176,
+    178,
+    180,
+    181,
+    184,
+    191,
+    195,
+    199,
+    201,
+    205,
+    208,
+    216,
+    218,
+    219,
+    220,
+    227,
+    233
+   ]
+  },
+  "g-southeast-asia-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の東南アジア",
+   "feature": "trading-post-ships",
+   "file": "images/g-southeast-asia-c16-18-trading-post-ships.webp",
+   "prompt": "A fortified European trading post on a tropical bay with sailing ships and palm trees; sacks of pepper and a cannon on the beach. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    172,
+    174,
+    177,
+    181,
+    183,
+    188,
+    192,
+    193,
+    198,
+    204,
+    213,
+    219,
+    222,
+    228,
+    230,
+    232,
+    233
+   ]
+  },
+  "g-central-asia-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の中央アジア",
+   "feature": "registan-madrasa",
+   "file": "images/g-central-asia-c16-18-registan-madrasa.webp",
+   "prompt": "A square surrounded by three tiled madrasa facades with turquoise domes; a carpet merchant's stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    186,
+    197,
+    214,
+    216,
+    220
+   ]
+  },
+  "g-africa-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀のアフリカ",
+   "feature": "coast-fort-dhow",
+   "file": "images/g-africa-c16-18-coast-fort-dhow.webp",
+   "prompt": "A white stone coastal fort on the African coast with dhows in the harbor; baskets of gold dust and cowrie shells in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    172,
+    176,
+    187,
+    194,
+    199,
+    207,
+    223,
+    227,
+    229
+   ]
+  },
+  "g-americas-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀のアメリカ大陸",
+   "feature": "silver-mountain-mule",
+   "file": "images/g-americas-c16-18-silver-mountain-mule.webp",
+   "prompt": "A colonial town under a reddish silver mountain with a church; a line of pack mules carrying silver bars in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    171,
+    174,
+    178,
+    179,
+    183,
+    184,
+    186,
+    190,
+    192,
+    194,
+    200,
+    206,
+    207,
+    209,
+    212,
+    215,
+    218,
+    221,
+    223,
+    225,
+    228,
+    229,
+    232
+   ]
+  },
+  "g-japan-c16-18": {
+   "kind": "generic",
+   "label": "16〜18世紀の日本",
+   "feature": "castle-tower-edo",
+   "file": "images/g-japan-c16-18-castle-tower-edo.webp",
+   "prompt": "A white multi-story castle keep above a town of tiled roofs and a canal with boats; a folding fan on a wooden bench in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    171,
+    172,
+    173,
+    174,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    232,
+    233
+   ]
+  },
+  "g-europe-c19": {
+   "kind": "generic",
+   "label": "19世紀のヨーロッパ",
+   "feature": "factory-chimneys-rail",
+   "file": "images/g-europe-c19-factory-chimneys-rail.webp",
+   "prompt": "An industrial city with brick factory chimneys and a steam locomotive crossing an iron bridge; a top hat on a bench in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    242,
+    243,
+    244,
+    246,
+    250,
+    251,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    260,
+    262,
+    263,
+    265,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    274,
+    278,
+    279,
+    281,
+    283
+   ]
+  },
+  "g-west-asia-c19": {
+   "kind": "generic",
+   "label": "19世紀の西アジア・北アフリカ",
+   "feature": "canal-steamship-desert",
+   "file": "images/g-west-asia-c19-canal-steamship-desert.webp",
+   "prompt": "A new canal through the desert with a steamship and palm trees; a telegraph pole line along the bank. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    241,
+    242,
+    243,
+    247,
+    250,
+    260,
+    262,
+    263,
+    264,
+    265,
+    267,
+    271,
+    276,
+    278,
+    282,
+    283,
+    284
+   ]
+  },
+  "g-east-asia-c19": {
+   "kind": "generic",
+   "label": "19世紀の中国",
+   "feature": "treaty-port-steamers",
+   "file": "images/g-east-asia-c19-treaty-port-steamers.webp",
+   "prompt": "A treaty port with Chinese junks and Western steamships side by side, stone buildings on the bund; tea chests on the quay. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    239,
+    240,
+    242,
+    244,
+    246,
+    248,
+    249,
+    250,
+    251,
+    253,
+    254,
+    255,
+    256,
+    261,
+    264,
+    270,
+    271,
+    272,
+    275,
+    276,
+    278,
+    279,
+    281,
+    284,
+    286
+   ]
+  },
+  "g-south-asia-c19": {
+   "kind": "generic",
+   "label": "19世紀の南アジア",
+   "feature": "railway-station-cotton",
+   "file": "images/g-south-asia-c19-railway-station-cotton.webp",
+   "prompt": "A grand railway station with Gothic arches in a tropical city; bales of raw cotton stacked on the platform. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    235,
+    246,
+    249,
+    257,
+    263,
+    268,
+    274,
+    279,
+    282,
+    285,
+    286
+   ]
+  },
+  "g-southeast-asia-c19": {
+   "kind": "generic",
+   "label": "19世紀の東南アジア",
+   "feature": "rubber-plantation-river",
+   "file": "images/g-southeast-asia-c19-rubber-plantation-river.webp",
+   "prompt": "A colonial river town with a steamboat and plantation rows of young trees; a rattan basket of coffee beans in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    234,
+    236,
+    247,
+    249,
+    251,
+    268,
+    274,
+    276,
+    281,
+    285,
+    286
+   ]
+  },
+  "g-central-asia-c19": {
+   "kind": "generic",
+   "label": "19世紀の中央アジア",
+   "feature": "mountain-pass-caravan",
+   "file": "images/g-central-asia-c19-mountain-pass-caravan.webp",
+   "prompt": "A high mountain pass with a caravan and a lonely fortress; a surveyor's tripod in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    240,
+    256,
+    265
+   ]
+  },
+  "g-africa-c19": {
+   "kind": "generic",
+   "label": "19世紀のアフリカ",
+   "feature": "savanna-railway-baobab",
+   "file": "images/g-africa-c19-savanna-railway-baobab.webp",
+   "prompt": "A new railway line crossing the savanna near a giant baobab tree; a pith helmet on a crate in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    237,
+    239,
+    247,
+    258,
+    267,
+    269,
+    272,
+    275,
+    277,
+    283
+   ]
+  },
+  "g-americas-c19": {
+   "kind": "generic",
+   "label": "19世紀のアメリカ大陸",
+   "feature": "prairie-train-wheat",
+   "file": "images/g-americas-c19-prairie-train-wheat.webp",
+   "prompt": "A steam train crossing wide prairie with wheat fields and a wooden water tower; a covered wagon in the distance. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    234,
+    235,
+    236,
+    237,
+    241,
+    243,
+    244,
+    248,
+    254,
+    255,
+    257,
+    258,
+    260,
+    261,
+    262,
+    264,
+    269,
+    270,
+    275,
+    277,
+    282,
+    284
+   ]
+  },
+  "g-japan-c19": {
+   "kind": "generic",
+   "label": "19世紀の日本",
+   "feature": "brick-street-gaslight",
+   "file": "images/g-japan-c19-brick-street-gaslight.webp",
+   "prompt": "A street of brick buildings with gas lamps and rickshaws in a Japanese city; a steam train passing on an embankment by the sea. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": [
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286
+   ]
+  },
+  "g-europe-c20": {
+   "kind": "generic",
+   "label": "20世紀以降のヨーロッパ",
+   "feature": "city-tram-radio",
+   "file": "images/g-europe-c20-city-tram-radio.webp",
+   "prompt": "A modern European city square with trams and concrete buildings; a vintage radio set on a cafe table in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-west-asia-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の西アジア",
+   "feature": "oil-derricks-desert",
+   "file": "images/g-west-asia-c20-oil-derricks-desert.webp",
+   "prompt": "Oil derricks and pipelines in a desert at sunset with a modern city skyline far away; a metal oil barrel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-east-asia-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の東アジア",
+   "feature": "megacity-bicycles",
+   "file": "images/g-east-asia-c20-megacity-bicycles.webp",
+   "prompt": "A dense Asian city with high-rise buildings and a river; rows of bicycles parked in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-south-asia-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の南アジア",
+   "feature": "spinning-wheel-crowd",
+   "file": "images/g-south-asia-c20-spinning-wheel-crowd.webp",
+   "prompt": "A busy South Asian city street with buses and colorful markets; a wooden spinning wheel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-southeast-asia-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の東南アジア",
+   "feature": "container-port-palms",
+   "file": "images/g-southeast-asia-c20-container-port-palms.webp",
+   "prompt": "A container port with cranes and ships under tropical skies; palm trees and a motor scooter in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-central-asia-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の中央アジア",
+   "feature": "rocket-steppe-pipeline",
+   "file": "images/g-central-asia-c20-rocket-steppe-pipeline.webp",
+   "prompt": "A rocket launch tower on the empty steppe with a long pipeline; a horse grazing in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-africa-c20": {
+   "kind": "generic",
+   "label": "20世紀以降のアフリカ",
+   "feature": "independence-city-radio",
+   "file": "images/g-africa-c20-independence-city-radio.webp",
+   "prompt": "A growing African capital with new buildings and a big open square; a transistor radio on a market stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-americas-c20": {
+   "kind": "generic",
+   "label": "20世紀以降のアメリカ大陸",
+   "feature": "skyscrapers-highway",
+   "file": "images/g-americas-c20-skyscrapers-highway.webp",
+   "prompt": "Skyscrapers and a highway with cars at dusk; a television set glowing in a shop window in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "g-japan-c20": {
+   "kind": "generic",
+   "label": "20世紀以降の日本",
+   "feature": "bullet-train-tower",
+   "file": "images/g-japan-c20-bullet-train-tower.webp",
+   "prompt": "A high-speed train passing rice fields with a tall city tower in the distance; a transistor radio on a veranda in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
+   "episodes": []
+  },
+  "b-003": {
+   "kind": "bulletin",
+   "label": "第3回の速報",
+   "feature": "bulletin-003",
+   "file": "images/b-003-bulletin-003.webp",
+   "prompt": "",
+   "episodes": [
+    3
+   ]
+  },
+  "s-007": {
+   "kind": "special",
+   "label": "特集「文字の誕生と広がり」",
+   "feature": "special-007",
+   "file": "images/s-007-special-007.webp",
+   "prompt": "",
+   "episodes": [
+    7
+   ]
+  },
+  "b-012": {
+   "kind": "bulletin",
+   "label": "第12回の速報",
+   "feature": "bulletin-012",
+   "file": "images/b-012-bulletin-012.webp",
+   "prompt": "",
+   "episodes": [
+    12
+   ]
+  },
+  "s-014": {
+   "kind": "special",
+   "label": "特集「前1200年、青銅器文明の崩壊」",
+   "feature": "special-014",
+   "file": "images/s-014-special-014.webp",
+   "prompt": "",
+   "episodes": [
+    14
+   ]
+  },
+  "s-021": {
+   "kind": "special",
+   "label": "特集「ペルシア戦争、東西の激突」",
+   "feature": "special-021",
+   "file": "images/s-021-special-021.webp",
+   "prompt": "",
+   "episodes": [
+    21
+   ]
+  },
+  "b-024": {
+   "kind": "bulletin",
+   "label": "第24回の速報",
+   "feature": "bulletin-024",
+   "file": "images/b-024-bulletin-024.webp",
+   "prompt": "",
+   "episodes": [
+    24
+   ]
+  },
+  "s-028": {
+   "kind": "special",
+   "label": "特集「思想家が次々に現れた時代」",
+   "feature": "special-028",
+   "file": "images/s-028-special-028.webp",
+   "prompt": "",
+   "episodes": [
+    28
+   ]
+  },
+  "b-030": {
+   "kind": "bulletin",
+   "label": "第30回の速報",
+   "feature": "bulletin-030",
+   "file": "images/b-030-bulletin-030.webp",
+   "prompt": "",
+   "episodes": [
+    30
+   ]
+  },
+  "s-035": {
+   "kind": "special",
+   "label": "特集「アレクサンドロスとヘレニズム」",
+   "feature": "special-035",
+   "file": "images/s-035-special-035.webp",
+   "prompt": "",
+   "episodes": [
+    35
+   ]
+  },
+  "s-042": {
+   "kind": "special",
+   "label": "特集「シルクロードのはじまり」",
+   "feature": "special-042",
+   "file": "images/s-042-special-042.webp",
+   "prompt": "",
+   "episodes": [
+    42
+   ]
+  },
+  "b-045": {
+   "kind": "bulletin",
+   "label": "第45回の速報",
+   "feature": "bulletin-045",
+   "file": "images/b-045-bulletin-045.webp",
+   "prompt": "",
+   "episodes": [
+    45
+   ]
+  },
+  "s-049": {
+   "kind": "special",
+   "label": "特集「海と陸の道でつながる東西」",
+   "feature": "special-049",
+   "file": "images/s-049-special-049.webp",
+   "prompt": "",
+   "episodes": [
+    49
+   ]
+  },
+  "b-054": {
+   "kind": "bulletin",
+   "label": "第54回の速報",
+   "feature": "bulletin-054",
+   "file": "images/b-054-bulletin-054.webp",
+   "prompt": "",
+   "episodes": [
+    54
+   ]
+  },
+  "s-056": {
+   "kind": "special",
+   "label": "特集「キリスト教と仏教が広がる」",
+   "feature": "special-056",
+   "file": "images/s-056-special-056.webp",
+   "prompt": "",
+   "episodes": [
+    56
+   ]
+  },
+  "b-057": {
+   "kind": "bulletin",
+   "label": "第57回の速報",
+   "feature": "bulletin-057",
+   "file": "images/b-057-bulletin-057.webp",
+   "prompt": "",
+   "episodes": [
+    57
+   ]
+  },
+  "s-063": {
+   "kind": "special",
+   "label": "特集「三国志の時代と東アジア」",
+   "feature": "special-063",
+   "file": "images/s-063-special-063.webp",
+   "prompt": "",
+   "episodes": [
+    63
+   ]
+  },
+  "b-067": {
+   "kind": "bulletin",
+   "label": "第67回の速報",
+   "feature": "bulletin-067",
+   "file": "images/b-067-bulletin-067.webp",
+   "prompt": "",
+   "episodes": [
+    67
+   ]
+  },
+  "s-070": {
+   "kind": "special",
+   "label": "特集「ゲルマン人の大移動とローマの分裂」",
+   "feature": "special-070",
+   "file": "images/s-070-special-070.webp",
+   "prompt": "",
+   "episodes": [
+    70
+   ]
+  },
+  "s-077": {
+   "kind": "special",
+   "label": "特集「ユスティニアヌスの疫病」",
+   "feature": "special-077",
+   "file": "images/s-077-special-077.webp",
+   "prompt": "",
+   "episodes": [
+    77
+   ]
+  },
+  "b-080": {
+   "kind": "bulletin",
+   "label": "第80回の速報",
+   "feature": "bulletin-080",
+   "file": "images/b-080-bulletin-080.webp",
+   "prompt": "",
+   "episodes": [
+    80
+   ]
+  },
+  "s-084": {
+   "kind": "special",
+   "label": "特集「イスラームの誕生と広がり」",
+   "feature": "special-084",
+   "file": "images/s-084-special-084.webp",
+   "prompt": "",
+   "episodes": [
+    84
+   ]
+  },
+  "b-087": {
+   "kind": "bulletin",
+   "label": "第87回の速報",
+   "feature": "bulletin-087",
+   "file": "images/b-087-bulletin-087.webp",
+   "prompt": "",
+   "episodes": [
+    87
+   ]
+  },
+  "s-091": {
+   "kind": "special",
+   "label": "特集「長安と東アジアの国際関係」",
+   "feature": "special-091",
+   "file": "images/s-091-special-091.webp",
+   "prompt": "",
+   "episodes": [
+    91
+   ]
+  },
+  "b-095": {
+   "kind": "bulletin",
+   "label": "第95回の速報",
+   "feature": "bulletin-095",
+   "file": "images/b-095-bulletin-095.webp",
+   "prompt": "",
+   "episodes": [
+    95
+   ]
+  },
+  "s-098": {
+   "kind": "special",
+   "label": "特集「紙の道：製紙法の西への旅」",
+   "feature": "special-098",
+   "file": "images/s-098-special-098.webp",
+   "prompt": "",
+   "episodes": [
+    98
+   ]
+  },
+  "b-103": {
+   "kind": "bulletin",
+   "label": "第103回の速報",
+   "feature": "bulletin-103",
+   "file": "images/b-103-bulletin-103.webp",
+   "prompt": "",
+   "episodes": [
+    103
+   ]
+  },
+  "s-105": {
+   "kind": "special",
+   "label": "特集「ヴァイキングの海と川」",
+   "feature": "special-105",
+   "file": "images/s-105-special-105.webp",
+   "prompt": "",
+   "episodes": [
+    105
+   ]
+  },
+  "s-112": {
+   "kind": "special",
+   "label": "特集「十字軍への道」",
+   "feature": "special-112",
+   "file": "images/s-112-special-112.webp",
+   "prompt": "",
+   "episodes": [
+    112
+   ]
+  },
+  "b-116": {
+   "kind": "bulletin",
+   "label": "第116回の速報",
+   "feature": "bulletin-116",
+   "file": "images/b-116-bulletin-116.webp",
+   "prompt": "",
+   "episodes": [
+    116
+   ]
+  },
+  "s-119": {
+   "kind": "special",
+   "label": "特集「サラディンと十字軍」",
+   "feature": "special-119",
+   "file": "images/s-119-special-119.webp",
+   "prompt": "",
+   "episodes": [
+    119
+   ]
+  },
+  "b-124": {
+   "kind": "bulletin",
+   "label": "第124回の速報",
+   "feature": "bulletin-124",
+   "file": "images/b-124-bulletin-124.webp",
+   "prompt": "",
+   "episodes": [
+    124
+   ]
+  },
+  "s-126": {
+   "kind": "special",
+   "label": "特集「12世紀ルネサンスと大学」",
+   "feature": "special-126",
+   "file": "images/s-126-special-126.webp",
+   "prompt": "",
+   "episodes": [
+    126
+   ]
+  },
+  "s-133": {
+   "kind": "special",
+   "label": "特集「草原の道：モンゴルがつないだ東西」",
+   "feature": "special-133",
+   "file": "images/s-133-special-133.webp",
+   "prompt": "",
+   "episodes": [
+    133
+   ]
+  },
+  "b-134": {
+   "kind": "bulletin",
+   "label": "第134回の速報",
+   "feature": "bulletin-134",
+   "file": "images/b-134-bulletin-134.webp",
+   "prompt": "",
+   "episodes": [
+    134
+   ]
+  },
+  "b-137": {
+   "kind": "bulletin",
+   "label": "第137回の速報",
+   "feature": "bulletin-137",
+   "file": "images/b-137-bulletin-137.webp",
+   "prompt": "",
+   "episodes": [
+    137
+   ]
+  },
+  "s-140": {
+   "kind": "special",
+   "label": "特集「モンゴルがつないだユーラシア」",
+   "feature": "special-140",
+   "file": "images/s-140-special-140.webp",
+   "prompt": "",
+   "episodes": [
+    140
+   ]
+  },
+  "s-147": {
+   "kind": "special",
+   "label": "特集「黒死病　ユーラシアを襲った疫病」",
+   "feature": "special-147",
+   "file": "images/s-147-special-147.webp",
+   "prompt": "",
+   "episodes": [
+    147
+   ]
+  },
+  "b-148": {
+   "kind": "bulletin",
+   "label": "第148回の速報",
+   "feature": "bulletin-148",
+   "file": "images/b-148-bulletin-148.webp",
+   "prompt": "",
+   "episodes": [
+    148
+   ]
+  },
+  "s-154": {
+   "kind": "special",
+   "label": "特集「鄭和の大航海と朝貢の海」",
+   "feature": "special-154",
+   "file": "images/s-154-special-154.webp",
+   "prompt": "",
+   "episodes": [
+    154
+   ]
+  },
+  "b-155": {
+   "kind": "bulletin",
+   "label": "第155回の速報",
+   "feature": "bulletin-155",
+   "file": "images/b-155-bulletin-155.webp",
+   "prompt": "",
+   "episodes": [
+    155
+   ]
+  },
+  "s-161": {
+   "kind": "special",
+   "label": "特集「ポルトガル、アフリカの海へ」",
+   "feature": "special-161",
+   "file": "images/s-161-special-161.webp",
+   "prompt": "",
+   "episodes": [
+    161
+   ]
+  },
+  "b-162": {
+   "kind": "bulletin",
+   "label": "第162回の速報",
+   "feature": "bulletin-162",
+   "file": "images/b-162-bulletin-162.webp",
+   "prompt": "",
+   "episodes": [
+    162
+   ]
+  },
+  "s-168": {
+   "kind": "special",
+   "label": "特集「大航海時代の幕開け」",
+   "feature": "special-168",
+   "file": "images/s-168-special-168.webp",
+   "prompt": "",
+   "episodes": [
+    168
+   ]
+  },
+  "b-173": {
+   "kind": "bulletin",
+   "label": "第173回の速報",
+   "feature": "bulletin-173",
+   "file": "images/b-173-bulletin-173.webp",
+   "prompt": "",
+   "episodes": [
+    173
+   ]
+  },
+  "s-175": {
+   "kind": "special",
+   "label": "特集「銀が結ぶ世界　ポトシと石見」",
+   "feature": "special-175",
+   "file": "images/s-175-special-175.webp",
+   "prompt": "",
+   "episodes": [
+    175
+   ]
+  },
+  "s-182": {
+   "kind": "special",
+   "label": "特集「太平洋を渡った銀」",
+   "feature": "special-182",
+   "file": "images/s-182-special-182.webp",
+   "prompt": "",
+   "episodes": [
+    182
+   ]
+  },
+  "b-184": {
+   "kind": "bulletin",
+   "label": "第184回の速報",
+   "feature": "bulletin-184",
+   "file": "images/b-184-bulletin-184.webp",
+   "prompt": "",
+   "episodes": [
+    184
+   ]
+  },
+  "s-189": {
+   "kind": "special",
+   "label": "特集「宗教と国家、16世紀の選択」",
+   "feature": "special-189",
+   "file": "images/s-189-special-189.webp",
+   "prompt": "",
+   "episodes": [
+    189
+   ]
+  },
+  "s-196": {
+   "kind": "special",
+   "label": "特集「明から清へ、王朝交代」",
+   "feature": "special-196",
+   "file": "images/s-196-special-196.webp",
+   "prompt": "",
+   "episodes": [
+    196
+   ]
+  },
+  "b-197": {
+   "kind": "bulletin",
+   "label": "第197回の速報",
+   "feature": "bulletin-197",
+   "file": "images/b-197-bulletin-197.webp",
+   "prompt": "",
+   "episodes": [
+    197
+   ]
+  },
+  "s-203": {
+   "kind": "special",
+   "label": "特集「海の覇者、オランダからイギリスへ」",
+   "feature": "special-203",
+   "file": "images/s-203-special-203.webp",
+   "prompt": "",
+   "episodes": [
+    203
+   ]
+  },
+  "b-205": {
+   "kind": "bulletin",
+   "label": "第205回の速報",
+   "feature": "bulletin-205",
+   "file": "images/b-205-bulletin-205.webp",
+   "prompt": "",
+   "episodes": [
+    205
+   ]
+  },
+  "s-210": {
+   "kind": "special",
+   "label": "特集「王位をめぐる戦争と大国の顔ぶれ」",
+   "feature": "special-210",
+   "file": "images/s-210-special-210.webp",
+   "prompt": "",
+   "episodes": [
+    210
+   ]
+  },
+  "b-213": {
+   "kind": "bulletin",
+   "label": "第213回の速報",
+   "feature": "bulletin-213",
+   "file": "images/b-213-bulletin-213.webp",
+   "prompt": "",
+   "episodes": [
+    213
+   ]
+  },
+  "s-217": {
+   "kind": "special",
+   "label": "特集「七年戦争は世界戦争」",
+   "feature": "special-217",
+   "file": "images/s-217-special-217.webp",
+   "prompt": "",
+   "episodes": [
+    217
+   ]
+  },
+  "b-220": {
+   "kind": "bulletin",
+   "label": "第220回の速報",
+   "feature": "bulletin-220",
+   "file": "images/b-220-bulletin-220.webp",
+   "prompt": "",
+   "episodes": [
+    220
+   ]
+  },
+  "s-224": {
+   "kind": "special",
+   "label": "特集「啓蒙思想とアメリカの独立」",
+   "feature": "special-224",
+   "file": "images/s-224-special-224.webp",
+   "prompt": "",
+   "episodes": [
+    224
+   ]
+  },
+  "s-231": {
+   "kind": "special",
+   "label": "特集「フランス革命の波、大西洋をこえて」",
+   "feature": "special-231",
+   "file": "images/s-231-special-231.webp",
+   "prompt": "",
+   "episodes": [
+    231
+   ]
+  },
+  "b-232": {
+   "kind": "bulletin",
+   "label": "第232回の速報",
+   "feature": "bulletin-232",
+   "file": "images/b-232-bulletin-232.webp",
+   "prompt": "",
+   "episodes": [
+    232
+   ]
+  },
+  "s-238": {
+   "kind": "special",
+   "label": "特集「茶とアヘンと銀の三角貿易」",
+   "feature": "special-238",
+   "file": "images/s-238-special-238.webp",
+   "prompt": "",
+   "episodes": [
+    238
+   ]
+  },
+  "b-241": {
+   "kind": "bulletin",
+   "label": "第241回の速報",
+   "feature": "bulletin-241",
+   "file": "images/b-241-bulletin-241.webp",
+   "prompt": "",
+   "episodes": [
+    241
+   ]
+  },
+  "s-245": {
+   "kind": "special",
+   "label": "特集「太平天国と、内と外から揺らぐ清」",
+   "feature": "special-245",
+   "file": "images/s-245-special-245.webp",
+   "prompt": "",
+   "episodes": [
+    245
+   ]
+  },
+  "b-248": {
+   "kind": "bulletin",
+   "label": "第248回の速報",
+   "feature": "bulletin-248",
+   "file": "images/b-248-bulletin-248.webp",
+   "prompt": "",
+   "episodes": [
+    248
+   ]
+  },
+  "s-252": {
+   "kind": "special",
+   "label": "特集「南北戦争と世界の綿花」",
+   "feature": "special-252",
+   "file": "images/s-252-special-252.webp",
+   "prompt": "",
+   "episodes": [
+    252
+   ]
+  },
+  "b-253": {
+   "kind": "bulletin",
+   "label": "第253回の速報",
+   "feature": "bulletin-253",
+   "file": "images/b-253-bulletin-253.webp",
+   "prompt": "",
+   "episodes": [
+    253
+   ]
+  },
+  "s-259": {
+   "kind": "special",
+   "label": "特集「国づくりの10年：イタリア・ドイツ・日本」",
+   "feature": "special-259",
+   "file": "images/s-259-special-259.webp",
+   "prompt": "",
+   "episodes": [
+    259
+   ]
+  },
+  "b-261": {
+   "kind": "bulletin",
+   "label": "第261回の速報",
+   "feature": "bulletin-261",
+   "file": "images/b-261-bulletin-261.webp",
+   "prompt": "",
+   "episodes": [
+    261
+   ]
+  },
+  "s-266": {
+   "kind": "special",
+   "label": "特集「スエズ運河とエジプトの借金」",
+   "feature": "special-266",
+   "file": "images/s-266-special-266.webp",
+   "prompt": "",
+   "episodes": [
+    266
+   ]
+  },
+  "s-273": {
+   "kind": "special",
+   "label": "特集「列強の中国分割」",
+   "feature": "special-273",
+   "file": "images/s-273-special-273.webp",
+   "prompt": "",
+   "episodes": [
+    273
+   ]
+  },
+  "b-277": {
+   "kind": "bulletin",
+   "label": "第277回の速報",
+   "feature": "bulletin-277",
+   "file": "images/b-277-bulletin-277.webp",
+   "prompt": "",
+   "episodes": [
+    277
+   ]
+  },
+  "s-280": {
+   "kind": "special",
+   "label": "特集「日露戦争の後、アジアで広がる立憲と民族運動」",
+   "feature": "special-280",
+   "file": "images/s-280-special-280.webp",
+   "prompt": "",
+   "episodes": [
+    280
+   ]
+  },
+  "b-285": {
+   "kind": "bulletin",
+   "label": "第285回の速報",
+   "feature": "bulletin-285",
+   "file": "images/b-285-bulletin-285.webp",
+   "prompt": "",
+   "episodes": [
+    285
+   ]
+  },
+  "s-287": {
+   "kind": "special",
+   "label": "特集「石油と自動車の時代」",
+   "feature": "special-287",
+   "file": "images/s-287-special-287.webp",
+   "prompt": "",
+   "episodes": [
+    287
+   ]
+  }
+ }
+}

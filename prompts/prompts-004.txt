@@ -1,60 +1,123 @@
-# 057-cm（第57回 CM）
-Interior of a vast ancient Roman bath hall with high vaulted ceilings, marble columns and a large steaming pool, warm light through high windows, no people, no text, 16:9.
+# 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
+# 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-# 058-cm（第58回 CM）
-An ancient Chinese pavilion by a river at dusk, brush, ink stone and blank scrolls on a low table, soft lantern light, no people, no readable characters, 16:9.
+## g-west-asia-c19　19世紀の西アジア・北アフリカ
+ファイル名：g-west-asia-c19-canal-steamship-desert.webp
+使う回：第241〜284回のうち17回
+見分ける特徴：canal-steamship-desert
+A new canal through the desert with a steamship and palm trees; a telegraph pole line along the bank. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-# 059-cm（第59回 CM）
-Close-up of an ancient carved limestone relief panel with a round stupa shape and rows of small worshipping figures, soft museum light, no faces in focus, no text, 16:9.
+## g-west-asia-c20　20世紀以降の西アジア
+ファイル名：g-west-asia-c20-oil-derricks-desert.webp
+使う回：（未使用）
+見分ける特徴：oil-derricks-desert
+Oil derricks and pipelines in a desert at sunset with a modern city skyline far away; a metal oil barrel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-# 059-cm（第59回 CM）
-A quiet bamboo grove with a stone table, wine cups and a zither under soft morning mist, ink-painting style colors, no people, no text, 16:9.
+## g-west-asia-kodai　古代の西アジア・エジプト
+ファイル名：g-west-asia-kodai-ziggurat-reed-boats.webp
+使う回：第1〜46回のうち26回
+見分ける特徴：ziggurat-reed-boats
+A mud-brick ziggurat beside a wide river with reed boats and date palms, irrigated barley fields; a white ibis standing in the shallow water in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-# 060-cm（第60回 CM）
-A circle drawn on old paper with many-sided polygons inscribed inside it, an abacus and a brush beside it, warm desk light, no readable text, 16:9.
+## s-007　特集「文字の誕生と広がり」
+ファイル名：s-007-special-007.webp
+使う回：第7回
+見分ける特徴：special-007
+（プロンプト準備中）
 
-# 061-cm（第61回 CM）
-A huge ancient rock relief carved into a sunlit cliff face showing a horseman in flowing robes, figures worn and indistinct, desert light, no readable text, 16:9.
+## s-014　特集「前1200年、青銅器文明の崩壊」
+ファイル名：s-014-special-014.webp
+使う回：第14回
+見分ける特徴：special-014
+（プロンプト準備中）
 
-# 062-cm（第62回 CM）
-An old Greek-style papyrus scroll unrolled on a table with abstract mathematical marks, an oil lamp and a harbor lighthouse silhouette through a window, no readable text, 16:9.
+## s-021　特集「ペルシア戦争、東西の激突」
+ファイル名：s-021-special-021.webp
+使う回：第21回
+見分ける特徴：special-021
+（プロンプト準備中）
 
-# 062-cm（第62回 CM）
-A long ancient brick city wall with square towers stretching into the distance under a blue sky, pine trees in front, no people, no text, 16:9.
+## s-028　特集「思想家が次々に現れた時代」
+ファイル名：s-028-special-028.webp
+使う回：第28回
+見分ける特徴：special-028
+（プロンプト準備中）
 
-# 064-cm（第64回 CM）
-A weathered carved stone stela standing in a tropical forest clearing with abstract dot-and-bar patterns, morning light through trees, no readable glyphs, no people, 16:9.
+## s-035　特集「アレクサンドロスとヘレニズム」
+ファイル名：s-035-special-035.webp
+使う回：第35回
+見分ける特徴：special-035
+（プロンプト準備中）
 
-# 065-cm（第65回 CM）
-A massive ancient stone triumphal arch with three openings in warm late afternoon light, ruins and umbrella pine trees around, no people, no text, 16:9.
+## s-042　特集「シルクロードのはじまり」
+ファイル名：s-042-special-042.webp
+使う回：第42回
+見分ける特徴：special-042
+（プロンプト準備中）
 
-# 066-cm（第66回 CM）
-Dim underground corridor carved into soft rock with arched burial niches, faint warm lamp light, faded plaster walls with abstract soft colors, no people, no figures, no text, 16:9.
+## s-049　特集「海と陸の道でつながる東西」
+ファイル名：s-049-special-049.webp
+使う回：第49回
+見分ける特徴：special-049
+（プロンプト準備中）
 
-# 067-cm（第67回 CM）
-A small winding stream through a quiet bamboo grove with a shallow wooden cup floating on the water, soft spring light, no people, no writing, 16:9.
+## s-056　特集「キリスト教と仏教が広がる」
+ファイル名：s-056-special-056.webp
+使う回：第56回
+見分ける特徴：special-056
+（プロンプト準備中）
 
-# 068-cm（第68回 CM）
-An unrolled antique silk handscroll resting on a dark wooden table, faded ink and mineral color tones, soft museum lighting, no figures, no writing, 16:9.
+## s-063　特集「三国志の時代と東アジア」
+ファイル名：s-063-special-063.webp
+使う回：第63回
+見分ける特徴：special-063
+（プロンプト準備中）
 
-# 069-cm（第69回 CM）
-An open-air stage in an ancient Indian palace courtyard at dusk, oil lamps and flower garlands, carved stone pillars, no people, no text, 16:9.
+## s-070　特集「ゲルマン人の大移動とローマの分裂」
+ファイル名：s-070-special-070.webp
+使う回：第70回
+見分ける特徴：special-070
+（プロンプト準備中）
 
-# 069-cm（第69回 CM）
-A tall dark iron pillar standing in a sunlit stone courtyard with ancient ruined arches behind, clear blue sky, no people, no inscriptions visible, 16:9.
+## s-077　特集「ユスティニアヌスの疫病」
+ファイル名：s-077-special-077.webp
+使う回：第77回
+見分ける特徴：special-077
+（プロンプト準備中）
 
-# 071-cm（第71回 CM）
-Stacks of old parchment scrolls and an empty wooden writing desk by a window overlooking a Mediterranean coastal town at dusk, oil lamp glow, no people, no readable text, 16:9.
+## s-084　特集「イスラームの誕生と広がり」
+ファイル名：s-084-special-084.webp
+使う回：第84回
+見分ける特徴：special-084
+（プロンプト準備中）
 
-# 072-cm（第72回 CM）
-A huge sandstone cliff with many carved cave openings in soft morning haze, dry hills of northern China, no people, no statue faces visible, 16:9.
+## s-091　特集「長安と東アジアの国際関係」
+ファイル名：s-091-special-091.webp
+使う回：第91回
+見分ける特徴：special-091
+（プロンプト準備中）
 
-# 073-cm（第73回 CM）
-Limestone cliffs along a calm river with many small carved niches, early morning mist over the water, no people, no statue faces visible, 16:9.
+## s-098　特集「紙の道：製紙法の西への旅」
+ファイル名：s-098-special-098.webp
+使う回：第98回
+見分ける特徴：special-098
+（プロンプト準備中）
 
-# 074-cm（第74回 CM）
-An old leather-bound book lying open on a stone windowsill with a narrow beam of morning light, quiet empty room, no text visible on the pages, no people, 16:9.
+## s-105　特集「ヴァイキングの海と川」
+ファイル名：s-105-special-105.webp
+使う回：第105回
+見分ける特徴：special-105
+（プロンプト準備中）
 
-# 074-cm（第74回 CM）
-Scrolls and bound books stacked on a low wooden desk beside an inkstone and brush, soft lantern light, calm scholar's study, no visible writing, no people, 16:9.
+## s-112　特集「十字軍への道」
+ファイル名：s-112-special-112.webp
+使う回：第112回
+見分ける特徴：special-112
+（プロンプト準備中）
+
+## s-119　特集「サラディンと十字軍」
+ファイル名：s-119-special-119.webp
+使う回：第119回
+見分ける特徴：special-119
+（プロンプト準備中）
 
