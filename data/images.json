@@ -1445,7 +1445,21 @@
    "feature": "city-tram-radio",
    "file": "images/g-europe-c20-city-tram-radio.webp",
    "prompt": "A modern European city square with trams and concrete buildings; a vintage radio set on a cafe table in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    288,
+    289,
+    290,
+    291,
+    293,
+    295,
+    296,
+    298,
+    299,
+    300,
+    302,
+    303,
+    304
+   ]
   },
   "g-west-asia-c20": {
    "kind": "generic",
@@ -1453,7 +1467,16 @@
    "feature": "oil-derricks-desert",
    "file": "images/g-west-asia-c20-oil-derricks-desert.webp",
    "prompt": "Oil derricks and pipelines in a desert at sunset with a modern city skyline far away; a metal oil barrel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    289,
+    290,
+    291,
+    293,
+    300,
+    302,
+    303,
+    304
+   ]
   },
   "g-east-asia-c20": {
    "kind": "generic",
@@ -1461,7 +1484,15 @@
    "feature": "megacity-bicycles",
    "file": "images/g-east-asia-c20-megacity-bicycles.webp",
    "prompt": "A dense Asian city with high-rise buildings and a river; rows of bicycles parked in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    290,
+    295,
+    296,
+    297,
+    298,
+    299,
+    303
+   ]
   },
   "g-south-asia-c20": {
    "kind": "generic",
@@ -1469,7 +1500,10 @@
    "feature": "spinning-wheel-crowd",
    "file": "images/g-south-asia-c20-spinning-wheel-crowd.webp",
    "prompt": "A busy South Asian city street with buses and colorful markets; a wooden spinning wheel in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    288,
+    297
+   ]
   },
   "g-southeast-asia-c20": {
    "kind": "generic",
@@ -1477,7 +1511,10 @@
    "feature": "container-port-palms",
    "file": "images/g-southeast-asia-c20-container-port-palms.webp",
    "prompt": "A container port with cranes and ships under tropical skies; palm trees and a motor scooter in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    291,
+    300
+   ]
   },
   "g-central-asia-c20": {
    "kind": "generic",
@@ -1485,7 +1522,9 @@
    "feature": "rocket-steppe-pipeline",
    "file": "images/g-central-asia-c20-rocket-steppe-pipeline.webp",
    "prompt": "A rocket launch tower on the empty steppe with a long pipeline; a horse grazing in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    292
+   ]
   },
   "g-africa-c20": {
    "kind": "generic",
@@ -1493,7 +1532,9 @@
    "feature": "independence-city-radio",
    "file": "images/g-africa-c20-independence-city-radio.webp",
    "prompt": "A growing African capital with new buildings and a big open square; a transistor radio on a market stall in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    295
+   ]
   },
   "g-americas-c20": {
    "kind": "generic",
@@ -1501,7 +1542,17 @@
    "feature": "skyscrapers-highway",
    "file": "images/g-americas-c20-skyscrapers-highway.webp",
    "prompt": "Skyscrapers and a highway with cars at dusk; a television set glowing in a shop window in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    288,
+    289,
+    292,
+    293,
+    296,
+    298,
+    299,
+    302,
+    304
+   ]
   },
   "g-japan-c20": {
    "kind": "generic",
@@ -1509,7 +1560,23 @@
    "feature": "bullet-train-tower",
    "file": "images/g-japan-c20-bullet-train-tower.webp",
    "prompt": "A high-speed train passing rice fields with a tall city tower in the distance; a transistor radio on a veranda in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.",
-   "episodes": []
+   "episodes": [
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    303,
+    304
+   ]
   },
   "b-003": {
    "kind": "bulletin",
@@ -2239,6 +2306,46 @@
    "prompt": "",
    "episodes": [
     287
+   ]
+  },
+  "b-292": {
+   "kind": "bulletin",
+   "label": "第292回の速報",
+   "feature": "bulletin-292",
+   "file": "images/b-292-bulletin-292.webp",
+   "prompt": "",
+   "episodes": [
+    292
+   ]
+  },
+  "s-294": {
+   "kind": "special",
+   "label": "特集「総力戦、植民地も巻き込んで」",
+   "feature": "special-294",
+   "file": "images/s-294-special-294.webp",
+   "prompt": "",
+   "episodes": [
+    294
+   ]
+  },
+  "b-297": {
+   "kind": "bulletin",
+   "label": "第297回の速報",
+   "feature": "bulletin-297",
+   "file": "images/b-297-bulletin-297.webp",
+   "prompt": "",
+   "episodes": [
+    297
+   ]
+  },
+  "s-301": {
+   "kind": "special",
+   "label": "特集「大戦後のアジア、広がる民族運動」",
+   "feature": "special-301",
+   "file": "images/s-301-special-301.webp",
+   "prompt": "",
+   "episodes": [
+    301
    ]
   }
  }

@@ -739,7 +739,7 @@
    "title": "ディオクレティアヌスが即位",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 43
   },
   {
    "no": 65,
@@ -750,7 +750,7 @@
    "title": "長安陥落、西晋が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 44
   },
   {
    "no": 66,
@@ -761,7 +761,7 @@
    "title": "ニケーア公会議開く",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 42
   },
   {
    "no": 67,
@@ -772,7 +772,7 @@
    "title": "テオティワカン勢力がティカルへ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 43
   },
   {
    "no": 68,
@@ -783,7 +783,7 @@
    "title": "続報　ローマ皇帝が戦死",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 44
   },
   {
    "no": 69,
@@ -794,7 +794,7 @@
    "title": "キリスト教がローマの国教に",
    "ready": true,
    "status": "諸説あり",
-   "lines": 38
+   "lines": 45
   },
   {
    "no": 70,
@@ -805,7 +805,7 @@
    "title": "ゲルマン人の大移動とローマの分裂",
    "ready": true,
    "status": "確認済み",
-   "lines": 21
+   "lines": 29
   },
   {
    "no": 71,
@@ -816,7 +816,7 @@
    "title": "ローマ帝国が東西に分かれる",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 42
   },
   {
    "no": 72,
@@ -827,7 +827,7 @@
    "title": "西ローマ帝国が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 43
   },
   {
    "no": 73,
@@ -838,7 +838,7 @@
    "title": "北魏、都を洛陽へ移す",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 74,
@@ -849,7 +849,7 @@
    "title": "ユスティニアヌスが即位",
    "ready": true,
    "status": "確認済み",
-   "lines": 37
+   "lines": 45
   },
   {
    "no": 75,
@@ -860,7 +860,7 @@
    "title": "ヴァンダル王国が滅ぶ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 43
   },
   {
    "no": 76,
@@ -871,7 +871,7 @@
    "title": "ハギア＝ソフィアが再建",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 41
   },
   {
    "no": 77,
@@ -882,7 +882,7 @@
    "title": "ユスティニアヌスの疫病",
    "ready": true,
    "status": "諸説あり",
-   "lines": 22
+   "lines": 32
   },
   {
    "no": 78,
@@ -893,7 +893,7 @@
    "title": "ビザンツで絹づくりが始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 41
   },
   {
    "no": 79,
@@ -904,7 +904,7 @@
    "title": "突厥とササン朝がエフタルを破る",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 41
   },
   {
    "no": 80,
@@ -915,7 +915,7 @@
    "title": "ランゴバルド王国が成立",
    "ready": true,
    "status": "確認済み",
-   "lines": 37
+   "lines": 46
   },
   {
    "no": 81,
@@ -926,7 +926,7 @@
    "title": "続報　隋が中国を統一",
    "ready": true,
    "status": "諸説あり",
-   "lines": 32
+   "lines": 42
   },
   {
    "no": 82,
@@ -1432,7 +1432,7 @@
    "title": "十字軍、ビザンツの都占領",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 45
   },
   {
    "no": 128,
@@ -1443,7 +1443,7 @@
    "title": "モンゴル、金へ遠征",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 46
   },
   {
    "no": 129,
@@ -1454,7 +1454,7 @@
    "title": "モンゴル、ホラズムへ遠征",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 45
   },
   {
    "no": 130,
@@ -1465,7 +1465,7 @@
    "title": "オゴデイが大ハンに",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 45
   },
   {
    "no": 131,
@@ -1476,7 +1476,7 @@
    "title": "金が滅ぶ",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 44
   },
   {
    "no": 132,
@@ -1487,7 +1487,7 @@
    "title": "カラコルムに都城",
    "ready": true,
    "status": "諸説あり",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 133,
@@ -1498,7 +1498,7 @@
    "title": "草原の道：モンゴルがつないだ東西",
    "ready": true,
    "status": "確認済み",
-   "lines": 19
+   "lines": 29
   },
   {
    "no": 134,
@@ -1509,7 +1509,7 @@
    "title": "高麗、大蔵経を彫る",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 44
   },
   {
    "no": 135,
@@ -1520,7 +1520,7 @@
    "title": "教皇、モンゴルへ使節",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 44
   },
   {
    "no": 136,
@@ -1531,7 +1531,7 @@
    "title": "モンケが大ハンに即位",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 43
   },
   {
    "no": 137,
@@ -1542,7 +1542,7 @@
    "title": "ルブルックがカラコルムへ",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 45
   },
   {
    "no": 138,
@@ -1553,7 +1553,7 @@
    "title": "モンゴル軍、シリアで敗れる",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 44
   },
   {
    "no": 139,
@@ -1564,7 +1564,7 @@
    "title": "ハイドゥらがフビライに対抗",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 45
   },
   {
    "no": 140,
@@ -1575,7 +1575,7 @@
    "title": "モンゴルがつないだユーラシア",
    "ready": true,
    "status": "確認済み",
-   "lines": 19
+   "lines": 29
   },
   {
    "no": 141,
@@ -1586,7 +1586,7 @@
    "title": "フビライ、国号を元に",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 142,
@@ -1597,7 +1597,7 @@
    "title": "マルコ=ポーロが元の宮廷へ",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 42
   },
   {
    "no": 143,
@@ -1608,7 +1608,7 @@
    "title": "元、海の交易を管理",
    "ready": true,
    "status": "諸説あり",
-   "lines": 33
+   "lines": 41
   },
   {
    "no": 144,
@@ -1619,7 +1619,7 @@
    "title": "ガザン=ハンがイスラームに",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 41
   },
   {
    "no": 145,
@@ -1630,7 +1630,7 @@
    "title": "教皇庁がアヴィニョンへ",
    "ready": true,
    "status": "諸説あり",
-   "lines": 38
+   "lines": 45
   },
   {
    "no": 146,
@@ -1641,7 +1641,7 @@
    "title": "マリ王がメッカ巡礼",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 147,
@@ -1652,7 +1652,7 @@
    "title": "黒死病　ユーラシアを襲った疫病",
    "ready": true,
    "status": "諸説あり",
-   "lines": 21
+   "lines": 30
   },
   {
    "no": 148,
@@ -1663,7 +1663,7 @@
    "title": "ヴィジャヤナガル王国成立",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 42
   },
   {
    "no": 149,
@@ -1674,7 +1674,7 @@
    "title": "黒死病、カイロでも流行",
    "ready": true,
    "status": "諸説あり",
-   "lines": 35
+   "lines": 43
   },
   {
    "no": 150,
@@ -1685,7 +1685,7 @@
    "title": "朱元璋が明を建てる",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 41
   },
   {
    "no": 151,
@@ -1696,7 +1696,7 @@
    "title": "教会大分裂が始まる",
    "ready": true,
    "status": "諸説あり",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 152,
@@ -1707,7 +1707,7 @@
    "title": "李成桂が朝鮮を建てる",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 45
   },
   {
    "no": 153,
@@ -1718,7 +1718,7 @@
    "title": "燕王が即位、永楽帝に",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 42
   },
   {
    "no": 154,
@@ -1729,7 +1729,7 @@
    "title": "鄭和の大航海と朝貢の海",
    "ready": true,
    "status": "確認済み",
-   "lines": 24
+   "lines": 33
   },
   {
    "no": 155,
@@ -1740,7 +1740,7 @@
    "title": "ティムールが遠征中に死去",
    "ready": true,
    "status": "諸説あり",
-   "lines": 36
+   "lines": 43
   },
   {
    "no": 156,
@@ -1751,7 +1751,7 @@
    "title": "マラッカ王が明を訪問",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 41
   },
   {
    "no": 157,
@@ -1762,7 +1762,7 @@
    "title": "明が都を北京に移す",
    "ready": true,
    "status": "諸説あり",
-   "lines": 33
+   "lines": 44
   },
   {
    "no": 158,
@@ -1773,7 +1773,7 @@
    "title": "オルレアンが解放される",
    "ready": true,
    "status": "諸説あり",
-   "lines": 34
+   "lines": 41
   },
   {
    "no": 159,
@@ -1784,7 +1784,7 @@
    "title": "世宗が訓民正音を公布",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 42
   },
   {
    "no": 160,
@@ -1795,7 +1795,7 @@
    "title": "土木の変、皇帝捕らわる",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 43
   },
   {
    "no": 161,
@@ -1806,7 +1806,7 @@
    "title": "ポルトガル、アフリカの海へ",
    "ready": true,
    "status": "確認済み",
-   "lines": 22
+   "lines": 32
   },
   {
    "no": 162,
@@ -1817,7 +1817,7 @@
    "title": "百年戦争が終わる",
    "ready": true,
    "status": "確認済み",
-   "lines": 37
+   "lines": 44
   },
   {
    "no": 163,
@@ -1828,7 +1828,7 @@
    "title": "イスタンブルに大市場",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 42
   },
   {
    "no": 164,
@@ -1839,7 +1839,7 @@
    "title": "インカがチムー王国を従える",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 165,
@@ -1850,7 +1850,7 @@
    "title": "明が長城を築き直す",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 43
   },
   {
    "no": 166,
@@ -1861,7 +1861,7 @@
    "title": "モスクワが支配から独立",
    "ready": true,
    "status": "確認済み",
-   "lines": 34
+   "lines": 43
   },
   {
    "no": 167,
@@ -1872,7 +1872,7 @@
    "title": "ディアスがアフリカ南端へ",
    "ready": true,
    "status": "確認済み",
-   "lines": 33
+   "lines": 43
   },
   {
    "no": 168,
@@ -1883,7 +1883,7 @@
    "title": "大航海時代の幕開け",
    "ready": true,
    "status": "確認済み",
-   "lines": 22
+   "lines": 32
   },
   {
    "no": 169,
@@ -1894,7 +1894,7 @@
    "title": "コンゴ王が洗礼を受ける",
    "ready": true,
    "status": "確認済み",
-   "lines": 37
+   "lines": 45
   },
   {
    "no": 170,
@@ -1905,7 +1905,7 @@
    "title": "トルデシリャス条約",
    "ready": true,
    "status": "確認済み",
-   "lines": 36
+   "lines": 45
   },
   {
    "no": 171,
@@ -3200,10 +3200,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1914年ごろの世界",
-   "title": "サライェヴォ事件、大戦が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "サライェヴォ事件、大戦へ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 289,
@@ -3211,10 +3211,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1914年ごろの世界",
-   "title": "マルヌの戦い、西部戦線は塹壕戦へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マルヌの戦い、塹壕戦へ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 40
   },
   {
    "no": 290,
@@ -3222,10 +3222,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1915年ごろの世界",
-   "title": "日本、中国に二十一か条の要求",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "日本が二十一か条の要求",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 291,
@@ -3233,10 +3233,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1916年ごろの世界",
-   "title": "英仏、サイクス＝ピコ協定を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "英仏が中東分割を密約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 41
   },
   {
    "no": 292,
@@ -3244,10 +3244,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1917年ごろの世界",
-   "title": "メキシコ、土地改革を定めた憲法を制定",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "メキシコで新憲法",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 41
   },
   {
    "no": 293,
@@ -3255,10 +3255,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1917年ごろの世界",
-   "title": "アメリカがドイツに宣戦",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アメリカが参戦",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 41
   },
   {
    "no": 294,
@@ -3267,9 +3267,9 @@
    "stage": "e1",
    "dateLabel": "西暦1917年ごろの世界",
    "title": "総力戦、植民地も巻き込んで",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 29
   },
   {
    "no": 295,
@@ -3277,10 +3277,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1918年ごろの世界",
-   "title": "ブレスト＝リトフスク条約でロシアが離脱",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロシアが単独講和",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 296,
@@ -3288,10 +3288,10 @@
    "era": "c20",
    "stage": "e1",
    "dateLabel": "西暦1918年ごろの世界",
-   "title": "ドイツ革命、休戦協定で大戦終わる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "独で革命、大戦が終わる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 44
   },
   {
    "no": 297,
@@ -3300,9 +3300,9 @@
    "stage": "e2",
    "dateLabel": "西暦1919年ごろの世界",
    "title": "朝鮮で三・一独立運動",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 298,
@@ -3311,9 +3311,9 @@
    "stage": "e2",
    "dateLabel": "西暦1920年ごろの世界",
    "title": "国際連盟が発足",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 299,
@@ -3321,10 +3321,10 @@
    "era": "c20",
    "stage": "e2",
    "dateLabel": "西暦1921年ごろの世界",
-   "title": "ワシントン会議が開かれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ワシントン会議が開幕",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 300,
@@ -3333,9 +3333,9 @@
    "stage": "e2",
    "dateLabel": "西暦1922年ごろの世界",
    "title": "ファシスト党がローマ進軍",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 42
   },
   {
    "no": 301,
@@ -3344,9 +3344,9 @@
    "stage": "e2",
    "dateLabel": "西暦1922年ごろの世界",
    "title": "大戦後のアジア、広がる民族運動",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 32
   },
   {
    "no": 302,
@@ -3354,10 +3354,10 @@
    "era": "c20",
    "stage": "e2",
    "dateLabel": "西暦1922年ごろの世界",
-   "title": "ソヴィエト社会主義共和国連邦が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ソ連が成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 303,
@@ -3365,10 +3365,10 @@
    "era": "c20",
    "stage": "e2",
    "dateLabel": "西暦1924年ごろの世界",
-   "title": "トルコ、カリフ制を廃止",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "トルコがカリフ制廃止",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 43
   },
   {
    "no": 304,
@@ -3376,10 +3376,10 @@
    "era": "c20",
    "stage": "e2",
    "dateLabel": "西暦1928年ごろの世界",
-   "title": "パリで不戦条約が調印",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "パリで不戦条約",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 43
   },
   {
    "no": 305,
