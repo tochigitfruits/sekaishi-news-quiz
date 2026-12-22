@@ -1435,7 +1435,10 @@ async function viewEpisode(no) {
   const setCast = (s, L, force) => {
     const m = force || castMode(s, L), id = L && L.who === 'm' ? crew.m : crew.f;
     const wall = (s.kind === 'preview' && !roll.hidden) ? null : { title: s.telop || SEGNAME[s.kind] || '', sub: SEGNAME[s.kind] || '' };
-    castClass(cast.show(id, m, wall), m);
+    const on = cast.show(id, m, wall);
+    castClass(on, m);
+    // 写真風のキャスターを映すときは、スタジオのシルエットを重ねて出さない（小さな枠のときは後ろに地図を見せる）
+    if (on) { clearTimeout(studioTimer); studio.classList.remove('on'); }
   };
   // ---- 年代の表示（朝の番組の時刻表示のように。数字は大きく、変わるときはめくる） ----
   let clockCur = null;
