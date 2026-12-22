@@ -34,6 +34,27 @@ An ancient sailing ship on a calm wine-dark sea at dawn heading toward a green c
 # 046-cm（第46回 CM）
 A white marble altar enclosure with carved floral relief panels in bright Roman sunlight, simple modern gallery, no faces, no text, 16:9.
 
-# 095-cm（第95回 CM）
-Wide view of a quiet desert cliff with many small cave openings at sunset, soft dust in the air, ochre and turquoise tones, no people, no paintings or statues visible, 16:9.
+# 047-cm（第47回 CM）
+Close-up of a glowing orange blob of molten glass on the end of a long metal blowpipe in a dim workshop, soft warm light, no faces, no text, 16:9.
+
+# 048-cm（第48回 CM）
+A three-tiered ancient stone aqueduct bridge spanning a calm green river in warm afternoon light, no people, no text, 16:9.
+
+# 050-cm（第50回 CM）
+Stacks of ancient papyrus scrolls and a few dried plants and seashells on a wooden table by a sunny window, no text, no people, 16:9.
+
+# 051-cm（第51回 CM）
+Bundles of ancient bamboo slips tied with cord on a low wooden desk beside an ink stone and brush, soft daylight, no readable characters, no people, 16:9.
+
+# 052-cm（第52回 CM）
+An old dictionary-like book made of stitched paper pages lying open beside an ink brush, soft lamplight, characters blurred and unreadable, no people, 16:9.
+
+# 053-cm（第53回 CM）
+Gray schist stone carved with flowing drapery folds in a classical style, close-up texture in soft museum light, no face shown, no text, 16:9.
+
+# 054-cm（第54回 CM）
+A large ornate bronze vessel shaped like a wine jar with several dragon heads around its sides and small bronze toads below, museum lighting, no people, no text, 16:9.
+
+# 055-cm（第55回 CM）
+An old leather-bound notebook and a simple oil lamp on a camp table inside a plain canvas tent at dusk, calm mood, no people, no readable text, 16:9.
 

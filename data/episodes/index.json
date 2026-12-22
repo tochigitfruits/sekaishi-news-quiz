@@ -145,7 +145,7 @@
    "title": "エジプト王が宗教改革",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 36
   },
   {
    "no": 11,
@@ -321,7 +321,7 @@
    "title": "サラミスの海戦",
    "ready": true,
    "status": "確認済み",
-   "lines": 35
+   "lines": 36
   },
   {
    "no": 27,
@@ -386,7 +386,7 @@
    "dateLabel": "紀元前323年ごろの世界",
    "title": "アレクサンドロスが急死",
    "ready": true,
-   "status": "確認中",
+   "status": "諸説あり",
    "lines": 35
   },
   {
@@ -496,7 +496,7 @@
    "dateLabel": "紀元前126年ごろの世界",
    "title": "シルクロードのはじまり",
    "ready": true,
-   "status": "確認中",
+   "status": "諸説あり",
    "lines": 22
   },
   {
@@ -529,7 +529,7 @@
    "dateLabel": "紀元前33年ごろの世界",
    "title": "王昭君が匈奴へ",
    "ready": true,
-   "status": "確認中",
+   "status": "諸説あり",
    "lines": 36
   },
   {
@@ -549,10 +549,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦8年ごろの世界",
-   "title": "王莽が漢の位を奪い、新を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "王莽が新を建てる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 48,
@@ -560,10 +560,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦25年ごろの世界",
-   "title": "劉秀が即位し、後漢が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "劉秀が即位、後漢が始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 32
   },
   {
    "no": 49,
@@ -572,9 +572,9 @@
    "stage": "b1",
    "dateLabel": "西暦25年ごろの世界",
    "title": "海と陸の道でつながる東西",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 21
   },
   {
    "no": 50,
@@ -582,10 +582,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦70年ごろの世界",
-   "title": "ローマ軍がエルサレム神殿を破壊",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "エルサレム神殿が破壊される",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 51,
@@ -593,10 +593,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦97年ごろの世界",
-   "title": "班超、部下の甘英を大秦へ送る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "班超が甘英を大秦へ送る",
+   "ready": true,
+   "status": "確認中",
+   "lines": 34
   },
   {
    "no": 52,
@@ -604,10 +604,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦105年ごろの世界",
-   "title": "蔡倫、改良した紙を皇帝に献上",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "蔡倫が紙を献上",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 53,
@@ -615,10 +615,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦122年ごろの世界",
-   "title": "ハドリアヌス、ブリタニアに長城を築かせる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハドリアヌスが長城を築く",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 54,
@@ -626,10 +626,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦150年ごろの世界",
-   "title": "プトレマイオス、天動説の天文書を著す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "プトレマイオスの天文書",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 55,
@@ -637,10 +637,10 @@
    "era": "c01-06",
    "stage": "b1",
    "dateLabel": "西暦184年ごろの世界",
-   "title": "黄巾の乱が起きる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　黄巾の乱が起きる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 56,
@@ -649,9 +649,9 @@
    "stage": "b1",
    "dateLabel": "西暦184年ごろの世界",
    "title": "キリスト教と仏教が広がる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 22
   },
   {
    "no": 57,
@@ -659,10 +659,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦212年ごろの世界",
-   "title": "カラカラ帝、帝国の自由民に市民権を与える",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カラカラ帝が市民権を拡大",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 58,
@@ -670,10 +670,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦220年ごろの世界",
-   "title": "曹丕が魏を建て、後漢が終わる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　曹丕が魏を建てる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 59,
@@ -681,10 +681,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦240年ごろの世界",
-   "title": "マニ、ササン朝でマニ教を説き始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マニがマニ教を説く",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 39
   },
   {
    "no": 60,
@@ -693,9 +693,9 @@
    "stage": "b2",
    "dateLabel": "西暦263年ごろの世界",
    "title": "魏が蜀を滅ぼす",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 61,
@@ -703,10 +703,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦265年ごろの世界",
-   "title": "捕虜のローマ兵、ササン朝で橋とダムを築く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "捕虜のローマ兵が橋とダムを築く",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 62,
@@ -714,10 +714,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦280年ごろの世界",
-   "title": "晋が呉を滅ぼし、中国を統一",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "晋が呉を滅ぼし中国統一",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 40
   },
   {
    "no": 63,
@@ -726,9 +726,9 @@
    "stage": "b2",
    "dateLabel": "西暦280年ごろの世界",
    "title": "三国志の時代と東アジア",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 20
   },
   {
    "no": 64,
@@ -736,10 +736,10 @@
    "era": "c01-06",
    "stage": "b2",
    "dateLabel": "西暦284年ごろの世界",
-   "title": "ディオクレティアヌスが皇帝となる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ディオクレティアヌスが即位",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 65,
@@ -747,10 +747,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦316年ごろの世界",
-   "title": "長安が陥落し、西晋が滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "長安陥落、西晋が滅ぶ",
+   "ready": true,
+   "status": "確認中",
+   "lines": 36
   },
   {
    "no": 66,
@@ -758,10 +758,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦325年ごろの世界",
-   "title": "ニケーア公会議、アリウス派を異端に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ニケーア公会議開く",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 67,
@@ -769,10 +769,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦378年ごろの世界",
-   "title": "テオティワカンの勢力、マヤのティカルへ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "テオティワカン勢力がティカルへ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 68,
@@ -780,10 +780,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦378年ごろの世界",
-   "title": "ハドリアノープルの戦い、皇帝が戦死",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　ローマ皇帝が戦死",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 69,
@@ -791,10 +791,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦392年ごろの世界",
-   "title": "テオドシウス帝、キリスト教を国教に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "キリスト教がローマの国教に",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 70,
@@ -803,9 +803,9 @@
    "stage": "b3",
    "dateLabel": "西暦392年ごろの世界",
    "title": "ゲルマン人の大移動とローマの分裂",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 21
   },
   {
    "no": 71,
@@ -813,10 +813,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦395年ごろの世界",
-   "title": "テオドシウス帝が没し、ローマ帝国が東西に分かれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ローマ帝国が東西に分かれる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 72,
@@ -824,10 +824,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦476年ごろの世界",
-   "title": "オドアケルが皇帝を退位させ、西ローマ帝国が滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "西ローマ帝国が滅ぶ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 73,
@@ -835,10 +835,10 @@
    "era": "c01-06",
    "stage": "b3",
    "dateLabel": "西暦494年ごろの世界",
-   "title": "孝文帝、都を平城から洛陽へ移す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "北魏、都を洛陽へ移す",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 74,
@@ -846,10 +846,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦527年ごろの世界",
-   "title": "ユスティニアヌス、ビザンツ皇帝に即位",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ユスティニアヌスが即位",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 75,
@@ -857,10 +857,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦534年ごろの世界",
-   "title": "ベリサリウス、ヴァンダル王国を滅ぼす",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ヴァンダル王国が滅ぶ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 76,
@@ -868,10 +868,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦537年ごろの世界",
-   "title": "ハギア＝ソフィア聖堂、再建される",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハギア＝ソフィアが再建",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 77,
@@ -880,9 +880,9 @@
    "stage": "b4",
    "dateLabel": "西暦537年ごろの世界",
    "title": "ユスティニアヌスの疫病",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 22
   },
   {
    "no": 78,
@@ -890,10 +890,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦552年ごろの世界",
-   "title": "蚕の卵が伝わり、ビザンツで絹づくり",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ビザンツで絹づくりが始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 79,
@@ -901,10 +901,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦560年ごろの世界",
-   "title": "突厥とササン朝、エフタルを挟み撃ちにして滅ぼす",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "突厥とササン朝がエフタルを破る",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 80,
@@ -912,10 +912,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦568年ごろの世界",
-   "title": "ランゴバルド人、北イタリアに王国を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ランゴバルド王国が成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 81,
@@ -923,10 +923,10 @@
    "era": "c01-06",
    "stage": "b4",
    "dateLabel": "西暦589年ごろの世界",
-   "title": "隋が陳を滅ぼし、中国を統一",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　隋が中国を統一",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 32
   },
   {
    "no": 82,

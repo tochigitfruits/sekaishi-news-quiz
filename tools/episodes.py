@@ -239,7 +239,8 @@ def merge(paths):
         save(g, era_file(key)); print('merge:', os.path.basename(p), '→', key, sorted(map(int, d['episodes'])))
 
 if __name__ == '__main__':
-    cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'help'
+    if cmd == 'help': print(__doc__); sys.exit()
     ensure_files()
     if cmd == 'brief': brief(int(sys.argv[2]), int(sys.argv[3])); sys.exit()
     if cmd == 'merge': merge(sys.argv[2:]); sys.exit()
