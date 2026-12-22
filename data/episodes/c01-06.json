@@ -2947,6 +2947,106 @@
    "title": "The History Of Chess",
    "site": "World History Encyclopedia",
    "url": "https://www.worldhistory.org/article/2793/the-history-of-chess/"
+  },
+  "c01-06-r-francefr-pontdugard": {
+   "title": "5 facts about the Pont du Gard to impress your friends",
+   "site": "France.fr（フランス観光開発機構）",
+   "url": "https://www.france.fr/en/article/5-facts-about-the-pont-du-gard-to-impress-your-friends/"
+  },
+  "c01-06-r-wp-yungang": {
+   "title": "Yungang Grottoes",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Yungang_Grottoes"
+  },
+  "c01-06-r-livius-shushtar": {
+   "title": "Shushtar",
+   "site": "Livius.org",
+   "url": "https://livius.org/articles/place/shushtar"
+  },
+  "c01-06-r-ahs-bandekaisar": {
+   "title": "Band-e Kaisar: A Sasanian Bridge-Dam at Shushtar",
+   "site": "Ancient History Sites",
+   "url": "https://www.ancient-history-sites.com/?p=251412"
+  },
+  "c01-06-r-uw-sogdian": {
+   "title": "The Sogdian Ancient Letters",
+   "site": "Silk Road Seattle（ワシントン大学）",
+   "url": "https://depts.washington.edu/silkroad/texts/sogdlet.html"
+  },
+  "c01-06-r-imidas-yoshinogari": {
+   "title": "吉野ケ里遺跡",
+   "site": "imidas（集英社）",
+   "url": "https://imidas.jp/genre/detail/L-106-0149.html"
+  },
+  "c01-06-r-hugkum-yoshinogari": {
+   "title": "吉野ヶ里遺跡",
+   "site": "HugKum（小学館）",
+   "url": "https://hugkum.sho.jp/473958"
+  },
+  "c01-06-r-gendai-yoshinogari": {
+   "title": "2月22日 吉野ヶ里遺跡で大規模な環濠集落を発見(1989年)",
+   "site": "現代ビジネス（講談社）",
+   "url": "https://gendai.media/articles/-/59882"
+  },
+  "c01-06-r-sakai-suemura": {
+   "title": "陶邑窯跡群出土品",
+   "site": "堺市",
+   "url": "https://www.city.sakai.lg.jp/kanko/rekishi/bunkazai/bunkazai/shokai/bunya/kouko/suemuragunshutsu.html"
+  },
+  "c01-06-r-tabimag-iwatoyama": {
+   "title": "岩戸山古墳",
+   "site": "ニッポン旅マガジン",
+   "url": "https://tabi-mag.jp/fu0149/"
+  },
+  "c01-06-r-tabimag-makimuku": {
+   "title": "纒向遺跡",
+   "site": "ニッポン旅マガジン",
+   "url": "https://tabi-mag.jp/na0215/"
+  },
+  "c01-06-r-eleschool-himiko": {
+   "title": "卑弥呼と台与",
+   "site": "週刊小学生しんぶん",
+   "url": "https://eleschool-compass.com/school-matching/shinbun/rekishi/himiko-toyo.php"
+  },
+  "c01-06-r-wp-toyo": {
+   "title": "Toyo (queen)",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Taiyoo"
+  },
+  "c01-06-r-ency-wangmang": {
+   "title": "Wang Mang",
+   "site": "Encyclopedia.com",
+   "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wang-mang"
+  },
+  "c01-06-r-natgeo-trung": {
+   "title": "These elephant-riding warrior sisters freed ancient Vietnam from Chinese rule",
+   "site": "ナショナル ジオグラフィック",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/warriors-for-independence-the-trung-sisters"
+  },
+  "c01-06-r-whe-valerian": {
+   "title": "Valerian",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Valerian/"
+  },
+  "c01-06-r-ency-justinian": {
+   "title": "Justinian I",
+   "site": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/justinian-i"
+  },
+  "c01-06-r-fukuoka-kinin": {
+   "title": "Gold Seal（金印）",
+   "site": "福岡市",
+   "url": "https://www.city.fukuoka.lg.jp/english/hakataculture/bunka100201.html"
+  },
+  "c01-06-r-gendai-shichishito": {
+   "title": "百済があえて倭に接近した「外交上の強い思惑」…その時の「倭王」は誰だったのか、「3人の候補」",
+   "site": "現代ビジネス（講談社）",
+   "url": "https://gendai.media/articles/-/159904"
+  },
+  "c01-06-r-wp-nalanda": {
+   "title": "Nalanda mahavihara",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
   }
  },
  "episodes": {
@@ -3074,7 +3174,8 @@
      ],
      "sources": [
       "c01-06-b1-wm-wangmang",
-      "c01-06-b1-wp-xin"
+      "c01-06-b1-wp-xin",
+      "c01-06-r-ency-wangmang"
      ],
      "note": "建国の年は世界史の窓が8年、Wikipedia英語版が9年1月10日とする（暦の換算の違いとみられる）。"
     },
@@ -3189,7 +3290,8 @@
      ],
      "sources": [
       "c01-06-b1-wp-trung",
-      "c01-06-b1-ebsco-trung"
+      "c01-06-b1-ebsco-trung",
+      "c01-06-r-natgeo-trung"
      ],
      "note": "押さえた町の数は65（両資料）。姉妹の最期は、処刑とする説と自ら命を絶ったとする伝承がある。番組の日付（8年ごろ）より後の出来事。"
     },
@@ -3308,7 +3410,8 @@
       "c01-06-b1-wp-xin",
       "b1-a",
       "c01-06-b1-wp-trung",
-      "c01-06-b1-ebsco-trung"
+      "c01-06-b1-ebsco-trung",
+      "c01-06-r-ency-wangmang"
      ],
      "lines": [
       {
@@ -3810,16 +3913,17 @@
        "n": 19
       },
       {
-       "text": "町ニームまでのおよそ50キロを、水は少しずつ下りながら流れていきます。",
-       "yomi": "まち にーむまでの およそ ごじゅっきろを、みずは すこしずつ くだりながら ながれていきます。",
+       "text": "水源のユゼスから町ニームまでのおよそ50キロを、水は少しずつ下りながら流れていきます。",
+       "yomi": "すいげんの ゆぜすから まち にーむまでの およそ ごじゅっきろを、みずは すこしずつ くだりながら ながれていきます。",
        "n": 20
       }
      ],
      "sources": [
       "c01-06-b1-unesco-pontdugard",
-      "c01-06-b1-pdg-history"
+      "c01-06-b1-pdg-history",
+      "c01-06-r-francefr-pontdugard"
      ],
-     "note": "建造の時期は資料で分かれる。公式サイトは50年ごろ（クラウディウスかネロの時代）、UNESCOは1世紀半ばとする記述と紀元前後とする記述がある。",
+     "note": "建造の時期は資料で分かれる。公式サイトは50年ごろ（クラウディウスかネロの時代）、UNESCOは1世紀半ばとする記述と紀元前後とする記述がある。 確かめ直し：およそ50キロは水源のユゼスからニームまでの水道全体の長さ（公式サイト・France.fr）。橋からニームまでの距離ではないため、言い方を直した。高さ49メートル・三段のアーチもFrance.frで一致。",
      "imagePrompt": "A three-tiered ancient stone aqueduct bridge spanning a calm green river in warm afternoon light, no people, no text, 16:9."
     },
     {
@@ -3864,7 +3968,8 @@
      "status": "確認済み",
      "sources": [
       "b1-a",
-      "b1-d"
+      "b1-d",
+      "c01-06-r-fukuoka-kinin"
      ],
      "lines": [
       {
@@ -3935,7 +4040,8 @@
      "sources": [
       "b1-a",
       "b1-b",
-      "b1-d"
+      "b1-d",
+      "c01-06-r-fukuoka-kinin"
      ]
     },
     {
@@ -6425,16 +6531,19 @@
        "n": 28
       },
       {
-       "text": "濠で囲まれた広さは、南北約1キロ、東西約600メートル、およそ40ヘクタールにもなります。",
-       "yomi": "ほりで かこまれた ひろさは、なんぼく やく いちきろ、とうざい やく ろっぴゃくめーとる、およそ よんじゅうへくたーるにも なります。",
+       "text": "濠で囲まれた広さは、南北1キロあまり、およそ40ヘクタールにもなります。",
+       "yomi": "ほりで かこまれた ひろさは、なんぼく いちきろ あまり、およそ よんじゅうへくたーるにも なります。",
        "n": 29
       }
      ],
      "sources": [
       "c01-06-b1-bunka-yoshinogari",
-      "c01-06-b1-yoshinogari-guide"
+      "c01-06-b1-yoshinogari-guide",
+      "c01-06-r-imidas-yoshinogari",
+      "c01-06-r-hugkum-yoshinogari",
+      "c01-06-r-gendai-yoshinogari"
      ],
-     "note": "ガイドブック（吉野ヶ里公園管理センター）は、弥生時代後期（2〜3世紀ごろ）に国内最大規模の環壕集落になったとする。"
+     "note": "ガイドブック（吉野ヶ里公園管理センター）は、弥生時代後期（2〜3世紀ごろ）に国内最大規模の環壕集落になったとする。 確かめ直し：およそ40ヘクタール（imidas・HugKum）、南北1キロ以上（HugKum）は一致。東西はHugKumが0.5キロ以上とし、約600メートルを別の資料で確かめられなかったため削った。弥生時代の前期から後期まで続いたことは現代ビジネス・imidasで一致。"
     },
     {
      "kind": "quiz",
@@ -8886,7 +8995,8 @@
      ],
      "sources": [
       "c01-06-b2-bunka-makimuku",
-      "c01-06-b2-kb-makimuku"
+      "c01-06-b2-kb-makimuku",
+      "c01-06-r-tabimag-makimuku"
      ],
      "note": "3世紀初頭に現れ4世紀初めまで営まれた（文化遺産オンライン）。各地の土器は、地点によっては出土土器の15〜30%を占める（同）。邪馬台国の候補地とする見方はコトバンク（共同通信ニュース用語解説）による。"
     },
@@ -9763,7 +9873,8 @@
      ],
      "sources": [
       "b2-n",
-      "b2-o"
+      "b2-o",
+      "c01-06-r-whe-valerian"
      ],
      "note": "この回の年代（263年ごろ）より3年前の出来事。"
     },
@@ -9948,7 +10059,8 @@
      "sources": [
       "b2-h",
       "b2-n",
-      "b2-o"
+      "b2-o",
+      "c01-06-r-whe-valerian"
      ],
      "links": [
       "l-b2-c"
@@ -10015,7 +10127,8 @@
      "sources": [
       "c01-06-b2-kb-himiko",
       "b2-m",
-      "c01-06-b2-kb-hashihaka"
+      "c01-06-b2-kb-hashihaka",
+      "c01-06-r-eleschool-himiko"
      ],
      "note": "死去の年は247年ごろ（日本大百科全書・山川 日本史小辞典など）、247年か248年（Wikipedia英語版）とされる。箸墓古墳を卑弥呼の墓とする説は、山川 日本史小辞典・共同通信ニュース用語解説・国指定史跡ガイド（いずれもコトバンク）とWikipedia英語版にあるが、宮内庁は倭迹迹日百襲姫命の墓として管理している。台与（壱与）の名は写本の違いで2通りに伝わる。"
     },
@@ -10238,7 +10351,9 @@
      "sources": [
       "c01-06-b2-wp-bandekaisar",
       "c01-06-b2-archnet-shadurvan",
-      "b2-o"
+      "b2-o",
+      "c01-06-r-livius-shushtar",
+      "c01-06-r-ahs-bandekaisar"
      ],
      "note": "ローマ人捕虜が築いたという話は、9〜10世紀のアラブ・ペルシアの歴史家の記録による伝え。ローマのコンクリートなどの工法を証拠とする見方がある一方、記録はそのまま信じられないとする見方もある（Wikipedia英語版）。建設をWikipedia英語版は260〜270年ごろ、Archnetはシャープール1世の時代の可能性とする。長さはおよそ500メートル（Wikipedia英語版）、550メートル近く（Archnet）。"
     },
@@ -10502,7 +10617,9 @@
       "c01-06-b2-wp-bandekaisar",
       "c01-06-b2-archnet-shadurvan",
       "c01-06-b2-wp-naqsh",
-      "c01-06-b2-livius-naqsh"
+      "c01-06-b2-livius-naqsh",
+      "c01-06-r-livius-shushtar",
+      "c01-06-r-ahs-bandekaisar"
      ],
      "note": "捕虜がダムを築いたという話は後の歴史家の記録による伝え（トップの注を参照）。"
     },
@@ -10574,9 +10691,11 @@
      ],
      "sources": [
       "c01-06-b2-kb-iyo",
-      "c01-06-b2-kb-iyo2"
+      "c01-06-b2-kb-iyo2",
+      "c01-06-r-eleschool-himiko",
+      "c01-06-r-wp-toyo"
      ],
-     "note": "266年の遣使は『日本書紀』に引かれた『晋書』起居注の記事による。旺文社日本史事典とブリタニカ国際大百科事典は台与（壱与）によるものとして書き、日本大百科全書は「この倭女王が壹与だとすれば」と条件つきで書く（いずれもコトバンク）。魏への使いは日本人名大辞典・日本大百科全書による。"
+     "note": "266年の遣使は『日本書紀』に引かれた『晋書』起居注の記事による。旺文社日本史事典とブリタニカ国際大百科事典は台与（壱与）によるものとして書き、日本大百科全書は「この倭女王が壹与だとすれば」と条件つきで書く（いずれもコトバンク）。魏への使いは日本人名大辞典・日本大百科全書による。 確かめ直し：台与が13歳で女王となったこと、266年の倭の女王の使い（台与と考えられる）は週刊小学生しんぶん、魏への使いはWikipedia英語版でも一致。"
     },
     {
      "kind": "quiz",
@@ -11163,7 +11282,8 @@
      ],
      "sources": [
       "c01-06-b2-kb-hashihaka",
-      "c01-06-b2-whe-kofun"
+      "c01-06-b2-whe-kofun",
+      "c01-06-r-tabimag-makimuku"
      ],
      "note": "築造時期は3世紀中ごろ〜後半（共同通信ニュース用語解説）、3世紀半ばすぎ（国指定史跡ガイド）、3世紀後半（マイペディア・旺文社）と幅がある。長さは273〜280メートルと資料で少しずつ違う。World History Encyclopediaは、最も古い墳丘を250年ごろの円形のものとし、のちに前方後円の形になって日本中に広がったとする。"
     },
@@ -12324,7 +12444,7 @@
      "telop": "ソグド商人の手紙、中国の混乱を伝える",
      "region": "central-asia",
      "event": "n-b3-b",
-     "status": "確認中",
+     "status": "確認済み",
      "yearLabel": "313年ごろ",
      "place": {
       "name": "敦煌付近（手紙が見つかった場所）",
@@ -12383,16 +12503,17 @@
        "n": 19
       },
       {
-       "text": "手紙は313年から314年ごろのものとされ、のちに敦煌の近くの見張り台の跡で見つかったと伝えられています。",
-       "yomi": "てがみは さんびゃくじゅうさんねんから さんびゃくじゅうよねんごろの ものと され、のちに とんこうの ちかくの みはりだいの あとで みつかったと つたえられています。",
+       "text": "手紙は313年から314年ごろのものとされ、のちの1907年に、敦煌の西の見張り台の跡で見つかりました。",
+       "yomi": "てがみは さんびゃくじゅうさんねんから さんびゃくじゅうよねんごろの ものと され、のちの せんきゅうひゃくななねんに、とんこうの にしの みはりだいの あとで みつかりました。",
        "n": 20
       }
      ],
      "sources": [
       "c01-06-b3-nyu-sogdian",
-      "c01-06-b3-wp-yongjia"
+      "c01-06-b3-wp-yongjia",
+      "c01-06-r-uw-sogdian"
      ],
-     "note": "洛陽の陥落とききんを伝える内容は2資料で一致。手紙の年代（313〜314年）と見つかった場所（敦煌近くの見張り台、1907年にスタインが発見）は1資料（NYUの展示サイト）でしか確かめていないため確認中。"
+     "note": "洛陽の陥落とききんを伝える内容は3資料で一致。手紙の年代（313〜314年とする見方が有力）と、1907年にスタインが敦煌の西（玉門関のすぐ西）の見張り台で見つけたことは、NYUの展示サイトとSilk Road Seattle（ワシントン大学）で一致したため、確かめ直しで確認済みにした。年代には議論もある（Silk Road Seattle）。"
     },
     {
      "kind": "cm",
@@ -12514,7 +12635,8 @@
      "status": "確認済み",
      "sources": [
       "c01-06-b3-wp-yongjia",
-      "c01-06-b3-nyu-sogdian"
+      "c01-06-b3-nyu-sogdian",
+      "c01-06-r-uw-sogdian"
      ]
     },
     {
@@ -13643,7 +13765,8 @@
      ],
      "sources": [
       "c01-06-b3-jta-shichishito",
-      "c01-06-b3-wp-shichishito"
+      "c01-06-b3-wp-shichishito",
+      "c01-06-r-gendai-shichishito"
      ],
      "note": "銘文の年は東晋の太和4年（369年）とする読みが通説だが、2文字目が読みにくく408年とする説もある（Wikipedia英語版）。観光庁の解説は4世紀後半とする。銘文の意味の取り方にも議論がある。"
     },
@@ -14820,9 +14943,10 @@
       }
      ],
      "sources": [
-      "c01-06-b3-kb-sueki"
+      "c01-06-b3-kb-sueki",
+      "c01-06-r-sakai-suemura"
      ],
-     "note": "生産の始まりは、5世紀初め（山川 日本史小辞典）、5世紀中ごろ前後（世界大百科事典）、4世紀末〜5世紀後半で諸説ある（日本大百科全書）。技術を伝えた地域も加耶・百済・新羅など辞典で分かれる。資料はコトバンク内の3辞典。"
+     "note": "生産の始まりは、5世紀初め（山川 日本史小辞典）、5世紀中ごろ前後（世界大百科事典）、4世紀末〜5世紀後半で諸説ある（日本大百科全書）。技術を伝えた地域も加耶・百済・新羅など辞典で分かれる。資料はコトバンク内の3辞典。 確かめ直し：朝鮮半島から伝わった窯で高温で焼く灰色の硬い土器であること、陶邑が国内最大規模の窯跡群であることは堺市の解説でも一致。始まりの時期は確かめ直しでも定まらないため諸説ありのまま。"
     },
     {
      "kind": "quiz",
@@ -16031,9 +16155,10 @@
      ],
      "sources": [
       "c01-06-b3-wm-nalanda",
-      "c01-06-b3-unesco-nalanda"
+      "c01-06-b3-unesco-nalanda",
+      "c01-06-r-wp-nalanda"
      ],
-     "note": "開いた王の名は両資料とも挙げていない。UNESCOは5〜13世紀の学問の場とし、遺跡自体は前3世紀ごろからある。1200年ごろに破壊された（世界史の窓）。"
+     "note": "開いた王の名は両資料とも挙げていない。UNESCOは5〜13世紀の学問の場とし、遺跡自体は前3世紀ごろからある。1200年ごろに破壊された（世界史の窓）。 確かめ直し：Wikipedia英語版はグプタ朝のクマーラグプタ1世による427年ごろの創建とし、1200年ごろの破壊のあとも、しばらく営みが続いたとする。"
     },
     {
      "kind": "cm",
@@ -16672,8 +16797,8 @@
        "n": 23
       },
       {
-       "text": "都が移ると、平城の近くの雲崗石窟の造営は終わり、新しい石窟づくりの場は、洛陽の竜門に移ったのです。",
-       "yomi": "みやこが うつると、へいじょうの ちかくの うんこうせっくつの ぞうえいは おわり、あたらしい せっくつづくりの ばは、らくようの りゅうもんに うつったのです。",
+       "text": "都が移ると、平城の近くの雲崗石窟では皇帝の手による造営が終わり、大きな石窟づくりの中心は、洛陽の竜門に移ったのです。",
+       "yomi": "みやこが うつると、へいじょうの ちかくの うんこうせっくつでは こうていの てによる ぞうえいが おわり、おおきな せっくつづくりの ちゅうしんは、らくようの りゅうもんに うつったのです。",
        "n": 24
       }
      ],
@@ -16682,11 +16807,13 @@
       "b3-j",
       "b3-g",
       "c01-06-b3-wm-yungang",
-      "c01-06-b3-unesco-longmen"
+      "c01-06-b3-unesco-longmen",
+      "c01-06-r-wp-yungang"
      ],
      "links": [
       "l-b3-f"
-     ]
+     ],
+     "note": "確かめ直し：雲崗石窟では、494年の遷都で朝廷の支援は終わったが、その後も525年ごろまで民間の寄進で小さな石窟が掘られた（Wikipedia英語版）。「造営は終わり」と言い切らない言い方に直した。"
     },
     {
      "kind": "japan",
@@ -16953,7 +17080,8 @@
      "sources": [
       "b4-a",
       "b4-b",
-      "b4-c"
+      "b4-c",
+      "c01-06-r-ency-justinian"
      ],
      "lines": [
       {
@@ -17308,9 +17436,10 @@
       ]
      },
      "sources": [
-      "c01-06-b4-jk-iwai"
+      "c01-06-b4-jk-iwai",
+      "c01-06-r-tabimag-iwatoyama"
      ],
-     "note": "磐井が新羅から賄賂を受けたという話は『日本書紀』による（国史大辞典・日本大百科全書）。乱を外交をめぐる対立とみる見方もある（日本大百科全書）。",
+     "note": "磐井が新羅から賄賂を受けたという話は『日本書紀』による（国史大辞典・日本大百科全書）。乱を外交をめぐる対立とみる見方もある（日本大百科全書）。 確かめ直し：527年の挙兵、朝鮮半島へ向かう近江毛野の軍をさえぎったこと、翌年に物部麁鹿火が鎮めたこと、岩戸山古墳（八女市）を磐井の墓とみることは、ニッポン旅マガジンでも一致。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -17531,7 +17660,8 @@
      "sources": [
       "b4-d",
       "b4-a",
-      "b4-b"
+      "b4-b",
+      "c01-06-r-ency-justinian"
      ],
      "note": "遠征は533年に始まり、ヴァンダル王が降伏したのは534年。征服を533年とする資料（世界史の窓）もある。",
      "lines": [
@@ -18132,7 +18262,8 @@
      },
      "sources": [
       "c01-06-b4-whe-plague",
-      "c01-06-b4-wp-plague"
+      "c01-06-b4-wp-plague",
+      "c01-06-r-ency-justinian"
      ],
      "note": "放送の年代（537年ごろ）より数年後の出来事。",
      "lines": [
@@ -19171,7 +19302,8 @@
      "sources": [
       "c01-06-b4-wp-silkworm",
       "c01-06-b4-ebsco-silkworm",
-      "b4-i"
+      "b4-i",
+      "c01-06-r-ency-justinian"
      ],
      "map": {
       "view": [
@@ -19549,7 +19681,8 @@
      "sources": [
       "b4-a",
       "b4-e",
-      "b4-b"
+      "b4-b",
+      "c01-06-r-ency-justinian"
      ],
      "note": "最後の東ゴート勢力が降伏したのは555年春。ナルセスが東ゴート軍を破った553年や554年を戦争の終わりとする資料もある。",
      "lines": [

@@ -749,7 +749,7 @@
    "dateLabel": "西暦316年ごろの世界",
    "title": "長安陥落、西晋が滅ぶ",
    "ready": true,
-   "status": "確認中",
+   "status": "諸説あり",
    "lines": 36
   },
   {
@@ -934,10 +934,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦610年ごろの世界",
-   "title": "ムハンマド、啓示を受けて布教を始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ムハンマドが布教を始める",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 83,
@@ -945,10 +945,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦618年ごろの世界",
-   "title": "隋が倒れ、李淵が唐を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "隋が倒れ、唐が建つ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 84,
@@ -957,9 +957,9 @@
    "stage": "c07",
    "dateLabel": "西暦618年ごろの世界",
    "title": "イスラームの誕生と広がり",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 20
   },
   {
    "no": 85,
@@ -967,10 +967,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦622年ごろの世界",
-   "title": "ムハンマド、メディナへ移る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ムハンマドがメディナへ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 86,
@@ -978,10 +978,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦632年ごろの世界",
-   "title": "ムハンマドが没し、カリフの時代へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ムハンマドが没しカリフの時代",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 87,
@@ -989,10 +989,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦635年ごろの世界",
-   "title": "ネストリウス派",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "景教が長安に伝わる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 88,
@@ -1000,10 +1000,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦651年ごろの世界",
-   "title": "ヤズデギルド3世が殺され、ササン朝が滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　ササン朝が滅ぶ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 31
   },
   {
    "no": 89,
@@ -1011,10 +1011,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦661年ごろの世界",
-   "title": "ムアーウィヤ、ウマイヤ朝を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウマイヤ朝が開かれる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 90,
@@ -1022,10 +1022,10 @@
    "era": "c07-12",
    "stage": "c07",
    "dateLabel": "西暦678年ごろの世界",
-   "title": "「ギリシアの火」でアラブ艦隊を退ける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ギリシアの火で包囲退く",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 91,
@@ -1034,9 +1034,9 @@
    "stage": "c07",
    "dateLabel": "西暦678年ごろの世界",
    "title": "長安と東アジアの国際関係",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 19
   },
   {
    "no": 92,
@@ -1045,9 +1045,9 @@
    "stage": "c08",
    "dateLabel": "西暦710年ごろの世界",
    "title": "唐、辺境に節度使を置く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 93,
@@ -1055,10 +1055,10 @@
    "era": "c07-12",
    "stage": "c08",
    "dateLabel": "西暦712年ごろの世界",
-   "title": "玄宗が即位、「開元の治」へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "玄宗が即位、開元の治へ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 94,
@@ -1066,10 +1066,10 @@
    "era": "c07-12",
    "stage": "c08",
    "dateLabel": "西暦732年ごろの世界",
-   "title": "トゥール・ポワティエ間の戦い、フランク軍勝利",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "トゥール・ポワティエ間の戦い",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 95,
@@ -1088,10 +1088,10 @@
    "era": "c07-12",
    "stage": "c08",
    "dateLabel": "西暦755年ごろの世界",
-   "title": "製紙法、西方へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "続報　製紙法、西方へ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 97,
@@ -1099,10 +1099,10 @@
    "era": "c07-12",
    "stage": "c08",
    "dateLabel": "西暦757年ごろの世界",
-   "title": "ウイグルの援軍、長安・洛陽を奪回",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウイグル援軍、長安を奪回",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 98,
@@ -1122,9 +1122,9 @@
    "stage": "c08",
    "dateLabel": "西暦780年ごろの世界",
    "title": "唐、両税法を始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 100,
@@ -1132,10 +1132,10 @@
    "era": "c07-12",
    "stage": "c08",
    "dateLabel": "西暦800年ごろの世界",
-   "title": "カール大帝、ローマで皇帝の冠を受ける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カール大帝が皇帝に",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 101,
@@ -1143,10 +1143,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦830年ごろの世界",
-   "title": "バグダードの「知恵の館」で翻訳が進む",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "バグダードで翻訳進む",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 102,
@@ -1154,10 +1154,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦843年ごろの世界",
-   "title": "ヴェルダン条約、フランク王国が三つに",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "フランク王国、三つに",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 103,
@@ -1165,10 +1165,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦870年ごろの世界",
-   "title": "メルセン条約、中部フランクの北部を分割",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "メルセン条約で再分割",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 104,
@@ -1176,10 +1176,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦884年ごろの世界",
-   "title": "黄巣の乱しずまる、朱全忠が力を持つ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "黄巣の乱しずまる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 105,
@@ -1188,9 +1188,9 @@
    "stage": "c09",
    "dateLabel": "西暦884年ごろの世界",
    "title": "ヴァイキングの海と川",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 23
   },
   {
    "no": 106,
@@ -1198,10 +1198,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦907年ごろの世界",
-   "title": "唐が滅び、朱全忠が後梁を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "唐が滅び、後梁が建つ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 107,
@@ -1209,10 +1209,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦916年ごろの世界",
-   "title": "耶律阿保機、契丹の皇帝となる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "耶律阿保機、契丹の皇帝に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 108,
@@ -1221,9 +1221,9 @@
    "stage": "c09",
    "dateLabel": "西暦960年ごろの世界",
    "title": "趙匡胤が宋を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 109,
@@ -1231,10 +1231,10 @@
    "era": "c07-12",
    "stage": "c09",
    "dateLabel": "西暦987年ごろの世界",
-   "title": "ユーグ=カペーが王に、カペー朝始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カペー朝が始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 110,
@@ -1242,10 +1242,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1004年ごろの世界",
-   "title": "宋と遼が澶淵の盟を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "宋と遼が澶淵の盟",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 111,
@@ -1253,10 +1253,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1024年ごろの世界",
-   "title": "宋、紙幣「交子」を国が発行",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "宋、紙幣「交子」を発行",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 112,
@@ -1265,9 +1265,9 @@
    "stage": "c11",
    "dateLabel": "西暦1024年ごろの世界",
    "title": "十字軍への道",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 113,
@@ -1275,10 +1275,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1038年ごろの世界",
-   "title": "李元昊が皇帝を名乗り、西夏が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "西夏が成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 114,
@@ -1286,10 +1286,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1054年ごろの世界",
-   "title": "ローマとコンスタンティノープルの教会が分裂",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "東西の教会が分裂",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 115,
@@ -1297,10 +1297,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1066年ごろの世界",
-   "title": "ノルマンディー公ウィリアム、イングランドを征服",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ノルマン人、イングランド征服",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 116,
@@ -1308,10 +1308,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1071年ごろの世界",
-   "title": "マンジケルトの戦い、ビザンツ皇帝が捕虜に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マンジケルトの戦い",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 117,
@@ -1319,10 +1319,10 @@
    "era": "c07-12",
    "stage": "c11",
    "dateLabel": "西暦1099年ごろの世界",
-   "title": "第1回十字軍、イェルサレムを占領",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "十字軍、イェルサレム占領",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 118,
@@ -1330,10 +1330,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1115年ごろの世界",
-   "title": "女真の完顔阿骨打、金を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "女真の金が建国",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 119,
@@ -1342,9 +1342,9 @@
    "stage": "c12",
    "dateLabel": "西暦1115年ごろの世界",
    "title": "サラディンと十字軍",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 21
   },
   {
    "no": 120,
@@ -1352,10 +1352,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1126年ごろの世界",
-   "title": "靖康の変、金軍が開封を落とし北宋滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "靖康の変、北宋が滅ぶ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 121,
@@ -1363,10 +1363,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1142年ごろの世界",
-   "title": "南宋と金が紹興の和議を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "南宋と金が和議",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 122,
@@ -1374,10 +1374,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1160年ごろの世界",
-   "title": "南宋、紙幣「会子」を発行",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "南宋、紙幣「会子」発行",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 123,
@@ -1385,10 +1385,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1169年ごろの世界",
-   "title": "サラディン、エジプトでアイユーブ朝を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アイユーブ朝が始まる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 124,
@@ -1396,10 +1396,10 @@
    "era": "c07-12",
    "stage": "c12",
    "dateLabel": "西暦1175年ごろの世界",
-   "title": "朱熹、新しい儒学をまとめる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "朱熹、新しい儒学",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 125,
@@ -1408,9 +1408,9 @@
    "stage": "c12",
    "dateLabel": "西暦1189年ごろの世界",
    "title": "第3回十字軍が出発",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 126,
@@ -1419,9 +1419,9 @@
    "stage": "c12",
    "dateLabel": "西暦1189年ごろの世界",
    "title": "12世紀ルネサンスと大学",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 21
   },
   {
    "no": 127,

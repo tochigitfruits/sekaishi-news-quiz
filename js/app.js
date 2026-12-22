@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.5.1';
+const APP_VERSION = '0.5.2';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1104,54 +1104,81 @@ async function viewEpisode(no) {
     showSeg(lines[i].si);
   };
   // 読み上げの仕組み：音声ファイル → 端末の読み上げ → 文字だけ
+  const hasTTS = 'speechSynthesis' in window;
   const player = {
-    i: 0, playing: false, audio: null, timer: 0, token: 0, missing: new Set(),
+    i: 0, playing: false, ended: false, audio: null, timer: 0, poll: 0, token: 0, startedAt: 0, cancelledAt: 0,
+    missing: new Set(), noAudio: null, unlocked: false,
     rate() { return +document.getElementById('cRate').value || 1; },
     est(i) { return Math.max(1.5, lines[i].yomi.replace(/\s/g, '').length / 7.5) / this.rate(); },
     stopOut() {
-      this.token++; clearTimeout(this.timer);
+      this.token++; clearTimeout(this.timer); clearInterval(this.poll);
       if (this.audio) { this.audio.onended = this.audio.onerror = null; this.audio.pause(); this.audio = null; }
-      if ('speechSynthesis' in window) speechSynthesis.cancel();
+      if (hasTTS && (speechSynthesis.speaking || speechSynthesis.pending)) { speechSynthesis.cancel(); this.cancelledAt = performance.now(); }
     },
     say(i, offset = 0) {
-      this.stopOut(); const tk = this.token; this.i = i; mark(i);
-      const L = lines[i], done = () => { if (tk === this.token && this.playing) this.next(); };
+      this.stopOut(); const tk = this.token; this.i = i; this.ended = false; this.startedAt = performance.now(); mark(i);
+      const L = lines[i];
+      let fin = false;
+      const done = () => { if (fin || tk !== this.token) return; fin = true; clearInterval(this.poll); clearTimeout(this.timer); if (this.playing) this.next(); };
+      const byTimer = () => { this.timer = setTimeout(done, this.est(i) * 1000); };
       const tts = () => {
         if (tk !== this.token) return;
-        const mode = set.voiceMode;
-        if (mode !== 'text' && 'speechSynthesis' in window && (VOICE.anchor || VOICE.list.length || true)) {
-          const u = new SpeechSynthesisUtterance(L.yomi.replace(/\s+/g, ''));
-          u.lang = 'ja-JP'; u.rate = this.rate();
-          const v = L.voice === 'cm' ? VOICE.cm : VOICE.anchor; if (v) u.voice = v;
-          if (L.voice === 'cm' && VOICE.cm === VOICE.anchor) u.pitch = 1.25;
-          u.onend = done; u.onerror = () => { if (tk === this.token) this.timer = setTimeout(done, this.est(i) * 1000); };
-          speechSynthesis.speak(u);
-        } else this.timer = setTimeout(done, this.est(i) * 1000);
+        if (set.voiceMode === 'text' || !hasTTS) return byTimer();
+        const u = new SpeechSynthesisUtterance(L.yomi.replace(/\s+/g, ''));
+        u.lang = 'ja-JP'; u.rate = this.rate();
+        const v = L.voice === 'cm' ? VOICE.cm : VOICE.anchor; if (v) u.voice = v;
+        if (L.voice === 'cm' && VOICE.cm === VOICE.anchor) u.pitch = 1.25;
+        u.onend = done;
+        u.onerror = (e) => { if (tk === this.token && e.error !== 'interrupted' && e.error !== 'canceled') byTimer(); };
+        const go = () => {
+          if (tk !== this.token) return;
+          speechSynthesis.resume(); speechSynthesis.speak(u);
+          // 読み終わりの知らせが来ない端末のための見張り
+          let seen = false; const t0 = performance.now();
+          this.poll = setInterval(() => {
+            if (tk !== this.token) return clearInterval(this.poll);
+            if (speechSynthesis.speaking) seen = true;
+            else if ((seen && performance.now() - t0 > 600) || performance.now() - t0 > this.est(i) * 2000 + 4000) done();
+          }, 400);
+        };
+        // 直前に止めた直後の speak は無視される端末があるので、少し待つ
+        const wait = 120 - (performance.now() - this.cancelledAt);
+        wait > 0 ? setTimeout(go, wait) : go();
       };
-      if (set.voiceMode === 'text' || set.voiceMode === 'tts' || this.missing.has(L.n)) return tts();
+      if (set.voiceMode !== 'auto' || this.noAudio === true || this.missing.has(L.n)) return tts();
+      let fell = false;
+      const fallback = () => { if (fell) return; fell = true; this.missing.add(L.n); if (this.audio === a) { this.audio.onended = this.audio.onerror = null; this.audio = null; } tts(); };
       const a = new Audio(`audio/${pad3(no)}-${pad3(L.n)}.mp3`);
       this.audio = a; a.playbackRate = this.rate();
       a.onended = done;
-      a.onerror = () => { this.missing.add(L.n); if (this.audio === a) this.audio = null; tts(); };
+      a.onerror = fallback;
       a.onloadedmetadata = () => { if (offset) a.currentTime = Math.min(offset, a.duration - 0.2); };
-      a.play().catch(() => { if (this.audio === a) { this.missing.add(L.n); this.audio = null; tts(); } });
+      a.play().catch(fallback);
     },
     next() {
-      if (this.i + 1 >= lines.length) { this.playing = false; this.icon(); finish(); return; }
+      if (this.i + 1 >= lines.length) { this.playing = false; this.ended = true; this.icon(); finish(); return; }
       this.say(this.i + 1);
     },
-    play() { sound.ensure(); this.playing = true; this.icon(); this.say(this.i); },
+    play() {
+      sound.ensure();
+      // iPhone では、最初の読み上げをボタンを押した瞬間に始めないと声が出ないので、空の文で解錠する
+      if (hasTTS && !this.unlocked && set.voiceMode !== 'text') { const u = new SpeechSynthesisUtterance(''); u.volume = 0; speechSynthesis.speak(u); this.unlocked = true; this.cancelledAt = performance.now(); }
+      if (this.ended) { this.i = 0; document.getElementById('tvEnd').hidden = true; }
+      this.playing = true; this.icon(); this.say(this.i);
+    },
     pause() { this.playing = false; this.stopOut(); this.icon(); },
     stop() { this.playing = false; this.stopOut(); document.body.classList.remove('tv-mode'); },
     back10() {
       if (this.audio && this.audio.currentTime >= 10) { this.audio.currentTime -= 10; return; }
-      let acc = this.audio ? this.audio.currentTime : 0, j = this.i;
+      let acc = this.audio ? this.audio.currentTime : (this.playing ? (performance.now() - this.startedAt) / 1000 : 0), j = this.i;
       while (j > 0 && acc < 10) { j--; acc += this.est(j); }
-      this.say(j);
-      if (!this.playing) { this.stopOut(); mark(j); this.i = j; }
+      if (this.playing) this.say(j);
+      else { this.stopOut(); this.i = j; this.ended = false; mark(j); }
     },
     icon() { document.getElementById('cPlayIcon').setAttribute('d', this.playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); document.getElementById('cPlay').setAttribute('aria-label', this.playing ? '一時停止' : '再生'); }
   };
+  // 音声ファイルが置かれているかを最初に一度だけ確かめる（なければ端末の読み上げだけを使う）
+  if (set.voiceMode === 'auto') fetch(`audio/${pad3(no)}-001.mp3`, { method: 'HEAD', cache: 'no-store' }).then(r => { player.noAudio = !r.ok; }).catch(() => { player.noAudio = true; });
   const finish = () => {
     tvStore().watched[no] = todayStr(); store.save();
     const nx = nextEpisode();
