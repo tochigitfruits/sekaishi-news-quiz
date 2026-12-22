@@ -54,10 +54,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前2600年ごろの世界",
-   "title": "インダス川流域に都市が栄える",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "インダス川に計画都市",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 3,
@@ -65,10 +65,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前2400年ごろの世界",
-   "title": "インダスの港町ロータルに船着き場",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "インダスの港町ロータル",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 4,
@@ -76,10 +76,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前2100年ごろの世界",
-   "title": "ウル第3王朝、最古級の法典を定める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アッカドの後、ウルが復活",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 5,
@@ -87,10 +87,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前1760年ごろの世界",
-   "title": "ハンムラビ王、メソポタミアを統一",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハンムラビ王が統一",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 6,
@@ -98,10 +98,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前1700年ごろの世界",
-   "title": "ヒクソス、エジプト北部を支配",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ヒクソスがエジプト北部へ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 7,
@@ -110,9 +110,9 @@
    "stage": "a1",
    "dateLabel": "紀元前1700年ごろの世界",
    "title": "文字の誕生と広がり",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 26
   },
   {
    "no": 8,
@@ -121,9 +121,9 @@
    "stage": "a1",
    "dateLabel": "紀元前1600年ごろの世界",
    "title": "黄河流域に殷が興る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 9,
@@ -131,10 +131,10 @@
    "era": "kodai",
    "stage": "a1",
    "dateLabel": "紀元前1550年ごろの世界",
-   "title": "ヒクソスを追い、エジプト新王国が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "エジプト新王国が始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 10,
@@ -142,10 +142,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前1350年ごろの世界",
-   "title": "アメンホテプ4世、アトン信仰と新都",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "エジプト王が宗教改革",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 11,
@@ -153,10 +153,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前1274年ごろの世界",
-   "title": "エジプトとヒッタイト、カデシュで激突",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カデシュでエジプト対ヒッタイト",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 12,
@@ -164,10 +164,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前1200年ごろの世界",
-   "title": "ギリシアのミケーネ文明が崩れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ミケーネ文明が崩れる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 13,
@@ -175,10 +175,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前1177年ごろの世界",
-   "title": "ラメス3世、海の民を退ける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "エジプト、海の民を撃退",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 14,
@@ -187,9 +187,9 @@
    "stage": "a2",
    "dateLabel": "紀元前1177年ごろの世界",
    "title": "前1200年、青銅器文明の崩壊",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 18
   },
   {
    "no": 15,
@@ -197,10 +197,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前1000年ごろの世界",
-   "title": "アーリヤ人、ガンジス川流域へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アーリヤ人ガンジス川へ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 16,
@@ -208,10 +208,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前776年ごろの世界",
-   "title": "オリンピアで競技会、記録に残る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オリンピアで競技会",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 17,
@@ -219,10 +219,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前663年ごろの世界",
-   "title": "アッシリア、エジプトを征服",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アッシリアがエジプト征服",
+   "ready": true,
+   "status": "確認中",
+   "lines": 34
   },
   {
    "no": 18,
@@ -230,10 +230,10 @@
    "era": "kodai",
    "stage": "a2",
    "dateLabel": "紀元前612年ごろの世界",
-   "title": "アッシリアの都ニネヴェ陥落",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アッシリアの都が陥落",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 19,
@@ -242,9 +242,9 @@
    "stage": "a3",
    "dateLabel": "紀元前586年ごろの世界",
    "title": "ユダ王国滅亡、バビロン捕囚",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 20,
@@ -252,10 +252,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前550年ごろの世界",
-   "title": "リディアで金貨と銀貨がつくられる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "リディアで金貨と銀貨",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 21,
@@ -264,9 +264,9 @@
    "stage": "a3",
    "dateLabel": "紀元前550年ごろの世界",
    "title": "ペルシア戦争、東西の激突",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 23
   },
   {
    "no": 22,
@@ -274,10 +274,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前539年ごろの世界",
-   "title": "キュロス2世、新バビロニアを滅ぼす",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "キュロスが新バビロニアを倒す",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 23,
@@ -285,10 +285,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前522年ごろの世界",
-   "title": "ダレイオス1世が即位、帝国を整える",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ダレイオス1世が即位",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 24,
@@ -296,10 +296,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前508年ごろの世界",
-   "title": "アテネでクレイステネスの改革",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アテネで民主政の改革",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 25,
@@ -307,10 +307,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前490年ごろの世界",
-   "title": "マラトンでアテネ軍が勝利",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マラトンでアテネ軍勝利",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 26,
@@ -318,10 +318,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前480年ごろの世界",
-   "title": "サラミスの海戦、ペルシア海軍が敗れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "サラミスの海戦",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 27,
@@ -329,10 +329,10 @@
    "era": "kodai",
    "stage": "a3",
    "dateLabel": "紀元前431年ごろの世界",
-   "title": "アテネとスパルタ、ペロポネソス戦争",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ペロポネソス戦争始まる",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 28,
@@ -341,9 +341,9 @@
    "stage": "a3",
    "dateLabel": "紀元前431年ごろの世界",
    "title": "思想家が次々に現れた時代",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 20
   },
   {
    "no": 29,
@@ -351,10 +351,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前359年ごろの世界",
-   "title": "秦の孝公、商鞅を用いて改革",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "秦で商鞅の改革",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 30,
@@ -363,9 +363,9 @@
    "stage": "a4",
    "dateLabel": "紀元前340年ごろの世界",
    "title": "斉の都に学者が集まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 31,
@@ -373,10 +373,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前330年ごろの世界",
-   "title": "アケメネス朝、アレクサンドロスに滅ぼされる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アケメネス朝が滅亡",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 32,
@@ -384,10 +384,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前323年ごろの世界",
-   "title": "アレクサンドロス、バビロンで急死",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アレクサンドロスが急死",
+   "ready": true,
+   "status": "確認中",
+   "lines": 35
   },
   {
    "no": 33,
@@ -395,10 +395,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前264年ごろの世界",
-   "title": "ローマとカルタゴ、ポエニ戦争始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ポエニ戦争が始まる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 34,
@@ -406,10 +406,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前221年ごろの世界",
-   "title": "秦王政、中国を統一し始皇帝に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "秦が中国を統一",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 35,
@@ -418,9 +418,9 @@
    "stage": "a4",
    "dateLabel": "紀元前221年ごろの世界",
    "title": "アレクサンドロスとヘレニズム",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 23
   },
   {
    "no": 36,
@@ -428,10 +428,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前216年ごろの世界",
-   "title": "ハンニバル、カンネーでローマに大勝",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハンニバルがカンネーで大勝",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 37,
@@ -439,10 +439,10 @@
    "era": "kodai",
    "stage": "a4",
    "dateLabel": "紀元前202年ごろの世界",
-   "title": "劉邦、項羽を破り漢を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "劉邦が漢を開く",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 38,
@@ -450,10 +450,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前200年ごろの世界",
-   "title": "冒頓単于、漢の高祖を包囲",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "匈奴が漢の高祖を包囲",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 39,
@@ -461,10 +461,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前146年ごろの世界",
-   "title": "カルタゴ滅亡、ローマが焼き払う",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カルタゴが滅亡",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 40,
@@ -473,9 +473,9 @@
    "stage": "a5",
    "dateLabel": "紀元前141年ごろの世界",
    "title": "漢の武帝が即位",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 41,
@@ -483,10 +483,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前126年ごろの世界",
-   "title": "張騫が帰国、西域の様子を伝える",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "張騫が帰国",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 42,
@@ -495,9 +495,9 @@
    "stage": "a5",
    "dateLabel": "紀元前126年ごろの世界",
    "title": "シルクロードのはじまり",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認中",
+   "lines": 22
   },
   {
    "no": 43,
@@ -505,10 +505,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前73年ごろの世界",
-   "title": "剣闘士スパルタクスが反乱",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "スパルタクスの反乱",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 44,
@@ -516,10 +516,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前44年ごろの世界",
-   "title": "独裁官カエサル、暗殺される",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "カエサルが暗殺される",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 45,
@@ -527,10 +527,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前33年ごろの世界",
-   "title": "王昭君、匈奴の単于に嫁ぐ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "王昭君が匈奴へ",
+   "ready": true,
+   "status": "確認中",
+   "lines": 36
   },
   {
    "no": 46,
@@ -538,10 +538,10 @@
    "era": "kodai",
    "stage": "a5",
    "dateLabel": "紀元前30年ごろの世界",
-   "title": "プトレマイオス朝エジプト滅亡",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "プトレマイオス朝が滅亡",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 47,
