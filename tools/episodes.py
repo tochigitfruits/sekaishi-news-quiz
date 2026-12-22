@@ -331,7 +331,8 @@ def export_prompts():
     if not os.path.exists(ip): return
     items = load(ip)['items']
     order = {'generic': 0, 'special': 1, 'bulletin': 2}
-    lst = sorted(items.items(), key=lambda kv: (order[kv[1]['kind']], kv[0]))
+    # 届いた絵（images/ にファイルがあるもの）は除く
+    lst = sorted(((k, v) for k, v in items.items() if not os.path.exists(os.path.join(ROOT, v['file']))), key=lambda kv: (order[kv[1]['kind']], kv[0]))
     d = os.path.join(ROOT, 'prompts'); os.makedirs(d, exist_ok=True)
     for f in glob.glob(os.path.join(d, 'prompts-*.txt')): os.remove(f)
     for i in range(0, len(lst), 20):

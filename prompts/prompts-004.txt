@@ -1,123 +1,123 @@
 # 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-## g-west-asia-c19　19世紀の西アジア・北アフリカ
-ファイル名：g-west-asia-c19-canal-steamship-desert.webp
-使う回：第241〜284回のうち17回
-見分ける特徴：canal-steamship-desert
-A new canal through the desert with a steamship and palm trees; a telegraph pole line along the bank. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+## s-126　特集「12世紀ルネサンスと大学」
+ファイル名：s-126-toledo-scriptorium-fair.webp
+使う回：第126回
+見分ける特徴：toledo-scriptorium-fair
+A translator's room in Toledo: Arabic manuscripts and fresh Latin copies spread on a desk beside an armillary sphere. Through the arched window, a busy cloth fair in a town square and students gathered under the arcade of a lecture hall. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## g-west-asia-c20　20世紀以降の西アジア
-ファイル名：g-west-asia-c20-oil-derricks-desert.webp
-使う回：第289〜362回のうち26回
-見分ける特徴：oil-derricks-desert
-Oil derricks and pipelines in a desert at sunset with a modern city skyline far away; a metal oil barrel in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+## s-133　特集「草原の道：モンゴルがつないだ東西」
+ファイル名：s-133-karakorum-walls-caravans.webp
+使う回：第133回
+見分ける特徴：karakorum-walls-caravans
+The walled Mongol capital of Karakorum in a wide grassy valley, with a few Chinese-style halls, a mosque dome and many felt tents inside its earthen walls. Long caravans approach along the steppe road from both east and west. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## g-west-asia-kodai　古代の西アジア・エジプト
-ファイル名：g-west-asia-kodai-ziggurat-reed-boats.webp
-使う回：第1〜46回のうち26回
-見分ける特徴：ziggurat-reed-boats
-A mud-brick ziggurat beside a wide river with reed boats and date palms, irrigated barley fields; a white ibis standing in the shallow water in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-140　特集「モンゴルがつないだユーラシア」
+ファイル名：s-140-silver-tree-fountain.webp
+使う回：第140回
+見分ける特徴：silver-tree-fountain
+Inside a khan's palace hall in Karakorum, a tall silver tree-shaped fountain stands at the entrance, its branches gleaming under hanging lamps. Small distant figures of friars in brown habits and envoys in silk robes are seen from behind, waiting at the side. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-007　特集「文字の誕生と広がり」
-ファイル名：s-007-clay-tablet-oracle-bone.webp
-使う回：第7回
-見分ける特徴：clay-tablet-oracle-bone
-Writing materials of four ancient lands laid side by side on a scribe's low wooden table: a clay tablet pressed with wedge-shaped marks, a papyrus roll with a reed pen, small square stone stamp seals, and a cracked turtle shell with incised marks. Through an open doorway, a mud-brick river city glows in evening light. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-147　特集「黒死病　ユーラシアを襲った疫病」
+ファイル名：s-147-caffa-walls-steppe-camp.webp
+使う回：第147回
+見分ける特徴：caffa-walls-steppe-camp
+The walled Genoese port of Caffa on the Black Sea, with galleys in its harbor, while a besieging army's felt tents spread across the brown steppe outside. Grey clouds hang low and a merchant ship is quietly slipping out to sea. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-014　特集「前1200年、青銅器文明の崩壊」
-ファイル名：s-014-mycenae-ruins-sea-raiders.webp
-使う回：第14回
-見分ける特徴：mycenae-ruins-sea-raiders
-A ruined hilltop citadel of the Late Bronze Age Aegean with a great stone gate and tumbled walls above a parched, drought-cracked plain. Far out on the sea, a fleet of raiders' ships with bird-head prows approaches the coast. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-154　特集「鄭和の大航海と朝貢の海」
+ファイル名：s-154-treasure-fleet-giraffe.webp
+使う回：第154回
+見分ける特徴：treasure-fleet-giraffe
+A tropical strait port of wooden stilt warehouses with enormous many-masted Ming treasure ships anchored offshore. A tall giraffe is being led along the beach toward a boat, watched by small crowds. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-021　特集「ペルシア戦争、東西の激突」
-ファイル名：s-021-aegean-two-shores-trireme.webp
-使う回：第21回
-見分ける特徴：aegean-two-shores-trireme
-The Aegean Sea seen from high above an Ionian coast: on the near shore, stone columns of a Persian-style hall with bull-shaped capitals; across the blue water, a Greek hill city with a small temple. A single trireme crosses the strait between them. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-161　特集「ポルトガル、アフリカの海へ」
+ファイル名：s-161-caravel-cape-padrao.webp
+使う回：第161回
+見分ける特徴：caravel-cape-padrao
+A small Portuguese caravel with triangular lateen sails rounding a sandy cape on the West African coast, rough surf breaking on the rocks. A lonely stone pillar topped with a cross stands on the headland. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-028　特集「思想家が次々に現れた時代」
-ファイル名：s-028-three-sages-shared-horizon.webp
-使う回：第28回
-見分ける特徴：three-sages-shared-horizon
-One continuous landscape under a single sky that blends three lands: a Chinese courtyard with a pine tree, a broad Indian river with a spreading fig tree, and a Greek colonnade above the sea. In each place a tiny teacher seen from behind sits with a few listeners. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-168　特集「大航海時代の幕開け」
+ファイル名：s-168-carrack-two-oceans-compass.webp
+使う回：第168回
+見分ける特徴：carrack-two-oceans-compass
+Two sailing ships part ways on the wide blue Atlantic: a carrack heading south toward a distant African cape, a caravel heading west toward a palm-fringed island. A brass astrolabe and a compass rest on a sea chest in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-035　特集「アレクサンドロスとヘレニズム」
-ファイル名：s-035-pharos-lighthouse-scrolls.webp
-使う回：第35回
-見分ける特徴：pharos-lighthouse-scrolls
-The tall stone lighthouse of Alexandria rising at the mouth of a busy Hellenistic harbor, with colonnaded buildings of a great library along the waterfront. In the foreground, papyrus scrolls in cubbyholes and a vertical sundial rod casting a long shadow on the pavement. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-175　特集「銀が結ぶ世界　ポトシと石見」
+ファイル名：s-175-two-silver-mountains-sea.webp
+使う回：第175回
+見分ける特徴：two-silver-mountains-sea
+Two silver mountains joined by an ocean: a bare reddish cone in the high Andes on the left, and green forested Japanese hills with small smelting huts and smoke on the right. Sailing ships cross the sea between them, and a few silver ingots lie on a dock in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-042　特集「シルクロードのはじまり」
-ファイル名：s-042-envoy-caravan-ferghana-horse.webp
-使う回：第42回
-見分ける特徴：envoy-caravan-ferghana-horse
-A small Han envoy caravan of horses and one camel crossing a gravel desert toward the snowy Tianshan mountains under a vast sky. In the foreground stands a powerful, glossy chestnut horse of the Ferghana valley with a simple bridle. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-182　特集「太平洋を渡った銀」
+ファイル名：s-182-manila-galleon-junks-exchange.webp
+使う回：第182回
+見分ける特徴：manila-galleon-junks-exchange
+A large Spanish galleon anchored in Manila Bay beside several Chinese junks. On the beach, chests of silver coins are being exchanged for bolts of silk and blue-and-white porcelain. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-049　特集「海と陸の道でつながる東西」
-ファイル名：s-049-monsoon-ship-red-sea.webp
-使う回：第49回
-見分ける特徴：monsoon-ship-red-sea
-A Roman-era merchant ship with a big square sail leaving a Red Sea port for the open ocean, its sail filled by the monsoon wind over turquoise water. On the stone quay in the foreground, sacks of black pepper, a bolt of shimmering silk and a small heap of gold coins. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-189　特集「宗教と国家、16世紀の選択」
+ファイル名：s-189-fatehpur-debate-hall.webp
+使う回：第189回
+見分ける特徴：fatehpur-debate-hall
+An open red sandstone hall in a Mughal palace city where small distant figures of scholars of different faiths sit in a circle in discussion. In the foreground, several different holy books and manuscripts rest on low wooden stands. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-056　特集「キリスト教と仏教が広がる」
-ファイル名：s-056-gandhara-statue-house-church.webp
-使う回：第56回
-見分ける特徴：gandhara-statue-house-church
-A landscape divided by a long road: on the left, a modest Roman town house where a small gathering sits by oil-lamp light near a simple fish symbol carved in stone; on the right, a mountain monastery courtyard in Gandhara with a Greek-styled stone Buddha statue, and a caravan heading east toward distant peaks. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-196　特集「明から清へ、王朝交代」
+ファイル名：s-196-shanhai-pass-banner-cavalry.webp
+使う回：第196回
+見分ける特徴：shanhai-pass-banner-cavalry
+The fortified gate where the Great Wall meets the sea, with a massive gate tower on the dry northern plain. Columns of Manchu banner cavalry with plain colored banners ride through the opened gate toward the south. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-063　特集「三国志の時代と東アジア」
-ファイル名：s-063-three-capitals-misty-river.webp
-使う回：第63回
-見分ける特徴：three-capitals-misty-river
-A misty panorama of a divided China: a walled city on the northern plain, a basin city ringed by Sichuan mountains, and a riverside city on the lower Yangtze, linked by a long winding river. A small envoy ship sails out toward the sea at the river mouth. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-203　特集「海の覇者、オランダからイギリスへ」
+ファイル名：s-203-table-mountain-fluyts-pelts.webp
+使う回：第203回
+見分ける特徴：table-mountain-fluyts-pelts
+A supply harbor below flat-topped Table Mountain with Dutch merchant ships at anchor and an English warship arriving under full sail. In the foreground, a stack of beaver pelts and blue-and-white Japanese porcelain plates on a crate. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-070　特集「ゲルマン人の大移動とローマの分裂」
-ファイル名：s-070-danube-fort-wagon-rafts.webp
-使う回：第70回
-見分ける特徴：danube-fort-wagon-rafts
-The Danube frontier at dusk: a Roman stone fort with watchtowers on the south bank, while on the misty north bank long trains of ox wagons and families wait to cross on rafts. A dented Roman bronze helmet rests on a fence post in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-210　特集「王位をめぐる戦争と大国の顔ぶれ」
+ファイル名：s-210-neva-marsh-crown.webp
+使う回：第210回
+見分ける特徴：neva-marsh-crown
+A new city rising on the marshy banks of the Neva: wooden piles being driven, a star-shaped fortress and a church spire under construction, Baltic sailing ships on the water. A royal crown rests on a red cushion in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-077　特集「ユスティニアヌスの疫病」
-ファイル名：s-077-grain-ship-hagia-sophia.webp
-使う回：第77回
-見分ける特徴：grain-ship-hagia-sophia
-Grain ships from Egypt moored at a harbor of Constantinople beneath a vast new domed church, sacks stacked on an unusually quiet quay. A single rat sits on a coiled mooring rope in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-217　特集「七年戦争は世界戦争」
+ファイル名：s-217-three-front-panorama.webp
+使う回：第217回
+見分ける特徴：three-front-panorama
+Three landscapes merging under one sky: a fortified Central European town on a green plain, a mango grove beside a broad Indian river, and a wooden fort in a North American forest by a lake. Tiny columns of soldiers in red and white coats move far away in each. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-084　特集「イスラームの誕生と広がり」
-ファイル名：s-084-medina-palms-desert-road.webp
-使う回：第84回
-見分ける特徴：medina-palms-desert-road
-A desert oasis town of simple mud-brick houses and palm groves in western Arabia, with a long road leading out across the dunes toward a faint Mediterranean coastline on one side and Iranian mountains on the other. A resting camel with saddlebags and a brass lantern in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-224　特集「啓蒙思想とアメリカの独立」
+ファイル名：s-224-encyclopedia-quill-brick-hall.webp
+使う回：第224回
+見分ける特徴：encyclopedia-quill-brick-hall
+A scholar's desk with thick volumes of an encyclopedia, engraved plates of machines, a quill and an inkwell. Through the window, a red-brick assembly hall with a white bell tower in an American colonial town. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-091　特集「長安と東アジアの国際関係」
-ファイル名：s-091-goose-pagoda-pilgrim-scrolls.webp
-使う回：第91回
-見分ける特徴：goose-pagoda-pilgrim-scrolls
-View from the upper floor of a tall square brick pagoda over the grid of the Tang capital, tiled roofs and wide avenues stretching to the walls. Below, a returning pilgrim with a wooden frame pack full of scrolls walks beside a caravan of camels. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-231　特集「フランス革命の波、大西洋をこえて」
+ファイル名：s-231-bastille-citadel-atlantic.webp
+使う回：第231回
+見分ける特徴：bastille-citadel-atlantic
+The Atlantic Ocean as a bridge between two shores: on the left, a grim stone fortress prison in Paris under drifting smoke with a crowd in the street; on the right, a Caribbean mountain landscape with sugarcane fields and a great stone citadel on a green peak. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
-## s-098　特集「紙の道：製紙法の西への旅」
-ファイル名：s-098-samarkand-paper-drying-racks.webp
-使う回：第98回
-見分ける特徴：samarkand-paper-drying-racks
-A papermaking workshop in an oasis city of Central Asia: square sheets drying on wooden racks in the sun, vats of soaking plant fiber, and a worker lifting a mould from the water. Blue domes and mud walls of the city behind. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-238　特集「茶とアヘンと銀の三角貿易」
+ファイル名：s-238-canton-factories-tea-silver.webp
+使う回：第238回
+見分ける特徴：canton-factories-tea-silver
+A row of Western trading houses on the Pearl River waterfront at Canton with sampans and a sailing ship. In the foreground, a wooden tea chest, a balance scale and stacks of silver coins on a counter. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## s-105　特集「ヴァイキングの海と川」
-ファイル名：s-105-longship-river-forest.webp
-使う回：第105回
-見分ける特徴：longship-river-forest
-A Viking longship with a striped square sail and oars rowing up a broad, calm river through dark pine forest. Far away beyond the river mouth, another longship sails on the grey North Atlantic toward a coast of glaciers. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-245　特集「太平天国と、内と外から揺らぐ清」
+ファイル名：s-245-nanjing-walls-yangtze-banners.webp
+使う回：第245回
+見分ける特徴：nanjing-walls-yangtze-banners
+The massive grey city walls of Nanjing by the Yangtze, with plain yellow banners flying on the gate towers. Far downriver, Western steam gunboats leave trails of smoke on the water. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## s-112　特集「十字軍への道」
-ファイル名：s-112-pilgrims-road-east-crosses.webp
-使う回：第112回
-見分ける特徴：pilgrims-road-east-crosses
-Knights on horseback and pilgrims on foot, with red cloth crosses sewn on their cloaks, setting off along a long dusty road from a Romanesque hill town. The road winds east across hills toward the faint domes of a great city on the far horizon. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-252　特集「南北戦争と世界の綿花」
+ファイル名：s-252-idle-mill-cotton-bales.webp
+使う回：第252回
+見分ける特徴：idle-mill-cotton-bales
+A large brick cotton mill in a Lancashire town with cold chimneys and silent looms inside. Through a window, a steamship being loaded with bales of cotton at a sunny Indian port. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
-## s-119　特集「サラディンと十字軍」
-ファイル名：s-119-jerusalem-walls-two-camps.webp
-使う回：第119回
-見分ける特徴：jerusalem-walls-two-camps
-The golden stone walls and domes of Jerusalem at sunset seen from a nearby hill, with a camp of European tents on one side and a camp of Ayyubid tents on the other. Two small groups of envoys on horseback ride toward each other under plain white pennants. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+## s-259　特集「国づくりの10年：イタリア・ドイツ・日本」
+ファイル名：s-259-palace-townhall-castle-dusk.webp
+使う回：第259回
+見分ける特徴：palace-townhall-castle-dusk
+A long river at dusk with three towns along its banks as in a dream: an Italian baroque palace square, a German brick town hall with spires, and a Japanese castle gate with stone walls. Small crowds gather in each square. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
 
