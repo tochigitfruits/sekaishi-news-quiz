@@ -3,7 +3,7 @@
 
 import { studioSvg } from './studio.js';
 
-const APP_VERSION = '0.7.4';
+const APP_VERSION = '0.7.5';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1357,6 +1357,21 @@ async function viewEpisode(no) {
   const card = $id('tvCard'), low = $id('tvLower'), studio = $id('tvStudio'), roll = $id('tvRoll'), im = $id('tvImg');
   // ---- 写真・絵・場面の絵（優先：写真 → 絵 → 場面の絵 → 地図だけ） ----
   const VISK = new Set(['top', 'local', 'japan', 'special', 'bulletin']);
+  // 引きの地図 → 現場へ寄る（2026-12-22 本人の指示）
+  const ZOOMK = new Set(['top', 'local', 'japan', 'special', 'traffic', 'market']);
+  let zoomPending = null, zoomTimer = 0;
+  const wideOf = v => {
+    const cx = (v[0] + v[2]) / 2, cy = (v[1] + v[3]) / 2, w = Math.abs(v[2] - v[0]) || 10, h = Math.abs(v[3] - v[1]) || 6;
+    const W = Math.min(260, Math.max(w * 3.5, 60)), H = Math.min(120, Math.max(h * 3.5, 34));
+    const y0 = Math.max(-58, cy - H / 2), y1 = Math.min(80, y0 + H);
+    return [cx - W / 2, y1 - H, cx + W / 2, y1];
+  };
+  const zoomIn = si => {
+    if (!zoomPending || zoomPending.si !== si || curSeg !== si) return;
+    const t = zoomPending.target; zoomPending = null; clearTimeout(zoomTimer);
+    const sg = ep.segments[si], mm = sg.map;
+    flyTo(t, () => { if (mm && curSeg === si) layer.innerHTML = mapLayers(mm, era, viewBox(fitAspect(curView, aspect()))); });
+  };
   const visualOf = async (s, si) => {
     const cands = [];
     const p = PH[`${no}-${si}`];
@@ -1485,7 +1500,13 @@ async function viewEpisode(no) {
     roll.hidden = s.kind !== 'preview' || !rollItems.length;
     layer.innerHTML = '';
     const draw = () => { if (m) { const vb = viewBox(fitAspect(curView, aspect())); layer.innerHTML = mapLayers(m, era, vb); } };
-    const go2 = () => { if (m && m.view) flyTo(m.view === 'world' ? WORLD : m.view, draw); else draw(); };
+    const go2 = () => {
+      if (!(m && m.view)) { draw(); return; }
+      if (m.view === 'world' || !ZOOMK.has(s.kind) || !Array.isArray(m.view)) { zoomPending = null; flyTo(m.view === 'world' ? WORLD : m.view, draw); return; }
+      // ニュースは、まず引きの地図で場所を示し、そのあと現場へ寄る
+      zoomPending = { si, target: m.view };
+      flyTo(wideOf(m.view), () => { draw(); clearTimeout(zoomTimer); zoomTimer = setTimeout(() => { if (curSeg === si && !im.classList.contains('on')) zoomIn(si); }, 1400); });
+    };
     // 音（再生中だけ鳴らす）。オープニングは曲、ほかは短いジングル
     let lead = 0;
     if (s.kind !== 'opening') sound.bgmStop(1.5);
@@ -1521,7 +1542,7 @@ async function viewEpisode(no) {
     if (L.reporter) {
       if (s.kind !== 'link') studio.classList.remove('on');
       if (!im.classList.contains('on')) visualOf(s, L.si).then(v => { if (v && curSeg === L.si && lines[player.i] === L && !im.classList.contains('on')) showVisual(v); });
-    } else if (L.li >= 2) hideVisual();
+    } else if (L.li >= 2) { const had = im.classList.contains('on'); hideVisual(); if (zoomPending && zoomPending.si === L.si) { clearTimeout(zoomTimer); zoomTimer = setTimeout(() => zoomIn(L.si), had ? 500 : 0); } }
     if (s.kind === 'link') studio.classList.toggle('on', L.li < 1);
     if (s.kind === 'opening') setCard(L.li >= 2 ? segCard : null);
     // 横向きの全画面で出す字幕
