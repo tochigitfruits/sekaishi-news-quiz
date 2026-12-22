@@ -3698,6 +3698,116 @@
    "title": "João I of Kongo",
    "site": "Wikipedia（英語版）",
    "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_I_of_Kongo"
+  },
+  "c13-15-r-whe-kamakura": {
+   "title": "Kamakura Period (Timeline)",
+   "site": "World History Encyclopedia",
+   "url": "https://worldhistory.org/timeline/Kamakura_Period"
+  },
+  "c13-15-r-whe-muromachi": {
+   "title": "Muromachi Period (Timeline)",
+   "site": "World History Encyclopedia",
+   "url": "https://worldhistory.org/timeline/Muromachi_Period"
+  },
+  "c13-15-r-ap-thunderbomb": {
+   "title": "The Heaven-Shaking Thunder Bomb",
+   "site": "Amusing Planet",
+   "url": "https://www.amusingplanet.com/2025/10/the-heaven-shaking-thunder-bomb.html"
+  },
+  "c13-15-r-wp-tenryujibune": {
+   "title": "Tenryūji-bune",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Tenry%C5%ABji-bune"
+  },
+  "c13-15-r-jw-jishazoeiryotosen": {
+   "title": "Jishazoeiryotosen（寺社造営料唐船）",
+   "site": "Japanese Wiki Corpus（日本語版Wikipediaの英訳）",
+   "url": "https://www.japanesewiki.com/history/Jishazoeiryotosen.html"
+  },
+  "c13-15-r-hoi-wangzhen": {
+   "title": "Invention of Wooden Movable Type in China",
+   "site": "HistoryofInformation.com",
+   "url": "https://historyofinformation.com/detail.php?entryid=1642"
+  },
+  "c13-15-r-nwe-vijayanagara": {
+   "title": "Vijayanagara Empire",
+   "site": "New World Encyclopedia",
+   "url": "https://newworldencyclopedia.org/entry/Vijayanagara_Empire"
+  },
+  "c13-15-r-wp-oei": {
+   "title": "Ōei Invasion",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion"
+  },
+  "c13-15-r-wp-kyehae": {
+   "title": "Treaty of Kyehae",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Kyehae"
+  },
+  "c13-15-r-hakusan-ikko": {
+   "title": "Kaga Ikko Ikki Timeline",
+   "site": "白山市（公式サイト）",
+   "url": "https://www.city.hakusan.lg.jp/1018131/ikko/004.html"
+  },
+  "c13-15-r-wp-zeami": {
+   "title": "Zeami Motokiyo",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Zeami_Motokiyo"
+  },
+  "c13-15-r-wp-shocho": {
+   "title": "Shōchō uprising",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dch%C5%8D_uprising"
+  },
+  "c13-15-r-wp-kakitsu": {
+   "title": "Kakitsu incident",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kakitsu_incident"
+  },
+  "c13-15-r-wp-yamashiro": {
+   "title": "Yamashiro ikki",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Yamashiro_ikki"
+  },
+  "c13-15-r-eob-dogen": {
+   "title": "Dogen",
+   "site": "Encyclopedia of Buddhism",
+   "url": "https://encyclopediaofbuddhism.org/wiki/Dogen"
+  },
+  "c13-15-r-whe-mongolscroll": {
+   "title": "The Mongol Scroll, 1293 CE",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/image/10974/the-mongol-scroll-1293-ce/"
+  },
+  "c13-15-r-whe-secrethistory": {
+   "title": "The Secret History of the Mongols",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/The_Secret_History_of_the_Mongols/"
+  },
+  "c13-15-r-nippon-sesshu": {
+   "title": "Great Japanese Artists: Sesshū",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/en/japan-topics/b11601/"
+  },
+  "c13-15-r-wp-emperorgong": {
+   "title": "Emperor Gong of Song",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Gong_of_Song"
+  },
+  "c13-15-r-wp-risshoankokuron": {
+   "title": "Risshō Ankokuron",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Rissh%C5%8D_Ankokuron"
+  },
+  "c13-15-r-wp-miura": {
+   "title": "Miura clan",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Miura_clan"
+  },
+  "c13-15-r-wp-ippen": {
+   "title": "Ippen",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Ippen"
   }
  },
  "episodes": {
@@ -4131,9 +4241,10 @@
       ]
      },
      "sources": [
-      "c13-15-c13a-kb-tokimasa"
+      "c13-15-c13a-kb-tokimasa",
+      "c13-15-r-whe-kamakura"
      ],
-     "note": "執権の在職を1203〜1205年とする辞典がある（ブリタニカ国際大百科事典、旺文社日本史事典）。",
+     "note": "執権の在職を1203〜1205年とする辞典がある（ブリタニカ国際大百科事典、旺文社日本史事典）。確かめ直し（2026-12-22）：World History Encyclopedia の年表も、時政が1203〜1205年に執権（16人の最初）を務め、1203年に実朝が将軍になったとする。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -5258,7 +5369,8 @@
       ]
      },
      "sources": [
-      "kb-jokyu"
+      "kb-jokyu",
+      "c13-15-r-whe-kamakura"
      ],
      "lines": [
       {
@@ -5281,7 +5393,8 @@
        "yomi": "ばくふは きょうとに ろくはらたんだいを おき、ちょうていの うごきに めを ひからせるように なります。",
        "n": 28
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、1221年に後鳥羽上皇が幕府を倒そうとして失敗した（承久の乱）とする。"
     },
     {
      "kind": "quiz",
@@ -5839,9 +5952,10 @@
       ]
      },
      "sources": [
-      "c13-15-c13a-kb-dogen"
+      "c13-15-c13a-kb-dogen",
+      "c13-15-r-eob-dogen"
      ],
-     "note": "帰国を1227年とする辞典が多い（日本国語大辞典、日本大百科全書、世界大百科事典、ブリタニカ国際大百科事典など）。百科事典マイペディアは1228年とする。黄色の印は宋の天童山（寧波の近く）のおおよその位置。",
+     "note": "帰国を1227年とする辞典が多い（日本国語大辞典、日本大百科全書、世界大百科事典、ブリタニカ国際大百科事典など）。百科事典マイペディアは1228年とする。黄色の印は宋の天童山（寧波の近く）のおおよその位置。確かめ直し（2026-12-22）：Encyclopedia of Buddhism も、1223年に宋へ渡り天童山の如浄に学び、1227年か1228年に帰国、坐禅（只管打坐）を重んじ、日本の曹洞宗の始まりとされるとする。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -6271,7 +6385,7 @@
      "voice": "cm",
      "region": "east-asia",
      "yearLabel": "1232年",
-     "status": "確認中",
+     "status": "確認済み",
      "place": {
       "name": "開封",
       "lat": 34.8,
@@ -6298,9 +6412,10 @@
       "body": "鉄の入れ物に火薬を詰めた、音の大きな兵器と伝えられる"
      },
      "sources": [
-      "c13-15-c13a-wp-thunderbomb"
+      "c13-15-c13a-wp-thunderbomb",
+      "c13-15-r-ap-thunderbomb"
      ],
-     "note": "Wikipedia 英語版（『金史』などの記述を紹介）による。2つ目の資料で確かめられなかったため「確認中」とした。世界史の窓の「金の滅亡」には火薬兵器の記述がない。",
+     "note": "Wikipedia 英語版（『金史』などの記述を紹介）による。確かめ直し（2026-12-22）：Amusing Planet も『金史』を引いて、鉄の入れ物に火薬を詰めた兵器で、爆音は百里先まで聞こえたとし、1232年の開封の包囲で金の守備兵が城壁から鎖で下ろして使ったとする。2資料で一致したため「確認済み」にした。文は伝承の形のまま残した。",
      "imagePrompt": "A round iron vessel with a short fuse resting on a wooden crate beside a medieval Chinese city wall at dusk, smoke drifting, no people, no readable text, 16:9.",
      "lines": [
       {
@@ -6411,7 +6526,8 @@
       ]
      },
      "sources": [
-      "kb-goseibai"
+      "kb-goseibai",
+      "c13-15-r-whe-kamakura"
      ],
      "lines": [
       {
@@ -6429,7 +6545,8 @@
        "yomi": "ぶしどうしの あらそいを さばく ときの、よりどころと なる きまりです。",
        "n": 28
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、1232年に新しい法典（御成敗式目）が定められたとする。"
     },
     {
      "kind": "quiz",
@@ -6809,9 +6926,10 @@
       "body": "祖先の言い伝えからチンギス=ハンの生涯、オゴデイの時代までをつづる"
      },
      "sources": [
-      "c13-15-c13a-kb-secret"
+      "c13-15-c13a-kb-secret",
+      "c13-15-r-whe-secrethistory"
      ],
-     "note": "成立を1240年ごろとする辞典が多いが、1252年・1264年説（日本大百科全書）、1324年説（山川 世界史小辞典）などがある。のちに明の初めに漢字で音を写した本が作られ、『元朝秘史』の名で伝わる。番組の年代（1235年ごろ）にはまだできていない可能性があるため「お楽しみに」とした。",
+     "note": "成立を1240年ごろとする辞典が多いが、1252年・1264年説（日本大百科全書）、1324年説（山川 世界史小辞典）などがある。のちに明の初めに漢字で音を写した本が作られ、『元朝秘史』の名で伝わる。番組の年代（1235年ごろ）にはまだできていない可能性があるため「お楽しみに」とした。確かめ直し（2026-12-22）：World History Encyclopedia は、成立を1228〜1240年の間とみて、1252年・1264年説は可能性が低いとし、書き手は分からないとする。内容は祖先の伝説、チンギス=ハンの生涯、1240年ごろまでのオゴデイの治世。",
      "imagePrompt": "An open old handwritten book on a low wooden table inside a felt yurt, warm lamplight, a horse-head fiddle leaning nearby, steppe visible through the doorway, no readable text, no people's faces, 16:9.",
      "lines": [
       {
@@ -8414,9 +8532,10 @@
       ]
      },
      "sources": [
-      "c13-15-c13a-kb-hoji"
+      "c13-15-c13a-kb-hoji",
+      "c13-15-r-wp-miura"
      ],
-     "note": "多くの辞典が、この戦いで北条氏の独裁（得宗専制）の体制が確立したとする。",
+     "note": "多くの辞典が、この戦いで北条氏の独裁（得宗専制）の体制が確立したとする。確かめ直し（2026-12-22）：Wikipedia 英語版（Miura clan）も、三浦氏が1247年に北条時頼によって滅ぼされたとする（安達景盛の名は書いていない）。",
      "lines": [
       {
        "text": "そのころ日本では。こちらは少し先の話題です。",
@@ -10016,9 +10135,10 @@
       ]
      },
      "sources": [
-      "c13-15-c13b-kb-rissho"
+      "c13-15-c13b-kb-rissho",
+      "c13-15-r-wp-risshoankokuron"
      ],
-     "note": "差し出した相手を、世界大百科事典・日本大百科全書・山川日本史小辞典は「前執権の北条時頼」、デジタル大辞泉は「執権北条時頼」と書く。伊豆への流罪は1261年（世界大百科事典）。",
+     "note": "差し出した相手を、世界大百科事典・日本大百科全書・山川日本史小辞典は「前執権の北条時頼」、デジタル大辞泉は「執権北条時頼」と書く。伊豆への流罪は1261年（世界大百科事典）。確かめ直し（2026-12-22）：Wikipedia 英語版も、1260年に北条時頼に差し出され、法華経を重んじず浄土の教えを信じることを災いのもととし、外国からの侵略を予言したとする（時頼を「執権」と書き、伊豆への流罪にはふれない）。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -11418,7 +11538,8 @@
      },
      "sources": [
       "kb-genko",
-      "nat-arch-genko"
+      "nat-arch-genko",
+      "c13-15-r-whe-kamakura"
      ],
      "lines": [
       {
@@ -11441,7 +11562,8 @@
        "yomi": "どちらの ときも、げんの ぐんは ひきあげていきました。",
        "n": 28
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、1274年と1281年の2度の遠征が失敗したとする。"
     },
     {
      "kind": "quiz",
@@ -11724,7 +11846,8 @@
      "sources": [
       "wm-kublai",
       "wp-en-yuan",
-      "whe-kublai"
+      "whe-kublai",
+      "c13-15-r-wp-emperorgong"
      ],
      "lines": [
       {
@@ -11733,8 +11856,8 @@
        "n": 12
       },
       {
-       "text": "1276年、南宋の都、臨安が、元の軍に攻め落とされました。",
-       "yomi": "せんにひゃくななじゅうろくねん、なんそうの みやこ、りんあんが、げんの ぐんに せめおとされました。",
+       "text": "1276年、南宋の都、臨安が、元の軍の手に落ちました。",
+       "yomi": "せんにひゃくななじゅうろくねん、なんそうの みやこ、りんあんが、げんの ぐんの てに おちました。",
        "n": 13
       },
       {
@@ -11747,7 +11870,8 @@
        "yomi": "こうして げんは、ちゅうごくの ぜんたいを おさめる ことに なります。",
        "n": 15
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：元は「元の軍に攻め落とされました」。Wikipedia 英語版（Emperor Gong of Song）は、元の軍が1276年1月に都の外に迫ると宋の朝廷は和平を求め、太皇太后の謝氏が幼い皇帝を連れて元の陣に降ったとし、町は攻め荒らされなかったとする。攻め落とされたとは言えないため「元の軍の手に落ちました」に改めた。"
     },
     {
      "kind": "local",
@@ -11949,9 +12073,10 @@
      },
      "sources": [
       "c13-15-c13b-kb-ippen",
-      "c13-15-c13b-kb-fusan"
+      "c13-15-c13b-kb-fusan",
+      "c13-15-r-wp-ippen"
      ],
-     "note": "1274年とするのはブリタニカ国際大百科事典、山川日本史小辞典（「74年」）、日本大百科全書（36歳のとき）。お告げの言葉は、ブリタニカ国際大百科事典の引く形を言いかえた。",
+     "note": "1274年とするのはブリタニカ国際大百科事典、山川日本史小辞典（「74年」）、日本大百科全書（36歳のとき）。お告げの言葉は、ブリタニカ国際大百科事典の引く形を言いかえた。確かめ直し（2026-12-22）：Wikipedia 英語版も、1274年の四天王寺・高野山ののち熊野本宮で権現のお告げを受け、信じる人にも信じない人にも「南無阿弥陀仏」の札を配るよう告げられ、各地をめぐったとする。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -12813,9 +12938,10 @@
       "body": "文永・弘安の戦いでの自分の活躍と、鎌倉へ訴え出た様子を2巻に描く"
      },
      "sources": [
-      "c13-15-c13b-kb-mokoshurai"
+      "c13-15-c13b-kb-mokoshurai",
+      "c13-15-r-whe-mongolscroll"
      ],
-     "note": "1293年（永仁元年）の日付の奥書があり、このころの作とされる。世界大百科事典などは、奥書は後から書かれたものと注記する。番組表のもう一つのCMの題材（ドゥッチョ『ルチェッライの聖母』）は、長さを考えて使わなかった。",
+     "note": "1293年（永仁元年）の日付の奥書があり、このころの作とされる。世界大百科事典などは、奥書は後から書かれたものと注記する。番組表のもう一つのCMの題材（ドゥッチョ『ルチェッライの聖母』）は、長さを考えて使わなかった。確かめ直し（2026-12-22）：World History Encyclopedia の図版解説も、竹崎季長が文永・弘安の戦いでの自分の役割を示すため、1293年に描かせたとする。",
      "imagePrompt": "An unrolled Japanese handscroll painting on a low wooden table showing mounted samurai and ships in muted ink and colors, viewed at an angle so no faces are distinct, no readable text, soft lighting, 16:9.",
      "lines": [
       {
@@ -13223,9 +13349,10 @@
      "sources": [
       "c13-15-c14-kb-wangzhen",
       "c13-15-c14-wp-wangzhen",
-      "c13-15-c14-aks-mokkatsuji"
+      "c13-15-c14-aks-mokkatsuji",
+      "c13-15-r-hoi-wangzhen"
      ],
-     "note": "1313年の刊行はコトバンク（ブリタニカ国際大百科事典、世界大百科事典）と Wikipedia 英語版。木活字の作り方を巻末に付けたことと、1298年に地誌を刷ったことは、韓国民族文化大百科事典と Wikipedia 英語版による。作った活字の数は資料で食い違うため言わなかった。",
+     "note": "1313年の刊行はコトバンク（ブリタニカ国際大百科事典、世界大百科事典）と Wikipedia 英語版。木活字の作り方を巻末に付けたことと、1298年に地誌を刷ったことは、韓国民族文化大百科事典と Wikipedia 英語版による。作った活字の数は資料で食い違うため言わなかった。確かめ直し（2026-12-22）：HistoryofInformation.com も、『農書』の刊行を1313年とし、1298年に木活字で旌徳県の地誌を刷ったとする。",
      "lines": [
       {
        "text": "一方そのころ、元の中国からです。",
@@ -13534,9 +13661,10 @@
       ]
      },
      "sources": [
-      "c13-15-c14-kb-kenchojibune"
+      "c13-15-c14-kb-kenchojibune",
+      "c13-15-r-jw-jishazoeiryotosen"
      ],
-     "note": "建長寺は1315年などの火災で荒れていた。船は1326年に博多へ戻った（コトバンクの各辞典）。",
+     "note": "建長寺は1315年などの火災で荒れていた。船は1326年に博多へ戻った（コトバンクの各辞典）。確かめ直し（2026-12-22）：Japanese Wiki Corpus（日本語版 Wikipedia の英訳）は、建長寺の修理の費用を得るための船で、1324年の予定が正中の変で遅れ、1326年10月に帰国したとする。出航した港はコトバンクの辞典にも Japanese Wiki Corpus にも書かれていないため、「博多から」を削った（帰った港の博多はコトバンクによる）。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -13544,8 +13672,8 @@
        "n": 29
       },
       {
-       "text": "1325年、鎌倉幕府が認めた船が、博多から元へ向けて出航しました。建長寺船です。",
-       "yomi": "せんさんびゃくにじゅうごねん、かまくらばくふが みとめた ふねが、はかたから げんへ むけて しゅっこうしました。けんちょうじぶねです。",
+       "text": "1325年、鎌倉幕府が認めた船が、元へ向けて送り出されました。建長寺船です。",
+       "yomi": "せんさんびゃくにじゅうごねん、かまくらばくふが みとめた ふねが、げんへ むけて おくりだされました。けんちょうじぶねです。",
        "n": 30
       },
       {
@@ -14118,9 +14246,10 @@
       ]
      },
      "sources": [
-      "c13-15-c14-kb-genkounoran"
+      "c13-15-c14-kb-genkounoran",
+      "c13-15-r-whe-kamakura"
      ],
-     "note": "北条高時らが鎌倉の東勝寺で自害したのは1333年5月22日（コトバンクの山川 日本史小辞典）。",
+     "note": "北条高時らが鎌倉の東勝寺で自害したのは1333年5月22日（コトバンクの山川 日本史小辞典）。確かめ直し（2026-12-22）：World History Encyclopedia の年表も、1333年に新田義貞が鎌倉を攻め落としたとする。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -14697,9 +14826,10 @@
       ]
      },
      "sources": [
-      "c13-15-c14-kb-vijayanagar"
+      "c13-15-c14-kb-vijayanagar",
+      "c13-15-r-nwe-vijayanagara"
      ],
-     "note": "都ヴィジャヤナガルの遺跡は、今のハンピの近くにある。王国は1649年まで続いたとする辞典が多い（コトバンクの各辞典）。",
+     "note": "都ヴィジャヤナガルの遺跡は、今のハンピの近くにある。王国は1649年まで続いたとする辞典が多い（コトバンクの各辞典）。確かめ直し（2026-12-22）：New World Encyclopedia も、1336年にハリハラとブッカの兄弟が開き、都がトゥンガバドラー川の岸に置かれ、デカンのスルタン諸国に対抗したとする（終わりの年は1646年とする）。",
      "lines": [
       {
        "text": "トップニュースです。",
@@ -15006,7 +15136,8 @@
       ]
      },
      "sources": [
-      "c14-l"
+      "c14-l",
+      "c13-15-r-whe-muromachi"
      ],
      "lines": [
       {
@@ -15029,7 +15160,8 @@
        "yomi": "きょうとの ほくちょうと よしのの なんちょうが あらそう、なんぼくちょうの じだいの はじまりです。",
        "n": 29
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、1336年に足利尊氏が京都を押さえ、1337〜1392年に二つの朝廷が並び立ったとする。"
     },
     {
      "kind": "quiz",
@@ -15539,9 +15671,11 @@
       ]
      },
      "sources": [
-      "c13-15-c14-kb-tenryujibune"
+      "c13-15-c14-kb-tenryujibune",
+      "c13-15-r-wp-tenryujibune",
+      "c13-15-r-jw-jishazoeiryotosen"
      ],
-     "note": "派遣を決めたのは1341年、出航は1342年とする辞典が多い（コトバンクの各辞典）。派遣を命じたのを足利尊氏とする辞典と、足利直義とする辞典がある。",
+     "note": "派遣を決めたのは1341年、出航は1342年とする辞典が多い（コトバンクの各辞典）。派遣を命じたのを足利尊氏とする辞典と、足利直義とする辞典がある。確かめ直し（2026-12-22）：元は「足利直義が派遣を許しました」と言い切っていたが、コトバンクの辞典で尊氏とするものと直義とするものに分かれ、Wikipedia 英語版は「室町幕府が認めた」とだけ書く。Japanese Wiki Corpus（日本語版 Wikipedia の英訳）は、夢窓疎石の助言を受けて直義が派遣を提案し、1342年9月に元へ渡ったとするため、「直義らが派遣を決めました」に弱めた。博多の商人（至本）と5000貫文の約束は2資料で一致。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -15554,8 +15688,8 @@
        "n": 27
       },
       {
-       "text": "京都に天龍寺を建てる費用を得るためで、禅僧の夢窓疎石らが勧め、足利直義が派遣を許しました。",
-       "yomi": "きょうとに てんりゅうじを たてる ひようを える ためで、ぜんそうの むそう そせきらが すすめ、あしかが ただよしが はけんを ゆるしました。",
+       "text": "京都に天龍寺を建てる費用を得るためで、禅僧の夢窓疎石の勧めを受け、幕府の足利直義らが派遣を決めました。",
+       "yomi": "きょうとに てんりゅうじを たてる ひようを える ためで、ぜんそうの むそう そせきの すすめを うけ、ばくふの あしかが ただよしらが はけんを きめました。",
        "n": 28
       },
       {
@@ -16586,9 +16720,10 @@
       ]
      },
      "sources": [
-      "c13-15-c14-kb-kanami"
+      "c13-15-c14-kb-kanami",
+      "c13-15-r-wp-zeami"
      ],
-     "note": "今熊野での演能の年を、日本大百科全書・旺文社日本史事典などは1374年、世界大百科事典・山川 日本史小辞典は1375年（またはその前年）とする（コトバンク）。世阿弥が12歳だったことは、世界大百科事典と日本大百科全書による。",
+     "note": "今熊野での演能の年を、日本大百科全書・旺文社日本史事典などは1374年、世界大百科事典・山川 日本史小辞典は1375年（またはその前年）とする（コトバンク）。世阿弥が12歳だったことは、世界大百科事典と日本大百科全書による。確かめ直し（2026-12-22）：Wikipedia 英語版は、世阿弥が1374年に後援を受けるようになり、義満が世阿弥を気に入ったとする（1374年説と合う）。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -17217,7 +17352,8 @@
       ]
      },
      "sources": [
-      "c14-l"
+      "c14-l",
+      "c13-15-r-whe-muromachi"
      ],
      "lines": [
       {
@@ -17235,7 +17371,8 @@
        "yomi": "よしのの なんちょうの ごかめやまてんのうが きょうとに もどり、やく ろくじゅうねん つづいた なんぼくちょうの あらそいが おわりました。",
        "n": 30
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、二つの朝廷が並び立ったのを1392年までとする。"
     },
     {
      "kind": "quiz",
@@ -19351,9 +19488,10 @@
        }
       ]
      },
-     "note": "兵船227隻、兵1万7000人あまり（1万7285人とする辞典もある）。退いたのは10日あまりのちとする辞典が多い。",
+     "note": "兵船227隻、兵1万7000人あまり（1万7285人とする辞典もある）。退いたのは10日あまりのちとする辞典が多い。確かめ直し（2026-12-22）：Wikipedia 英語版も、1419年に李従茂の率いる227隻・1万7285人が対馬に向かい、6月20日から7月3日まで戦って引き揚げたとし、倭寇の根拠地をたたくのがねらいだったとする。",
      "sources": [
-      "c13-15-c15a-kb-oei"
+      "c13-15-c15a-kb-oei",
+      "c13-15-r-wp-oei"
      ],
      "lines": [
       {
@@ -19884,9 +20022,10 @@
        }
       ]
      },
-     "note": "近江で8月に始まり、京都・奈良など畿内に広がった（コトバンクの各辞典）。引用は興福寺の尋尊がまとめた『大乗院日記目録』の言葉を、やさしく言い直したもの。",
+     "note": "近江で8月に始まり、京都・奈良など畿内に広がった（コトバンクの各辞典）。引用は興福寺の尋尊がまとめた『大乗院日記目録』の言葉を、やさしく言い直したもの。確かめ直し（2026-12-22）：Wikipedia 英語版も、1428年に近江の大津・坂本の馬借が徳政を求めて立ち上がり、京都・奈良に広がって酒屋や金貸しを襲ったとし、尋尊の「日本開白以来、土民蜂起これ初めなり」の言葉を引く。",
      "sources": [
-      "c13-15-c15a-kb-shocho"
+      "c13-15-c15a-kb-shocho",
+      "c13-15-r-wp-shocho"
      ],
      "lines": [
       {
@@ -20948,9 +21087,11 @@
        }
       ]
      },
-     "note": "コトバンクの辞典はどれも「嘉吉の乱」の名で載せる。日付は6月24日とする辞典と6月14日とする辞典がある。満祐の動機は辞典で書き方が分かれ、将軍の守護への圧迫と所領を失う不安を挙げるものが多い。地図の黄色は赤松氏の本拠、播磨のおおよその位置。",
+     "note": "コトバンクの辞典はどれも「嘉吉の乱」の名で載せる。日付は6月24日とする辞典と6月14日とする辞典がある。満祐の動機は辞典で書き方が分かれ、将軍の守護への圧迫と所領を失う不安を挙げるものが多い。地図の黄色は赤松氏の本拠、播磨のおおよその位置。確かめ直し（2026-12-22）：Wikipedia 英語版は1441年6〜9月の乱で義教と満祐がともに死んだとし、World History Encyclopedia の年表も義教の将軍在職を1441年までとする。",
      "sources": [
-      "c13-15-c15a-kb-kakitsu"
+      "c13-15-c15a-kb-kakitsu",
+      "c13-15-r-wp-kakitsu",
+      "c13-15-r-whe-muromachi"
      ],
      "lines": [
       {
@@ -21509,9 +21650,10 @@
        }
       ]
      },
-     "note": "宗氏の当主は宗貞盛。朝鮮から宗氏へ贈る米と豆は合わせて200石までとされた。「条約」は後世の呼び名で、近代の国どうしの条約とは性格が違うとする辞典もある。",
+     "note": "宗氏の当主は宗貞盛。朝鮮から宗氏へ贈る米と豆は合わせて200石までとされた。「条約」は後世の呼び名で、近代の国どうしの条約とは性格が違うとする辞典もある。確かめ直し（2026-12-22）：Wikipedia 英語版も、1443年に宗貞盛と朝鮮の世宗のあいだで結ばれ、宗氏は年に50隻分の交易を認められたとする。",
      "sources": [
-      "c13-15-c15a-kb-kakitsu-joyaku"
+      "c13-15-c15a-kb-kakitsu-joyaku",
+      "c13-15-r-wp-kyehae"
      ],
      "lines": [
       {
@@ -23473,10 +23615,11 @@
       }
      ],
      "sources": [
-      "c13-15-c15b-kb-sesshu"
+      "c13-15-c15b-kb-sesshu",
+      "c13-15-r-nippon-sesshu"
      ],
      "imagePrompt": "Misty ink-wash style landscape of steep rocky mountains, a winding river and a small wooden boat, painted in monochrome sumi ink on pale paper, no seals, no text, no people visible, 16:9.",
-     "note": "1467年（応仁元年）に遣明船で入明、1469年（文明元年）に寧波を経て帰国（日本大百科全書、改訂新版 世界大百科事典、ブリタニカ国際大百科事典 小項目事典など）。北京の礼部院中堂に壁画を描いた（同じ3辞典）。"
+     "note": "1467年（応仁元年）に遣明船で入明、1469年（文明元年）に寧波を経て帰国（日本大百科全書、改訂新版 世界大百科事典、ブリタニカ国際大百科事典 小項目事典など）。北京の礼部院中堂に壁画を描いた（同じ3辞典）。確かめ直し（2026-12-22）：nippon.com も、雪舟が大内氏の使節とともに明に渡り、1469年に帰国したとする。"
     },
     {
      "kind": "link",
@@ -23580,8 +23723,10 @@
      ],
      "sources": [
       "c15b-kb-onin",
-      "c15b-mlit-onin"
-     ]
+      "c15b-mlit-onin",
+      "c13-15-r-whe-muromachi"
+     ],
+     "note": "確かめ直し（2026-12-22）：World History Encyclopedia の年表も、応仁の乱を1467〜1477年とする。"
     },
     {
      "kind": "quiz",
@@ -24098,9 +24243,10 @@
       }
      ],
      "sources": [
-      "c13-15-c15b-kb-yoshizaki"
+      "c13-15-c15b-kb-yoshizaki",
+      "c13-15-r-hakusan-ikko"
      ],
-     "note": "1474年に火事で本坊などを焼失し、翌年には襲撃を受けて堂宇を失った（日本大百科全書）。1475年に蓮如が吉崎を去ったことは世界大百科事典（旧版）だけなので台本では言わなかった。"
+     "note": "1474年に火事で本坊などを焼失し、翌年には襲撃を受けて堂宇を失った（日本大百科全書）。1475年に蓮如が吉崎を去ったことは世界大百科事典（旧版）だけなので台本では言わなかった。確かめ直し（2026-12-22）：白山市の年表も、1471年7月に蓮如が吉崎に移って坊舎を建てたとし、1475年8月に蓮如が吉崎を去ったとする。"
     },
     {
      "kind": "quiz",
@@ -24634,9 +24780,10 @@
       }
      ],
      "sources": [
-      "c13-15-c15b-kb-yamashiro"
+      "c13-15-c15b-kb-yamashiro",
+      "c13-15-r-wp-yamashiro"
      ],
-     "note": "翌1486年には宇治の平等院で集会を開き、国の決まり（掟法）を定めた（改訂新版 世界大百科事典、日本大百科全書）。1493年に終わった。"
+     "note": "翌1486年には宇治の平等院で集会を開き、国の決まり（掟法）を定めた（改訂新版 世界大百科事典、日本大百科全書）。1493年に終わった。確かめ直し（2026-12-22）：Wikipedia 英語版も、1485年に南山城の武士と農民が両畠山軍の退去を求めて退かせ、1486年に平等院で掟を定め、1493年まで約8年治めたとする。"
     },
     {
      "kind": "quiz",
@@ -25181,9 +25328,10 @@
       }
      ],
      "sources": [
-      "c13-15-c15b-kb-kaga"
+      "c13-15-c15b-kb-kaga",
+      "c13-15-r-hakusan-ikko"
      ],
-     "note": "一揆による支配は、1580年に織田信長の軍によって終わる（日本大百科全書、改訂新版 世界大百科事典）。"
+     "note": "一揆による支配は、1580年に織田信長の軍によって終わる（日本大百科全書、改訂新版 世界大百科事典）。確かめ直し（2026-12-22）：白山市の年表も、1488年に富樫政親が死に「百姓の持ちたる国」が始まったとする（終わりは1582年の鳥越城とする）。"
     },
     {
      "kind": "quiz",
@@ -26269,9 +26417,10 @@
      ],
      "sources": [
       "c13-15-c15b-kb-yoshitane",
-      "c13-15-c15b-weblio-yoshizumi"
+      "c13-15-c15b-weblio-yoshizumi",
+      "c13-15-r-whe-muromachi"
      ],
-     "note": "義稙は当時、義材と名のっていた。のちの義澄は、このとき清晃（還俗して義遐・義高）と名のり、正式に将軍に任じられるのは少しのち（Wikipedia 日本語版の写し（Weblio））。政元が義澄を擁立したことはブリタニカ国際大百科事典 小項目事典にもある。義稙は1508年に将軍に返り咲く（コトバンクの各辞典）。"
+     "note": "義稙は当時、義材と名のっていた。のちの義澄は、このとき清晃（還俗して義遐・義高）と名のり、正式に将軍に任じられるのは少しのち（Wikipedia 日本語版の写し（Weblio））。政元が義澄を擁立したことはブリタニカ国際大百科事典 小項目事典にもある。義稙は1508年に将軍に返り咲く（コトバンクの各辞典）。確かめ直し（2026-12-22）：World History Encyclopedia の年表も、義稙の最初の将軍在職を1490〜1493年、義澄を1494年からとする。"
     },
     {
      "kind": "quiz",

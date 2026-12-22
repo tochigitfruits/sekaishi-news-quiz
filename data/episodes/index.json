@@ -1475,7 +1475,7 @@
    "dateLabel": "西暦1234年ごろの世界",
    "title": "金が滅ぶ",
    "ready": true,
-   "status": "確認中",
+   "status": "確認済み",
    "lines": 34
   },
   {
@@ -1913,10 +1913,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1501年ごろの世界",
-   "title": "サファヴィー朝成立、シーア派を国の宗教に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "イランにサファヴィー朝",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 172,
@@ -1924,10 +1924,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1511年ごろの世界",
-   "title": "ポルトガル、ゴアとマラッカを占領",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ポルトガルがマラッカ占領",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 173,
@@ -1935,10 +1935,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1517年ごろの世界",
-   "title": "オスマン帝国、マムルーク朝を滅ぼす",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マムルーク朝が滅ぶ",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 174,
@@ -1946,10 +1946,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1521年ごろの世界",
-   "title": "ルター、ヴォルムス帝国議会で自説を曲げず",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ルター、自説を曲げず",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 175,
@@ -1958,9 +1958,9 @@
    "stage": "c16a",
    "dateLabel": "西暦1521年ごろの世界",
    "title": "銀が結ぶ世界　ポトシと石見",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 23
   },
   {
    "no": 176,
@@ -1968,10 +1968,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1526年ごろの世界",
-   "title": "バーブル、ムガル帝国を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "バーブルがムガル帝国を開く",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 177,
@@ -1979,10 +1979,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1529年ごろの世界",
-   "title": "オスマン帝国、ウィーンを包囲",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オスマン軍がウィーン包囲",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 178,
@@ -1990,10 +1990,10 @@
    "era": "c16-18",
    "stage": "c16a",
    "dateLabel": "西暦1533年ごろの世界",
-   "title": "ピサロ、インカ帝国を征服",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ピサロがインカ帝国を征服",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 37
   },
   {
    "no": 179,
@@ -2002,9 +2002,9 @@
    "stage": "c16a",
    "dateLabel": "西暦1545年ごろの世界",
    "title": "ポトシ銀山が見つかる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 180,
@@ -2012,10 +2012,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1555年ごろの世界",
-   "title": "アウクスブルクの和議が結ばれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アウクスブルクの和議",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 181,
@@ -2023,10 +2023,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1567年ごろの世界",
-   "title": "明、海禁をゆるめ民間の海外交易を許す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "明、海禁をゆるめる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 39
   },
   {
    "no": 182,
@@ -2035,9 +2035,9 @@
    "stage": "c16b",
    "dateLabel": "西暦1567年ごろの世界",
    "title": "太平洋を渡った銀",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 21
   },
   {
    "no": 183,
@@ -2045,10 +2045,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1571年ごろの世界",
-   "title": "レパントの海戦、オスマン海軍が敗れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "レパントの海戦",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 184,
@@ -2056,10 +2056,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1574年ごろの世界",
-   "title": "ポトシ銀山、水銀アマルガム法で増産",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ポトシ銀山で増産",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 185,
@@ -2067,10 +2067,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1580年ごろの世界",
-   "title": "スペイン王、ポルトガル王を兼ねる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "スペイン王、ポルトガル王に",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 186,
@@ -2078,10 +2078,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1581年ごろの世界",
-   "title": "ネーデルラント北部7州が独立を宣言",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ネーデルラント独立宣言",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 187,
@@ -2089,10 +2089,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1588年ごろの世界",
-   "title": "スペインの無敵艦隊、イギリスに敗れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "無敵艦隊が敗れる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 188,
@@ -2100,10 +2100,10 @@
    "era": "c16-18",
    "stage": "c16b",
    "dateLabel": "西暦1598年ごろの世界",
-   "title": "ナントの王令、ユグノー戦争が終わる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ナントの王令",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 189,
@@ -2112,9 +2112,9 @@
    "stage": "c16b",
    "dateLabel": "西暦1598年ごろの世界",
    "title": "宗教と国家、16世紀の選択",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 20
   },
   {
    "no": 190,
@@ -2122,10 +2122,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1602年ごろの世界",
-   "title": "オランダ東インド会社が設立される",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オランダ東インド会社",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 40
   },
   {
    "no": 191,
@@ -2133,10 +2133,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1609年ごろの世界",
-   "title": "ガリレイ、望遠鏡で天体を観測",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ガリレイ、天体を観測",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 192,
@@ -2144,10 +2144,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1619年ごろの世界",
-   "title": "オランダ、ジャワ島にバタヴィアを築く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "バタヴィア建設",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 193,
@@ -2155,10 +2155,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1620年ごろの世界",
-   "title": "白山の戦い、ベーメンの反乱軍が敗れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "白山の戦い",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 194,
@@ -2166,10 +2166,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1628年ごろの世界",
-   "title": "陝西で飢饉、農民の反乱が広がる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "陝西で農民反乱",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 195,
@@ -2177,10 +2177,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1636年ごろの世界",
-   "title": "ホンタイジ、国号を清と改める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "後金、国号を清に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 196,
@@ -2189,9 +2189,9 @@
    "stage": "c17a",
    "dateLabel": "西暦1636年ごろの世界",
    "title": "明から清へ、王朝交代",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 21
   },
   {
    "no": 197,
@@ -2199,10 +2199,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1642年ごろの世界",
-   "title": "イギリスで国王と議会の内戦が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "イギリスで内戦",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 198,
@@ -2210,10 +2210,10 @@
    "era": "c16-18",
    "stage": "c17a",
    "dateLabel": "西暦1645年ごろの世界",
-   "title": "清、漢人の男性に辮髪を命じる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "清、辮髪を命じる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 199,
@@ -2221,10 +2221,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1651年ごろの世界",
-   "title": "イギリス、航海法を定める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "イギリス、航海法",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 200,
@@ -2232,10 +2232,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1661年ごろの世界",
-   "title": "ルイ14世、自ら政治を始める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ルイ14世が親政",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 201,
@@ -2243,10 +2243,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1665年ごろの世界",
-   "title": "ロンドンでペストが大流行",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロンドンでペスト",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 202,
@@ -2254,10 +2254,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1683年ごろの世界",
-   "title": "オスマン帝国、再びウィーンを包囲",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "再びウィーン包囲",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 33
   },
   {
    "no": 203,
@@ -2266,9 +2266,9 @@
    "stage": "c17b",
    "dateLabel": "西暦1683年ごろの世界",
    "title": "海の覇者、オランダからイギリスへ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 22
   },
   {
    "no": 204,
@@ -2276,10 +2276,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1684年ごろの世界",
-   "title": "清、海禁を解いて海外交易を認める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "清、海禁を解く",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 205,
@@ -2287,10 +2287,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1689年ごろの世界",
-   "title": "清とロシア、ネルチンスク条約を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ネルチンスク条約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 206,
@@ -2298,10 +2298,10 @@
    "era": "c16-18",
    "stage": "c17b",
    "dateLabel": "西暦1689年ごろの世界",
-   "title": "北アメリカでウィリアム王戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "北米で英仏が戦う",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 207,
@@ -2309,10 +2309,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1701年ごろの世界",
-   "title": "スペイン継承戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "スペイン継承戦争",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 208,
@@ -2321,9 +2321,9 @@
    "stage": "c18a",
    "dateLabel": "西暦1701年ごろの世界",
    "title": "プロイセン王国が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 209,
@@ -2331,10 +2331,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1703年ごろの世界",
-   "title": "ピョートル1世、ペテルブルクを建設",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ペテルブルク建設",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 210,
@@ -2343,9 +2343,9 @@
    "stage": "c18a",
    "dateLabel": "西暦1703年ごろの世界",
    "title": "王位をめぐる戦争と大国の顔ぶれ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 211,
@@ -2353,10 +2353,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1713年ごろの世界",
-   "title": "ユトレヒト条約、スペイン継承戦争が終わる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ユトレヒト条約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 212,
@@ -2364,10 +2364,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1727年ごろの世界",
-   "title": "清とロシアがキャフタ条約",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "キャフタ条約",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 38
   },
   {
    "no": 213,
@@ -2375,10 +2375,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1735年ごろの世界",
-   "title": "リンネ、『自然の体系』で生物を分類",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "リンネの分類学",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 214,
@@ -2386,10 +2386,10 @@
    "era": "c16-18",
    "stage": "c18a",
    "dateLabel": "西暦1747年ごろの世界",
-   "title": "ナーディル死後、アフガンに新王朝",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アフガンに新王朝",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 215,
@@ -2397,10 +2397,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1752年ごろの世界",
-   "title": "フランクリン、凧の実験で雷は電気と示す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "雷は電気だった",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 216,
@@ -2409,9 +2409,9 @@
    "stage": "c18b",
    "dateLabel": "西暦1756年ごろの世界",
    "title": "七年戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 217,
@@ -2420,9 +2420,9 @@
    "stage": "c18b",
    "dateLabel": "西暦1756年ごろの世界",
    "title": "七年戦争は世界戦争",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 21
   },
   {
    "no": 218,
@@ -2430,10 +2430,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1761年ごろの世界",
-   "title": "第3次パーニーパットの戦い、マラーター大敗",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "マラーター、大敗",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 219,
@@ -2441,10 +2441,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1765年ごろの世界",
-   "title": "東インド会社、ベンガルの徴税権を得る",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "会社がベンガル徴税権",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 220,
@@ -2452,10 +2452,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1770年ごろの世界",
-   "title": "ベンガルで大飢饉",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ベンガル大飢饉",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 221,
@@ -2464,9 +2464,9 @@
    "stage": "c18b",
    "dateLabel": "西暦1776年ごろの世界",
    "title": "13植民地が独立宣言",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 222,
@@ -2474,10 +2474,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1782年ごろの世界",
-   "title": "ラーマ1世、バンコクに新王朝",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "バンコクに新王朝",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 223,
@@ -2485,10 +2485,10 @@
    "era": "c16-18",
    "stage": "c18b",
    "dateLabel": "西暦1787年ごろの世界",
-   "title": "合衆国憲法が制定される",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "合衆国憲法が制定",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 224,
@@ -2497,9 +2497,9 @@
    "stage": "c18b",
    "dateLabel": "西暦1787年ごろの世界",
    "title": "啓蒙思想とアメリカの独立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 20
   },
   {
    "no": 225,
@@ -2507,10 +2507,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1789年ごろの世界",
-   "title": "パリの民衆、バスティーユ牢獄を襲う",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "バスティーユ襲撃",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 226,
@@ -2518,10 +2518,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1796年ごろの世界",
-   "title": "清で白蓮教徒の乱が起こる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "白蓮教徒の乱",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 227,
@@ -2529,10 +2529,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1799年ごろの世界",
-   "title": "エジプトでロゼッタ=ストーンが見つかる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロゼッタ=ストーン発見",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 228,
@@ -2540,10 +2540,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1803年ごろの世界",
-   "title": "合衆国、フランスからルイジアナを買収",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ルイジアナを買収",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 229,
@@ -2551,10 +2551,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1804年ごろの世界",
-   "title": "ハイチがフランスから独立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ハイチが独立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 230,
@@ -2562,10 +2562,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1805年ごろの世界",
-   "title": "ムハンマド=アリー、エジプト総督に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ムハンマド=アリー総督に",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 231,
@@ -2574,9 +2574,9 @@
    "stage": "c18c",
    "dateLabel": "西暦1805年ごろの世界",
    "title": "フランス革命の波、大西洋をこえて",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 23
   },
   {
    "no": 232,
@@ -2584,10 +2584,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1810年ごろの世界",
-   "title": "メキシコでイダルゴが独立を呼びかける",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "メキシコ独立の叫び",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 233,
@@ -2595,10 +2595,10 @@
    "era": "c16-18",
    "stage": "c18c",
    "dateLabel": "西暦1814年ごろの世界",
-   "title": "ウィーン会議が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウィーン会議",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 234,
