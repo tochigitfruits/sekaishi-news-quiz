@@ -27,6 +27,19 @@
    "score": 10.5,
    "checked": "2026-12-22"
   },
+  "1-6": {
+   "file": "photos/1-6.jpg",
+   "w": 800,
+   "h": 701,
+   "title": "楔形文字のはじまり",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Precuneiform_Limestone_Tablet,_Uruk_III,_Late_4th_Mill._BC.jpg",
+   "commonsFile": "Precuneiform Limestone Tablet, Uruk III, Late 4th Mill. BC.jpg",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
   "2-5": {
    "file": "photos/2-5.jpg",
    "w": 800,
@@ -40,8 +53,34 @@
    "score": 5.5,
    "checked": "2026-12-22"
   },
+  "2-6": {
+   "file": "photos/2-6.jpg",
+   "w": 800,
+   "h": 350,
+   "title": "ウルのスタンダード",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg",
+   "commonsFile": "Standard of Ur - War.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
   "3-5": {
    "file": "photos/3-5.jpg",
+   "w": 800,
+   "h": 1247,
+   "title": "青銅像「踊り子」",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dancing_girl_of_Mohenjo-daro.jpg",
+   "commonsFile": "Dancing girl of Mohenjo-daro.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "3-6": {
+   "file": "photos/3-6.jpg",
    "w": 800,
    "h": 1247,
    "title": "青銅像「踊り子」",
@@ -105,6 +144,19 @@
    "score": 8.5,
    "checked": "2026-12-22"
   },
+  "5-6": {
+   "file": "photos/5-6.jpg",
+   "w": 576,
+   "h": 714,
+   "title": "ハンムラビ法典碑",
+   "author": "Luestling",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg",
+   "commonsFile": "Milkau Oberer Teil der Stele mit dem Text von Hammurapis Gesetzescode 369-2.jpg",
+   "kind": "cm",
+   "score": 8.5,
+   "checked": "2026-12-22"
+  },
   "6-2": {
    "file": "photos/6-2.jpg",
    "w": 800,
@@ -120,6 +172,19 @@
   },
   "6-5": {
    "file": "photos/6-5.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "青銅の酒器「爵」",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Xia_Bronze_Jue_Wine_Vessel.jpg",
+   "commonsFile": "Xia Bronze Jue Wine Vessel.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
+  "6-7": {
+   "file": "photos/6-7.jpg",
    "w": 800,
    "h": 533,
    "title": "青銅の酒器「爵」",
@@ -209,6 +274,19 @@
    "score": 14.0,
    "checked": "2026-12-22"
   },
+  "8-6": {
+   "file": "photos/8-6.jpg",
+   "w": 800,
+   "h": 800,
+   "title": "ネブラの天文盤",
+   "author": "作者不明",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:1600_Himmelsscheibe_von_Nebra_sky_disk_anagoria.jpg",
+   "commonsFile": "1600 Himmelsscheibe von Nebra sky disk anagoria.jpg",
+   "kind": "cm",
+   "score": 14.0,
+   "checked": "2026-12-22"
+  },
   "9-2": {
    "file": "photos/9-2.jpg",
    "w": 800,
@@ -224,6 +302,19 @@
   },
   "9-5": {
    "file": "photos/9-5.jpg",
+   "w": 800,
+   "h": 591,
+   "title": "『死者の書』",
+   "author": "作者不明",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Papyrus_fragments_from_the_Book_of_the_Dead_of_the_Scribe_Roy_MET_21.2.21a_EGDP014612.jpg",
+   "commonsFile": "Papyrus fragments from the Book of the Dead of the Scribe Roy MET 21.2.21a EGDP014612.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
+  "9-6": {
+   "file": "photos/9-6.jpg",
    "w": 800,
    "h": 591,
    "title": "『死者の書』",
@@ -261,6 +352,19 @@
    "score": 13.0,
    "checked": "2026-12-22"
   },
+  "10-6": {
+   "file": "photos/10-6.jpg",
+   "w": 800,
+   "h": 1067,
+   "title": "ネフェルティティの胸像",
+   "author": "Ywpark2003",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nefertiti_Bust_Neues_Museum_Berlin.jpg",
+   "commonsFile": "Nefertiti Bust Neues Museum Berlin.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
   "11-2": {
    "file": "photos/11-2.jpg",
    "w": 754,
@@ -287,6 +391,19 @@
    "score": 11.0,
    "checked": "2026-12-22"
   },
+  "11-7": {
+   "file": "photos/11-7.jpg",
+   "w": 800,
+   "h": 1000,
+   "title": "ツタンカーメンの黄金のマスク",
+   "author": "Roland Unger",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+   "commonsFile": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+   "kind": "cm",
+   "score": 11.0,
+   "checked": "2026-12-22"
+  },
   "12-2": {
    "file": "photos/12-2.jpg",
    "w": 800,
@@ -298,6 +415,19 @@
    "commonsFile": "The Lion Gate on 26 March 2019.jpg",
    "kind": "top",
    "score": 11.5,
+   "checked": "2026-12-22"
+  },
+  "12-6": {
+   "file": "photos/12-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "后母戊鼎（司母戊鼎）",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronze_%22Hou_Mu_Wu%22_Ding,_Late_Shang.jpg",
+   "commonsFile": "Bronze \"Hou Mu Wu\" Ding, Late Shang.jpg",
+   "kind": "cm",
+   "score": 4.5,
    "checked": "2026-12-22"
   },
   "13-2": {
@@ -391,6 +521,19 @@
    "score": 14.0,
    "checked": "2026-12-22"
   },
+  "17-6": {
+   "file": "photos/17-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "ライオン狩りの浮彫",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alabaster_Bas-relief_of_Lion_hunt;_Ashurbanipal_thrusts_spear_into_a_leaping_lion._Elamite_attendant_assists_him._From_the_North_Palace_at_Nineveh,_Iraq,_7th_C._BC.jpg",
+   "commonsFile": "Alabaster Bas-relief of Lion hunt; Ashurbanipal thrusts spear into a leaping lion. Elamite attendant assists him. From the North Palace at Nineveh, Iraq, 7th C. BC.jpg",
+   "kind": "cm",
+   "score": 14.0,
+   "checked": "2026-12-22"
+  },
   "18-2": {
    "file": "photos/18-2.jpg",
    "w": 800,
@@ -406,6 +549,19 @@
   },
   "18-5": {
    "file": "photos/18-5.jpg",
+   "w": 800,
+   "h": 1005,
+   "title": "黒像式の陶器",
+   "author": "Group E",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Terracotta_neck-amphora_(jar)_MET_GR1063.jpg",
+   "commonsFile": "Terracotta neck-amphora (jar) MET GR1063.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
+  "18-6": {
+   "file": "photos/18-6.jpg",
    "w": 800,
    "h": 1005,
    "title": "黒像式の陶器",
@@ -443,6 +599,19 @@
    "score": 11.0,
    "checked": "2026-12-22"
   },
+  "19-6": {
+   "file": "photos/19-6.jpg",
+   "w": 800,
+   "h": 600,
+   "title": "イシュタル門",
+   "author": "Kurt Kaiser",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate_in_the_Pergamon_Museum_-.jpg",
+   "commonsFile": "Ishtar Gate in the Pergamon Museum -.jpg",
+   "kind": "cm",
+   "score": 11.0,
+   "checked": "2026-12-22"
+  },
   "20-2": {
    "file": "photos/20-2.jpg",
    "w": 800,
@@ -458,6 +627,19 @@
   },
   "20-5": {
    "file": "photos/20-5.jpg",
+   "w": 800,
+   "h": 1067,
+   "title": "クーロス",
+   "author": "Talmoryair",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Kouros_MET_32.11.1.jpg",
+   "commonsFile": "New York Kouros MET 32.11.1.jpg",
+   "kind": "cm",
+   "score": 7.0,
+   "checked": "2026-12-22"
+  },
+  "20-7": {
+   "file": "photos/20-7.jpg",
    "w": 800,
    "h": 1067,
    "title": "クーロス",
@@ -560,6 +742,19 @@
    "score": 10.0,
    "checked": "2026-12-22"
   },
+  "24-6": {
+   "file": "photos/24-6.jpg",
+   "w": 800,
+   "h": 1000,
+   "title": "赤像式の陶器",
+   "author": "Berlin Painter",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Terracotta_amphora_(jar)_MET_DT272.jpg",
+   "commonsFile": "Terracotta amphora (jar) MET DT272.jpg",
+   "kind": "cm",
+   "score": 10.0,
+   "checked": "2026-12-22"
+  },
   "25-2": {
    "file": "photos/25-2.jpg",
    "w": 800,
@@ -586,6 +781,32 @@
    "score": 10.5,
    "checked": "2026-12-22"
   },
+  "25-6": {
+   "file": "photos/25-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "兵法書『孫子』",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_of_Art_of_War_(9873605914).jpg",
+   "commonsFile": "Bamboo Slips of Art of War (9873605914).jpg",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
+  "26-6": {
+   "file": "photos/26-6.jpg",
+   "w": 800,
+   "h": 1240,
+   "title": "悲劇『ペルシア人』",
+   "author": "Photo: Anderson",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Greece_from_the_Coming_of_the_Hellenes_to_AD._14,_page_375,_Aeschylus.jpg",
+   "commonsFile": "Greece from the Coming of the Hellenes to AD. 14, page 375, Aeschylus.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
   "27-5": {
    "file": "photos/27-5.jpg",
    "w": 800,
@@ -601,6 +822,19 @@
   },
   "27-6": {
    "file": "photos/27-6.jpg",
+   "w": 800,
+   "h": 750,
+   "title": "ヘロドトス『歴史』",
+   "author": "Unknown",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:POxy_v0017_n2099_a_01_hires.jpg",
+   "commonsFile": "POxy v0017 n2099 a 01 hires.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "27-7": {
+   "file": "photos/27-7.jpg",
    "w": 800,
    "h": 750,
    "title": "ヘロドトス『歴史』",
@@ -664,6 +898,19 @@
    "score": 9.5,
    "checked": "2026-12-22"
   },
+  "29-6": {
+   "file": "photos/29-6.jpg",
+   "w": 800,
+   "h": 843,
+   "title": "プラトン『国家』",
+   "author": "Platon",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:P._Oxy._LII_3679.jpg",
+   "commonsFile": "P. Oxy. LII 3679.jpg",
+   "kind": "cm",
+   "score": 9.5,
+   "checked": "2026-12-22"
+  },
   "30-5": {
    "file": "photos/30-5.jpg",
    "w": 800,
@@ -675,6 +922,19 @@
    "commonsFile": "Amazon Frieze BM GR 1865.7-23.1 n01.jpg",
    "kind": "cm",
    "score": 5.5,
+   "checked": "2026-12-22"
+  },
+  "30-6": {
+   "file": "photos/30-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "マウソロス霊廟",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hellenic_War_Museum_Plaster_Cast_of_Frieze_of_Mausoleum_of_Halicarnassus_(28515018561).jpg",
+   "commonsFile": "Hellenic War Museum Plaster Cast of Frieze of Mausoleum of Halicarnassus (28515018561).jpg",
+   "kind": "cm",
+   "score": 7.0,
    "checked": "2026-12-22"
   },
   "31-2": {
@@ -703,6 +963,19 @@
    "score": 14.0,
    "checked": "2026-12-22"
   },
+  "31-6": {
+   "file": "photos/31-6.jpg",
+   "w": 800,
+   "h": 1067,
+   "title": "アレクサンドロス・モザイク",
+   "author": "Hibernian",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Alexander_Mosaic_depicting_the_Battle_of_Issus_between_Alexander_the_Great_%26_Darius_III_of_Persia,_from_the_House_of_the_Faun_in_Pompeii,_Naples_Archaeological_Museum_.jpg",
+   "commonsFile": "The Alexander Mosaic depicting the Battle of Issus between Alexander the Great & Darius III of Persia, from the House of the Faun in Pompeii, Naples Archaeological Museum .jpg",
+   "kind": "cm",
+   "score": 14.0,
+   "checked": "2026-12-22"
+  },
   "32-2": {
    "file": "photos/32-2.jpg",
    "w": 800,
@@ -718,6 +991,19 @@
   },
   "32-5": {
    "file": "photos/32-5.jpg",
+   "w": 554,
+   "h": 392,
+   "title": "アレクサンドリアの大灯台",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pharos_of_Alexandria_stamp1.jpg",
+   "commonsFile": "Pharos of Alexandria stamp1.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
+  "32-6": {
+   "file": "photos/32-6.jpg",
    "w": 554,
    "h": 392,
    "title": "アレクサンドリアの大灯台",
@@ -757,6 +1043,19 @@
   },
   "34-5": {
    "file": "photos/34-5.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "兵馬俑",
+   "author": "User:airunp",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Xian_guerreros_terracota_detalle.JPG",
+   "commonsFile": "Xian guerreros terracota detalle.JPG",
+   "kind": "cm",
+   "score": 11.0,
+   "checked": "2026-12-22"
+  },
+  "34-6": {
+   "file": "photos/34-6.jpg",
    "w": 800,
    "h": 533,
    "title": "兵馬俑",
@@ -820,6 +1119,19 @@
    "score": 10.5,
    "checked": "2026-12-22"
   },
+  "37-6": {
+   "file": "photos/37-6.jpg",
+   "w": 800,
+   "h": 380,
+   "title": "半両銭",
+   "author": "Gary Lee Todd, Ph.D.",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:026_S-83_Qin_Ban_Liang,_221-208_BC,_30mm.jpg",
+   "commonsFile": "026 S-83 Qin Ban Liang, 221-208 BC, 30mm.jpg",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
   "38-2": {
    "file": "photos/38-2.jpg",
    "w": 800,
@@ -835,6 +1147,19 @@
   },
   "38-5": {
    "file": "photos/38-5.jpg",
+   "w": 800,
+   "h": 1062,
+   "title": "サモトラケのニケ",
+   "author": "Shonagon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+   "commonsFile": "Victoire de Samothrace - Musee du Louvre - 20190812.jpg",
+   "kind": "cm",
+   "score": 11.0,
+   "checked": "2026-12-22"
+  },
+  "38-7": {
+   "file": "photos/38-7.jpg",
    "w": 800,
    "h": 1062,
    "title": "サモトラケのニケ",
@@ -874,6 +1199,19 @@
   },
   "40-5": {
    "file": "photos/40-5.jpg",
+   "w": 800,
+   "h": 1342,
+   "title": "ミロのヴィーナス",
+   "author": "Unknown artist",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg",
+   "commonsFile": "Venus de Milo Louvre Ma399 n4.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "40-6": {
+   "file": "photos/40-6.jpg",
    "w": 800,
    "h": 1342,
    "title": "ミロのヴィーナス",
@@ -976,6 +1314,32 @@
    "score": 13.0,
    "checked": "2026-12-22"
   },
+  "43-7": {
+   "file": "photos/43-7.jpg",
+   "w": 800,
+   "h": 395,
+   "title": "史記",
+   "author": "Ma, Guozhen, 1666-1720",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Genealogy_of_Ma_Family_WDL4661.jpg",
+   "commonsFile": "Genealogy of Ma Family WDL4661.jpg",
+   "kind": "cm",
+   "score": 4.5,
+   "checked": "2026-12-22"
+  },
+  "43-8": {
+   "file": "photos/43-8.jpg",
+   "w": 800,
+   "h": 644,
+   "title": "ローマのコンクリート",
+   "author": "No machine-readable author provided. MM assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+   "commonsFile": "OpusCaementiciumViaAppiaAntica.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
   "44-2": {
    "file": "photos/44-2.jpg",
    "w": 800,
@@ -987,6 +1351,19 @@
    "commonsFile": "Röm. Republik- M. Iunius Brutus und L. Plaetorius Cestianus - Münzkabinett, Berlin - 5475441.jpg",
    "kind": "top",
    "score": 7.0,
+   "checked": "2026-12-22"
+  },
+  "44-6": {
+   "file": "photos/44-6.jpg",
+   "w": 800,
+   "h": 414,
+   "title": "ユリウス暦",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman-calendar.png",
+   "commonsFile": "Roman-calendar.png",
+   "kind": "cm",
+   "score": 9.0,
    "checked": "2026-12-22"
   },
   "45-2": {
@@ -1004,6 +1381,19 @@
   },
   "45-5": {
    "file": "photos/45-5.jpg",
+   "w": 800,
+   "h": 1200,
+   "title": "吹きガラス",
+   "author": "Daderot",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Perfume_Bottle,_Eastern_Mediterranean,_100_BC_-_200_AD,_free-blown_glass,_rolled_and_flared_rim_-_Huntington_Museum_of_Art_-_DSC04829.JPG",
+   "commonsFile": "Perfume Bottle, Eastern Mediterranean, 100 BC - 200 AD, free-blown glass, rolled and flared rim - Huntington Museum of Art - DSC04829.JPG",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
+  "45-6": {
+   "file": "photos/45-6.jpg",
    "w": 800,
    "h": 1200,
    "title": "吹きガラス",
@@ -1067,6 +1457,19 @@
    "score": 11.0,
    "checked": "2026-12-22"
   },
+  "47-6": {
+   "file": "photos/47-6.jpg",
+   "w": 800,
+   "h": 1200,
+   "title": "吹きガラス",
+   "author": "Daderot",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Perfume_Bottle,_Eastern_Mediterranean,_100_BC_-_200_AD,_free-blown_glass,_rolled_and_flared_rim_-_Huntington_Museum_of_Art_-_DSC04829.JPG",
+   "commonsFile": "Perfume Bottle, Eastern Mediterranean, 100 BC - 200 AD, free-blown glass, rolled and flared rim - Huntington Museum of Art - DSC04829.JPG",
+   "kind": "cm",
+   "score": 11.0,
+   "checked": "2026-12-22"
+  },
   "48-2": {
    "file": "photos/48-2.jpg",
    "w": 800,
@@ -1082,6 +1485,19 @@
   },
   "48-5": {
    "file": "photos/48-5.jpg",
+   "w": 800,
+   "h": 598,
+   "title": "ポン・デュ・ガール",
+   "author": "Photochrom Print Collection",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_bridge_over_the_Gard,_constructed_by_Agrippa,_N%C3%AEmes,_France-LCCN2001698495.jpg",
+   "commonsFile": "Roman bridge over the Gard, constructed by Agrippa, Nîmes, France-LCCN2001698495.jpg",
+   "kind": "cm",
+   "score": 6.5,
+   "checked": "2026-12-22"
+  },
+  "48-6": {
+   "file": "photos/48-6.jpg",
    "w": 800,
    "h": 598,
    "title": "ポン・デュ・ガール",
@@ -1132,6 +1548,19 @@
    "score": 9.0,
    "checked": "2026-12-22"
   },
+  "50-7": {
+   "file": "photos/50-7.jpg",
+   "w": 800,
+   "h": 1268,
+   "title": "博物誌",
+   "author": "Pliny the Elder",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pliny_the_Elder,_Leiden,_Voss._Lat._F._4.jpg",
+   "commonsFile": "Pliny the Elder, Leiden, Voss. Lat. F. 4.jpg",
+   "kind": "cm",
+   "score": 8.5,
+   "checked": "2026-12-22"
+  },
   "51-2": {
    "file": "photos/51-2.jpg",
    "w": 800,
@@ -1171,6 +1600,19 @@
    "score": 9.5,
    "checked": "2026-12-22"
   },
+  "52-7": {
+   "file": "photos/52-7.jpg",
+   "w": 409,
+   "h": 600,
+   "title": "説文解字",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuowen_Jiezi_Takeda.jpg",
+   "commonsFile": "Shuowen Jiezi Takeda.jpg",
+   "kind": "cm",
+   "score": 9.5,
+   "checked": "2026-12-22"
+  },
   "53-2": {
    "file": "photos/53-2.jpg",
    "w": 800,
@@ -1186,6 +1628,19 @@
   },
   "53-5": {
    "file": "photos/53-5.jpg",
+   "w": 800,
+   "h": 1200,
+   "title": "ガンダーラの仏像",
+   "author": "Daderot",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Standing_Buddha,_Takht-i-Bahi,_Gandhara,_2nd-3rd_century_AD,_schist_-_Ethnological_Museum,_Berlin_-_DSC01654.JPG",
+   "commonsFile": "Standing Buddha, Takht-i-Bahi, Gandhara, 2nd-3rd century AD, schist - Ethnological Museum, Berlin - DSC01654.JPG",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "53-6": {
+   "file": "photos/53-6.jpg",
    "w": 800,
    "h": 1200,
    "title": "ガンダーラの仏像",
@@ -1220,6 +1675,19 @@
    "page": "https://commons.wikimedia.org/wiki/File:Zhang_Jue_Qing_portrait.jpg",
    "commonsFile": "Zhang Jue Qing portrait.jpg",
    "kind": "top",
+   "score": 7.0,
+   "checked": "2026-12-22"
+  },
+  "55-6": {
+   "file": "photos/55-6.jpg",
+   "w": 800,
+   "h": 1193,
+   "title": "自省録",
+   "author": "Anonymous ( Italy )",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Italian_-_Equestrian_Statue_of_Marcus_Aurelius_-_Walters_54663.jpg",
+   "commonsFile": "Italian - Equestrian Statue of Marcus Aurelius - Walters 54663.jpg",
+   "kind": "cm",
    "score": 7.0,
    "checked": "2026-12-22"
   },
@@ -1327,6 +1795,19 @@
    "score": 13.0,
    "checked": "2026-12-22"
   },
+  "59-7": {
+   "file": "photos/59-7.jpg",
+   "w": 800,
+   "h": 276,
+   "title": "竹林の七賢",
+   "author": "Anonymous",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Seven_Sages_in_Bamboo_Glove_1.JPG",
+   "commonsFile": "Seven Sages in Bamboo Glove 1.JPG",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
   "61-2": {
    "file": "photos/61-2.jpg",
    "w": 650,
@@ -1338,6 +1819,19 @@
    "commonsFile": "Shushtar-bridge1.jpg",
    "kind": "top",
    "score": 9.0,
+   "checked": "2026-12-22"
+  },
+  "61-6": {
+   "file": "photos/61-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "ナクシェ・ロスタムの浮彫",
+   "author": "Ali Ganjei علی گنجه ای",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Shapur_I_capturing_Valerian.jpg",
+   "commonsFile": "Relief of Shapur I capturing Valerian.jpg",
+   "kind": "cm",
+   "score": 8.0,
    "checked": "2026-12-22"
   },
   "62-2": {
@@ -1368,6 +1862,19 @@
   },
   "62-6": {
    "file": "photos/62-6.jpg",
+   "w": 800,
+   "h": 463,
+   "title": "アウレリアヌスの城壁",
+   "author": "Karelj",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Aurelian_Walls_Rome_2011_1.jpg",
+   "commonsFile": "Aurelian Walls Rome 2011 1.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "62-7": {
+   "file": "photos/62-7.jpg",
    "w": 800,
    "h": 463,
    "title": "アウレリアヌスの城壁",
@@ -1431,8 +1938,34 @@
    "score": 9.5,
    "checked": "2026-12-22"
   },
+  "64-6": {
+   "file": "photos/64-6.jpg",
+   "w": 689,
+   "h": 2163,
+   "title": "マヤ文字と暦",
+   "author": "Sylvanus Griswold Morley , (1883–1948)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Maya_Hieroglyphs_Plate_10.jpg",
+   "commonsFile": "Maya Hieroglyphs Plate 10.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
   "65-5": {
    "file": "photos/65-5.jpg",
+   "w": 800,
+   "h": 699,
+   "title": "コンスタンティヌスの凱旋門",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_4.jpg",
+   "commonsFile": "Arch of Constantine (Rome) 4.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "65-7": {
+   "file": "photos/65-7.jpg",
    "w": 800,
    "h": 699,
    "title": "コンスタンティヌスの凱旋門",
@@ -1470,6 +2003,19 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "66-6": {
+   "file": "photos/66-6.jpg",
+   "w": 670,
+   "h": 723,
+   "title": "カタコンベの壁画",
+   "author": "unknown artist, Rome, 3rd century A.D.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Good_Shepherd,_Priscilla_Catacomb,from_the_1903_book_Die_Malereien_der_Katakomben_Roms_(Tafeln)_by_Wilpert,_Joseph.jpg",
+   "commonsFile": "The Good Shepherd, Priscilla Catacomb,from the 1903 book Die Malereien der Katakomben Roms (Tafeln) by Wilpert, Joseph.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
   "67-2": {
    "file": "photos/67-2.jpg",
    "w": 800,
@@ -1496,6 +2042,19 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "67-7": {
+   "file": "photos/67-7.jpg",
+   "w": 800,
+   "h": 262,
+   "title": "王羲之『蘭亭序』",
+   "author": "Feng Chengsu (馮承素), original by Wang Xizhi (王羲之)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:LantingXu.jpg",
+   "commonsFile": "LantingXu.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
   "68-2": {
    "file": "photos/68-2.jpg",
    "w": 800,
@@ -1511,6 +2070,19 @@
   },
   "68-5": {
    "file": "photos/68-5.jpg",
+   "w": 800,
+   "h": 362,
+   "title": "女史箴図",
+   "author": "Gu Kaizhi (c.345-c.406)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Admonitions_Scroll_Scene_5.jpg",
+   "commonsFile": "Admonitions Scroll Scene 5.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
+  "68-6": {
+   "file": "photos/68-6.jpg",
    "w": 800,
    "h": 362,
    "title": "女史箴図",
@@ -1550,6 +2122,19 @@
   },
   "69-6": {
    "file": "photos/69-6.jpg",
+   "w": 800,
+   "h": 1078,
+   "title": "デリーの鉄柱",
+   "author": "Photograph taken by Mark A. Wilson (Department of Geology, The College of Wooster). [1]",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Iron_Pillar,_Delhi,_May_2008.jpg",
+   "commonsFile": "Iron Pillar, Delhi, May 2008.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "69-7": {
+   "file": "photos/69-7.jpg",
    "w": 800,
    "h": 1078,
    "title": "デリーの鉄柱",
@@ -1613,6 +2198,19 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "71-6": {
+   "file": "photos/71-6.jpg",
+   "w": 800,
+   "h": 1121,
+   "title": "アウグスティヌス『神の国』",
+   "author": "Augustine",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Augustine,_De_Civitate_Dei_-_New_York_Public_Library,_Spencer_Collection_MS_30,_1470,_Opening_of_text,_with_historiated_initial.jpg",
+   "commonsFile": "Augustine, De Civitate Dei - New York Public Library, Spencer Collection MS 30, 1470, Opening of text, with historiated initial.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
   "72-2": {
    "file": "photos/72-2.jpg",
    "w": 800,
@@ -1626,8 +2224,34 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "72-6": {
+   "file": "photos/72-6.jpg",
+   "w": 768,
+   "h": 1104,
+   "title": "雲崗石窟",
+   "author": "Japanese Photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Stone_Buddha,_Datong.jpg",
+   "commonsFile": "Stone Buddha, Datong.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
   "73-5": {
    "file": "photos/73-5.jpg",
+   "w": 800,
+   "h": 600,
+   "title": "竜門石窟",
+   "author": "沈澄心",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_20240810_077.jpg",
+   "commonsFile": "Longmen Grottoes 20240810 077.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
+  "73-6": {
+   "file": "photos/73-6.jpg",
    "w": 800,
    "h": 600,
    "title": "竜門石窟",
@@ -1665,6 +2289,19 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "75-7": {
+   "file": "photos/75-7.jpg",
+   "w": 800,
+   "h": 618,
+   "title": "『ローマ法大全』",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vatican,_Biblioteca_Apostolica_Vaticana_Ms_Vatican_Bibliotheca_Palatina_Latin_765_fol_1r_Miniature_of_Justinian_having_the_Corpus_Juris_Civilis_compiled.jpg",
+   "commonsFile": "Vatican, Biblioteca Apostolica Vaticana Ms Vatican Bibliotheca Palatina Latin 765 fol 1r Miniature of Justinian having the Corpus Juris Civilis compiled.jpg",
+   "kind": "cm",
+   "score": 7.0,
+   "checked": "2026-12-22"
+  },
   "76-2": {
    "file": "photos/76-2.jpg",
    "w": 800,
@@ -1680,6 +2317,19 @@
   },
   "76-5": {
    "file": "photos/76-5.jpg",
+   "w": 800,
+   "h": 1526,
+   "title": "イコン「全能者キリスト」",
+   "author": "anonymous",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Christ_Icon_Sinai_6th_century.jpg",
+   "commonsFile": "Christ Icon Sinai 6th century.jpg",
+   "kind": "cm",
+   "score": 10.0,
+   "checked": "2026-12-22"
+  },
+  "76-6": {
+   "file": "photos/76-6.jpg",
    "w": 800,
    "h": 1526,
    "title": "イコン「全能者キリスト」",
@@ -1730,6 +2380,19 @@
    "score": 10.5,
    "checked": "2026-12-22"
   },
+  "78-7": {
+   "file": "photos/78-7.jpg",
+   "w": 800,
+   "h": 588,
+   "title": "サン＝ヴィターレ聖堂のモザイク",
+   "author": "Meister von San Vitale in Ravenna",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg",
+   "commonsFile": "Meister von San Vitale in Ravenna 003.jpg",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
   "79-2": {
    "file": "photos/79-2.jpg",
    "w": 800,
@@ -1745,6 +2408,19 @@
   },
   "79-5": {
    "file": "photos/79-5.jpg",
+   "w": 800,
+   "h": 978,
+   "title": "バーミヤンの大仏",
+   "author": "Drawing by Jean Carl, architect for DAFA, who died in 1941: \" Cependant son décès ainsi que celui de Jean Carl en 1941, ",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bamiyan,_devotee_in_caftan,_next_to_the_Buddha.jpg",
+   "commonsFile": "Bamiyan, devotee in caftan, next to the Buddha.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
+  "79-6": {
+   "file": "photos/79-6.jpg",
    "w": 800,
    "h": 978,
    "title": "バーミヤンの大仏",
@@ -1821,6 +2497,19 @@
    "score": 9.0,
    "checked": "2026-12-22"
   },
+  "82-7": {
+   "file": "photos/82-7.jpg",
+   "w": 800,
+   "h": 600,
+   "title": "趙州橋（安済橋）",
+   "author": "English Wikipedia user Zhao 1974",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Zhaozhou_Bridge.jpg",
+   "commonsFile": "Zhaozhou Bridge.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
   "83-2": {
    "file": "photos/83-2.jpg",
    "w": 800,
@@ -1832,6 +2521,19 @@
    "commonsFile": "TangGaozu.jpg",
    "kind": "top",
    "score": 10.5,
+   "checked": "2026-12-22"
+  },
+  "83-6": {
+   "file": "photos/83-6.jpg",
+   "w": 800,
+   "h": 607,
+   "title": "ムアッラカート",
+   "author": "Moustafa Farroukh",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Bathing_Women_of_Darat_Jouljoul.png",
+   "commonsFile": "The Bathing Women of Darat Jouljoul.png",
+   "kind": "cm",
+   "score": 5.0,
    "checked": "2026-12-22"
   },
   "84-1": {
@@ -1912,6 +2614,19 @@
    "score": 10.5,
    "checked": "2026-12-22"
   },
+  "86-6": {
+   "file": "photos/86-6.jpg",
+   "w": 800,
+   "h": 616,
+   "title": "マハーバリプラムの岩彫り",
+   "author": "John Gantz",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:1825_painting_of_the_rock_sculpture_of_Arjuna%27s_Penance_and_Panchpandava_mandapam,_Mahabalipuram,_Tamil_Nadu.jpg",
+   "commonsFile": "1825 painting of the rock sculpture of Arjuna's Penance and Panchpandava mandapam, Mahabalipuram, Tamil Nadu.jpg",
+   "kind": "cm",
+   "score": 10.5,
+   "checked": "2026-12-22"
+  },
   "87-5": {
    "file": "photos/87-5.jpg",
    "w": 800,
@@ -1938,8 +2653,34 @@
    "score": 6.0,
    "checked": "2026-12-22"
   },
+  "87-7": {
+   "file": "photos/87-7.jpg",
+   "w": 800,
+   "h": 587,
+   "title": "『大唐西域記』",
+   "author": "Bianji (Chinese: 玄奘)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%94%90%E8%A5%BF%E5%9F%9F%E8%A8%98%EF%BC%88%E5%9B%9B%E5%BA%AB%EF%BC%89.jpg",
+   "commonsFile": "大唐西域記（四庫）.jpg",
+   "kind": "cm",
+   "score": 6.0,
+   "checked": "2026-12-22"
+  },
   "88-5": {
    "file": "photos/88-5.jpg",
+   "w": 800,
+   "h": 521,
+   "title": "『クルアーン』",
+   "author": "Anonymous",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript.jpg",
+   "commonsFile": "Birmingham Quran manuscript.jpg",
+   "kind": "cm",
+   "score": 10.0,
+   "checked": "2026-12-22"
+  },
+  "88-6": {
+   "file": "photos/88-6.jpg",
    "w": 800,
    "h": 521,
    "title": "『クルアーン』",
@@ -1977,6 +2718,19 @@
    "score": 11.5,
    "checked": "2026-12-22"
   },
+  "89-7": {
+   "file": "photos/89-7.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "唐三彩",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Camel.jpg",
+   "commonsFile": "Tang Sancai Camel.jpg",
+   "kind": "cm",
+   "score": 11.5,
+   "checked": "2026-12-22"
+  },
   "90-2": {
    "file": "photos/90-2.jpg",
    "w": 800,
@@ -1999,6 +2753,19 @@
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:-Dome_of_the_Rock,_Jerusalem-_MET_DP320070.jpg",
    "commonsFile": "-Dome of the Rock, Jerusalem- MET DP320070.jpg",
+   "kind": "cm",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
+  "90-7": {
+   "file": "photos/90-7.jpg",
+   "w": 800,
+   "h": 1027,
+   "title": "碑文の神殿",
+   "author": "Cornell University Library",
+   "license": "No restrictions",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Inscriptions_(Interior),_Palenque_(3675945466).jpg",
+   "commonsFile": "Temple of Inscriptions (Interior), Palenque (3675945466).jpg",
    "kind": "cm",
    "score": 7.5,
    "checked": "2026-12-22"
@@ -2055,6 +2822,19 @@
    "score": 13.0,
    "checked": "2026-12-22"
   },
+  "92-6": {
+   "file": "photos/92-6.jpg",
+   "w": 800,
+   "h": 1200,
+   "title": "唐三彩",
+   "author": "Gary Lee Todd, Ph.D.",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Camel_%26_Rider.jpg",
+   "commonsFile": "Tang Sancai Camel & Rider.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
   "93-2": {
    "file": "photos/93-2.jpg",
    "w": 343,
@@ -2081,6 +2861,19 @@
    "score": 6.0,
    "checked": "2026-12-22"
   },
+  "93-7": {
+   "file": "photos/93-7.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "ダマスクスのウマイヤ＝モスク",
+   "author": "Eusebius",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Damas_-_mosqu%C3%A9e_des_Omeyyades_-_plaque.jpg",
+   "commonsFile": "Damas - mosquée des Omeyyades - plaque.jpg",
+   "kind": "cm",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
   "94-2": {
    "file": "photos/94-2.jpg",
    "w": 800,
@@ -2105,6 +2898,45 @@
    "commonsFile": "Bhaisajyaguru mural from Mogao Cave 322, Dunhuang.jpg",
    "kind": "cm",
    "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "95-7": {
+   "file": "photos/95-7.jpg",
+   "w": 800,
+   "h": 1224,
+   "title": "敦煌・莫高窟の壁画",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bhaisajyaguru_mural_from_Mogao_Cave_322,_Dunhuang.jpg",
+   "commonsFile": "Bhaisajyaguru mural from Mogao Cave 322, Dunhuang.jpg",
+   "kind": "cm",
+   "score": 13.0,
+   "checked": "2026-12-22"
+  },
+  "97-7": {
+   "file": "photos/97-7.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "杜甫「春望」",
+   "author": "Daderot",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Entry_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04875.jpg",
+   "commonsFile": "Entry - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04875.jpg",
+   "kind": "cm",
+   "score": 4.5,
+   "checked": "2026-12-22"
+  },
+  "99-6": {
+   "file": "photos/99-6.jpg",
+   "w": 800,
+   "h": 1036,
+   "title": "陸羽『茶経』",
+   "author": "Lu Yu",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:L%E9%99%86%E7%BE%BD%E8%8C%B6%E7%BB%8F.JPG",
+   "commonsFile": "L陆羽茶经.JPG",
+   "kind": "cm",
+   "score": 4.0,
    "checked": "2026-12-22"
   },
   "100-2": {
@@ -2156,6 +2988,19 @@
    "page": "https://commons.wikimedia.org/wiki/File:Charles_the_Bald_in_Combat.jpg",
    "commonsFile": "Charles the Bald in Combat.jpg",
    "kind": "top",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
+  "102-7": {
+   "file": "photos/102-7.jpg",
+   "w": 458,
+   "h": 600,
+   "title": "カロリング小文字体",
+   "author": "en:User:Dsmdgold",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:BritLibAddMS11848Fol160rText.jpg",
+   "commonsFile": "BritLibAddMS11848Fol160rText.jpg",
+   "kind": "cm",
    "score": 7.5,
    "checked": "2026-12-22"
   },
@@ -2237,6 +3082,32 @@
    "score": 7.0,
    "checked": "2026-12-22"
   },
+  "106-7": {
+   "file": "photos/106-7.jpg",
+   "w": 750,
+   "h": 1130,
+   "title": "ラーズィーの医学書",
+   "author": "Unknown 10th century scribe",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhazes_NLM_copy.jpg",
+   "commonsFile": "Rhazes NLM copy.jpg",
+   "kind": "cm",
+   "score": 6.0,
+   "checked": "2026-12-22"
+  },
+  "108-6": {
+   "file": "photos/108-6.jpg",
+   "w": 800,
+   "h": 600,
+   "title": "コルドバのメスキータの拡張",
+   "author": "PerryPlanet",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mezquita_arches_cordoba.jpg",
+   "commonsFile": "Mezquita arches cordoba.jpg",
+   "kind": "cm",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
   "110-2": {
    "file": "photos/110-2.jpg",
    "w": 600,
@@ -2248,6 +3119,19 @@
    "commonsFile": "Song Zhenzong.jpg",
    "kind": "top",
    "score": 4.0,
+   "checked": "2026-12-22"
+  },
+  "110-6": {
+   "file": "photos/110-6.jpg",
+   "w": 800,
+   "h": 1077,
+   "title": "景徳鎮の磁器",
+   "author": "Daderot",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vase,_Qingbai_ware,_China,_Jingdezhen_kilns,_Northern_Song_dynasty,_1000s_AD,_porcelain,_pale_blue_glaze_-_Freer_Gallery_of_Art_-_DSC04910.jpg",
+   "commonsFile": "Vase, Qingbai ware, China, Jingdezhen kilns, Northern Song dynasty, 1000s AD, porcelain, pale blue glaze - Freer Gallery of Art - DSC04910.jpg",
+   "kind": "cm",
+   "score": 6.0,
    "checked": "2026-12-22"
   },
   "111-5": {
@@ -2302,6 +3186,32 @@
    "score": 7.5,
    "checked": "2026-12-22"
   },
+  "114-6": {
+   "file": "photos/114-6.jpg",
+   "w": 800,
+   "h": 1604,
+   "title": "范寛「谿山行旅図」",
+   "author": "Fan Kuan",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+   "commonsFile": "Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
+  "115-6": {
+   "file": "photos/115-6.jpg",
+   "w": 800,
+   "h": 514,
+   "title": "バイユーのタペストリー",
+   "author": "Myrabella",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg",
+   "commonsFile": "Bayeux Tapestry 32-33 comet Halley Harold.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
   "117-2": {
    "file": "photos/117-2.jpg",
    "w": 800,
@@ -2313,6 +3223,19 @@
    "commonsFile": "The Siege of Jerusalem (1099).png",
    "kind": "top",
    "score": 9.0,
+   "checked": "2026-12-22"
+  },
+  "117-7": {
+   "file": "photos/117-7.jpg",
+   "w": 800,
+   "h": 652,
+   "title": "『ローランの歌』",
+   "author": "Jean Fouquet",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mort_de_Roland.jpg",
+   "commonsFile": "Mort de Roland.jpg",
+   "kind": "cm",
+   "score": 5.0,
    "checked": "2026-12-22"
   },
   "119-1": {
@@ -2341,8 +3264,34 @@
    "score": 4.0,
    "checked": "2026-12-22"
   },
+  "120-6": {
+   "file": "photos/120-6.jpg",
+   "w": 800,
+   "h": 545,
+   "title": "張択端「清明上河図」",
+   "author": "Immanuel Giel",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_01.jpg",
+   "commonsFile": "Qingming shanghe tu 01.jpg",
+   "kind": "cm",
+   "score": 4.0,
+   "checked": "2026-12-22"
+  },
   "123-5": {
    "file": "photos/123-5.jpg",
+   "w": 800,
+   "h": 1218,
+   "title": "ノートルダム大聖堂、着工",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_Notre-Dame_de_Paris.jpg",
+   "commonsFile": "Flèche Notre-Dame de Paris.jpg",
+   "kind": "cm",
+   "score": 6.5,
+   "checked": "2026-12-22"
+  },
+  "123-6": {
+   "file": "photos/123-6.jpg",
    "w": 800,
    "h": 1218,
    "title": "ノートルダム大聖堂、着工",
@@ -2367,6 +3316,19 @@
    "score": 5.5,
    "checked": "2026-12-22"
   },
+  "125-6": {
+   "file": "photos/125-6.jpg",
+   "w": 800,
+   "h": 1179,
+   "title": "『ニーベルンゲンの歌』",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Nibelungenlied_manuscript-c_f1r.jpg",
+   "commonsFile": "Nibelungenlied manuscript-c f1r.jpg",
+   "kind": "cm",
+   "score": 9.0,
+   "checked": "2026-12-22"
+  },
   "126-3": {
    "file": "photos/126-3.jpg",
    "w": 800,
@@ -2378,6 +3340,19 @@
    "commonsFile": "Master of the Register of 1328 - Leaf from a Volume of Johannes Andrea's \"Lectura super arboris consanguinit - 1982.139 - Cleveland Museum of Art.jpg",
    "kind": "special",
    "score": 6.0,
+   "checked": "2026-12-22"
+  },
+  "127-6": {
+   "file": "photos/127-6.jpg",
+   "w": 800,
+   "h": 800,
+   "title": "シャルトル大聖堂のステンドグラス",
+   "author": "Vassil",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrail_Chartres_210209_07.jpg",
+   "commonsFile": "Vitrail Chartres 210209 07.jpg",
+   "kind": "cm",
+   "score": 10.0,
    "checked": "2026-12-22"
   },
   "128-2": {
@@ -2406,8 +3381,34 @@
    "score": 4.0,
    "checked": "2026-12-22"
   },
+  "128-6": {
+   "file": "photos/128-6.jpg",
+   "w": 800,
+   "h": 505,
+   "title": "馬遠・夏珪の山水画",
+   "author": "Ma Yuan",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ma_Yuan_Walking_on_Path_in_Spring.jpg",
+   "commonsFile": "Ma Yuan Walking on Path in Spring.jpg",
+   "kind": "cm",
+   "score": 5.0,
+   "checked": "2026-12-22"
+  },
   "130-5": {
    "file": "photos/130-5.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "モンゴルの住まい、ゲル",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mongolian_Traditional_Home_-_Ger_(Yurt).jpg",
+   "commonsFile": "Mongolian Traditional Home - Ger (Yurt).jpg",
+   "kind": "cm",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
+  "130-7": {
+   "file": "photos/130-7.jpg",
    "w": 800,
    "h": 533,
    "title": "モンゴルの住まい、ゲル",
@@ -2458,8 +3459,34 @@
    "score": 7.0,
    "checked": "2026-12-22"
   },
+  "134-6": {
+   "file": "photos/134-6.jpg",
+   "w": 800,
+   "h": 1072,
+   "title": "高麗青磁",
+   "author": "作者不明",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Korea,_Goryeo_period_-_Vase_with_Inlaid_Lotus_and_Reed_Design_-_1918.472_-_Cleveland_Museum_of_Art.tif",
+   "commonsFile": "Korea, Goryeo period - Vase with Inlaid Lotus and Reed Design - 1918.472 - Cleveland Museum of Art.tif",
+   "kind": "cm",
+   "score": 7.0,
+   "checked": "2026-12-22"
+  },
   "135-5": {
    "file": "photos/135-5.jpg",
+   "w": 800,
+   "h": 1088,
+   "title": "サント=シャペル",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Holy_Chapel,_interior,_Paris,_France,_ca._1890-1900.jpg",
+   "commonsFile": "The Holy Chapel, interior, Paris, France, ca. 1890-1900.jpg",
+   "kind": "cm",
+   "score": 6.5,
+   "checked": "2026-12-22"
+  },
+  "135-6": {
+   "file": "photos/135-6.jpg",
    "w": 800,
    "h": 1088,
    "title": "サント=シャペル",
@@ -2484,6 +3511,19 @@
    "score": 6.5,
    "checked": "2026-12-22"
   },
+  "138-6": {
+   "file": "photos/138-6.jpg",
+   "w": 800,
+   "h": 1067,
+   "title": "ニコラ=ピサーノ『ピサ洗礼堂の説教壇』",
+   "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pisa.Baptistery.pulpit01.jpg",
+   "commonsFile": "Pisa.Baptistery.pulpit01.jpg",
+   "kind": "cm",
+   "score": 8.0,
+   "checked": "2026-12-22"
+  },
   "139-5": {
    "file": "photos/139-5.jpg",
    "w": 800,
@@ -2495,6 +3535,19 @@
    "commonsFile": "Bacon - Opus maius, 1750 - 4325246.tif",
    "kind": "cm",
    "score": 8.5,
+   "checked": "2026-12-22"
+  },
+  "139-6": {
+   "file": "photos/139-6.jpg",
+   "w": 800,
+   "h": 376,
+   "title": "ロジャー=ベーコン『大著作』",
+   "author": "作者不明",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Optics_from_Roger_Bacon%27s_De_multiplicatone_specierum.jpg",
+   "commonsFile": "Optics from Roger Bacon's De multiplicatone specierum.jpg",
+   "kind": "cm",
+   "score": 2.5,
    "checked": "2026-12-22"
   },
   "140-1": {
@@ -2523,6 +3576,19 @@
    "score": 5.0,
    "checked": "2026-12-22"
   },
+  "141-6": {
+   "file": "photos/141-6.jpg",
+   "w": 375,
+   "h": 567,
+   "title": "パスパ文字",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Phagspa_vinokurov_tablet.jpg",
+   "commonsFile": "Phagspa vinokurov tablet.jpg",
+   "kind": "cm",
+   "score": 7.5,
+   "checked": "2026-12-22"
+  },
   "142-2": {
    "file": "photos/142-2.jpg",
    "w": 800,
@@ -2547,6 +3613,32 @@
    "commonsFile": "Southern Song Longquan Ware Celadon Cong-shaped Vase.jpg",
    "kind": "cm",
    "score": 8.5,
+   "checked": "2026-12-22"
+  },
+  "142-6": {
+   "file": "photos/142-6.jpg",
+   "w": 800,
+   "h": 1200,
+   "title": "龍泉窯の青磁",
+   "author": "Gary Lee Todd, Ph.D.",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Southern_Song_Longquan_Ware_Celadon_Cong-shaped_Vase.jpg",
+   "commonsFile": "Southern Song Longquan Ware Celadon Cong-shaped Vase.jpg",
+   "kind": "cm",
+   "score": 8.5,
+   "checked": "2026-12-22"
+  },
+  "144-6": {
+   "file": "photos/144-6.jpg",
+   "w": 800,
+   "h": 622,
+   "title": "『蒙古襲来絵詞』",
+   "author": "Fukuda Taika / (of the reproduction) Tokyo National Museum",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:MokoShuraiE-Kotoba_III.jpg",
+   "commonsFile": "MokoShuraiE-Kotoba III.jpg",
+   "kind": "cm",
+   "score": 9.0,
    "checked": "2026-12-22"
   },
   "145-5": {
@@ -2575,6 +3667,19 @@
    "score": 7.0,
    "checked": "2026-12-22"
   },
+  "145-7": {
+   "file": "photos/145-7.jpg",
+   "w": 800,
+   "h": 742,
+   "title": "ジョット　スクロヴェーニ礼拝堂の壁画",
+   "author": "Giotto",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_009.jpg",
+   "commonsFile": "Giotto di Bondone 009.jpg",
+   "kind": "cm",
+   "score": 7.0,
+   "checked": "2026-12-22"
+  },
   "146-2": {
    "file": "photos/146-2.jpg",
    "w": 500,
@@ -2588,6 +3693,19 @@
    "score": 9.0,
    "checked": "2026-12-22"
   },
+  "146-7": {
+   "file": "photos/146-7.jpg",
+   "w": 800,
+   "h": 512,
+   "title": "トンブクトゥのジンガリベリ=モスク",
+   "author": "Edmond Fortier (1862-1928)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortier_372_Timbuktu_Djingereber_Mosque.jpg",
+   "commonsFile": "Fortier 372 Timbuktu Djingereber Mosque.jpg",
+   "kind": "cm",
+   "score": 6.0,
+   "checked": "2026-12-22"
+  },
   "147-3": {
    "file": "photos/147-3.jpg",
    "w": 800,
@@ -2599,6 +3717,19 @@
    "commonsFile": "Danse macabre hrastovlje.JPG",
    "kind": "special",
    "score": 2.5,
+   "checked": "2026-12-22"
+  },
+  "148-6": {
+   "file": "photos/148-6.jpg",
+   "w": 800,
+   "h": 954,
+   "title": "景徳鎮の青花（染付）磁器",
+   "author": "14GTR",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuan_dynasty_dragon_flask.jpg",
+   "commonsFile": "Yuan dynasty dragon flask.jpg",
+   "kind": "cm",
+   "score": 9.0,
    "checked": "2026-12-22"
   },
   "150-2": {
@@ -2627,6 +3758,32 @@
    "score": 10.0,
    "checked": "2026-12-22"
   },
+  "150-7": {
+   "file": "photos/150-7.jpg",
+   "w": 800,
+   "h": 567,
+   "title": "アルハンブラ宮殿　獅子の中庭",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fountain_patio_de_los_Leones_Alhambra_Granada_Spain.jpg",
+   "commonsFile": "Fountain patio de los Leones Alhambra Granada Spain.jpg",
+   "kind": "cm",
+   "score": 10.0,
+   "checked": "2026-12-22"
+  },
+  "151-7": {
+   "file": "photos/151-7.jpg",
+   "w": 800,
+   "h": 1304,
+   "title": "『三国志演義』のもとになった語り物",
+   "author": "Dai Jin",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Dai_Jin-Looking_Three_Times_at_the_Thatched_Hut.jpg",
+   "commonsFile": "Dai Jin-Looking Three Times at the Thatched Hut.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
   "153-2": {
    "file": "photos/153-2.jpg",
    "w": 800,
@@ -2638,6 +3795,32 @@
    "commonsFile": "Portraits of Famous Men - Tao Yuanming.jpg",
    "kind": "top",
    "score": 3.0,
+   "checked": "2026-12-22"
+  },
+  "153-6": {
+   "file": "photos/153-6.jpg",
+   "w": 800,
+   "h": 899,
+   "title": "洗礼堂の扉のコンクール",
+   "author": "作者不明",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Wga_ghiberti_sacrifice_of_Isaac.jpg",
+   "commonsFile": "Wga ghiberti sacrifice of Isaac.jpg",
+   "kind": "cm",
+   "score": 5.5,
+   "checked": "2026-12-22"
+  },
+  "155-6": {
+   "file": "photos/155-6.jpg",
+   "w": 800,
+   "h": 533,
+   "title": "鄭和の宝船",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zheng_He_Treasure_Ship_Model_(15829289311).jpg",
+   "commonsFile": "Zheng He Treasure Ship Model (15829289311).jpg",
+   "kind": "cm",
+   "score": 5.5,
    "checked": "2026-12-22"
   },
   "156-5": {
