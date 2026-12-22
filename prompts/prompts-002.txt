@@ -39,7 +39,7 @@ A treaty port with Chinese junks and Western steamships side by side, stone buil
 
 ## g-east-asia-c20　20世紀以降の東アジア
 ファイル名：g-east-asia-c20-megacity-bicycles.webp
-使う回：第290〜318回のうち13回
+使う回：第290〜339回のうち19回
 見分ける特徴：megacity-bicycles
 A dense Asian city with high-rise buildings and a river; rows of bicycles parked in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
@@ -81,7 +81,7 @@ An industrial city with brick factory chimneys and a steam locomotive crossing a
 
 ## g-europe-c20　20世紀以降のヨーロッパ
 ファイル名：g-europe-c20-city-tram-radio.webp
-使う回：第288〜323回のうち26回
+使う回：第288〜340回のうち38回
 見分ける特徴：city-tram-radio
 A modern European city square with trams and concrete buildings; a vintage radio set on a cafe table in the foreground. Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
