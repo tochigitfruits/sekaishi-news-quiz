@@ -1,5 +1,5 @@
 {
- "note": "キャスターは画像生成で作った架空の人物。名前は付けず、テロップは「キャスター」。男性（caster-m1）は毎回、女性（caster-f1〜f6）は7回ごとに交代。絵は casters/<id>/ に base（口を閉じた基本）・half（半開き）・open（開き）・blink（まばたき）の4枚。ready が false のキャスターは、スタジオのシルエットで代用する。close は「寄り」で切り出す範囲（絵の幅・高さに対する左上の位置と幅の割合。4枚で同じ）。 caster-f7・f8 は控え（rotation.female に入れていないので番組には出ない）。8人で巡回するときは rotation.female に2人を足す。",
+ "note": "キャスターは画像生成で作った架空の人物。名前は付けず、テロップは「キャスター」。男性（caster-m1）は毎回、女性（caster-f1〜f8）は7回ごとに交代。絵は casters/<id>/ に base（口を閉じた基本）・half（半開き）・open（開き）・blink（まばたき）の4枚。ready が false のキャスターは、スタジオのシルエットで代用する。close は「寄り」で切り出す範囲（絵の幅・高さに対する左上の位置と幅の割合。4枚で同じ）。",
  "rotation": {
   "female": [
    "caster-f1",
@@ -7,7 +7,9 @@
    "caster-f3",
    "caster-f4",
    "caster-f5",
-   "caster-f6"
+   "caster-f6",
+   "caster-f7",
+   "caster-f8"
   ],
   "every": 7
  },
@@ -98,8 +100,7 @@
     "x": 0.0,
     "y": 0.0926,
     "w": 0.5
-   },
-   "reserve": true
+   }
   },
   "caster-f8": {
    "role": "f",
@@ -110,8 +111,7 @@
     "x": 0.0156,
     "y": 0.0926,
     "w": 0.5
-   },
-   "reserve": true
+   }
   }
  }
 }
