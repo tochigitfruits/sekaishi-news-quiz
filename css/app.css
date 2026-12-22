@@ -444,3 +444,4 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .seg-credit{font-size:11px;color:var(--c-muted);margin:4px 0 0}
 .seg-play{margin-left:8px;font-size:11px;font-weight:400;color:var(--c-muted)}
 @media (prefers-reduced-motion: reduce){.tv-tick span{animation:none;padding-left:8px}.tv-news{animation:none}.tv-img{transition:none}}
+.tv-spk[hidden],.tv-sil[hidden],.tv-news[hidden],.tv-img[hidden],.tv-card[hidden]{display:none!important}
