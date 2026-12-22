@@ -1,7 +1,7 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.6.2';
+const APP_VERSION = '0.6.3';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1119,6 +1119,7 @@ async function viewEpisode(no) {
     if (s.kind === 'cm' && s.photo) return ['tv-card cm photo', `<span class="tc-k">CM</span><img src="${esc(s.photo.src)}" alt="${esc(s.photo.title || '')}"><b>${esc(s.card ? s.card.title : '')}</b><small class="tc-cr">写真：${esc(s.photo.author || '作者不明')}／${esc(s.photo.license)}／ウィキメディア・コモンズ</small>`];
     if (s.kind === 'cm' && s.card) return ['tv-card cm', `<span class="tc-k">CM</span><b>${esc(s.card.title)}</b><span>${esc(s.card.sub || '')}</span><small>${esc(s.card.body || '')}</small>`];
     if (s.kind === 'quiz' || s.kind === 'quiztime') return ['tv-card quiz', `<span class="tc-k">${s.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}</span><b>下の原稿の答えを選んでください</b>`];
+    if (s.kind === 'fortune' && s.fortune && s.fortune.types) { return ['tv-card fortune bt', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small>` + s.fortune.types.map(t => `<span class="tc-bt"><em>${esc(t.type)}型</em><b>${esc(t.luck)}</b><small>アイテム：${esc(t.item)}／プレイス：${esc(t.place)}</small><small class="tc-why">${esc(t.why)}</small></span>`).join('')]; }
     if (s.kind === 'fortune' && s.fortune) { const f = s.fortune; return ['tv-card fortune', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b><small>${esc(f.itemWhy || '')}</small></span><span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b><small>${esc(f.placeWhy || '')}</small></span>`]; }
     return null;
   };

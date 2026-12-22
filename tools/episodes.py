@@ -185,16 +185,26 @@ def check2(ep, tag, E, W, srcs):
                 if not s['lines'][i]['speaker'].get('title'): E.append(f'{tag} 話し手の title がない')
         if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image'): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
         if s.get('image') and s['image'] not in IMG_REG: W.append(f'{tag} 絵 {s["image"]} が data/images.json にない')
-        if s['kind'] == 'cm' and s.get('photo'):
+        if s.get('photo'):
             ph = s['photo']
             for k in ('file', 'title', 'license', 'src', 'page'):
-                if not ph.get(k): E.append(f'{tag} CM の photo.{k} がない')
-            if ph.get('license') and not PD_OK.match(ph['license']): E.append(f'{tag} CM の写真は著作権の切れたもの（Public domain / CC0）だけ：{ph["license"]}')
-            if not ph.get('checked'): W.append(f'{tag} CM の写真が表示できることを確かめた日（checked）がない')
+                if not ph.get(k): E.append(f'{tag} 写真の photo.{k} がない')
+            if ph.get('license') and not PD_OK.match(ph['license']): E.append(f'{tag} 写真は著作権の切れたもの（Public domain / CC0）だけ：{ph["license"]}')
+            if not ph.get('checked'): W.append(f'{tag} 写真が表示できることを確かめた日（checked）がない')
+            if s['kind'] not in ('cm', 'top', 'local', 'japan', 'special', 'bulletin'): E.append(f'{tag} 写真を付けられるのは CM とニュースの区切りだけ')
         if s['kind'] == 'fortune':
             f = s.get('fortune') or {}
-            for k in ('item', 'itemWhy', 'place', 'placeWhy'):
-                if not f.get(k): E.append(f'{tag} 運勢の fortune.{k} がない')
+            if f.get('types'):
+                if [t.get('type') for t in f['types']] != ['A', 'B', 'O', 'AB']: E.append(f'{tag} 運勢の types は A・B・O・AB の順の4つ')
+                for t in f['types']:
+                    for k in ('luck', 'item', 'place', 'why'):
+                        if not t.get(k): E.append(f'{tag} 運勢 {t.get("type")}型の {k} がない')
+                for b in ('A', 'B', 'O', 'AB'):
+                    if not any(l.get('bt') == b for l in s['lines']): E.append(f'{tag} 運勢に {b}型の文（bt）がない')
+            else:
+                if ep.get('blood'): E.append(f'{tag} 運勢が血液型別（fortune.types）になっていない')
+                for k in ('item', 'itemWhy', 'place', 'placeWhy'):
+                    if not f.get(k): E.append(f'{tag} 運勢の fortune.{k} がない')
             if not s.get('sources'): E.append(f'{tag} 運勢のアイテム・場所が実在した根拠（sources）がない')
             for x in s.get('sources', []):
                 if x not in srcs: E.append(f'{tag} 運勢の資料 {x} がない')

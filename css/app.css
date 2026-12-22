@@ -457,3 +457,9 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .tvp-screen .tv-card.fortune .tc-f{text-align:center}
 .tvp-screen .tv-card.fortune .tc-f b{font-size:14px}
 .tvp-screen .tv-card.fortune .tc-f small{font-size:10.5px;line-height:1.35}
+
+/* 0.6.3 血液型別の運勢 */
+.tvp-screen .tv-card.fortune.bt{gap:2px;justify-content:flex-start;padding-top:6px}
+.tv-card .tc-bt{display:grid;grid-template-columns:3.2em 1fr;column-gap:6px;width:100%;text-align:left;line-height:1.25}
+.tv-card .tc-bt em{grid-row:span 3;font-style:normal;font-weight:700;align-self:center;text-align:center;background:rgba(255,255,255,.15);border-radius:4px}
+.tv-card .tc-bt b{font-size:.9em}.tv-card .tc-bt small{font-size:.68em;opacity:.9}.tv-card .tc-bt .tc-why{opacity:.7}
