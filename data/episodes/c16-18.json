@@ -4141,6 +4141,236 @@
     "日本大百科全書（ニッポニカ）",
     "最新 地学事典"
    ]
+  },
+  "c16-18-r-tfd-meireki": {
+   "title": "明暦の大火（東京の消防の歩み）",
+   "site": "東京消防庁",
+   "url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/times/times02.html"
+  },
+  "c16-18-r-nippon-sekigahara": {
+   "title": "関ヶ原の戦い",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/ja/japan-topics/b06916/"
+  },
+  "c16-18-r-whe-taj": {
+   "title": "Taj Mahal",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Taj_Mahal/"
+  },
+  "c16-18-r-whe-edo-timeline": {
+   "title": "Timeline: Edo Period",
+   "site": "World History Encyclopedia",
+   "url": "https://worldhistory.org/timeline/Edo_Period"
+  },
+  "c16-18-r-wp-en-jp-timeline": {
+   "title": "Timeline of Japanese history",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Japanese_history"
+  },
+  "c16-18-r-mcgill-napoleon": {
+   "title": "Napoleon: Timeline",
+   "site": "マギル大学図書館",
+   "url": "https://digital.library.mcgill.ca/napoleon/english/timeline-full.htm"
+  },
+  "c16-18-r-lop-encyc": {
+   "title": "Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers",
+   "site": "カナダ議会図書館（Library of Parliament）",
+   "url": "https://lop.parl.ca/en/about/spotlight/rarebooks/encyclopedieoudictionnaireraisonnedessciencesdesartsetdesmetiers"
+  },
+  "c16-18-r-nlm-jenner": {
+   "title": "Smallpox: Vaccination",
+   "site": "アメリカ国立医学図書館（NLM）",
+   "url": "https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html"
+  },
+  "c16-18-r-state-louisiana": {
+   "title": "Louisiana Purchase, 1803",
+   "site": "アメリカ国務省 歴史家室（Office of the Historian）",
+   "url": "https://history.state.gov/milestones/1801-1829/louisiana-purchase"
+  },
+  "c16-18-r-ebsco-muhammadali": {
+   "title": "Muhammad Ali Pasha",
+   "site": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/muhammad-ali-pasha"
+  },
+  "c16-18-r-encyc-whitelotus": {
+   "title": "White Lotus Rebellion",
+   "site": "Encyclopedia.com（Columbia Encyclopedia）",
+   "url": "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/white-lotus-rebellion"
+  },
+  "c16-18-r-history-hidalgo": {
+   "title": "Mexican War of Independence begins",
+   "site": "HISTORY.com",
+   "url": "https://www.history.com/this-day-in-history/september-16/mexican-war-of-independence-begins"
+  },
+  "c16-18-r-nasa-tambora": {
+   "title": "Mount Tambora Volcano, Sumbawa Island, Indonesia",
+   "site": "NASA Earth Observatory",
+   "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/"
+  },
+  "c16-18-r-archives-bakumatsu": {
+   "title": "激動幕末 年表",
+   "site": "国立公文書館",
+   "url": "https://www.archives.go.jp/exhibition/digital/bakumatsu/history.html"
+  },
+  "c16-18-r-nippon-ino": {
+   "title": "伊能忠敬",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/ja/japan-topics/b07210/"
+  },
+  "c16-18-r-hugkum-okunohosomichi": {
+   "title": "「奥の細道」「おくのほそ道」どっちが正しい？",
+   "site": "HugKum（小学館）",
+   "url": "https://hugkum.sho.jp/426118"
+  },
+  "c16-18-r-wp-en-kojikiden": {
+   "title": "Kojikiden",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kojikiden"
+  },
+  "c16-18-r-tml-hakkenden": {
+   "title": "Nansō Satomi's Tale of Eight Dogs",
+   "site": "東京都立図書館",
+   "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/modal/index.html?d=5381"
+  },
+  "c16-18-r-wp-en-47ronin": {
+   "title": "Forty-seven rōnin",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Forty-seven_r%C5%8Dnin"
+  },
+  "c16-18-r-wp-en-cape": {
+   "title": "Cape Colony",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Cape_Colony"
+  },
+  "c16-18-r-loc-indonesia": {
+   "title": "Indonesia: VOC Bankruptcy and the British Occupation",
+   "site": "米国議会図書館 Country Studies",
+   "url": "https://countrystudies.us/indonesia/9.htm"
+  },
+  "c16-18-r-blackpast-usman": {
+   "title": "Usman dan Fodio (1754-1817)",
+   "site": "BlackPast.org",
+   "url": "https://new.blackpast.org/?p=64394"
+  },
+  "c16-18-r-ndl-nichiran": {
+   "title": "日蘭交流の歩み 年表",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/nichiran/chronology.html"
+  },
+  "c16-18-r-gendai-toyo": {
+   "title": "医師・山脇東洋が生まれる",
+   "site": "現代ビジネス（講談社）",
+   "url": "https://gendai.media/articles/-/69932"
+  },
+  "c16-18-r-nomura-recoinage": {
+   "title": "金貨の改鋳",
+   "site": "野村證券（Fin-Wing）",
+   "url": "https://www.nomura.co.jp/fin-wing/column/goldcoin-recoinage/"
+  },
+  "c16-18-r-ndl-koyomi": {
+   "title": "日本の暦 暦の歴史",
+   "site": "国立国会図書館",
+   "url": "https://www.ndl.go.jp/koyomi/chapter1/s3.html"
+  },
+  "c16-18-r-wp-en-zuiken": {
+   "title": "Kawamura Zuiken",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kawamura_Zuiken"
+  },
+  "c16-18-r-wp-en-kanei": {
+   "title": "Kan'ei Great Famine",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Kan%27ei_Great_Famine"
+  },
+  "c16-18-r-hugkum-shorui": {
+   "title": "「生類憐みの令」を制定したのは誰？",
+   "site": "HugKum（小学館）",
+   "url": "https://hugkum.sho.jp/472867"
+  },
+  "c16-18-r-hugkum-kansei": {
+   "title": "寛政の改革について知ろう",
+   "site": "HugKum（小学館）",
+   "url": "https://hugkum.sho.jp/207679"
+  },
+  "c16-18-r-smithsonian-appert": {
+   "title": "The Father of Canning Knew His Process Worked, But Not Why It Worked",
+   "site": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/"
+  },
+  "c16-18-r-ht-tipu": {
+   "title": "Tipu Sultan killed at Seringapatam",
+   "site": "History Today",
+   "url": "https://www.historytoday.com/archive/months-past/tipu-sultan-killed-seringapatam"
+  },
+  "c16-18-r-whe-goya": {
+   "title": "The Third of May 1808",
+   "site": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/image/17701/the-third-of-may-1808/"
+  },
+  "c16-18-r-slv-hokusai": {
+   "title": "Hokusai's Manga",
+   "site": "ヴィクトリア州立図書館（State Library Victoria）",
+   "url": "https://slv.vic.gov.au/hokusais-manga"
+  },
+  "c16-18-r-ht-grimm": {
+   "title": "The Publication of Grimm's Fairy Tales",
+   "site": "History Today",
+   "url": "https://www.historytoday.com/node/49575"
+  },
+  "c16-18-r-bhb-eroica": {
+   "title": "Symphony no. 3 (E-flat major) op. 55",
+   "site": "ベートーヴェン・ハウス・ボン",
+   "url": "https://www.beethoven.de/en/work/view/5529920004423680"
+  },
+  "c16-18-r-met-werther": {
+   "title": "Werther Mania",
+   "site": "メトロポリタン歌劇場",
+   "url": "https://metopera.org/discover/education/educator-guides/werther/werther-mania"
+  },
+  "c16-18-r-rbo-magicflute": {
+   "title": "Opera essentials: The Magic Flute",
+   "site": "ロイヤル・バレエ・アンド・オペラ",
+   "url": "https://www.rbo.org.uk/opera-essentials-the-magic-flute"
+  },
+  "c16-18-r-asiasociety-sharaku": {
+   "title": "Tsutaya Jūzaburō: Master Publisher of Ukiyo-e",
+   "site": "アジア・ソサエティ（Asia Society）",
+   "url": "https://sites.asiasociety.org/arts/designed/juzaburo-1.html"
+  },
+  "c16-18-r-nippon-utamaro": {
+   "title": "Kitagawa Utamaro",
+   "site": "nippon.com",
+   "url": "https://www.nippon.com/en/japan-topics/b11602/"
+  },
+  "c16-18-r-ieee-jacquard": {
+   "title": "Joseph-Marie Jacquard",
+   "site": "IEEE Computer Society",
+   "url": "https://history.computer.org/pioneers/jacquard.html"
+  },
+  "c16-18-r-ng-meter": {
+   "title": "Meter Defined",
+   "site": "National Geographic Education",
+   "url": "https://education.nationalgeographic.org/resource/meter-defined"
+  },
+  "c16-18-r-nwe-hongloumeng": {
+   "title": "Dream of the Red Chamber",
+   "site": "New World Encyclopedia",
+   "url": "https://www.newworldencyclopedia.org/entry/Dream_of_the_Red_Chamber"
+  },
+  "c16-18-r-canon-mikaeri": {
+   "title": "Beauty Looking Back",
+   "site": "キヤノン（綴プロジェクト）",
+   "url": "https://global.canon/en/tsuzuri/works/mikaeribijinzu/"
+  },
+  "c16-18-r-naoj-harumi": {
+   "title": "渋川春海",
+   "site": "国立天文台 暦計算室",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BDC2C0EEBDD5B3A4.html"
+  },
+  "c16-18-r-wp-en-nerchinsk": {
+   "title": "Treaty of Nerchinsk",
+   "site": "Wikipedia（英語版）",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk"
   }
  },
  "episodes": {
@@ -13863,9 +14093,10 @@
       ]
      },
      "sources": [
-      "c16-18-c16b-kb-sekigahara"
+      "c16-18-c16b-kb-sekigahara",
+      "c16-18-r-nippon-sekigahara"
      ],
-     "note": "日付は当時の日本の暦（慶長5年9月15日）。百科事典マイペディアは、9月15日朝に戦いが始まり、午後に小早川秀秋の内応で西軍が惨敗したとする。改訂新版 世界大百科事典は、西軍の盟主を毛利輝元とし、家康は事実上の全国の支配者となり、3年後に征夷大将軍となったとする。兵の数は辞典で違うため言わなかった。資料はコトバンクの2つの辞典だけで、ほかの運営元の資料は取得の上限のため開けなかった。",
+     "note": "日付は当時の日本の暦（慶長5年9月15日）。百科事典マイペディアは、9月15日朝に戦いが始まり、午後に小早川秀秋の内応で西軍が惨敗したとする。改訂新版 世界大百科事典は、西軍の盟主を毛利輝元とし、家康は事実上の全国の支配者となり、3年後に征夷大将軍となったとする。兵の数は辞典で違うため言わなかった。資料はコトバンクの2つの辞典だけで、ほかの運営元の資料は取得の上限のため開けなかった。 確かめ直し（2026-12-22）：nippon.com は、朝に布陣して霧の中で戦いが始まり、数時間もみ合ったあと秀秋が大谷隊を攻めて西軍が崩れたとするが、寝返りの時刻は書いていない。「午後」はコトバンクの百科事典マイペディアだけの記述のため、「しばらく一進一退が続いたあと」に弱めた。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -13878,8 +14109,8 @@
        "n": 27
       },
       {
-       "text": "戦いは9月15日の朝に始まり、午後になって西軍の小早川秀秋が東軍に寝返ると、西軍は大敗しました。",
-       "yomi": "たたかいは くがつ じゅうごにちの あさに はじまり、ごごに なって せいぐんの こばやかわ ひであきが とうぐんに ねがえると、せいぐんは たいはいしました。",
+       "text": "戦いは9月15日の朝に始まり、しばらく一進一退が続いたあと、西軍の小早川秀秋が東軍に寝返ると、西軍は大敗しました。",
+       "yomi": "たたかいは くがつ じゅうごにちの あさに はじまり、しばらく いっしんいったいが つづいた あと、せいぐんの こばやかわ ひであきが とうぐんに ねがえると、せいぐんは たいはいしました。",
        "n": 28
       },
       {
@@ -14840,7 +15071,9 @@
       ]
      },
      "sources": [
-      "c17a-kb-edo"
+      "c17a-kb-edo",
+      "c16-18-r-whe-edo-timeline",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "lines": [
       {
@@ -16481,7 +16714,8 @@
      },
      "sources": [
       "c16-18-c17a-nak-osaka",
-      "c16-18-c17a-mlit-osaka"
+      "c16-18-c17a-mlit-osaka",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "note": "前の年の冬の陣は1614年11月に始まり、12月19日に和睦した（国立公文書館）。夏の陣は1615年4月25日に始まった（同）。徳川方はヨーロッパ製の大砲も使った（観光庁の解説）。",
      "lines": [
@@ -17319,9 +17553,10 @@
      },
      "sources": [
       "c16-18-c17a-unesco-taj",
-      "c16-18-c17a-ebsco-taj"
+      "c16-18-c17a-ebsco-taj",
+      "c16-18-r-whe-taj"
      ],
-     "note": "ムムターズ=マハルは1631年6月に出産のあと亡くなった（EBSCO）。完成の年は資料で分かれる。UNESCO は墓の本体を1648年、外の中庭などを1653年とし、EBSCO は1644年・1648年・1654〜55年の説を挙げる。2万人をこえる人々が働いた（EBSCO）。",
+     "note": "ムムターズ=マハルは1631年6月に出産のあと亡くなった（EBSCO）。完成の年は資料で分かれる。UNESCO は墓の本体を1648年、外の中庭などを1653年とし、EBSCO は1644年・1648年・1654〜55年の説を挙げる。2万人をこえる人々が働いた（EBSCO）。 確かめ直し（2026-12-22）：World History Encyclopedia は1632年の着工、17年かけて1649年に完成とする。台本の「1648年ごろ」と1年の違いがある。",
      "lines": [
       {
        "text": "一方そのころ、インドのムガル帝国、アーグラからです。こちらは少しさかのぼって、1632年の出来事です。",
@@ -17628,7 +17863,9 @@
      },
      "sources": [
       "c17a-kb-shimabara",
-      "c17a-mlit-shimabara"
+      "c17a-mlit-shimabara",
+      "c16-18-r-whe-edo-timeline",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "lines": [
       {
@@ -19128,7 +19365,9 @@
       ]
      },
      "sources": [
-      "c16-18-c17a-kb-kikin"
+      "c16-18-c17a-kb-kikin",
+      "c16-18-r-wp-en-jp-timeline",
+      "c16-18-r-wp-en-kanei"
      ],
      "note": "コトバンクの3つの辞典（改訂新版 世界大百科事典・日本大百科全書・山川 日本史小辞典）で確かめた。コトバンク以外の資料は、取得の上限のため確かめていない。1640年に西日本で牛の疫病がはやり、1641〜43年に広がった（山川）。死者は5万とも10万ともうわさされた（世界大百科事典）。島原・天草一揆の負担が農村の疲れを深めたとされる（世界大百科事典）。",
      "lines": [
@@ -19491,7 +19730,8 @@
      },
      "sources": [
       "c16-18-c17b-unesco-taj",
-      "c16-18-c17b-wm-taj"
+      "c16-18-c17b-wm-taj",
+      "c16-18-r-whe-taj"
      ],
      "note": "UNESCO は、霊廟の建設を1631（または1632）〜1648年、モスク・客殿・正門・外庭の完成を1653年とする。世界史の窓は年を書かず、「18年ほどの年月をかけて造った」とする。完成の年は資料で分かれるため「ごろ」とした。",
      "lines": [
@@ -19682,7 +19922,8 @@
       ]
      },
      "sources": [
-      "c16-18-c17b-kb-meireki"
+      "c16-18-c17b-kb-meireki",
+      "c16-18-r-tfd-meireki"
      ],
      "note": "明暦3年1月18〜19日（日本大百科全書、ブリタニカ国際大百科事典 小項目事典など）。天守の焼失は改訂新版 世界大百科事典とブリタニカ。死者は「10万余」「10万人を超えた」「約10万」など辞典で言い方が違うため「10万人を超えたともいわれる」とした。",
      "lines": [
@@ -20294,7 +20535,8 @@
      },
      "sources": [
       "c16-18-c17b-kb-shakushain",
-      "c16-18-c17b-hkd-shakushain"
+      "c16-18-c17b-hkd-shakushain",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "note": "戦いは1669年6月に始まった（世界大百科事典 旧版、北海道開発局）。シャクシャインの死は1669年10月23日（山川 日本史小辞典、日本人名大辞典+Plus）。北海道開発局の資料は、戦いが1671年春に終わったとする。",
      "lines": [
@@ -20935,7 +21177,8 @@
       ]
      },
      "sources": [
-      "c16-18-c17b-kb-zuiken"
+      "c16-18-c17b-kb-zuiken",
+      "c16-18-r-wp-en-zuiken"
      ],
      "note": "西廻りは1672年（日本大百科全書、改訂新版 世界大百科事典、ブリタニカ、山川 日本史小辞典）。東廻りは1670年とする辞典と1671年とする辞典があるため、年を言わなかった。",
      "lines": [
@@ -21530,9 +21773,10 @@
       ]
      },
      "sources": [
-      "c16-18-c17b-kb-shorui"
+      "c16-18-c17b-kb-shorui",
+      "c16-18-r-hugkum-shorui"
      ],
-     "note": "始まりを1685年（貞享2）とする辞典（デジタル大辞泉、マイペディア、山川 日本史小辞典）、1687年（貞享4）とする辞典（ブリタニカ）、1682年の処罰を始まりとする辞典（日本大百科全書）がある。改訂新版 世界大百科事典は諸説あるとしたうえで、1685年が早い例、1687年正月に強化とする。1709年、綱吉の死後に廃止された。",
+     "note": "始まりを1685年（貞享2）とする辞典（デジタル大辞泉、マイペディア、山川 日本史小辞典）、1687年（貞享4）とする辞典（ブリタニカ）、1682年の処罰を始まりとする辞典（日本大百科全書）がある。改訂新版 世界大百科事典は諸説あるとしたうえで、1685年が早い例、1687年正月に強化とする。1709年、綱吉の死後に廃止された。 確かめ直し（2026-12-22）：HugKum（小学館）は1685年の触れを始まりとし、1687年の触れ（重い病気の牛馬を捨てることの禁止、捨て子の保護など）は後に加わったものとする。",
      "lines": [
       {
        "text": "そのころ日本では。",
@@ -22403,7 +22647,8 @@
       "body": "赤い着物の女性が、歩みの途中で振り返る一瞬。東京国立博物館蔵"
      },
      "sources": [
-      "c16-18-c17b-kb-mikaeri"
+      "c16-18-c17b-kb-mikaeri",
+      "c16-18-r-canon-mikaeri"
      ],
      "note": "絹に色をつけて描いた掛け軸（デジタル大辞泉、山川 日本史小辞典）。山川 日本史小辞典は元禄期の作とし、帯は吉弥結び、衣装は元禄模様とする。",
      "imagePrompt": "Elegant hanging scroll mounted on a plain wall in a quiet traditional Japanese room, the scroll surface shown blank and softly lit, tatami floor, no figures, no text, 16:9.",
@@ -22523,7 +22768,9 @@
       ]
      },
      "sources": [
-      "c16-18-c17b-kb-jokyo"
+      "c16-18-c17b-kb-jokyo",
+      "c16-18-r-ndl-koyomi",
+      "c16-18-r-naoj-harumi"
      ],
      "note": "採用の決定は1684年（貞享元年）10月29日（ブリタニカ、山川 日本史小辞典）、施行は1685年（貞享2年）から1754年まで（日本大百科全書、改訂新版 世界大百科事典など）。",
      "lines": [
@@ -22755,7 +23002,8 @@
      },
      "sources": [
       "c17b-wm-nerchinsk",
-      "c17b-ebsco-nerchinsk"
+      "c17b-ebsco-nerchinsk",
+      "c16-18-r-wp-en-nerchinsk"
      ],
      "lines": [
       {
@@ -22769,8 +23017,8 @@
        "n": 8
       },
       {
-       "text": "清の皇帝は康熙帝、ロシアの皇帝はピョートル1世です。",
-       "yomi": "しんの こうていは こうきてい、ろしあの こうていは ぴょーとる いっせいです。",
+       "text": "清の皇帝は康熙帝、ロシアは、ピョートル1世とイヴァン5世の二人が、並んで皇帝の位にありました。",
+       "yomi": "しんの こうていは こうきてい、ろしあは、ぴょーとる いっせいと いゔぁん ごせいの ふたりが、ならんで こうていの くらいに ありました。",
        "n": 9
       },
       {
@@ -22783,7 +23031,8 @@
        "yomi": "ちゅうごくが がいこくと たいとうな かたちで むすんだ、さいしょの じょうやくと されます。",
        "n": 11
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：Wikipedia 英語版（Treaty of Nerchinsk）は、ロシア側を「ツァーリのピョートル1世とイヴァン5世」の使節が結んだとし、清が西洋の国と結んだ最初の正式な条約とする。もとの「ロシアの皇帝はピョートル1世」を、二人の皇帝が並ぶ言い方に直した。"
     },
     {
      "kind": "local",
@@ -23009,7 +23258,8 @@
       "body": "奥州・北陸をめぐり美濃の大垣まで、約2400キロの旅"
      },
      "sources": [
-      "c16-18-c17b-kb-okuno"
+      "c16-18-c17b-kb-okuno",
+      "c16-18-r-hugkum-okunohosomichi"
      ],
      "note": "行程約2400キロ（精選版 日本国語大辞典、旺文社日本史事典）、約5か月（旺文社）・約5か月半（ブリタニカ）。『おくのほそ道』の刊行は1702年（精選版 日本国語大辞典、旺文社日本史事典）。",
      "imagePrompt": "Quiet country path through green rice fields toward distant misty mountains in northern Japan, a small straw hat and walking staff resting on a stone by the road, early summer, no people, no text, 16:9.",
@@ -23690,7 +23940,8 @@
       ]
      },
      "sources": [
-      "c16-18-c17b-kb-genroku"
+      "c16-18-c17b-kb-genroku",
+      "c16-18-r-nomura-recoinage"
      ],
      "note": "荻原重秀の役職は、勘定組頭（日本大百科全書）、勘定吟味役（旺文社日本史事典）と辞典で書き方が違うため、台本では「幕府の役人」とした。日本大百科全書は、小判の金の割合が87％から57％に下がったとする。",
      "lines": [
@@ -24218,8 +24469,8 @@
        "n": 28
       },
       {
-       "text": "前の年、主君の浅野内匠頭が江戸城の中で吉良に斬りつけ、その日のうちに切腹を命じられていました。",
-       "yomi": "まえの とし、しゅくんの あさの たくみのかみが えどじょうの なかで きらに きりつけ、その ひの うちに せっぷくを めいじられていました。",
+       "text": "1701年、主君の浅野内匠頭が江戸城の中で吉良に斬りつけ、その日のうちに切腹を命じられていました。",
+       "yomi": "せんななひゃくいちねん、しゅくんの あさの たくみのかみが えどじょうの なかで きらに きりつけ、その ひの うちに せっぷくを めいじられていました。",
        "n": 29
       },
       {
@@ -24231,9 +24482,11 @@
      "sources": [
       "c16-18-c18a-nippon-ako",
       "c16-18-c18a-waraku-ako",
-      "c16-18-c18a-ben54-ako"
+      "c16-18-c18a-ben54-ako",
+      "c16-18-r-wp-en-jp-timeline",
+      "c16-18-r-wp-en-47ronin"
      ],
-     "note": "新暦の日付は、和樂webが1703年1月30日、ben54.jp が1703年1月31日未明とする。nippon.com は元禄15年を1702年と書く。切腹を命じられたのは46人（和樂web）。"
+     "note": "新暦の日付は、和樂webが1703年1月30日、ben54.jp が1703年1月31日未明とする。nippon.com は元禄15年を1702年と書く。切腹を命じられたのは46人（和樂web）。 確かめ直し（2026-12-22）：直前に西暦1703年を言っているため「前の年」が1702年と読めてしまう。浅野の刃傷と切腹は1701年（元禄14年）なので、西暦の年に直した（Wikipedia 英語版 Forty-seven rōnin）。"
     },
     {
      "kind": "quiz",
@@ -25264,7 +25517,8 @@
      ],
      "sources": [
       "c16-18-c18a-hugkum-shotoku",
-      "c16-18-c18a-ndl-hakuseki"
+      "c16-18-c18a-ndl-hakuseki",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "note": "正徳の治の個々の政策（生類憐みの令の廃止、正徳金銀、海舶互市新例など）は HugKum の記事だけにあるので、台本では触れなかった。"
     },
@@ -26323,7 +26577,8 @@
      "sources": [
       "c18a-hugkum-kyoho",
       "c18a-serai-kyoho",
-      "c18a-tufs-kyoho"
+      "c18a-tufs-kyoho",
+      "c16-18-r-wp-en-jp-timeline"
      ]
     },
     {
@@ -26886,7 +27141,8 @@
      ],
      "sources": [
       "c16-18-c18a-kb-kikin",
-      "c18a-hugkum-kyoho"
+      "c18a-hugkum-kyoho",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "note": "原因の虫はウンカとする説が有力（世界大百科事典）。ブリタニカ国際大百科事典は冷夏と虫害が重なったとする。餓死者は約1万2000人とする辞典が多いが、7448人（藩領分のみ、山川日本史小辞典）とするものもある。"
     },
@@ -28148,9 +28404,10 @@
      },
      "sources": [
       "c16-18-c18b-wm-encyc",
-      "c16-18-c18b-vam-encyc"
+      "c16-18-c18b-vam-encyc",
+      "c16-18-r-lop-encyc"
      ],
-     "note": "書き手の数は、世界史の窓が184人、ヴィクトリア&アルバート博物館が140人以上とする。図版は別に11巻（V&A）。補巻は1780年まで（世界史の窓）。",
+     "note": "書き手の数は、世界史の窓が184人、ヴィクトリア&アルバート博物館が140人以上とする。図版は別に11巻（V&A）。補巻は1780年まで（世界史の窓）。 確かめ直し（2026-12-22）：カナダ議会図書館は、1751〜1772年に本文17巻と図版11巻が出たとする。1772年は本文と図版を合わせた全体の終わりの年のため、「本文の全17巻は1772年までに」を、本文と図版を合わせた言い方に直した。",
      "lines": [
       {
        "text": "一方そのころ、フランスのパリからです。",
@@ -28173,8 +28430,8 @@
        "n": 15
       },
       {
-       "text": "本文の全17巻は、1772年までに出そろうことになります。",
-       "yomi": "ほんぶんの ぜん じゅうななかんは、せんななひゃくななじゅうにねんまでに でそろう ことに なります。",
+       "text": "本文17巻と図版11巻は、1772年までに出そろうことになります。",
+       "yomi": "ほんぶん じゅうななかんと ずはん じゅういっかんは、せんななひゃくななじゅうにねんまでに でそろう ことに なります。",
        "n": 16
       }
      ]
@@ -28264,7 +28521,8 @@
       "body": "大貴族・賈家の栄えと衰え、賈宝玉と林黛玉の恋を描く。もとの題は『石頭記』"
      },
      "sources": [
-      "c16-18-c18b-kb-koromu"
+      "c16-18-c18b-kb-koromu",
+      "c16-18-r-nwe-hongloumeng"
      ],
      "imagePrompt": "An elegant courtyard garden of a large traditional Chinese mansion with red pavilions, a pond and blossoming trees, a stack of old thread-bound books on a lacquered table in the foreground, no people, no text, 16:9.",
      "note": "前80回が曹雪芹の作で、後40回は高鶚の補作とする辞典が多い。成立は乾隆年間（日本大百科全書・山川世界史小辞典）。120回本の刊行は1791年とするものが多く、1792年とする辞典もある。",
@@ -28384,7 +28642,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18b-kb-yamawaki"
+      "c16-18-c18b-kb-yamawaki",
+      "c16-18-r-gendai-toyo"
      ],
      "note": "日付は閏2月7日（世界大百科事典・山川日本史小辞典など）。許しを出したのは京都所司代（世界大百科事典）。昔からの五臓六腑の説を確かめる目的があったとする辞典もある。資料はコトバンク内の4つの辞典で、コトバンク以外では確かめていない。",
      "lines": [
@@ -30921,7 +31180,8 @@
       "body": "婚約者のいるロッテへの、かなわぬ恋に悩む青年ウェルテルの物語"
      },
      "sources": [
-      "c16-18-c18b-kb-werther"
+      "c16-18-c18b-kb-werther",
+      "c16-18-r-met-werther"
      ],
      "imagePrompt": "An 18th-century writing desk by a window with a quill pen, a stack of handwritten letters tied with ribbon, a blue coat draped over a chair and a yellow waistcoat, soft afternoon light, no people, no text, 16:9.",
      "note": "1774年初版の書簡体小説（世界大百科事典・マイペディア）。物語は主人公の死で終わる。マイペディアは、ゲーテ自身の体験などが創作のきっかけとなり、主人公の服装をまねる若者が現れたとする。出版地はライプツィヒ（place はこれによるが、2資料では確かめていない）。",
@@ -31049,7 +31309,8 @@
      },
      "sources": [
       "c18b-serai-kaitai",
-      "c18b-yamaguchi-kaitai"
+      "c18b-yamaguchi-kaitai",
+      "c16-18-r-ndl-nichiran"
      ],
      "lines": [
       {
@@ -31566,7 +31827,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18b-kb-gennai"
+      "c16-18-c18b-kb-gennai",
+      "c16-18-r-ndl-nichiran"
      ],
      "note": "日本大百科全書は、源内がかつて長崎で手に入れたエレキテルの修理に成功し、模造品も作ったとする。世界大百科事典（旧版）は1776年に蓄電器つきの摩擦起電機をつくったとし、日本国語大辞典は舶来品の模造とする。資料はコトバンク内の辞典だけで、コトバンク以外では確かめていない。",
      "lines": [
@@ -32118,7 +32380,8 @@
      "sources": [
       "c16-18-c18b-cao-asama",
       "c16-18-c18b-mlit-asama",
-      "c16-18-c18b-naj-tenmei"
+      "c16-18-c18b-naj-tenmei",
+      "c16-18-r-wp-en-jp-timeline"
      ],
      "note": "死者は、内閣府の報告書が1624人、国土交通省利根川水系砂防事務所が群馬県内で1400人あまりとする。大噴火は旧暦7月8日（国土交通省）。国立公文書館は、噴火で大気中に噴き上げられた細かな粒が冷害の原因の一つになり、東北地方の飢饉が特にひどかったとする。",
      "lines": [
@@ -32661,7 +32924,9 @@
       ]
      },
      "sources": [
-      "c16-18-c18b-kb-kansei"
+      "c16-18-c18b-kb-kansei",
+      "c16-18-r-ndl-nichiran",
+      "c16-18-r-hugkum-kansei"
      ],
      "note": "定信が老中になったのは1787年6月（日本大百科全書）、将軍は徳川家斉（日本国語大辞典）。改革は1793年まで（デジタル大辞泉）。旗本・御家人の借金を帳消しにする棄捐令、人足寄場、寛政異学の禁なども、改革の政策として辞典に挙がる。資料はコトバンク内の辞典だけで、コトバンク以外では確かめていない。",
      "lines": [
@@ -32838,7 +33103,8 @@
      },
      "sources": [
       "c16-18-c18b-wm-encyc",
-      "c16-18-c18b-vam-encyc"
+      "c16-18-c18b-vam-encyc",
+      "c16-18-r-lop-encyc"
      ],
      "lines": [
       {
@@ -32847,11 +33113,12 @@
        "n": 4
       },
       {
-       "text": "ルソーやヴォルテールも項目を書き、教会などから危険視されながらも、1772年までに本文17巻が出そろいました。",
-       "yomi": "るそーや ゔぉるてーるも こうもくを かき、きょうかいなどから きけんしされながらも、せんななひゃくななじゅうにねんまでに ほんぶん じゅうななかんが でそろいました。",
+       "text": "ルソーやヴォルテールも項目を書き、教会などから危険視されながらも、1772年までに本文17巻と図版11巻が出そろいました。",
+       "yomi": "るそーや ゔぉるてーるも こうもくを かき、きょうかいなどから きけんしされながらも、せんななひゃくななじゅうにねんまでに ほんぶん じゅうななかんと ずはん じゅういっかんが でそろいました。",
        "n": 5
       }
-     ]
+     ],
+     "note": "確かめ直し（2026-12-22）：第215回と同じく、本文17巻と図版11巻を合わせて1772年までとした（カナダ議会図書館）。"
     },
     {
      "kind": "special",
@@ -33409,7 +33676,8 @@
       "body": "台本はシカネーダー。せりふと歌でつづるドイツ語のジングシュピール"
      },
      "sources": [
-      "c16-18-c18c-kb-zauberflote"
+      "c16-18-c18c-kb-zauberflote",
+      "c16-18-r-rbo-magicflute"
      ],
      "note": "初演は1791年9月30日（日本大百科全書）。モーツァルトの最後のオペラとされる（改訂新版 世界大百科事典・百科事典マイペディアほか）。",
      "imagePrompt": "An elegant late 18th-century Viennese theater interior with a glowing stage framed by red curtains, a painted backdrop of a starry night sky and a temple, empty wooden seats, warm candlelight, no people, no text, 16:9.",
@@ -33529,7 +33797,9 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-igaku"
+      "c16-18-c18c-kb-igaku",
+      "c16-18-r-wp-en-jp-timeline",
+      "c16-18-r-hugkum-kansei"
      ],
      "note": "通達は1790年5月、聖堂をあずかる林大学頭信敬に出された（日本大百科全書・改訂新版 世界大百科事典）。幕府の内部の決まりで諸藩に強いたものではない（同）が、諸藩の学校にもならう例が多かった（ブリタニカ国際大百科事典・旺文社日本史事典）。",
      "lines": [
@@ -33729,7 +33999,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-whitelotus"
+      "c16-18-c18c-kb-whitelotus",
+      "c16-18-r-encyc-whitelotus"
      ],
      "note": "終わった年は、山川 世界史小辞典・旺文社世界史事典が1804年、日本大百科全書が1805年とする。原因は、日本大百科全書が乾隆帝の晩年の悪政への反発、旺文社世界史事典が白蓮教への弾圧への抵抗を挙げており、台本では言い切らなかった。山川 世界史小辞典は、鎮圧に16省の軍と銀2億両を費やしたとする。",
      "lines": [
@@ -33789,9 +34060,10 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-jenner"
+      "c16-18-c18c-kb-jenner",
+      "c16-18-r-nlm-jenner"
      ],
-     "note": "接種は1796年5月14日、少年の名はジェームズ・フィップス（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典）。旺文社世界史事典は「わが子」に接種したとするが、ほかの辞典と合わないので採らなかった。",
+     "note": "接種は1796年5月14日、少年の名はジェームズ・フィップス（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典）。旺文社世界史事典は「わが子」に接種したとするが、ほかの辞典と合わないので採らなかった。 確かめ直し（2026-12-22）：アメリカ国立医学図書館は、1796年に8歳のジェームズ・フィップスに、牛痘にかかった乳しぼりの女性サラ・ネルムズの「腕」からとったものを接種し、1798年に発表したとする。コトバンクの辞典と、できものの場所が食い違うため「手の」を削った。",
      "lines": [
       {
        "text": "一方そのころ、イギリス西部の町バークリーからです。",
@@ -33804,8 +34076,8 @@
        "n": 13
       },
       {
-       "text": "牛痘は牛の病気で、使ったのは、牛痘にかかった乳しぼりの女性の、手のできものからとったものです。",
-       "yomi": "ぎゅうとうは うしの びょうきで、つかったのは、ぎゅうとうに かかった ちちしぼりの じょせいの、ての できものから とった ものです。",
+       "text": "牛痘は牛の病気で、使ったのは、牛痘にかかった乳しぼりの女性の、できものからとったものです。",
+       "yomi": "ぎゅうとうは うしの びょうきで、つかったのは、ぎゅうとうに かかった ちちしぼりの じょせいの、できものから とった ものです。",
        "n": 14
       },
       {
@@ -33865,7 +34137,8 @@
      },
      "sources": [
       "c18c-wm-egypt",
-      "c18c-ng-egypt"
+      "c18c-ng-egypt",
+      "c16-18-r-mcgill-napoleon"
      ],
      "note": "黄色の印はアブキール湾。",
      "lines": [
@@ -33925,7 +34198,8 @@
       "body": "最初の作品群は、黒雲母摺の背景に役者の顔を大きく描いた大首絵"
      },
      "sources": [
-      "c16-18-c18c-kb-sharaku"
+      "c16-18-c18c-kb-sharaku",
+      "c16-18-r-asiasociety-sharaku"
      ],
      "note": "写楽の作品は1794年5月から翌年1月ごろまでの約10か月に140点あまり出され、その後は途絶えた（日本大百科全書・改訂新版 世界大百科事典・山川 日本史小辞典）。写楽がどんな人だったかには諸説がある。",
      "imagePrompt": "A traditional Edo-period print shop front with wooden shelves and hanging blank woodblock prints with dark shimmering backgrounds, paper lanterns, a quiet street in soft morning light, no people, no faces, no text, 16:9.",
@@ -33981,7 +34255,8 @@
       "body": "パリを通る子午線の長さをもとにメートルを決め、10倍ごとに単位を変える"
      },
      "sources": [
-      "c16-18-c18c-kb-metre"
+      "c16-18-c18c-kb-metre",
+      "c16-18-r-ng-meter"
      ],
      "note": "1790年、タレーランの提案で国民議会が新しい単位づくりを決め、1799年に白金の原器が作られた（日本大百科全書・ブリタニカ国際大百科事典）。メートルは子午線の4分の1の長さの1000万分の1とされた（ブリタニカ国際大百科事典）。制定の年は辞典によって1795年・1799年などと分かれるため、yearLabel は「1790年代」とした。",
      "imagePrompt": "A simple bright still life of an old brass measuring rod, a wooden ruler and a globe on a desk in an 18th-century study, soft daylight from a tall window, no people, no text or numbers, 16:9.",
@@ -34109,7 +34384,8 @@
      },
      "sources": [
       "c18c-yamaguchi-laxman",
-      "c18c-puff-japan"
+      "c18c-puff-japan",
+      "c16-18-r-archives-bakumatsu"
      ],
      "lines": [
       {
@@ -34268,7 +34544,8 @@
      "telop": "前回：白蓮教徒の乱",
      "status": "確認済み",
      "sources": [
-      "c16-18-c18c-kb-whitelotus"
+      "c16-18-c18c-kb-whitelotus",
+      "c16-18-r-encyc-whitelotus"
      ],
      "lines": [
       {
@@ -34314,7 +34591,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-rosetta"
+      "c16-18-c18c-kb-rosetta",
+      "c16-18-r-mcgill-napoleon"
      ],
      "note": "発見は1799年8月（改訂新版 世界大百科事典）。1801年にイギリス軍が取り上げ、今は大英博物館にある（百科事典マイペディア。大英博物館にあることは精選版 日本国語大辞典・改訂新版 世界大百科事典も）。シャンポリオンが解読を発表したのは1822年（世界大百科事典（旧版））。黄色の印はカイロ。",
      "lines": [
@@ -34379,7 +34657,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-cape"
+      "c16-18-c18c-kb-cape",
+      "c16-18-r-wp-en-cape"
      ],
      "note": "1803年にアミアンの和約でオランダ（バタヴィア共和国）に返された（改訂新版 世界大百科事典）。1806年に再び占領し、1814年に正式にイギリスの植民地となった（日本大百科全書・ブリタニカ国際大百科事典・改訂新版 世界大百科事典）。1795年に占領した理由は、確かめた辞典に書かれていなかったので触れなかった。",
      "lines": [
@@ -34434,7 +34713,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-tipu"
+      "c16-18-c18c-kb-tipu",
+      "c16-18-r-ht-tipu"
      ],
      "note": "都のセリンガパタム（シュリーランガパトナ）での戦いの中で亡くなったとするのは山川 世界史小辞典で、台本では場所を言わなかった。日本大百科全書は、第4次マイソール戦争の中で1799年に戦死したとし、墓所はシュリーランガパトナムにあるとする。生まれた年は1750年（日本大百科全書）と1753年（山川 世界史小辞典）に分かれる。",
      "lines": [
@@ -34494,7 +34774,8 @@
       "body": "女性の上半身を大きく描き、表情やしぐさに心の動きをこめた美人画"
      },
      "sources": [
-      "c16-18-c18c-kb-utamaro"
+      "c16-18-c18c-kb-utamaro",
+      "c16-18-r-nippon-utamaro"
      ],
      "note": "大首絵の美人画は寛政年間に始まった（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典）。版元の蔦屋重三郎に見いだされた。1804年、太閤記を題材にした錦絵がとがめられて処罰された（日本大百科全書・ブリタニカ国際大百科事典ほか）。",
      "imagePrompt": "A quiet Edo-period townhouse room with a folding screen, a lacquered mirror stand, a comb and hairpins on a low table, soft light through paper sliding doors, no people, no faces, no text, 16:9.",
@@ -34607,7 +34888,8 @@
      },
      "sources": [
       "c16-18-c18c-kb-kojikiden",
-      "c16-18-c18c-kb-norinaga"
+      "c16-18-c18c-kb-norinaga",
+      "c16-18-r-wp-en-kojikiden"
      ],
      "note": "書き始めた年は1764年（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典）、山川 日本史小辞典は1767年とする。巻数は多くの辞典が44巻、精選版 日本国語大辞典は48巻とする。宣長は伊勢国松坂の生まれで、松坂で医者をしていた（日本大百科全書・旺文社日本史事典）。",
      "lines": [
@@ -34767,7 +35049,8 @@
      "telop": "前回：ロゼッタ=ストーン発見",
      "status": "確認済み",
      "sources": [
-      "c16-18-c18c-kb-rosetta"
+      "c16-18-c18c-kb-rosetta",
+      "c16-18-r-mcgill-napoleon"
      ],
      "lines": [
       {
@@ -34809,7 +35092,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-louisiana"
+      "c16-18-c18c-kb-louisiana",
+      "c16-18-r-state-louisiana"
      ],
      "note": "条約の調印は1803年4月30日、12月20日に正式に合衆国の領土となった（改訂新版 世界大百科事典）。ルイジアナは1800年にスペインからフランスに戻されていた（日本大百科全書・ブリタニカ国際大百科事典・改訂新版 世界大百科事典）。範囲はミシシッピ川とロッキー山脈の間（日本大百科全書）で、地図はおおよその形。面積は約214万平方キロメートル（ブリタニカ国際大百科事典）。",
      "lines": [
@@ -34869,7 +35153,9 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-voc"
+      "c16-18-c18c-kb-voc",
+      "c16-18-r-loc-indonesia",
+      "c16-18-r-ndl-nichiran"
      ],
      "note": "解散の年は1799年（デジタル大辞泉・大辞林）。解散の理由や、その後の領土の扱いは、確かめた辞典に書かれていなかったので触れなかった。",
      "lines": [
@@ -34925,7 +35211,8 @@
      },
      "sources": [
       "c18c-wm-napoleon",
-      "c18c-hist-napoleon"
+      "c18c-hist-napoleon",
+      "c16-18-r-mcgill-napoleon"
      ],
      "lines": [
       {
@@ -34984,7 +35271,8 @@
       "body": "模様に合わせて穴をあけた紋紙で、糸の上げ下げを自動で行う"
      },
      "sources": [
-      "c16-18-c18c-kb-jacquard"
+      "c16-18-c18c-kb-jacquard",
+      "c16-18-r-ieee-jacquard"
      ],
      "note": "1801年に考案（精選版 日本国語大辞典）、1804年に特許（世界大百科事典（旧版））。日本へは明治のはじめに輸入された。",
      "imagePrompt": "A large wooden 19th-century loom in a bright workshop, a long chain of punched cardboard cards hanging above it, colorful silk threads, soft daylight, no people, no text, 16:9.",
@@ -35012,7 +35300,8 @@
      "telop": "サン=ドマングの反乱と、ルイジアナ",
      "status": "確認済み",
      "sources": [
-      "c16-18-c18c-kb-louisiana"
+      "c16-18-c18c-kb-louisiana",
+      "c16-18-r-state-louisiana"
      ],
      "map": {
       "view": [
@@ -35108,9 +35397,10 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-ino"
+      "c16-18-c18c-kb-ino",
+      "c16-18-r-nippon-ino"
      ],
-     "note": "測量は1800年（寛政12年）。幕府の許しを得たとするもの（日本大百科全書）、幕府の命とするもの（旺文社日本史事典）、自分の費用でとするもの（日本人名大辞典）がある。全国の測量は1816年まで続き、地図は忠敬の死後の1821年に完成した（日本大百科全書・ブリタニカ国際大百科事典）。",
+     "note": "測量は1800年（寛政12年）。幕府の許しを得たとするもの（日本大百科全書）、幕府の命とするもの（旺文社日本史事典）、自分の費用でとするもの（日本人名大辞典）がある。全国の測量は1816年まで続き、地図は忠敬の死後の1821年に完成した（日本大百科全書・ブリタニカ国際大百科事典）。 確かめ直し（2026-12-22）：nippon.com は隠居を49歳とする（コトバンクの辞典は数え年の50歳）。「50歳ごろ」とした。師の高橋至時、1800年の蝦夷地の測量は nippon.com と一致。",
      "lines": [
       {
        "text": "そのころ日本では。こちらは少しさかのぼって、1800年の出来事です。",
@@ -35118,8 +35408,8 @@
        "n": 26
       },
       {
-       "text": "50歳で隠居したあと、天文学を学んだ伊能忠敬が、蝦夷地の測量に出かけました。",
-       "yomi": "ごじっさいで いんきょした あと、てんもんがくを まなんだ いのう ただたかが、えぞちの そくりょうに でかけました。",
+       "text": "50歳ごろに隠居したあと、天文学を学んだ伊能忠敬が、蝦夷地の測量に出かけました。",
+       "yomi": "ごじっさいごろに いんきょした あと、てんもんがくを まなんだ いのう ただたかが、えぞちの そくりょうに でかけました。",
        "n": 27
       },
       {
@@ -35268,7 +35558,8 @@
      "telop": "前回：ルイジアナ買収",
      "status": "確認済み",
      "sources": [
-      "c16-18-c18c-kb-louisiana"
+      "c16-18-c18c-kb-louisiana",
+      "c16-18-r-state-louisiana"
      ],
      "lines": [
       {
@@ -35364,7 +35655,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-code"
+      "c16-18-c18c-kb-code",
+      "c16-18-r-mcgill-napoleon"
      ],
      "note": "公布は1804年3月21日（ブリタニカ国際大百科事典。旺文社世界史事典は1804年3月）。全2281条。1807年にナポレオンの名をつけた名前に改められた（ブリタニカ国際大百科事典）。",
      "lines": [
@@ -35426,7 +35718,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-usman"
+      "c16-18-c18c-kb-usman",
+      "c16-18-r-blackpast-usman"
      ],
      "note": "ウスマンはフルベ（フラニ）の人。生まれた国はのちにソコト・カリフ国、フラニ王国などと呼ばれ、都はソコト（山川 世界史小辞典）。黄色の範囲はハウサの国々のおおよその位置。",
      "lines": [
@@ -35486,7 +35779,8 @@
       "body": "はじめはナポレオンにささげる予定だった交響曲"
      },
      "sources": [
-      "c16-18-c18c-kb-eroica"
+      "c16-18-c18c-kb-eroica",
+      "c16-18-r-bhb-eroica"
      ],
      "note": "1804年に完成（デジタル大辞泉・精選版 日本国語大辞典・百科事典マイペディア）。翌年、ウィーンのアン・デア・ウィーン劇場で作曲者の指揮で初演（百科事典マイペディア）。ナポレオンが皇帝になったことで、ささげる予定を変えた（百科事典マイペディア。デジタル大辞泉プラスは、即位の知らせに失望して取りやめたという逸話とする）。交響曲の形の規模を大きく広げた作品とされる（世界大百科事典（旧版））。",
      "imagePrompt": "An empty early 19th-century concert hall in Vienna with music stands, a few string instruments resting on chairs, and sheet music on a stand, warm candlelight, no people, no readable text, 16:9.",
@@ -35613,7 +35907,9 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-rezanov"
+      "c16-18-c18c-kb-rezanov",
+      "c16-18-r-wp-en-jp-timeline",
+      "c16-18-r-archives-bakumatsu"
      ],
      "note": "ラクスマンが受け取った入港の許可証を持って来たこと、漂流民が仙台の人々だったことは日本大百科全書による。黄色の印は、のちにレザノフの部下が攻撃した樺太と択捉島（1806〜07年。日本大百科全書・デジタル大辞泉・大辞林）。",
      "lines": [
@@ -35839,7 +36135,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-muhammadali"
+      "c16-18-c18c-kb-muhammadali",
+      "c16-18-r-ebsco-muhammadali"
      ],
      "note": "生まれはマケドニアのカヴァラ（改訂新版 世界大百科事典・日本大百科全書）で、黄色の印はその位置。アルバニア系とされる。総督への任命はイスラームの学者（ウラマー）とカイロの市民の支持によるとする辞典もある（改訂新版 世界大百科事典）。総督の位の世襲は1841年に認められた（山川 世界史小辞典・デジタル大辞泉）。",
      "lines": [
@@ -35957,7 +36254,8 @@
      },
      "sources": [
       "c18c-wm-blockade",
-      "c18c-whe-blockade"
+      "c18c-whe-blockade",
+      "c16-18-r-mcgill-napoleon"
      ],
      "note": "黄色の印は、通商を断たれたイギリス。",
      "lines": [
@@ -36413,7 +36711,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-code"
+      "c16-18-c18c-kb-code",
+      "c16-18-r-mcgill-napoleon"
      ],
      "lines": [
       {
@@ -36457,7 +36756,8 @@
      },
      "sources": [
       "c16-18-c18c-kb-hidalgo",
-      "c16-18-c18c-kb-dolores"
+      "c16-18-c18c-kb-dolores",
+      "c16-18-r-history-hidalgo"
      ],
      "lines": [
       {
@@ -36712,7 +37012,8 @@
      },
      "sources": [
       "c16-18-c18c-kb-hidalgo",
-      "c16-18-c18c-kb-dolores"
+      "c16-18-c18c-kb-dolores",
+      "c16-18-r-history-hidalgo"
      ],
      "note": "イダルゴは翌1811年に捕らえられ、チワワで処刑された（改訂新版 世界大百科事典・百科事典マイペディア・山川 世界史小辞典）。メキシコでは毎年9月16日に、大統領がこの呼びかけの言葉を叫ぶならわしがある（ブリタニカ国際大百科事典）。黄色の印はメキシコシティ。",
      "lines": [
@@ -36787,7 +37088,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-raffles"
+      "c16-18-c18c-kb-raffles",
+      "c16-18-r-loc-indonesia"
      ],
      "note": "1811年8月、マラッカを基地とした遠征軍がバタヴィアを占領した（改訂新版 世界大百科事典）。黄色の印はマラッカ。ラッフルズの副総督の任期は1811〜16年（改訂新版 世界大百科事典・山川 世界史小辞典）。",
      "lines": [
@@ -36867,7 +37169,8 @@
      },
      "sources": [
       "c18c-wm-russia",
-      "c18c-wp-en-russia"
+      "c18c-wp-en-russia",
+      "c16-18-r-mcgill-napoleon"
      ],
      "lines": [
       {
@@ -36928,12 +37231,13 @@
      "card": {
       "title": "アペールの瓶詰",
       "sub": "フランス政府の懸賞にこたえた保存の方法",
-      "body": "食べ物を広口のガラス瓶に入れ、ゆるく栓をして煮たあと、かたく封をする"
+      "body": "食べ物を広口のガラス瓶に入れて栓をし、お湯で加熱して長く保つ"
      },
      "sources": [
-      "c16-18-c18c-kb-appert"
+      "c16-18-c18c-kb-appert",
+      "c16-18-r-smithsonian-appert"
      ],
-     "note": "フランス政府が軍の食料などの保存法を懸賞で募った（ブリタニカ国際大百科事典・世界大百科事典 第2版・日本大百科全書）。アペールは1810年に賞金を得て、その方法を本にまとめた（日本大百科全書。ブリタニカ国際大百科事典も1810年に当選とする）。地図の印はパリ付近（アペールの仕事場の場所は確かめていない）。",
+     "note": "フランス政府が軍の食料などの保存法を懸賞で募った（ブリタニカ国際大百科事典・世界大百科事典 第2版・日本大百科全書）。アペールは1810年に賞金を得て、その方法を本にまとめた（日本大百科全書。ブリタニカ国際大百科事典も1810年に当選とする）。地図の印はパリ付近（アペールの仕事場の場所は確かめていない）。 確かめ直し（2026-12-22）：Smithsonian Magazine は、瓶に食べ物を入れ、ワインのように栓をして蝋で封をしてから、布に包んで煮たとし、コトバンクの辞典の「ゆるく栓をして煮たあと、かたく封をする」と手順が食い違う。手順の前後は言わず、栓をしてお湯で加熱する、という言い方に弱めた。1810年の賞金は Smithsonian Magazine も同じ。",
      "imagePrompt": "Rows of old glass jars with cork stoppers tied with wire, filled with colorful vegetables and fruit, on a wooden kitchen shelf in an early 19th-century French kitchen, steam from a large pot, warm light, no people, no labels or text, 16:9.",
      "lines": [
       {
@@ -36942,8 +37246,8 @@
        "n": 20
       },
       {
-       "text": "考えたのはアペール。広口のガラスの瓶に食べ物を入れ、ゆるく栓をしてじっくり煮てから、かたく封をします。",
-       "yomi": "かんがえたのは あぺーる。ひろくちの がらすの びんに たべものを いれ、ゆるく せんを して じっくり にてから、かたく ふうを します。",
+       "text": "考えたのはアペール。広口のガラスの瓶に食べ物を入れて栓をし、お湯でじっくり加熱して、長持ちさせます。",
+       "yomi": "かんがえたのは あぺーる。ひろくちの がらすの びんに たべものを いれて せんを し、おゆで じっくり かねつして、ながもち させます。",
        "n": 21
       },
       {
@@ -36987,7 +37291,8 @@
       "body": "人々が語り伝えてきた昔話を集めた本。「赤ずきん」「白雪姫」などを収める"
      },
      "sources": [
-      "c16-18-c18c-kb-grimm"
+      "c16-18-c18c-kb-grimm",
+      "c16-18-r-ht-grimm"
      ],
      "note": "第2巻は1815年（改訂新版 世界大百科事典）。決定版とされる第7版は1857年（デジタル大辞泉・改訂新版 世界大百科事典・百科事典マイペディア）。話数は初版156話、第7版210話（百科事典マイペディア）。書名は『子どもと家庭のための昔話集』とも訳される。",
      "imagePrompt": "An open old storybook on a wooden table beside a window looking out on a dark German forest, a candle and a small basket, soft warm light, no people, no readable text, 16:9.",
@@ -37110,7 +37415,9 @@
      },
      "sources": [
       "c16-18-c18c-kb-golovnin",
-      "c16-18-c18c-kb-golovnin2"
+      "c16-18-c18c-kb-golovnin2",
+      "c16-18-r-wp-en-jp-timeline",
+      "c16-18-r-archives-bakumatsu"
      ],
      "note": "黄色の印は、ゴローウニンがとらわれた松前。捕らえられていた期間は2年3か月（ブリタニカ国際大百科事典）。のちに日本でのことを『日本幽囚記』に書いた（日本大百科全書・ブリタニカ国際大百科事典・旺文社日本史事典）。",
      "lines": [
@@ -37313,7 +37620,8 @@
       "c18c-wm-vienna",
       "c18c-puff-vienna",
       "c18c-wm-russia",
-      "c18c-wp-en-russia"
+      "c18c-wp-en-russia",
+      "c16-18-r-mcgill-napoleon"
      ],
      "links": [
       "l-c18c-vienna"
@@ -37431,7 +37739,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-tambora"
+      "c16-18-c18c-kb-tambora",
+      "c16-18-r-nasa-tambora"
      ],
      "note": "大きな噴火は1815年4月5日と10〜11日（最新 地学事典）。山頂に直径6キロほどのカルデラができた（日本大百科全書・最新 地学事典）。餓死なども含めた死者は約9万2000人とされる（同）。台本では死者の数は言わなかった。",
      "lines": [
@@ -37491,7 +37800,8 @@
       "body": "ナポレオン軍に立ち向かったマドリードの人々の姿を描いた。今はプラド美術館にある"
      },
      "sources": [
-      "c16-18-c18c-kb-goya"
+      "c16-18-c18c-kb-goya",
+      "c16-18-r-whe-goya"
      ],
      "note": "制作は1814年（日本大百科全書・百科事典マイペディア。ブリタニカ国際大百科事典は1814年ごろ）。前日の1808年5月2日、マドリードの市民が占領軍に対して立ち上がった（日本大百科全書）。プラド美術館の所蔵（百科事典マイペディア・ブリタニカ国際大百科事典）。",
      "imagePrompt": "A quiet hillside on the edge of an old Spanish city at dusk, a single lantern glowing on the ground, a dark sky with soft clouds, no people, no weapons, no text, 16:9.",
@@ -37547,7 +37857,8 @@
       "body": "人物や花鳥、山水など、さまざまな題材の絵を集めた絵の手本"
      },
      "sources": [
-      "c16-18-c18c-kb-hokusaimanga"
+      "c16-18-c18c-kb-hokusaimanga",
+      "c16-18-r-slv-hokusai"
      ],
      "note": "初編は1814年（デジタル大辞泉）。北斎の死後も続き、明治のはじめまでに全15編が出た（デジタル大辞泉。世界大百科事典（旧版）は13編とする）。のちにヨーロッパの画家にも影響を与えた（デジタル大辞泉・世界大百科事典（旧版））。地図の印は北斎が活動した江戸。",
      "imagePrompt": "An open Japanese woodblock-printed picture book on a low wooden desk, pages filled with small sketches of birds, flowers and waves, brushes and an ink stone beside it, soft daylight through shoji, no people, no faces, no readable text, 16:9.",
@@ -37576,7 +37887,9 @@
      "status": "確認済み",
      "sources": [
       "c16-18-c18c-kb-cape",
-      "c16-18-c18c-kb-raffles"
+      "c16-18-c18c-kb-raffles",
+      "c16-18-r-wp-en-cape",
+      "c16-18-r-loc-indonesia"
      ],
      "map": {
       "view": [
@@ -37652,7 +37965,8 @@
       ]
      },
      "sources": [
-      "c16-18-c18c-kb-hakkenden"
+      "c16-18-c18c-kb-hakkenden",
+      "c16-18-r-tml-hakkenden"
      ],
      "note": "黄色の印は、物語の舞台の安房。刊行は1814〜1842年（各辞典）。全9輯106冊。馬琴は途中で目が見えなくなり、息子の妻のお路に書き取らせて仕上げた（改訂新版 世界大百科事典。百科事典マイペディアも口述筆記とする）。完結までの年数は28年（改訂新版 世界大百科事典・百科事典マイペディア）、旺文社日本史事典は27年とする。",
      "lines": [

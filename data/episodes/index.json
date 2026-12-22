@@ -2606,10 +2606,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1819年ごろの世界",
-   "title": "ウィーン議定書調印、ウィーン体制へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウィーン体制が始まる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 235,
@@ -2617,10 +2617,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1823年ごろの世界",
-   "title": "ギリシア独立戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ギリシア独立戦争",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 236,
@@ -2628,10 +2628,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1826年ごろの世界",
-   "title": "イギリスで蒸気機関車の鉄道が開業",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "蒸気機関車の鉄道が開業",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 237,
@@ -2640,9 +2640,9 @@
    "stage": "d1",
    "dateLabel": "西暦1830年ごろの世界",
    "title": "パリで七月革命",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 238,
@@ -2651,9 +2651,9 @@
    "stage": "d1",
    "dateLabel": "西暦1830年ごろの世界",
    "title": "茶とアヘンと銀の三角貿易",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 21
   },
   {
    "no": 239,
@@ -2661,10 +2661,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1833年ごろの世界",
-   "title": "イギリスで第1回選挙法改正",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "英で第1回選挙法改正",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 240,
@@ -2673,9 +2673,9 @@
    "stage": "d1",
    "dateLabel": "西暦1836年ごろの世界",
    "title": "ドイツ関税同盟が発足",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 241,
@@ -2683,10 +2683,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1840年ごろの世界",
-   "title": "オスマン帝国、ギュルハネ勅令で改革へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "オスマン帝国が改革へ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 242,
@@ -2694,10 +2694,10 @@
    "era": "c19",
    "stage": "d1",
    "dateLabel": "西暦1843年ごろの世界",
-   "title": "南京条約、清が5港を開く",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "南京条約、清が5港開く",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 34
   },
   {
    "no": 243,
@@ -2706,9 +2706,9 @@
    "stage": "d2",
    "dateLabel": "西暦1848年ごろの世界",
    "title": "パリで二月革命",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 244,
@@ -2716,10 +2716,10 @@
    "era": "c19",
    "stage": "d2",
    "dateLabel": "西暦1851年ごろの世界",
-   "title": "洪秀全、太平天国を建てる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "洪秀全、太平天国を建国",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 245,
@@ -2728,9 +2728,9 @@
    "stage": "d2",
    "dateLabel": "西暦1851年ごろの世界",
    "title": "太平天国と、内と外から揺らぐ清",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 23
   },
   {
    "no": 246,
@@ -2739,9 +2739,9 @@
    "stage": "d2",
    "dateLabel": "西暦1853年ごろの世界",
    "title": "太平天国、南京を都に",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 247,
@@ -2749,10 +2749,10 @@
    "era": "c19",
    "stage": "d2",
    "dateLabel": "西暦1855年ごろの世界",
-   "title": "ナイティンゲール、スクタリの病院へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ナイティンゲールが看護",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 248,
@@ -2760,10 +2760,10 @@
    "era": "c19",
    "stage": "d2",
    "dateLabel": "西暦1857年ごろの世界",
-   "title": "アロー号事件、英仏が清と戦争",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アロー戦争が始まる",
+   "ready": true,
+   "status": "確認中",
+   "lines": 39
   },
   {
    "no": 249,
@@ -2771,10 +2771,10 @@
    "era": "c19",
    "stage": "d2",
    "dateLabel": "西暦1858年ごろの世界",
-   "title": "ムガル帝国が滅び、英国が直接統治へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ムガル帝国が滅亡",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 250,
@@ -2783,9 +2783,9 @@
    "stage": "d2",
    "dateLabel": "西暦1859年ごろの世界",
    "title": "天津条約が結ばれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 32
   },
   {
    "no": 251,
@@ -2793,10 +2793,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1860年ごろの世界",
-   "title": "清、英仏と北京条約を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "清、英仏と北京条約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 252,
@@ -2805,9 +2805,9 @@
    "stage": "d3",
    "dateLabel": "西暦1860年ごろの世界",
    "title": "南北戦争と世界の綿花",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 253,
@@ -2815,10 +2815,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1861年ごろの世界",
-   "title": "ロシア皇帝、農奴解放令を出す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロシアで農奴解放令",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 254,
@@ -2826,10 +2826,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1863年ごろの世界",
-   "title": "リンカン、奴隷解放宣言を出す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "奴隷解放宣言",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 255,
@@ -2837,10 +2837,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1864年ごろの世界",
-   "title": "ロンドンで世界初の地下鉄が開業",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロンドンに地下鉄",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 256,
@@ -2848,10 +2848,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1865年ごろの世界",
-   "title": "赤十字のジュネーヴ条約が結ばれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "赤十字のジュネーヴ条約",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 257,
@@ -2859,10 +2859,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1865年ごろの世界",
-   "title": "憲法修正第13条、奴隷制を廃止",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "米、奴隷制を廃止",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 258,
@@ -2870,10 +2870,10 @@
    "era": "c19",
    "stage": "d3",
    "dateLabel": "西暦1867年ごろの世界",
-   "title": "オーストリア＝ハンガリー帝国が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "二重帝国が成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 259,
@@ -2882,9 +2882,9 @@
    "stage": "d3",
    "dateLabel": "西暦1867年ごろの世界",
    "title": "国づくりの10年：イタリア・ドイツ・日本",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 260,
@@ -2893,9 +2893,9 @@
    "stage": "d3",
    "dateLabel": "西暦1869年ごろの世界",
    "title": "スエズ運河が開通",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 261,
@@ -2903,10 +2903,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1870年ごろの世界",
-   "title": "ロックフェラー、スタンダード石油を設立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "スタンダード石油を設立",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 35
   },
   {
    "no": 262,
@@ -2915,9 +2915,9 @@
    "stage": "d4",
    "dateLabel": "西暦1871年ごろの世界",
    "title": "ドイツ帝国が成立",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 263,
@@ -2925,10 +2925,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1874年ごろの世界",
-   "title": "ウィーンで株価暴落、長い不況へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウィーンで株価暴落",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 264,
@@ -2936,10 +2936,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1877年ごろの世界",
-   "title": "華北で大飢饉、多くの人が亡くなる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "華北で大飢饉",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 36
   },
   {
    "no": 265,
@@ -2947,10 +2947,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1878年ごろの世界",
-   "title": "ベルリン会議、サン＝ステファノ条約を改める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ベルリン会議が開かれる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 266,
@@ -2959,9 +2959,9 @@
    "stage": "d4",
    "dateLabel": "西暦1878年ごろの世界",
    "title": "スエズ運河とエジプトの借金",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 24
   },
   {
    "no": 267,
@@ -2969,10 +2969,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1881年ごろの世界",
-   "title": "ウラービーの運動、イギリス軍に敗れる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ウラービーの運動",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 268,
@@ -2980,10 +2980,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1884年ごろの世界",
-   "title": "アフリカをめぐるベルリン会議が開かれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "アフリカめぐる会議",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 269,
@@ -2991,10 +2991,10 @@
    "era": "c19",
    "stage": "d4",
    "dateLabel": "西暦1887年ごろの世界",
-   "title": "南アフリカで大金鉱を発見",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "南アで大金鉱を発見",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 270,
@@ -3002,10 +3002,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1890年ごろの世界",
-   "title": "米国勢調査、フロンティアの消滅を示す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "米でフロンティア消滅",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 271,
@@ -3013,10 +3013,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1894年ごろの世界",
-   "title": "フランスでドレフュス事件",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ドレフュス事件",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 38
   },
   {
    "no": 272,
@@ -3024,10 +3024,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1895年ごろの世界",
-   "title": "三国干渉、日本は遼東半島を返す",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "三国干渉、遼東半島返還",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 273,
@@ -3036,9 +3036,9 @@
    "stage": "d5",
    "dateLabel": "西暦1895年ごろの世界",
    "title": "列強の中国分割",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 22
   },
   {
    "no": 274,
@@ -3046,10 +3046,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1896年ごろの世界",
-   "title": "アテネで第1回近代オリンピック",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "第1回近代オリンピック",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 275,
@@ -3057,10 +3057,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1898年ごろの世界",
-   "title": "列強、清の港湾を次々に租借",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "列強が清の港を租借",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 276,
@@ -3068,10 +3068,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1899年ごろの世界",
-   "title": "フィリピン＝アメリカ戦争が始まる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "フィリピン＝アメリカ戦争",
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 36
   },
   {
    "no": 277,
@@ -3079,10 +3079,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1900年ごろの世界",
-   "title": "アメリカ、門戸開放を各国に求める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "米国が門戸開放を要求",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 278,
@@ -3090,10 +3090,10 @@
    "era": "c19",
    "stage": "d5",
    "dateLabel": "西暦1902年ごろの世界",
-   "title": "北京議定書、清が賠償と駐兵を認める",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "北京議定書を結ぶ",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 40
   },
   {
    "no": 279,
@@ -3101,10 +3101,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1905年ごろの世界",
-   "title": "血の日曜日事件、第1次ロシア革命へ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ロシアで血の日曜日事件",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 280,
@@ -3113,9 +3113,9 @@
    "stage": "d6",
    "dateLabel": "西暦1905年ごろの世界",
    "title": "日露戦争の後、アジアで広がる立憲と民族運動",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "諸説あり",
+   "lines": 23
   },
   {
    "no": 281,
@@ -3124,9 +3124,9 @@
    "stage": "d6",
    "dateLabel": "西暦1905年ごろの世界",
    "title": "清、科挙を廃止",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 37
   },
   {
    "no": 282,
@@ -3134,10 +3134,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1906年ごろの世界",
-   "title": "イラン立憲革命、議会と憲法が生まれる",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "イラン立憲革命",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 283,
@@ -3145,10 +3145,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1907年ごろの世界",
-   "title": "イギリスとロシア、英露協商を結ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "英露協商が結ばれる",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 34
   },
   {
    "no": 284,
@@ -3156,10 +3156,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1908年ごろの世界",
-   "title": "青年トルコ革命、憲法が復活",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "青年トルコ革命",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 33
   },
   {
    "no": 285,
@@ -3167,10 +3167,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1911年ごろの世界",
-   "title": "ベンガル分割令を撤回、首都をデリーへ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "ベンガル分割を撤回",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 286,
@@ -3178,10 +3178,10 @@
    "era": "c19",
    "stage": "d6",
    "dateLabel": "西暦1912年ごろの世界",
-   "title": "中華民国が成立、清が滅ぶ",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "title": "中華民国が成立",
+   "ready": true,
+   "status": "確認済み",
+   "lines": 35
   },
   {
    "no": 287,
@@ -3190,9 +3190,9 @@
    "stage": "d6",
    "dateLabel": "西暦1912年ごろの世界",
    "title": "石油と自動車の時代",
-   "ready": false,
-   "status": null,
-   "lines": 0
+   "ready": true,
+   "status": "確認済み",
+   "lines": 20
   },
   {
    "no": 288,
