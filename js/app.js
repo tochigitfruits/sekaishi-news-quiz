@@ -2,8 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
+import { makeCaster, castOf } from './caster.js';
 
-const APP_VERSION = '0.7.6';
+const APP_VERSION = '0.8.0';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -955,6 +956,12 @@ async function viewAbout() {
     </ul>
     <p class="small muted">資料の確認日：${esc(DB.sources.checked)}／登録している資料：${Object.keys(DB.sources.items).length}件</p>
     <p class="small muted">地図の陸地データ：Natural Earth（パブリックドメイン）を簡略化して使用。</p>
+    <h2>番組に出てくる人物について</h2>
+    <ul class="small" style="padding-left:1.2em">
+      <li>キャスターは、画像生成で作った架空の人物です。実在の人物ではなく、名前もありません（画面の表示は「キャスター」だけです）。声は端末の読み上げ機能です。</li>
+      <li>街の声のインタビューと中継の記者も、名前のない架空の人物です。</li>
+      <li>ニュースの絵の一部も画像生成で作った再現のイメージで、当時の写真ではありません。</li>
+    </ul>
   </div>`);
 }
 
@@ -1172,13 +1179,16 @@ function mapLayers(m, era, vb) {
 }
 
 /* ---- 再生 ---- */
-// 声の役：anchor（キャスター）・cm・guest（街の声1人目）・guest2（2人目）・reporter（中継の記者）
-const VOICE = { list: [], anchor: null, cm: null, guest: null, guest2: null, reporter: null };
+// 声の役：anchor（女性キャスター）・male（男性キャスター）・cm・guest（街の声1人目）・guest2（2人目）・reporter（中継の記者）
+const VOICE = { list: [], anchor: null, male: null, cm: null, guest: null, guest2: null, reporter: null };
+// 端末の読み上げの名前から男性の声を見分ける（無ければ女性の声の高さを下げて区別する）
+const MALE_RE = /otoya|hattori|ichiro|keita|daichi|naoki|takumi|kenji|kazuha?ru|male|男性/i;
 function pickVoices() {
   if (!('speechSynthesis' in window)) return;
   const ja = speechSynthesis.getVoices().filter(v => /^ja/i.test(v.lang));
   VOICE.list = ja;
-  VOICE.anchor = ja.find(v => /kyoko|o-ren|nanami|haruka/i.test(v.name)) || ja[0] || null;
+  VOICE.anchor = ja.find(v => /kyoko|o-ren|nanami|haruka|ayumi|sayaka|mizuki|aoi|shiori|female|女性/i.test(v.name)) || ja.find(v => !MALE_RE.test(v.name)) || ja[0] || null;
+  VOICE.male = ja.find(v => v !== VOICE.anchor && MALE_RE.test(v.name)) || VOICE.anchor;
   VOICE.cm = ja.find(v => v !== VOICE.anchor) || VOICE.anchor;
   VOICE.guest = ja.find(v => v !== VOICE.anchor && v !== VOICE.cm) || VOICE.cm || VOICE.anchor;
   const used = [VOICE.anchor, VOICE.cm, VOICE.guest];
@@ -1195,6 +1205,7 @@ function voiceTune(role) {
     else if (v === VOICE.anchor) t.pitch = 1.3;
   }
   if (role === 'reporter' && v === VOICE.anchor) { t.pitch = 1.12; t.rate = 1.07; }
+  if (role === 'male' && v === VOICE.anchor) t.pitch = 0.72;
   return t;
 }
 if ('speechSynthesis' in window) { pickVoices(); speechSynthesis.onvoiceschanged = pickVoices; }
@@ -1218,7 +1229,7 @@ async function viewEpisode(no) {
     const who = [...new Set(s.lines.filter(l => l.speaker).map(l => l.speaker.title))];
     s.lines.forEach((l, li) => {
       const gi = l.speaker ? Math.max(0, who.indexOf(l.speaker.title)) : -1;
-      lines.push({ ...l, si, li, gi, voice: l.reporter ? 'reporter' : l.speaker ? (gi === 1 ? 'guest2' : 'guest') : (l.voice || s.voice || 'anchor') });
+      lines.push({ ...l, si, li, gi, voice: l.reporter ? 'reporter' : l.speaker ? (gi === 1 ? 'guest2' : 'guest') : (l.voice || s.voice || (l.who === 'm' ? 'male' : 'anchor')) });
     });
   });
   const IMG = (TV.images ||= await fetch('data/images.json').then(r => r.json()).then(j => j.items || {}).catch(() => ({})));
@@ -1226,6 +1237,7 @@ async function viewEpisode(no) {
   const loadItems = path => fetch(path).then(r => r.ok ? r.json() : {}).then(j => (j && j.items) || {}).catch(() => ({}));
   const PH = (TV.photos ||= await loadItems('data/photos.json'));
   const SCN = (TV.scenes ||= await loadItems('data/scenes.json'));
+  const CST = (TV.castCfg ||= await fetch('data/casters.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))); // キャスターの絵（無くても動く）
   if (TV.sceneMod === undefined) TV.sceneMod = Object.keys(SCN).length ? await import('./scenes.js').catch(() => null) : null;
   const photoOf = (s, si) => { const p = PH[`${no}-${si}`]; return p && p.file ? p : (s.photo || null); };
   // エンディングで流す「取材協力」（その回の資料。重複は1回）
@@ -1281,6 +1293,7 @@ async function viewEpisode(no) {
         <rect class="sea" x="-360" y="-180" width="1080" height="540"/><path class="grat" d="${GRAT}"/><path class="land" d="${DB.land}"/><path class="border" d="${TV.borders}"/><g id="tvl"></g></svg>
       <div class="tv-img" id="tvImg" hidden><div class="tv-img-v"></div></div>
       <div class="tv-studio" id="tvStudio" aria-hidden="true"></div>
+      <div class="tv-cast" id="tvCast" aria-hidden="true" hidden></div>
       <div class="tv-roll" id="tvRoll" hidden style="--roll-d:${Math.max(16, rollItems.length * 2.6).toFixed(1)}s"><div class="tv-roll-in"><b class="tv-roll-h">取材協力</b><ul>${rollItems.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="tv-roll-f">世界史ニュース速報</p></div></div>
       <div class="tv-news" id="tvNews" hidden>ニュース速報</div>
       <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
@@ -1355,6 +1368,7 @@ async function viewEpisode(no) {
   const lineupOf = () => ep.segments.filter(s => NEWSK.has(s.kind) && s.kind !== 'bulletin').map(s => s.telop).filter(Boolean);
   const $id = id => document.getElementById(id);
   const card = $id('tvCard'), low = $id('tvLower'), studio = $id('tvStudio'), roll = $id('tvRoll'), im = $id('tvImg');
+  const cast = makeCaster($id('tvCast'), CST, motionReduced), crew = castOf(CST, no);
   // ---- 写真・絵・場面の絵（優先：写真 → 絵 → 場面の絵 → 地図だけ） ----
   const VISK = new Set(['top', 'local', 'japan', 'special', 'bulletin']);
   // 引きの地図 → 現場へ寄る（2026-12-22 本人の指示）
@@ -1403,6 +1417,26 @@ async function viewEpisode(no) {
     : s.kind === 'preview' ? { mode: 'ending', title: s.telop || 'また明日', sub: '明日の予告' }
     : STUDIO_HEAD.has(s.kind) ? { mode: 'news', title: s.telop || '', sub: SEGNAME[s.kind] }
     : { mode: 'talk', title: s.telop || SEGNAME[s.kind] || '', sub: SEGNAME[s.kind] || '' };
+  // ---- キャスター（画像生成で作った架空の人物）。女性がメイン、男性は「つながり」と「そのころ日本では」、特集は2人で交互 ----
+  // 話すだけの場面は「寄り」、見出しや絵を見せる場面は「引き」（右の壁に重ねる）、地図やカードを大きく見せる場面は小さな枠。
+  // 絵が届いていないキャスターは映さず、今までのスタジオのシルエットで代用する。
+  const castMode = (s, L) => {
+    if (!L || !L.who || L.speaker || L.reporter || s.kind === 'cm') return 'off';
+    const k = s.kind, li = L.li;
+    if (k === 'opening') return li < 2 ? 'close' : 'pip';
+    if (k === 'recap' || k === 'review') return li < 1 ? 'close' : 'wide';
+    if (k === 'preview') return 'wide';
+    if (k === 'quiz' || k === 'quiztime') return 'close';
+    if (k === 'link') return li < 1 ? 'close' : 'pip';
+    if (STUDIO_HEAD.has(k)) return li < 1 ? 'close' : li < 2 ? 'wide' : 'pip';
+    return 'pip'; // 提供・相場・運勢・交通情報・速報
+  };
+  const castClass = (on, m) => { ['close', 'wide', 'pip'].forEach(k => tvs.classList.toggle('cast-' + k, !!on && m === k)); };
+  const setCast = (s, L, force) => {
+    const m = force || castMode(s, L), id = L && L.who === 'm' ? crew.m : crew.f;
+    const wall = (s.kind === 'preview' && !roll.hidden) ? null : { title: s.telop || SEGNAME[s.kind] || '', sub: SEGNAME[s.kind] || '' };
+    castClass(cast.show(id, m, wall), m);
+  };
   // ---- 年代の表示（朝の番組の時刻表示のように。数字は大きく、変わるときはめくる） ----
   let clockCur = null;
   const setEra = t => {
@@ -1542,8 +1576,9 @@ async function viewEpisode(no) {
     if (L.reporter) {
       if (s.kind !== 'link') studio.classList.remove('on');
       if (!im.classList.contains('on')) visualOf(s, L.si).then(v => { if (v && curSeg === L.si && lines[player.i] === L && !im.classList.contains('on')) showVisual(v); });
-    } else if (L.li >= 2) { const had = im.classList.contains('on'); hideVisual(); if (zoomPending && zoomPending.si === L.si) { clearTimeout(zoomTimer); zoomTimer = setTimeout(() => zoomIn(L.si), had ? 500 : 0); } }
+    } else if (L.li >= 2) { const had = im.classList.contains('on'); hideVisual(); if (zoomPending && zoomPending.si === L.si) { clearTimeout(zoomTimer); zoomTimer = setTimeout(() => zoomIn(L.si), had || cast.mode !== 'off' ? 700 : 0); } }
     if (s.kind === 'link') studio.classList.toggle('on', L.li < 1);
+    setCast(s, L);
     if (s.kind === 'opening') setCard(L.li >= 2 ? segCard : null);
     // 横向きの全画面で出す字幕
     $id('tvSub').textContent = (L.reporter ? `中継${L.reporter.place ? '（' + L.reporter.place + '）' : ''}：` : L.speaker ? `${L.speaker.title}：` : '') + L.text;
@@ -1658,6 +1693,7 @@ async function viewEpisode(no) {
       this.token++; clearTimeout(this.timer); clearInterval(this.poll);
       if (this.audio) { this.audio.onended = this.audio.onerror = null; this.audio.pause(); this.audio = null; }
       if (hasTTS && (speechSynthesis.speaking || speechSynthesis.pending)) { speechSynthesis.cancel(); this.cancelledAt = performance.now(); }
+      cast.talk(false);
     },
     say(i, offset = 0) {
       if (qShown) hideQ();
@@ -1665,8 +1701,9 @@ async function viewEpisode(no) {
       const lead = (this.playing ? mark(i) : (mark(i), 0)) * 1000;
       const L = lines[i];
       let fin = false;
-      const done = () => { if (fin || tk !== this.token) return; fin = true; clearInterval(this.poll); clearTimeout(this.timer); if (this.playing) this.next(); };
-      const byTimer = () => { this.timer = setTimeout(done, this.est(i) * 1000); };
+      const done = () => { if (fin || tk !== this.token) return; fin = true; cast.talk(false); clearInterval(this.poll); clearTimeout(this.timer); if (this.playing) this.next(); };
+      const talkOn = () => { if (tk === this.token && !fin) cast.talk(true); };
+      const byTimer = () => { if (this.playing) talkOn(); this.timer = setTimeout(done, this.est(i) * 1000); };
       const tts = () => {
         if (tk !== this.token) return;
         if (set.voiceMode === 'text' || !hasTTS) return byTimer();
@@ -1676,6 +1713,7 @@ async function viewEpisode(no) {
         if (vt.pitch !== 1) u.pitch = vt.pitch;
         u.snqRole = L.voice; // 点検用（どの役の声で読んだか）
         u.onend = done;
+        u.onstart = talkOn;
         u.onerror = (e) => { if (tk === this.token && e.error !== 'interrupted' && e.error !== 'canceled') byTimer(); };
         const go = () => {
           if (tk !== this.token) return;
@@ -1698,6 +1736,7 @@ async function viewEpisode(no) {
       const a = new Audio(`audio/${pad3(no)}-${pad3(L.n)}.mp3`);
       this.audio = a; a.playbackRate = this.rate();
       a.onended = done;
+      a.onplay = talkOn;
       a.onerror = fallback;
       a.onloadedmetadata = () => { if (offset) a.currentTime = Math.min(offset, a.duration - 0.2); };
       const startA = () => { if (tk === this.token) a.play().catch(fallback); };
@@ -1734,6 +1773,7 @@ async function viewEpisode(no) {
     sound.bgmStop(0.5); sound.jingle('ending');
     // 終わりはスタジオと「取材協力」のロール
     studioOn(true, { mode: 'ending', title: 'また明日', sub: `第${no}回　おわり` });
+    cast.talk(false); setCast({ kind: 'ending', telop: 'また明日' }, { who: 'f', li: 0 }, 'close');
     setCard(null); hideVisual(true); roll.hidden = !rollItems.length;
     tvStore().watched[no] = todayStr(); store.save();
     const aw = lastAward && Object.keys(qRes).length === QS.length ? lastAward : award();

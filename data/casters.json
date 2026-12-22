@@ -1,0 +1,58 @@
+{
+ "note": "キャスターは画像生成で作った架空の人物。名前は付けず、テロップは「キャスター」。男性（caster-m1）は毎回、女性（caster-f1〜f6）は7回ごとに交代。絵は casters/<id>/ に base（口を閉じた基本）・half（半開き）・open（開き）・blink（まばたき）の4枚。ready が false のキャスターは、スタジオのシルエットで代用する。close は「寄り」で切り出す範囲（絵の幅・高さに対する左上の位置と幅の割合。4枚で同じ）。",
+ "rotation": {
+  "female": [
+   "caster-f1",
+   "caster-f2",
+   "caster-f3",
+   "caster-f4",
+   "caster-f5",
+   "caster-f6"
+  ],
+  "every": 7
+ },
+ "casters": {
+  "caster-m1": {
+   "role": "m",
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.0186,
+    "y": 0.0926,
+    "w": 0.5
+   }
+  },
+  "caster-f1": {
+   "role": "f",
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.0074,
+    "y": 0.0992,
+    "w": 0.5
+   }
+  },
+  "caster-f2": {
+   "role": "f",
+   "ready": false
+  },
+  "caster-f3": {
+   "role": "f",
+   "ready": false
+  },
+  "caster-f4": {
+   "role": "f",
+   "ready": false
+  },
+  "caster-f5": {
+   "role": "f",
+   "ready": false
+  },
+  "caster-f6": {
+   "role": "f",
+   "ready": false
+  }
+ }
+}

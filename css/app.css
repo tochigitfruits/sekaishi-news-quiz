@@ -781,3 +781,35 @@ html.reduce-motion .tv-card .tc-rk li.on{transform:none}
 .tv-card .tc-lk .tc-f{display:flex;flex-direction:column;align-items:center;min-width:0}
 .tv-card .tc-lk .tc-f em{font-size:.68em;font-style:normal;opacity:.8}
 .tv-card .tc-lk .tc-f b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+
+/* ---- 0.8.0 キャスター（写真風の絵）。引き・寄り・小さな枠 ---- */
+.tv-cast{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;background:#d8e8df}
+.tv-cast[hidden]{display:none!important}
+.tv-cast .cs-f{position:absolute;left:0;top:0;width:100%;height:100%}
+.tv-cast .cs-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:25% center;display:block;user-select:none}
+.tv-cast .cs-half,.tv-cast .cs-open,.tv-cast .cs-blink{opacity:0;transition:opacity 45ms linear}
+.tv-cast .cs-i.on{opacity:1}
+.tv-cast .cs-blink{z-index:2}
+/* 寄り：顔と肩を中心に切り出す（範囲は data/casters.json の close。4枚とも同じ） */
+.tv-cast[data-mode="close"] .cs-f,.tv-cast[data-mode="pip"] .cs-f{width:var(--cs-w,200%);height:auto;aspect-ratio:var(--cs-ar,16/9);transform:translate(var(--cs-x,0%),var(--cs-y,0%))}
+.tv-cast[data-mode="close"] .cs-i,.tv-cast[data-mode="pip"] .cs-i{object-fit:fill}
+/* 引き：右の空いた壁に見出し */
+.tv-cast .cs-wall{position:absolute;left:55%;right:3%;top:15%;bottom:31%;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.25em;text-align:center;
+  padding:.4em .6em;border-radius:6px;background:linear-gradient(160deg,rgba(13,42,58,.9),rgba(18,63,69,.88));color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.25)}
+.tv-cast[data-mode="wide"].has-wall .cs-wall{display:flex}
+.tv-cast .cs-ws{font-size:clamp(10px,2.6cqw,15px);font-weight:700;color:#8fe0d8;letter-spacing:.08em}
+.tv-cast .cs-wt{font-size:clamp(14px,4.6cqw,28px);line-height:1.3;font-weight:800;overflow-wrap:anywhere}
+.tvp-screen .tv-img.on ~ .tv-cast .cs-wall{display:none!important}
+/* 名前は付けず「キャスター」と出す（寄りのときだけ） */
+.tv-cast .cs-tag{position:absolute;left:3%;bottom:31%;display:none;padding:.15em .6em;font-size:clamp(10px,2.6cqw,14px);font-weight:700;color:#fff;background:rgba(15,42,51,.85);border-left:4px solid #4fc3c8;border-radius:2px}
+.tv-cast[data-mode="close"] .cs-tag{display:block}
+/* 小さな枠：地図やカードを大きく見せる場面では、右下の隅に */
+.tv-cast[data-mode="pip"]{inset:auto 2.5% 29% auto;width:27%;aspect-ratio:16/9;z-index:6;border:2px solid rgba(255,255,255,.9);border-radius:5px;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+/* 引きのときは、写真・絵を右の壁に重ねる */
+.tvp-screen.cast-wide .tv-img{inset:15% 3% 31% 55%;z-index:4;border-radius:6px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.3)}
+.tvp-screen.cast-wide .tv-roll{z-index:5}
+/* 寄りのときはカード（クイズの案内）を出さない。クイズの画面では映さない */
+.tvp-screen.cast-close .tv-card{display:none!important}
+.tvp-screen.is-quiz .tv-cast{display:none!important}
+html.reduce-motion .tv-cast .cs-i{transition:none}
+@media (prefers-reduced-motion: reduce){.tv-cast .cs-i{transition:none}}

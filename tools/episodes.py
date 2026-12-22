@@ -75,7 +75,9 @@ def _too_new(s, ep, path):
     rg = 'japan' if s['kind'] == 'japan' else s.get('region')
     return ep.get('year', 9999) < MINYEAR.get((rg, key), -99999)
 
+CUR_PATH = ''
 def check(path, T=None, P=None, quiz_ids=None):
+    global CUR_PATH; CUR_PATH = path
     T = T or table(); P = P or plan()
     E, W = [], []
     g = load(path); key = g.get('key')
@@ -182,6 +184,11 @@ def check(path, T=None, P=None, quiz_ids=None):
 
 IMG_REG = None
 def check3(ep, tag, E, W, srcs):
+    # 読み手：キャスターの文には who（f＝女性・m＝男性）。tools/casters.py で付ける
+    for s_ in ep['segments']:
+        for l_ in s_['lines']:
+            if s_['kind'] == 'cm' or l_.get('speaker') or l_.get('reporter'): continue
+            if l_.get('who') not in ('f', 'm'): E.append(f'{tag} {s_["kind"]} の文に読み手（who）がない（tools/casters.py）'); break
     """第2段（format 3）の点検：中継・提供・交通情報と相場・年代の幅"""
     segs = ep['segments']
     for s in segs:
@@ -230,7 +237,7 @@ def check2(ep, tag, E, W, srcs):
             if sp[0] == 0: E.append(f'{tag} {s["kind"]} のインタビューの前に、誰に聞いたかを言う文を置く')
             for i in sp:
                 if not s['lines'][i]['speaker'].get('title'): E.append(f'{tag} 話し手の title がない')
-        if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image') and not _too_new(s, ep, path): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
+        if s['kind'] in NEWS and s['kind'] != 'special' and not s.get('image') and not _too_new(s, ep, CUR_PATH): W.append(f'{tag} {s["kind"]} に image がない（tools の images で割り当て）')
         if s.get('image') and s['image'] not in IMG_REG: W.append(f'{tag} 絵 {s["image"]} が data/images.json にない')
         if s.get('photo'):
             ph = s['photo']
@@ -429,6 +436,9 @@ if __name__ == '__main__':
     if cmd in ('number', 'all'):
         for p in files: number(p)
     if cmd in ('images', 'all'): assign_images()
+    if cmd in ('casters', 'all'):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import casters; casters.main()
     if cmd in ('check', 'all'):
         T, P = table(), plan(); bad = 0
         for p in files:
