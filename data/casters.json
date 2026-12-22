@@ -36,19 +36,47 @@
   },
   "caster-f2": {
    "role": "f",
-   "ready": false
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.006,
+    "y": 0.0926,
+    "w": 0.5
+   }
   },
   "caster-f3": {
    "role": "f",
-   "ready": false
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.006,
+    "y": 0.0926,
+    "w": 0.5
+   }
   },
   "caster-f4": {
    "role": "f",
-   "ready": false
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.0,
+    "y": 0.0926,
+    "w": 0.5
+   }
   },
   "caster-f5": {
    "role": "f",
-   "ready": false
+   "ready": true,
+   "w": 1344,
+   "h": 756,
+   "close": {
+    "x": 0.0097,
+    "y": 0.0926,
+    "w": 0.5
+   }
   },
   "caster-f6": {
    "role": "f",
