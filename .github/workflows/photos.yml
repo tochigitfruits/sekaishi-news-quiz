@@ -1,0 +1,43 @@
+name: 写真を集める
+on:
+  workflow_dispatch:
+    inputs:
+      from: { description: '始めの回', default: '1' }
+      to: { description: '終わりの回', default: '365' }
+      extra: { description: 'ほかの指定（--retry-none や --refresh）', default: '' }
+  push:
+    branches: [main]
+    paths: ['data/episodes/**', 'data/photos-reject.json', 'tools/fetch_photos.py', '.github/workflows/photos.yml']
+permissions:
+  contents: write
+concurrency:
+  group: photos
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow
+      - name: コモンズで探す
+        env:
+          FROM: ${{ github.event.inputs.from || '1' }}
+          TO: ${{ github.event.inputs.to || '365' }}
+          EXTRA: ${{ github.event.inputs.extra || '' }}
+        run: |
+          case "$FROM$TO" in *[!0-9]*) echo "回は数字で"; exit 1;; esac
+          ARGS=""
+          case "$EXTRA" in *--retry-none*) ARGS="$ARGS --retry-none";; esac
+          case "$EXTRA" in *--refresh*) ARGS="$ARGS --refresh";; esac
+          python3 tools/fetch_photos.py --from "$FROM" --to "$TO" --minutes 300 $ARGS
+      - name: 結果を保存する
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add photos data/photos.json data/photos-report.json || true
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "写真を取り込む（コモンズの Public domain / CC0）"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done

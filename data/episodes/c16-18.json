@@ -4536,7 +4536,24 @@
       "c16-18-c16a-wm-selim1"
      ],
      "note": "タブリーズに入ってシャーを名のったのは1501年7月（OpenStax）。都をタブリーズとし、十二イマーム派をイランで初めて国教にしたとされる（世界史の窓）。 見通しの文は、第173回の解説で扱う1514年のチャルディランの戦いにつなげた。",
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Shah Ismail I portrait",
+       "Ismail I Safavid Uffizi"
+      ],
+      "hints": [
+       "ismail",
+       "safavid",
+       "shah",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4739,7 +4756,27 @@
       "c16-18-c16a-smarthistory-monalisa",
       "c16-18-c16a-louvre-monalisa"
      ],
-     "note": "制作年は「1503年ごろ〜1519年ごろ」（両資料）。レオナルドは注文主に渡さず手元に置き、のちフランス王フランソワ1世のもとへ移った（Smarthistory）。ルーヴル美術館は1518年にフランソワ1世が手に入れたとする。"
+     "note": "制作年は「1503年ごろ〜1519年ごろ」（両資料）。レオナルドは注文主に渡さず手元に置き、のちフランス王フランソワ1世のもとへ移った（Smarthistory）。ルーヴル美術館は1518年にフランソワ1世が手に入れたとする。",
+     "photoQuery": {
+      "q": [
+       "Mona Lisa Louvre",
+       "Mona Lisa Leonardo da Vinci"
+      ],
+      "hints": [
+       "mona lisa",
+       "gioconda",
+       "joconde",
+       "leonardo"
+      ],
+      "avoid": [
+       "prado",
+       "copy",
+       "parody",
+       "isleworth",
+       "duchamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5191,7 +5228,26 @@
       "c16-18-c16a-ebsco-portchina"
      ],
      "note": "ゴアは1510年2月にいったん占領し、失ったのち11月に取り返した（世界史の窓）。マラッカの攻撃は1511年7〜8月（世界史の窓）。 見通しの文は、第173回で扱うポルトガル使節の広州来航につなげた。",
-     "image": "g-southeast-asia-c16-18"
+     "image": "g-southeast-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "A Famosa Porta de Santiago Malacca",
+       "A Famosa Malacca"
+      ],
+      "hints": [
+       "a famosa",
+       "porta de santiago",
+       "malacca",
+       "melaka",
+       "portuguese"
+      ],
+      "avoid": [
+       "map",
+       "hotel",
+       "resort"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -5390,7 +5446,26 @@
       "c16-18-c16a-vatican-sistine",
       "c16-18-c16a-whe-sistine"
      ],
-     "note": "契約は1508年5月（両資料）。完成は1512年10月末までで、11月1日に教皇がミサを行った（ヴァチカン美術館）。"
+     "note": "契約は1508年5月（両資料）。完成は1512年10月末までで、11月1日に教皇がミサを行った（ヴァチカン美術館）。",
+     "photoQuery": {
+      "q": [
+       "Sistine Chapel ceiling",
+       "Creation of Adam Michelangelo"
+      ],
+      "hints": [
+       "sistine",
+       "ceiling",
+       "michelangelo",
+       "creation of adam",
+       "volta"
+      ],
+      "avoid": [
+       "last judgment",
+       "copy",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -5458,7 +5533,25 @@
       "c16-18-c16a-loc-waldseemuller",
       "c16-18-c16a-ox-waldseemuller"
      ],
-     "note": "地図はロレーヌのサン=ディエで作られ、およそ1000部刷られたとみられるが、残るのは1枚だけ（オックスフォード大学 Cabinet）。アメリカ議会図書館がその1枚を持つ（両資料）。"
+     "note": "地図はロレーヌのサン=ディエで作られ、およそ1000部刷られたとみられるが、残るのは1枚だけ（オックスフォード大学 Cabinet）。アメリカ議会図書館がその1枚を持つ（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Waldseemüller map 1507",
+       "Universalis Cosmographia"
+      ],
+      "hints": [
+       "waldseemüller",
+       "waldseemuller",
+       "universalis cosmographia",
+       "1507",
+       "america"
+      ],
+      "avoid": [
+       "1516",
+       "carta marina"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5957,7 +6050,27 @@
       "c16-18-c16a-ebsco-mamluk"
      ],
      "note": "1516年はマルジュ=ダービクの戦い、1517年1月はカイロ近くのライダーニーヤの戦い（EBSCO）。スルタンがこのときカリフの位を譲られたという話は、のちの時代に作られたとされる（世界史の窓）ので、台本では言わなかった。 前の年のシリアでの勝利は、書き直しで台本から外した（解説で背景を扱う）。",
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Sultan Selim I portrait",
+       "Cairo Citadel"
+      ],
+      "hints": [
+       "selim",
+       "yavuz",
+       "ottoman",
+       "sultan",
+       "cairo citadel"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "selim ii",
+       "selim iii"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6175,7 +6288,25 @@
       "c16-18-c16a-joh-utopia",
       "c16-18-c16a-ebsco-utopia"
      ],
-     "note": "ラテン語で書かれ、すぐに評判になった（St John's College）。友人のエラスムスが印刷を見守り、英語訳が出たのは1551年（EBSCO）。"
+     "note": "ラテン語で書かれ、すぐに評判になった（St John's College）。友人のエラスムスが印刷を見守り、英語訳が出たのは1551年（EBSCO）。",
+     "photoQuery": {
+      "q": [
+       "Utopia Thomas More 1516 woodcut",
+       "Utopia 1518 title page"
+      ],
+      "hints": [
+       "utopia",
+       "thomas more",
+       "morus",
+       "1516",
+       "1518"
+      ],
+      "avoid": [
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6646,7 +6777,27 @@
       "c16-18-c16a-whe-worms"
      ],
      "note": "勅令の日付を世界史の窓は5月26日、World History Encyclopedia は5月25日とするので、台本では日を言わなかった。ヴァルトブルク城で訳したのは新約聖書（World History Encyclopedia）。",
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Luther at the Diet of Worms",
+       "Lucas Cranach Martin Luther portrait"
+      ],
+      "hints": [
+       "luther",
+       "worms",
+       "reichstag",
+       "diet",
+       "cranach"
+      ],
+      "avoid": [
+       "statue",
+       "monument",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6872,7 +7023,26 @@
       "c16-18-c16a-sm-chocolate",
       "c16-18-c16a-history-chocolate"
      ],
-     "note": "カカオがいつ、だれによってスペインに伝わったかは、コロンブス（1502年）、コルテス、1544年の修道士など話が分かれる（HISTORY.com）。16世紀の終わりにはスペインの宮廷で好まれた（HISTORY.com）。"
+     "note": "カカオがいつ、だれによってスペインに伝わったかは、コロンブス（1502年）、コルテス、1544年の修道士など話が分かれる（HISTORY.com）。16世紀の終わりにはスペインの宮廷で好まれた（HISTORY.com）。",
+     "photoQuery": {
+      "q": [
+       "Theobroma cacao pod",
+       "Codex Tudela cacao"
+      ],
+      "hints": [
+       "cacao",
+       "theobroma",
+       "cocoa",
+       "pod",
+       "chocolate"
+      ],
+      "avoid": [
+       "bar",
+       "candy",
+       "brand"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -7353,7 +7523,25 @@
       "wm-inca",
       "whe-pizarro"
      ],
-     "image": "s-175"
+     "image": "s-175",
+     "photoQuery": {
+      "q": [
+       "Templo Mayor Mexico City",
+       "Tenochtitlan Templo Mayor ruins"
+      ],
+      "hints": [
+       "templo mayor",
+       "tenochtitlan",
+       "aztec",
+       "mexico city"
+      ],
+      "avoid": [
+       "map",
+       "model",
+       "mural"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -7439,7 +7627,25 @@
       "l-potosi-manila"
      ],
      "note": "マニラを経る太平洋の銀の道（ガレオン貿易）は16世紀後半から（世界史の窓）。",
-     "image": "s-175"
+     "image": "s-175",
+     "photoQuery": {
+      "q": [
+       "Cerro Rico Potosí",
+       "Casa de la Moneda Potosí",
+       "Cerro de Potosí Cieza de León 1553"
+      ],
+      "hints": [
+       "cerro rico",
+       "potosí",
+       "potosi",
+       "casa de la moneda",
+       "cieza"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -7503,7 +7709,24 @@
       "unesco-iwami"
      ],
      "note": "見つけた年は1527年（島根県・観光庁）とも1526年（内閣府）ともされる。16世紀の終わりには、世界で取り引きされた銀の少なくとも1割が石見銀山のものだった（観光庁）。",
-     "image": "s-175"
+     "image": "s-175",
+     "photoQuery": {
+      "q": [
+       "Iwami Ginzan",
+       "Iwami Ginzan Ryugenji mabu"
+      ],
+      "hints": [
+       "iwami",
+       "ginzan",
+       "omori",
+       "ryugenji",
+       "silver mine"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -7590,7 +7813,26 @@
       "wm-goa"
      ],
      "note": "明の銀の需要と、マカオのポルトガル商人が中国の絹と日本の銀を取り引きしたことは観光庁の解説による（同じ運営元の2つの解説）。世界史の窓は、16世紀後半以降スペイン銀が明に大量に流れ込んだとし、EBSCO はアメリカの銀が中国などにも渡ったとする。",
-     "image": "s-175"
+     "image": "s-175",
+     "photoQuery": {
+      "q": [
+       "Ming dynasty silver ingot",
+       "sycee silver ingot Ming"
+      ],
+      "hints": [
+       "sycee",
+       "silver ingot",
+       "ingot",
+       "ming",
+       "yuanbao"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "gold"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -7985,7 +8227,25 @@
       "c16-18-c16a-ebsco-shershah"
      ],
      "image": "g-south-asia-c16-18",
-     "note": "見通しの文は、第178回で扱うシェール=シャーとの争いにつなげた。"
+     "note": "見通しの文は、第178回で扱うシェール=シャーとの争いにつなげた。",
+     "photoQuery": {
+      "q": [
+       "Babur portrait",
+       "Babur Baburnama"
+      ],
+      "hints": [
+       "babur",
+       "baburnama",
+       "babar",
+       "mughal"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "missile"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8192,7 +8452,24 @@
       "c16-18-c16a-pinakothek-apostles",
       "c16-18-c16a-wp-apostles"
      ],
-     "note": "市の議会の建物に1627年まで掛けられていた（アルテ・ピナコテーク）。注文ではなく、デューラーが自分から議会に贈った（Wikipedia 英語版）。"
+     "note": "市の議会の建物に1627年まで掛けられていた（アルテ・ピナコテーク）。注文ではなく、デューラーが自分から議会に贈った（Wikipedia 英語版）。",
+     "photoQuery": {
+      "q": [
+       "Four Apostles Dürer",
+       "Die vier Apostel Dürer"
+      ],
+      "hints": [
+       "four apostles",
+       "vier apostel",
+       "dürer",
+       "durer",
+       "alte pinakothek"
+      ],
+      "avoid": [
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8656,7 +8933,26 @@
       "kb-vienna",
       "whe-vienna1529"
      ],
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Suleiman the Magnificent portrait",
+       "Siege of Vienna 1529"
+      ],
+      "hints": [
+       "suleiman",
+       "süleyman",
+       "1529",
+       "vienna",
+       "wien"
+      ],
+      "avoid": [
+       "1683",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8873,7 +9169,24 @@
       "c16-18-c16a-ng-prince",
       "c16-18-c16a-encyc-prince"
      ],
-     "note": "本として出版されたのは、マキァヴェッリが1527年に亡くなったあとの1532年（Encyclopedia.com）。番組表の yearLabel は「1532年刊行」だが、刊行年は1資料でしか確かめられなかったため、書き上げた年で示した。ささげた相手はウルビーノ公ロレンツォ=デ=メディチ（両資料）。"
+     "note": "本として出版されたのは、マキァヴェッリが1527年に亡くなったあとの1532年（Encyclopedia.com）。番組表の yearLabel は「1532年刊行」だが、刊行年は1資料でしか確かめられなかったため、書き上げた年で示した。ささげた相手はウルビーノ公ロレンツォ=デ=メディチ（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Il Principe Machiavelli 1532",
+       "Niccolò Machiavelli Santi di Tito portrait"
+      ],
+      "hints": [
+       "machiavelli",
+       "principe",
+       "prince",
+       "santi di tito"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9344,7 +9657,26 @@
       "whe-pizarro"
      ],
      "note": "最後のインカの勢力が倒れたのは1572年とされる。",
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Coricancha Cusco",
+       "Sacsayhuamán"
+      ],
+      "hints": [
+       "coricancha",
+       "qorikancha",
+       "cusco",
+       "cuzco",
+       "inca",
+       "sacsayhuaman"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -9565,7 +9897,23 @@
       "c16-18-c16a-ng-ambassadors",
       "c16-18-c16a-wp-ambassadors"
      ],
-     "note": "ふしぎな形は、ある角度から見るとどくろになる「アナモルフォーシス」という技法（ナショナル・ギャラリー）。"
+     "note": "ふしぎな形は、ある角度から見るとどくろになる「アナモルフォーシス」という技法（ナショナル・ギャラリー）。",
+     "photoQuery": {
+      "q": [
+       "The Ambassadors Holbein",
+       "Holbein Ambassadors National Gallery"
+      ],
+      "hints": [
+       "ambassadors",
+       "holbein",
+       "national gallery",
+       "anamorphic"
+      ],
+      "avoid": [
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -9626,7 +9974,25 @@
       "c16-18-c16a-ghdi-lutherbible",
       "c16-18-c16a-wp-lutherbible"
      ],
-     "note": "印刷したのはハンス=ルフト（両資料）。新約聖書は、ヴァルトブルク城にいた間に訳し、1522年9月に出版した（Wikipedia 英語版）。"
+     "note": "印刷したのはハンス=ルフト（両資料）。新約聖書は、ヴァルトブルク城にいた間に訳し、1522年9月に出版した（Wikipedia 英語版）。",
+     "photoQuery": {
+      "q": [
+       "Luther Bible 1534",
+       "Biblia Luther 1534 title page"
+      ],
+      "hints": [
+       "luther",
+       "bibel",
+       "biblia",
+       "1534",
+       "lufft"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10077,7 +10443,25 @@
       "ebsco-silver"
      ],
      "note": "村ごとに働き手を出させる仕組みはミタと呼ばれ、ペルー副王トレドが1572年に取り入れた（世界史の窓）。EBSCO もミタが先住民の村を乱したとする。",
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Cerro Rico Potosí",
+       "Casa de la Moneda Potosí",
+       "Cerro de Potosí Cieza de León 1553"
+      ],
+      "hints": [
+       "cerro rico",
+       "potosí",
+       "potosi",
+       "casa de la moneda",
+       "cieza"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10310,7 +10694,24 @@
       "c16-18-c16a-nlm-vesalius",
       "c16-18-c16a-becker-vesalius"
      ],
-     "note": "木版の図は200点をこえる（ベッカー医学図書館）。古い教科書とは、ガレノスの解剖学の教え（両資料）。印刷所はオポリヌス（両資料）。"
+     "note": "木版の図は200点をこえる（ベッカー医学図書館）。古い教科書とは、ガレノスの解剖学の教え（両資料）。印刷所はオポリヌス（両資料）。",
+     "photoQuery": {
+      "q": [
+       "De humani corporis fabrica title page",
+       "Vesalius Fabrica"
+      ],
+      "hints": [
+       "fabrica",
+       "vesalius",
+       "humani corporis",
+       "1543"
+      ],
+      "avoid": [
+       "modern",
+       "photo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10762,7 +11163,24 @@
       }
      ],
      "image": "g-europe-c16-18",
-     "note": "見通しの文は、第198回で扱うウェストファリア条約（1648年、カルヴァン派も認められた）につなげた。"
+     "note": "見通しの文は、第198回で扱うウェストファリア条約（1648年、カルヴァン派も認められた）につなげた。",
+     "photoQuery": {
+      "q": [
+       "Peace of Augsburg 1555 document",
+       "Augsburger Reichs- und Religionsfrieden"
+      ],
+      "hints": [
+       "augsburg",
+       "religionsfrieden",
+       "1555",
+       "peace"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10963,7 +11381,27 @@
        "yomi": "のちの よびなは「くらーく じき」。さあ、しょくたくに しろと あおの きらめきを！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Kraak porcelain",
+       "Ming dynasty blue and white porcelain Wanli"
+      ],
+      "hints": [
+       "kraak",
+       "blue and white",
+       "jingdezhen",
+       "ming",
+       "porcelain",
+       "wanli"
+      ],
+      "avoid": [
+       "delft",
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11429,7 +11867,24 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Zhangzhou ware Swatow",
+       "Ming export porcelain Zhangzhou"
+      ],
+      "hints": [
+       "zhangzhou",
+       "swatow",
+       "yuegang",
+       "ming",
+       "export"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11647,7 +12102,27 @@
        "yomi": "さあ、めを こらして、じっくり おたのしみ ください！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tower of Babel Bruegel Vienna",
+       "Bruegel Tower of Babel Kunsthistorisches"
+      ],
+      "hints": [
+       "babel",
+       "bruegel",
+       "brueghel",
+       "kunsthistorisches",
+       "vienna",
+       "turmbau"
+      ],
+      "avoid": [
+       "rotterdam",
+       "little",
+       "boijmans"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -11711,7 +12186,25 @@
        "yomi": "さあ、おかの うえの だいどーむを、ぜひ みあげて ください！",
        "n": 33
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Süleymaniye Mosque",
+       "Suleymaniye Mosque Istanbul"
+      ],
+      "hints": [
+       "süleymaniye",
+       "suleymaniye",
+       "mosque",
+       "istanbul",
+       "sinan"
+      ],
+      "avoid": [
+       "map",
+       "edirne"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12124,7 +12617,25 @@
        "n": 12
       }
      ],
-     "image": "s-182"
+     "image": "s-182",
+     "photoQuery": {
+      "q": [
+       "Cerro Rico Potosí",
+       "Casa de la Moneda Potosí",
+       "Cerro de Potosí Cieza de León 1553"
+      ],
+      "hints": [
+       "cerro rico",
+       "potosí",
+       "potosi",
+       "casa de la moneda",
+       "cieza"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -12190,7 +12701,25 @@
        "n": 14
       }
      ],
-     "image": "s-182"
+     "image": "s-182",
+     "photoQuery": {
+      "q": [
+       "Manila galleon",
+       "Spanish galleon painting"
+      ],
+      "hints": [
+       "galleon",
+       "manila",
+       "acapulco",
+       "galeón"
+      ],
+      "avoid": [
+       "replica",
+       "andalucía",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -12264,7 +12793,27 @@
        "n": 17
       }
      ],
-     "image": "s-182"
+     "image": "s-182",
+     "photoQuery": {
+      "q": [
+       "Kraak porcelain",
+       "Ming dynasty blue and white porcelain Wanli"
+      ],
+      "hints": [
+       "kraak",
+       "blue and white",
+       "jingdezhen",
+       "ming",
+       "porcelain",
+       "wanli"
+      ],
+      "avoid": [
+       "delft",
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -12318,7 +12867,8 @@
        "n": 20
       }
      ],
-     "image": "s-182"
+     "image": "s-182",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -12701,7 +13251,24 @@
       }
      ],
      "image": "g-europe-c16-18",
-     "note": "見通しの文は、既存のつながり（地中海でオスマン帝国と争ったスペインが、大西洋ではイギリスとも争う）と、第187回で扱う無敵艦隊につなげた。"
+     "note": "見通しの文は、既存のつながり（地中海でオスマン帝国と争ったスペインが、大西洋ではイギリスとも争う）と、第187回で扱う無敵艦隊につなげた。",
+     "photoQuery": {
+      "q": [
+       "Battle of Lepanto painting",
+       "Battle of Lepanto 1571 National Maritime Museum"
+      ],
+      "hints": [
+       "lepanto",
+       "1571",
+       "galley",
+       "battle"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -12923,7 +13490,25 @@
        "yomi": "さあ、つぎの こうかいの おともに、ぜひ どうぞ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mercator 1569 world map",
+       "Nova et Aucta Orbis Terrae Descriptio"
+      ],
+      "hints": [
+       "mercator",
+       "1569",
+       "nova et aucta",
+       "orbis terrae"
+      ],
+      "avoid": [
+       "projection",
+       "modern",
+       "svg"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13386,7 +13971,24 @@
        "n": 14
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Casa de la Moneda Potosí",
+       "Cerro Rico Potosí"
+      ],
+      "hints": [
+       "potosí",
+       "potosi",
+       "casa de la moneda",
+       "cerro rico",
+       "amalgam"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13607,7 +14209,24 @@
        "yomi": "さあ、あなたも しょうりの みやこを、ぜひ あるいて みて ください！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Fatehpur Sikri Buland Darwaza",
+       "Fatehpur Sikri Diwan-i-Khas"
+      ],
+      "hints": [
+       "fatehpur sikri",
+       "buland darwaza",
+       "diwan-i-khas",
+       "panch mahal",
+       "sikri"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14066,7 +14685,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Philip II of Spain portrait Sofonisba Anguissola",
+       "Philip II of Spain Titian"
+      ],
+      "hints": [
+       "philip ii",
+       "felipe ii",
+       "portrait",
+       "anguissola",
+       "titian"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "macedon"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14253,7 +14891,25 @@
        "yomi": "まずは かとりっくの くにぐにから。さあ、あたらしい こよみで、あたらしい まいにちを！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Inter gravissimas bull",
+       "Gregory XIII calendar reform"
+      ],
+      "hints": [
+       "inter gravissimas",
+       "gregory xiii",
+       "gregorian",
+       "calendar",
+       "1582"
+      ],
+      "avoid": [
+       "modern",
+       "chart"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14710,7 +15366,23 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Act of Abjuration 1581",
+       "Plakkaat van Verlatinghe"
+      ],
+      "hints": [
+       "plakkaat",
+       "verlatinghe",
+       "abjuration",
+       "1581"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14929,7 +15601,27 @@
        "yomi": "つちの なかから うまれる しんがおを、さあ、あなたも その めで！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Solanum tuberosum",
+       "potato Andes native varieties",
+       "Gerard Herball potato"
+      ],
+      "hints": [
+       "solanum tuberosum",
+       "potato",
+       "papa",
+       "andes",
+       "tuber"
+      ],
+      "avoid": [
+       "chips",
+       "fries",
+       "recipe"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15386,7 +16078,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Spanish Armada painting",
+       "Armada Portrait Elizabeth I"
+      ],
+      "hints": [
+       "armada",
+       "1588",
+       "spanish armada",
+       "elizabeth"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15628,7 +16338,25 @@
        "yomi": "さあ、この はくりょくを、まぢかで どうぞ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Karajishi Kano Eitoku",
+       "Kano Eitoku Chinese lions screen"
+      ],
+      "hints": [
+       "karajishi",
+       "kano eitoku",
+       "lions",
+       "eitoku",
+       "byobu"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -15696,7 +16424,26 @@
        "yomi": "さあ、しずかな いっぷくで、こころに ゆとりを！",
        "n": 34
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sen no Rikyu portrait Hasegawa Tohaku",
+       "Tai-an tearoom"
+      ],
+      "hints": [
+       "rikyu",
+       "rikyū",
+       "sen no",
+       "tohaku",
+       "tai-an",
+       "chashitsu"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16135,7 +16882,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Edict of Nantes document",
+       "Henri IV of France portrait"
+      ],
+      "hints": [
+       "edict of nantes",
+       "édit de nantes",
+       "henri iv",
+       "1598"
+      ],
+      "avoid": [
+       "map",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16339,7 +17104,25 @@
        "yomi": "さあ、きょうの まくあけは、ぐろーぶざで！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Globe Theatre Hollar Long View",
+       "Globe Theatre Southwark"
+      ],
+      "hints": [
+       "globe",
+       "hollar",
+       "shakespeare",
+       "theatre",
+       "bankside"
+      ],
+      "avoid": [
+       "reconstruction",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16742,7 +17525,24 @@
        "n": 12
       }
      ],
-     "image": "s-189"
+     "image": "s-189",
+     "photoQuery": {
+      "q": [
+       "Peace of Augsburg 1555 document",
+       "Augsburger Reichs- und Religionsfrieden"
+      ],
+      "hints": [
+       "augsburg",
+       "religionsfrieden",
+       "1555",
+       "peace"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -16782,7 +17582,25 @@
        "n": 14
       }
      ],
-     "image": "s-189"
+     "image": "s-189",
+     "photoQuery": {
+      "q": [
+       "William the Silent portrait",
+       "Act of Abjuration 1581"
+      ],
+      "hints": [
+       "william the silent",
+       "willem van oranje",
+       "plakkaat",
+       "abjuration",
+       "orange"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -16826,7 +17644,25 @@
        "n": 16
       }
      ],
-     "image": "s-189"
+     "image": "s-189",
+     "photoQuery": {
+      "q": [
+       "Edict of Nantes document",
+       "Henri IV of France portrait"
+      ],
+      "hints": [
+       "edict of nantes",
+       "édit de nantes",
+       "henri iv",
+       "1598"
+      ],
+      "avoid": [
+       "map",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -16892,7 +17728,26 @@
        "n": 19
       }
      ],
-     "image": "s-189"
+     "image": "s-189",
+     "photoQuery": {
+      "q": [
+       "Akbar religious assembly Ibadat Khana Akbarnama",
+       "Akbar Ibadat Khana painting"
+      ],
+      "hints": [
+       "akbar",
+       "ibadat khana",
+       "akbarnama",
+       "religious",
+       "debate"
+      ],
+      "avoid": [
+       "film",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -17275,7 +18130,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Oost-Indisch Huis Amsterdam",
+       "Dutch East India Company ships painting"
+      ],
+      "hints": [
+       "oost-indisch huis",
+       "voc",
+       "east india",
+       "amsterdam",
+       "vereenigde"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -17483,7 +18356,24 @@
        "yomi": "のちの かぶきの はじまりと いわれる ぶたいを、さあ、その めで！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Okuni kabuki zu byobu",
+       "Izumo no Okuni"
+      ],
+      "hints": [
+       "okuni",
+       "kabuki",
+       "izumo",
+       "byobu"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -17544,7 +18434,27 @@
        "yomi": "さあ、ぺーじを めくって、わらいの たびへ しゅっぱつ！",
        "n": 33
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Don Quixote 1605 first edition",
+       "El ingenioso hidalgo don Quixote de la Mancha 1605"
+      ],
+      "hints": [
+       "quixote",
+       "quijote",
+       "1605",
+       "cervantes",
+       "hidalgo"
+      ],
+      "avoid": [
+       "statue",
+       "film",
+       "picasso",
+       "dalí"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18008,7 +18918,27 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Galileo Sidereus Nuncius Moon",
+       "Galileo telescope Museo Galileo"
+      ],
+      "hints": [
+       "sidereus nuncius",
+       "galileo",
+       "moon",
+       "telescope",
+       "1610"
+      ],
+      "avoid": [
+       "spacecraft",
+       "probe",
+       "nasa",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18215,7 +19145,28 @@
        "yomi": "さあ、あんとうぇるぺんの せいぼ だいせいどうで、ぜひ まぢかに！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Descent from the Cross Rubens Antwerp",
+       "Rubens Kruisafneming"
+      ],
+      "hints": [
+       "descent from the cross",
+       "kruisafneming",
+       "rubens",
+       "antwerp",
+       "antwerpen"
+      ],
+      "avoid": [
+       "elevation",
+       "raising",
+       "lille",
+       "hermitage",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18657,7 +19608,26 @@
        "n": 12
       }
      ],
-     "image": "g-southeast-asia-c16-18"
+     "image": "g-southeast-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Batavia Stadhuis Jakarta",
+       "Fatahillah Museum",
+       "Batavia 17th century painting"
+      ],
+      "hints": [
+       "batavia",
+       "stadhuis",
+       "fatahillah",
+       "jakarta",
+       "kota tua"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18880,7 +19850,25 @@
        "yomi": "さあ、とくべつな ひの いっぱいに、いかがですか！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Delftware teapot 17th century",
+       "Camellia sinensis tea leaves"
+      ],
+      "hints": [
+       "tea",
+       "thee",
+       "teapot",
+       "camellia sinensis",
+       "voc"
+      ],
+      "avoid": [
+       "modern",
+       "bag"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19388,7 +20376,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Battle of White Mountain painting",
+       "Bílá hora"
+      ],
+      "hints": [
+       "white mountain",
+       "bílá hora",
+       "bila hora",
+       "weissenberg",
+       "1620"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19607,7 +20613,26 @@
        "yomi": "あたらしい がくもんの どうぐを、さあ、あなたの てにも！",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Novum Organum 1620 title page",
+       "Instauratio Magna frontispiece"
+      ],
+      "hints": [
+       "novum organum",
+       "instauratio",
+       "bacon",
+       "1620",
+       "organum"
+      ],
+      "avoid": [
+       "roger bacon",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20063,7 +21088,8 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": null
     },
     {
      "kind": "local",
@@ -20289,7 +21315,25 @@
        "yomi": "さあ、ぺーじを めくる たびに、あたらしい おどろきを！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ustad Mansur",
+       "Mughal miniature Jahangir period"
+      ],
+      "hints": [
+       "mansur",
+       "jahangir",
+       "mughal",
+       "miniature",
+       "zebra",
+       "turkey"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20773,7 +21817,26 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Hong Taiji portrait",
+       "Mukden Palace Shenyang"
+      ],
+      "hints": [
+       "hong taiji",
+       "huang taiji",
+       "taizong",
+       "mukden",
+       "shenyang"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "drama"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20987,7 +22050,25 @@
        "yomi": "いちにちじゅう みていても みあきない。さあ、にっこうへ どうぞ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Yomeimon Nikko Toshogu",
+       "Nikko Toshogu"
+      ],
+      "hints": [
+       "yomeimon",
+       "yōmeimon",
+       "toshogu",
+       "tōshōgū",
+       "nikko",
+       "nikkō"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -21048,7 +22129,27 @@
        "yomi": "はなは、ほどよく たのしみましょう！",
        "n": 34
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Semper Augustus tulip",
+       "Tulip book 17th century",
+       "tulip mania pamphlet"
+      ],
+      "hints": [
+       "semper augustus",
+       "tulip",
+       "tulpen",
+       "tulipomania",
+       "1637"
+      ],
+      "avoid": [
+       "keukenhof",
+       "modern",
+       "field"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21485,7 +22586,25 @@
        "n": 12
       }
      ],
-     "image": "s-196"
+     "image": "s-196",
+     "photoQuery": {
+      "q": [
+       "Nurhaci portrait",
+       "Mukden Palace Shenyang"
+      ],
+      "hints": [
+       "nurhaci",
+       "nurhachi",
+       "taizu",
+       "mukden",
+       "shenyang"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -21567,7 +22686,8 @@
        "n": 15
       }
      ],
-     "image": "s-196"
+     "image": "s-196",
+     "photoQuery": null
     },
     {
      "kind": "special",
@@ -21659,7 +22779,25 @@
        "n": 19
       }
      ],
-     "image": "s-196"
+     "image": "s-196",
+     "photoQuery": {
+      "q": [
+       "Shanhai Pass",
+       "Shanhaiguan First Pass Under Heaven"
+      ],
+      "hints": [
+       "shanhai",
+       "shanhaiguan",
+       "first pass",
+       "great wall",
+       "tianxia diyi guan"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -22031,7 +23169,25 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Charles I portrait Van Dyck",
+       "Nottingham Castle"
+      ],
+      "hints": [
+       "charles i",
+       "van dyck",
+       "civil war",
+       "nottingham"
+      ],
+      "avoid": [
+       "statue",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22263,7 +23419,24 @@
        "yomi": "しょくにんさんにも、まなぶ ひとにも。さあ、この いっさつ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tiangong Kaiwu",
+       "Tiangong Kaiwu illustration"
+      ],
+      "hints": [
+       "tiangong kaiwu",
+       "tiangong",
+       "song yingxing",
+       "kaiwu"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22715,7 +23888,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Shunzhi Emperor portrait",
+       "Manchu queue hairstyle"
+      ],
+      "hints": [
+       "shunzhi",
+       "queue",
+       "qing",
+       "portrait",
+       "dorgon"
+      ],
+      "avoid": [
+       "modern",
+       "drama"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22934,7 +24125,26 @@
        "yomi": "のちに「やけい」と よばれる めいがを、さあ、その めで！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Night Watch Rembrandt",
+       "Nachtwacht Rijksmuseum"
+      ],
+      "hints": [
+       "night watch",
+       "nachtwacht",
+       "rembrandt",
+       "rijksmuseum",
+       "banninck cocq"
+      ],
+      "avoid": [
+       "copy",
+       "lundens",
+       "restoration"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23400,7 +24610,24 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Navigation Act 1651",
+       "Oliver Cromwell portrait"
+      ],
+      "hints": [
+       "navigation act",
+       "1651",
+       "cromwell",
+       "act"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23626,7 +24853,26 @@
        "yomi": "さあ、はなしの はなを さかせに、こーひーの みせへ どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "London coffeehouse 17th century",
+       "Pasqua Rosee coffee house"
+      ],
+      "hints": [
+       "coffee house",
+       "coffeehouse",
+       "pasqua rosee",
+       "london",
+       "17th"
+      ],
+      "avoid": [
+       "starbucks",
+       "modern",
+       "costa"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24076,7 +25322,25 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Louis XIV Rigaud",
+       "Louis XIV portrait"
+      ],
+      "hints": [
+       "louis xiv",
+       "rigaud",
+       "louis-quatorze",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24299,7 +25563,25 @@
        "yomi": "さあ、あなたの しょくたくにも、うみを こえた うつくしさを！",
        "n": 26
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Imari porcelain export",
+       "Arita ware Kakiemon"
+      ],
+      "hints": [
+       "imari",
+       "arita",
+       "kakiemon",
+       "porcelain",
+       "export"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -24363,7 +25645,25 @@
        "yomi": "さあ、わらいの げきじょうへ、いざ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Molière Tartuffe 1669",
+       "Molière portrait Mignard"
+      ],
+      "hints": [
+       "tartuffe",
+       "molière",
+       "moliere",
+       "mignard"
+      ],
+      "avoid": [
+       "statue",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24835,7 +26135,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Great Plague of London bill of mortality",
+       "London 1665 bill of mortality"
+      ],
+      "hints": [
+       "bill of mortality",
+       "plague",
+       "1665",
+       "london",
+       "mortality"
+      ],
+      "avoid": [
+       "corpse",
+       "victim"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25045,7 +26363,26 @@
        "yomi": "さあ、その あおの かがやきを、じっくり どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Girl with a Pearl Earring Vermeer",
+       "Meisje met de parel"
+      ],
+      "hints": [
+       "pearl earring",
+       "parel",
+       "vermeer",
+       "mauritshuis"
+      ],
+      "avoid": [
+       "film",
+       "parody",
+       "copy",
+       "scarlett"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -25109,7 +26446,24 @@
        "yomi": "さあ、いってきの みずに、あたらしい せかいを！",
        "n": 33
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Leeuwenhoek microscope",
+       "Antonie van Leeuwenhoek microscope Boerhaave"
+      ],
+      "hints": [
+       "leeuwenhoek",
+       "microscope",
+       "microscoop",
+       "boerhaave"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25622,7 +26976,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Siege of Vienna 1683 painting",
+       "Kahlenberg 1683"
+      ],
+      "hints": [
+       "1683",
+       "vienna",
+       "wien",
+       "kahlenberg",
+       "sobieski"
+      ],
+      "avoid": [
+       "1529",
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25882,7 +27255,23 @@
        "yomi": "さあ、きらびやかな きゅうでんで、おうさま きぶんを どうぞ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Hall of Mirrors Versailles",
+       "Galerie des Glaces"
+      ],
+      "hints": [
+       "hall of mirrors",
+       "galerie des glaces",
+       "versailles"
+      ],
+      "avoid": [
+       "map",
+       "trianon"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26362,7 +27751,25 @@
        "n": 14
       }
      ],
-     "image": "s-203"
+     "image": "s-203",
+     "photoQuery": {
+      "q": [
+       "Castle of Good Hope Cape Town",
+       "Jan van Riebeeck arrival Table Bay"
+      ],
+      "hints": [
+       "castle of good hope",
+       "cape town",
+       "kasteel",
+       "riebeeck",
+       "table bay"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26424,7 +27831,25 @@
        "n": 17
       }
      ],
-     "image": "s-203"
+     "image": "s-203",
+     "photoQuery": {
+      "q": [
+       "Battle of Scheveningen Willem van de Velde",
+       "First Anglo-Dutch War painting"
+      ],
+      "hints": [
+       "anglo-dutch",
+       "van de velde",
+       "scheveningen",
+       "1653",
+       "1652"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26503,7 +27928,26 @@
        "n": 20
       }
      ],
-     "image": "s-203"
+     "image": "s-203",
+     "photoQuery": {
+      "q": [
+       "Hudson's Bay Company charter 1670",
+       "Fort William Calcutta"
+      ],
+      "hints": [
+       "hudson's bay",
+       "charter",
+       "1670",
+       "fort william",
+       "calcutta"
+      ],
+      "avoid": [
+       "store",
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26565,7 +28009,25 @@
        "n": 23
       }
      ],
-     "image": "s-203"
+     "image": "s-203",
+     "photoQuery": {
+      "q": [
+       "William III of England portrait",
+       "William of Orange Kneller"
+      ],
+      "hints": [
+       "william iii",
+       "willem iii",
+       "kneller",
+       "orange",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -26954,7 +28416,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Kangxi Emperor portrait",
+       "Kangxi Emperor in court dress"
+      ],
+      "hints": [
+       "kangxi",
+       "qing",
+       "emperor",
+       "portrait"
+      ],
+      "avoid": [
+       "dictionary",
+       "modern",
+       "drama"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27164,7 +28644,24 @@
        "yomi": "さあ、おしゃれの おてほんに、いかがですか！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mikaeri Bijin zu Hishikawa Moronobu",
+       "Beauty Looking Back Moronobu"
+      ],
+      "hints": [
+       "mikaeri",
+       "moronobu",
+       "hishikawa",
+       "beauty looking back"
+      ],
+      "avoid": [
+       "stamp",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27631,7 +29128,24 @@
       }
      ],
      "note": "確かめ直し（2026-12-22）：Wikipedia 英語版（Treaty of Nerchinsk）は、ロシア側を「ツァーリのピョートル1世とイヴァン5世」の使節が結んだとし、清が西洋の国と結んだ最初の正式な条約とする。もとの「ロシアの皇帝はピョートル1世」を、二人の皇帝が並ぶ言い方に直した。",
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Treaty of Nerchinsk",
+       "Nerchinsk treaty text"
+      ],
+      "hints": [
+       "nerchinsk",
+       "treaty",
+       "1689",
+       "nipchu"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27884,7 +29398,25 @@
        "yomi": "たびの きろくは、のちに『おくの ほそみち』として ほんに なります。さあ、あなたも たびの いっくを！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Oku no Hosomichi Buson",
+       "Oku no Hosomichi Basho manuscript"
+      ],
+      "hints": [
+       "oku no hosomichi",
+       "basho",
+       "bashō",
+       "buson",
+       "sora"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28345,7 +29877,26 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "King William's War",
+       "Frontenac Quebec 1690"
+      ],
+      "hints": [
+       "king william's war",
+       "frontenac",
+       "1690",
+       "quebec",
+       "phips"
+      ],
+      "avoid": [
+       "map",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -28586,7 +30137,25 @@
        "yomi": "さあ、あなたの ゆびで、おもいの ままの おとを！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Cristofori piano 1720 Metropolitan Museum",
+       "Bartolomeo Cristofori pianoforte"
+      ],
+      "hints": [
+       "cristofori",
+       "pianoforte",
+       "piano",
+       "1720",
+       "metropolitan"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29030,7 +30599,26 @@
       "c18a-wp-en-spain"
      ],
      "note": "カルロス2世の死は1700年11月1日（Wikipedia 英語版）。対立候補のカールはオーストリア大公で、皇帝レオポルト1世の子。",
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Philip V of Spain portrait Rigaud",
+       "Philip V of Spain"
+      ],
+      "hints": [
+       "philip v",
+       "felipe v",
+       "philippe",
+       "anjou",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "macedon"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29236,7 +30824,25 @@
       "c16-18-c18a-bt-kakitsubata",
       "c16-18-c18a-im-kakitsubata"
      ],
-     "note": "制作年は資料に明記がない（美術手帖は18世紀、文化遺産オンラインは江戸時代とする）。『伊勢物語』の八橋にもとづくという見方は、美術手帖・インターネットミュージアムとも「言われる」「考えられる」としている。"
+     "note": "制作年は資料に明記がない（美術手帖は18世紀、文化遺産オンラインは江戸時代とする）。『伊勢物語』の八橋にもとづくという見方は、美術手帖・インターネットミュージアムとも「言われる」「考えられる」としている。",
+     "photoQuery": {
+      "q": [
+       "Irises Ogata Korin Nezu",
+       "Kakitsubata-zu Korin"
+      ],
+      "hints": [
+       "irises",
+       "kakitsubata",
+       "korin",
+       "kōrin",
+       "nezu"
+      ],
+      "avoid": [
+       "yatsuhashi",
+       "eight bridges"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29680,7 +31286,26 @@
      "links": [
       "l-c18a-crown"
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Frederick I of Prussia portrait",
+       "Königsberg Castle"
+      ],
+      "hints": [
+       "frederick i",
+       "friedrich i",
+       "prussia",
+       "königsberg",
+       "koenigsberg"
+      ],
+      "avoid": [
+       "barbarossa",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29867,7 +31492,23 @@
       "c16-18-c18a-eh-darby",
       "c16-18-c18a-ebsco-darby"
      ],
-     "note": "EBSCO は、木炭のための木が足りなくなっていたことを背景に挙げる。イングリッシュ・ヘリテッジは、この方法で鋳鉄の大量生産が採算に合うようになったとする。"
+     "note": "EBSCO は、木炭のための木が足りなくなっていたことを背景に挙げる。イングリッシュ・ヘリテッジは、この方法で鋳鉄の大量生産が採算に合うようになったとする。",
+     "photoQuery": {
+      "q": [
+       "Coalbrookdale by Night",
+       "Darby furnace Coalbrookdale"
+      ],
+      "hints": [
+       "coalbrookdale",
+       "darby",
+       "furnace",
+       "ironbridge"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30326,7 +31967,26 @@
       "c18a-wm-peter",
       "c18a-wp-en-spb"
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Peter and Paul Fortress",
+       "Peter the Great portrait"
+      ],
+      "hints": [
+       "peter and paul",
+       "petropavlovsk",
+       "peter the great",
+       "st petersburg",
+       "saint petersburg"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30515,7 +32175,24 @@
      "sources": [
       "c16-18-c18a-asme-newcomen",
       "c16-18-c18a-smg-newcomen"
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Newcomen engine",
+       "Newcomen atmospheric engine 1712 Dudley"
+      ],
+      "hints": [
+       "newcomen",
+       "atmospheric",
+       "engine",
+       "dudley",
+       "steam"
+      ],
+      "avoid": [
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30943,7 +32620,26 @@
       "c18a-wm-spain",
       "c18a-wp-en-spain"
      ],
-     "image": "s-210"
+     "image": "s-210",
+     "photoQuery": {
+      "q": [
+       "Philip V of Spain portrait Rigaud",
+       "Philip V of Spain"
+      ],
+      "hints": [
+       "philip v",
+       "felipe v",
+       "philippe",
+       "anjou",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "macedon"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -30997,7 +32693,26 @@
      "links": [
       "l-c18a-crown"
      ],
-     "image": "s-210"
+     "image": "s-210",
+     "photoQuery": {
+      "q": [
+       "Frederick I of Prussia portrait",
+       "Königsberg Castle"
+      ],
+      "hints": [
+       "frederick i",
+       "friedrich i",
+       "prussia",
+       "königsberg",
+       "koenigsberg"
+      ],
+      "avoid": [
+       "barbarossa",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -31057,7 +32772,26 @@
       "c17b-wm-northwar",
       "c17b-whe-northwar"
      ],
-     "image": "s-210"
+     "image": "s-210",
+     "photoQuery": {
+      "q": [
+       "Peter and Paul Fortress",
+       "Peter the Great portrait"
+      ],
+      "hints": [
+       "peter and paul",
+       "petropavlovsk",
+       "peter the great",
+       "st petersburg",
+       "saint petersburg"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -31121,7 +32855,26 @@
      "links": [
       "l-c18a-utrecht"
      ],
-     "image": "s-210"
+     "image": "s-210",
+     "photoQuery": {
+      "q": [
+       "Treaty of Utrecht 1713",
+       "Peace of Utrecht 1713"
+      ],
+      "hints": [
+       "utrecht",
+       "1713",
+       "treaty",
+       "peace",
+       "gibraltar"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "union of utrecht"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -31188,7 +32941,25 @@
      "links": [
       "l-c18a-silesia"
      ],
-     "image": "s-210"
+     "image": "s-210",
+     "photoQuery": {
+      "q": [
+       "Frederick the Great portrait",
+       "Friedrich II Antoine Pesne"
+      ],
+      "hints": [
+       "frederick the great",
+       "friedrich ii",
+       "pesne",
+       "prussia"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -31579,7 +33350,26 @@
       "c18a-wm-spain",
       "c18a-wp-en-spain"
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Treaty of Utrecht 1713",
+       "Peace of Utrecht 1713"
+      ],
+      "hints": [
+       "utrecht",
+       "1713",
+       "treaty",
+       "peace",
+       "gibraltar"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "union of utrecht"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31784,7 +33574,25 @@
       "c16-18-c18a-kb-kangxidict",
       "c16-18-c18a-wp-kangxidict"
      ],
-     "note": "収録字は、コトバンク（日本大百科全書）が親字4万7035字と古い異体字1995字、Wikipedia 英語版が当初4万7043項目とする。部首を画数順に並べるやり方は、のちの漢和字典に受け継がれた（日本大百科全書）。"
+     "note": "収録字は、コトバンク（日本大百科全書）が親字4万7035字と古い異体字1995字、Wikipedia 英語版が当初4万7043項目とする。部首を画数順に並べるやり方は、のちの漢和字典に受け継がれた（日本大百科全書）。",
+     "photoQuery": {
+      "q": [
+       "Kangxi Dictionary",
+       "Kangxi Zidian"
+      ],
+      "hints": [
+       "kangxi dictionary",
+       "kangxi zidian",
+       "zidian",
+       "字典"
+      ],
+      "avoid": [
+       "radicals chart",
+       "modern",
+       "svg"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -31845,7 +33653,26 @@
       "c16-18-c18a-met-watteau",
       "c16-18-c18a-wp-cythera"
      ],
-     "note": "メトロポリタン美術館の解説は、ヴァトーが前例のない「雅宴画の画家」という肩書きでアカデミーに迎えられたとする。Wikipedia 英語版は、アカデミーがこの絵のために新しい部門をつくったとする。"
+     "note": "メトロポリタン美術館の解説は、ヴァトーが前例のない「雅宴画の画家」という肩書きでアカデミーに迎えられたとする。Wikipedia 英語版は、アカデミーがこの絵のために新しい部門をつくったとする。",
+     "photoQuery": {
+      "q": [
+       "Pilgrimage to Cythera Watteau Louvre",
+       "L'Embarquement pour Cythère"
+      ],
+      "hints": [
+       "cythera",
+       "cythère",
+       "watteau",
+       "louvre",
+       "embarquement"
+      ],
+      "avoid": [
+       "berlin",
+       "charlottenburg",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32290,7 +34117,24 @@
       "c18a-wp-en-kyakhta"
      ],
      "note": "キャフタで調印されたのは1727年で、正式な条約の日付を1728年とする記述もある。",
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Kyakhta",
+       "Kyakhta Trinity Cathedral"
+      ],
+      "hints": [
+       "kyakhta",
+       "kiakhta",
+       "treaty",
+       "1727"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -32469,7 +34313,28 @@
       "c16-18-c18a-ebsco-tulip",
       "c16-18-c18a-wp-tulip"
      ],
-     "note": "1718年のパッサロヴィッツ条約から、1730年のパトロナ・ハリルの反乱までを指す（2資料）。サーダバードはキャートハーネに建てられた離宮で、Wikipedia 英語版は1722〜1723年の建設とし、EBSCO はフランスのマルリーにならったとする。"
+     "note": "1718年のパッサロヴィッツ条約から、1730年のパトロナ・ハリルの反乱までを指す（2資料）。サーダバードはキャートハーネに建てられた離宮で、Wikipedia 英語版は1722〜1723年の建設とし、EBSCO はフランスのマルリーにならったとする。",
+     "photoQuery": {
+      "q": [
+       "Fountain of Ahmed III",
+       "Sadabad Palace Kağıthane",
+       "Tulip Period Ottoman"
+      ],
+      "hints": [
+       "ahmed iii",
+       "tulip",
+       "lale",
+       "kağıthane",
+       "sadabad",
+       "fountain"
+      ],
+      "avoid": [
+       "keukenhof",
+       "modern",
+       "festival"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -32530,7 +34395,26 @@
       "c16-18-c18a-wp-brandenburg",
       "c16-18-c18a-cmsl-brandenburg"
      ],
-     "note": "献呈の日付は1721年3月24日（2資料）。リンカーン・センター室内楽協会の解説は、辺境伯をプロイセン王フリードリヒ1世のいちばん下の弟とする。"
+     "note": "献呈の日付は1721年3月24日（2資料）。リンカーン・センター室内楽協会の解説は、辺境伯をプロイセン王フリードリヒ1世のいちばん下の弟とする。",
+     "photoQuery": {
+      "q": [
+       "Brandenburg Concertos autograph manuscript",
+       "Bach Brandenburg Concerto manuscript"
+      ],
+      "hints": [
+       "brandenburg",
+       "bach",
+       "concerto",
+       "autograph",
+       "manuscript"
+      ],
+      "avoid": [
+       "gate",
+       "modern",
+       "recording"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32968,7 +34852,24 @@
       "c16-18-c18a-linnean-systema"
      ],
      "note": "Wikipedia 英語版は、リンネがオランダに滞在中の1735年に出版したとする。動物・植物の学名を二つの語で表す方法が広まるのは、のちの『植物の種』（1753年）と第10版（1758年）から（Wikipedia 英語版）。",
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Systema Naturae 1735",
+       "Carl Linnaeus portrait"
+      ],
+      "hints": [
+       "systema naturae",
+       "linnaeus",
+       "linné",
+       "1735"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -33176,7 +35077,26 @@
       "c16-18-c18a-ebsco-messiah",
       "c16-18-c18a-history-messiah"
      ],
-     "note": "初演は1742年4月13日（2資料）。台本はチャールズ・ジェネンズが聖書のことばを集めて作った（2資料）。こちらはトップの1735年より少しあとの話題。"
+     "note": "初演は1742年4月13日（2資料）。台本はチャールズ・ジェネンズが聖書のことばを集めて作った（2資料）。こちらはトップの1735年より少しあとの話題。",
+     "photoQuery": {
+      "q": [
+       "Messiah Handel autograph score",
+       "Handel Messiah 1742 Dublin"
+      ],
+      "hints": [
+       "messiah",
+       "handel",
+       "händel",
+       "autograph",
+       "dublin"
+      ],
+      "avoid": [
+       "modern",
+       "concert",
+       "recording"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -33608,7 +35528,26 @@
       "c16-18-c18a-ebsco-afghanwars"
      ],
      "note": "Wikipedia 英語版は、ナーディル＝シャーが1747年6月に暗殺されたとする。王になった経緯は、EBSCO が部族の長の会議で選ばれたとし、Wikipedia 英語版はその話には同時代の裏づけがなく、軍の会議による事実上の権力の奪取とする見方を紹介する。そのため台本では「王の位についた」とだけ言った。インドへの侵入の回数も8回（EBSCO）と9回（Wikipedia 英語版）で分かれる。",
-     "image": "g-central-asia-c16-18"
+     "image": "g-central-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Ahmad Shah Durrani portrait",
+       "Mausoleum of Ahmad Shah Durrani Kandahar"
+      ],
+      "hints": [
+       "ahmad shah",
+       "durrani",
+       "abdali",
+       "afghan",
+       "kandahar"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -33814,7 +35753,26 @@
       "c16-18-c18a-wp-sanssouci",
       "c16-18-c18a-potsdam-sanssouci"
      ],
-     "note": "設計はクノーベルスドルフ（2資料）。Wikipedia 英語版は、途中で解任された彼に代わってヤン・ボウマンが仕上げたとする。"
+     "note": "設計はクノーベルスドルフ（2資料）。Wikipedia 英語版は、途中で解任された彼に代わってヤン・ボウマンが仕上げたとする。",
+     "photoQuery": {
+      "q": [
+       "Sanssouci Palace terraces",
+       "Schloss Sanssouci"
+      ],
+      "hints": [
+       "sanssouci",
+       "potsdam",
+       "schloss",
+       "terraces",
+       "weinberg"
+      ],
+      "avoid": [
+       "map",
+       "neues palais",
+       "new palace"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -34244,7 +36202,27 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Benjamin Franklin portrait Duplessis",
+       "Franklin kite experiment Currier"
+      ],
+      "hints": [
+       "franklin",
+       "kite",
+       "duplessis",
+       "lightning",
+       "benjamin"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "bridge",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -34429,7 +36407,26 @@
        "yomi": "つづきが きになる ものがたりを、さあ、あなたも！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Dream of the Red Chamber illustration",
+       "Hongloumeng Sun Wen"
+      ],
+      "hints": [
+       "red chamber",
+       "hongloumeng",
+       "honglou",
+       "jia baoyu",
+       "sun wen"
+      ],
+      "avoid": [
+       "film",
+       "drama",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -34879,7 +36876,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Frederick the Great portrait",
+       "Battle of Leuthen painting"
+      ],
+      "hints": [
+       "frederick",
+       "friedrich",
+       "seven years",
+       "1756",
+       "prussia"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -35096,7 +37112,26 @@
        "yomi": "さあ、いのちの いろを、たっぷり どうぞ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Jakuchu Colorful Realm of Living Beings",
+       "Doshoku Sai-e Ito Jakuchu"
+      ],
+      "hints": [
+       "jakuchu",
+       "jakuchū",
+       "doshoku",
+       "dōshoku",
+       "sai-e",
+       "colorful realm"
+      ],
+      "avoid": [
+       "modern",
+       "reproduction"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -35543,7 +37578,26 @@
        "n": 13
       }
      ],
-     "image": "s-217"
+     "image": "s-217",
+     "photoQuery": {
+      "q": [
+       "Frederick the Great portrait",
+       "Maria Theresa portrait"
+      ],
+      "hints": [
+       "frederick",
+       "maria theresa",
+       "prussia",
+       "austria",
+       "seven years"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -35583,7 +37637,24 @@
        "n": 15
       }
      ],
-     "image": "s-217"
+     "image": "s-217",
+     "photoQuery": {
+      "q": [
+       "Lord Clive meeting Mir Jafar Plassey Francis Hayman",
+       "Robert Clive Mir Jafar"
+      ],
+      "hints": [
+       "clive",
+       "mir jafar",
+       "plassey",
+       "hayman"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -35657,7 +37728,25 @@
        "n": 17
       }
      ],
-     "image": "s-217"
+     "image": "s-217",
+     "photoQuery": {
+      "q": [
+       "Treaty of Paris 1763",
+       "View of Quebec 1759"
+      ],
+      "hints": [
+       "treaty of paris",
+       "1763",
+       "quebec",
+       "québec"
+      ],
+      "avoid": [
+       "1783",
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -35738,7 +37827,24 @@
        "n": 21
       }
      ],
-     "image": "s-217"
+     "image": "s-217",
+     "photoQuery": {
+      "q": [
+       "Stamp Act 1765 stamp",
+       "Stamp Act revenue stamp"
+      ],
+      "hints": [
+       "stamp act",
+       "1765",
+       "revenue stamp",
+       "stamp"
+      ],
+      "avoid": [
+       "modern",
+       "postage"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -36115,7 +38221,25 @@
        "n": 13
       }
      ],
-     "image": "g-south-asia-c16-18"
+     "image": "g-south-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Third Battle of Panipat painting",
+       "Panipat 1761"
+      ],
+      "hints": [
+       "panipat",
+       "1761",
+       "maratha",
+       "abdali"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -36324,7 +38448,24 @@
        "yomi": "さあ、あなたの しごとばにも、じぇにーを いちだい！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Spinning jenny",
+       "Spinning jenny museum"
+      ],
+      "hints": [
+       "spinning jenny",
+       "jenny",
+       "hargreaves",
+       "spinning"
+      ],
+      "avoid": [
+       "mule",
+       "diagram"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -36405,7 +38546,26 @@
        "yomi": "さあ、ながい こうかいの おともに、ぜひ どうぞ！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Harrison H4 marine chronometer",
+       "John Harrison H4 Royal Observatory"
+      ],
+      "hints": [
+       "harrison",
+       "h4",
+       "chronometer",
+       "marine",
+       "greenwich"
+      ],
+      "avoid": [
+       "replica",
+       "k1",
+       "kendall"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -36859,7 +39019,25 @@
        "n": 15
       }
      ],
-     "image": "g-south-asia-c16-18"
+     "image": "g-south-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Shah Alam II conveying the grant of the Diwani to Clive Benjamin West",
+       "Robert Clive Diwani"
+      ],
+      "hints": [
+       "diwani",
+       "shah alam",
+       "clive",
+       "benjamin west",
+       "grant"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -37061,7 +39239,26 @@
        "yomi": "さあ、あなたの おへやにも、こだいの かおりを！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Wedgwood First Day's Vase Etruria",
+       "Wedgwood Portland Vase jasperware",
+       "Wedgwood Etruria works"
+      ],
+      "hints": [
+       "wedgwood",
+       "etruria",
+       "jasperware",
+       "portland vase",
+       "first day"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -37508,7 +39705,8 @@
        "n": 14
       }
      ],
-     "image": "g-south-asia-c16-18"
+     "image": "g-south-asia-c16-18",
+     "photoQuery": null
     },
     {
      "kind": "local",
@@ -37722,7 +39920,27 @@
        "yomi": "さあ、あなたも てがみの せかいへ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Die Leiden des jungen Werthers 1774 title page",
+       "Werther first edition"
+      ],
+      "hints": [
+       "werther",
+       "werthers",
+       "goethe",
+       "1774",
+       "leiden"
+      ],
+      "avoid": [
+       "opera",
+       "film",
+       "modern",
+       "massenet"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -38180,7 +40398,24 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "United States Declaration of Independence",
+       "Declaration of Independence Trumbull"
+      ],
+      "hints": [
+       "declaration of independence",
+       "trumbull",
+       "1776",
+       "declaration"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -38384,7 +40619,24 @@
        "yomi": "ていこくの ながい あゆみを、さあ、じっくりと！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "History of the Decline and Fall of the Roman Empire 1776 title page",
+       "Edward Gibbon portrait Reynolds"
+      ],
+      "hints": [
+       "decline and fall",
+       "gibbon",
+       "1776",
+       "roman empire"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -38839,7 +41091,25 @@
        "n": 15
       }
      ],
-     "image": "g-southeast-asia-c16-18"
+     "image": "g-southeast-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Wat Phra Kaew",
+       "Grand Palace Bangkok"
+      ],
+      "hints": [
+       "wat phra kaew",
+       "grand palace",
+       "bangkok",
+       "emerald buddha",
+       "rattanakosin"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -39077,7 +41347,25 @@
        "yomi": "つぎに そらを とぶのは、あなたかも！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Montgolfier balloon 1783",
+       "Montgolfier brothers balloon Versailles"
+      ],
+      "hints": [
+       "montgolfier",
+       "balloon",
+       "ballon",
+       "1783",
+       "aerostat"
+      ],
+      "avoid": [
+       "modern",
+       "festival"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -39520,7 +41808,24 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "United States Constitution",
+       "Scene at the Signing of the Constitution Christy"
+      ],
+      "hints": [
+       "constitution",
+       "we the people",
+       "1787",
+       "signing"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -39762,7 +42067,26 @@
        "yomi": "さあ、げきじょうへ いそげ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Le nozze di Figaro 1786 libretto",
+       "Mozart portrait Lange"
+      ],
+      "hints": [
+       "figaro",
+       "nozze",
+       "mozart",
+       "1786",
+       "libretto"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -40173,7 +42497,24 @@
       }
      ],
      "note": "確かめ直し（2026-12-22）：第215回と同じく、本文17巻と図版11巻を合わせて1772年までとした（カナダ議会図書館）。",
-     "image": "s-224"
+     "image": "s-224",
+     "photoQuery": {
+      "q": [
+       "Encyclopédie frontispiece",
+       "Encyclopédie Diderot title page"
+      ],
+      "hints": [
+       "encyclopédie",
+       "encyclopedie",
+       "diderot",
+       "d'alembert",
+       "frontispiece"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -40220,7 +42561,25 @@
        "n": 14
       }
      ],
-     "image": "s-224"
+     "image": "s-224",
+     "photoQuery": {
+      "q": [
+       "Wealth of Nations 1776 title page",
+       "Adam Smith portrait"
+      ],
+      "hints": [
+       "wealth of nations",
+       "adam smith",
+       "1776",
+       "inquiry"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "banknote"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -40262,7 +42621,25 @@
        "n": 16
       }
      ],
-     "image": "s-224"
+     "image": "s-224",
+     "photoQuery": {
+      "q": [
+       "Boston Tea Party lithograph",
+       "Destruction of Tea at Boston Harbor"
+      ],
+      "hints": [
+       "boston tea party",
+       "tea",
+       "boston harbor",
+       "1773"
+      ],
+      "avoid": [
+       "museum",
+       "modern",
+       "political party"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -40331,7 +42708,25 @@
        "n": 19
       }
      ],
-     "image": "s-224"
+     "image": "s-224",
+     "photoQuery": {
+      "q": [
+       "United States Constitution",
+       "Declaration of Independence Trumbull"
+      ],
+      "hints": [
+       "constitution",
+       "declaration",
+       "1787",
+       "1776",
+       "trumbull"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -40706,7 +43101,27 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Storming of the Bastille Houel",
+       "Prise de la Bastille"
+      ],
+      "hints": [
+       "bastille",
+       "1789",
+       "prise",
+       "houel",
+       "storming"
+      ],
+      "avoid": [
+       "bastille day",
+       "festival",
+       "opera",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -40894,7 +43309,27 @@
        "yomi": "さあ、うぃーんの げきじょうで、ふしぎな ふえの ねを！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Die Zauberflöte 1791 playbill",
+       "Magic Flute Schikaneder Papageno 1791"
+      ],
+      "hints": [
+       "zauberflöte",
+       "zauberflote",
+       "magic flute",
+       "schikaneder",
+       "papageno",
+       "1791"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -41329,7 +43764,24 @@
        "n": 13
       }
      ],
-     "image": "g-east-asia-c16-18"
+     "image": "g-east-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Jiaqing Emperor portrait",
+       "Jiaqing Emperor in court dress"
+      ],
+      "hints": [
+       "jiaqing",
+       "qing",
+       "emperor",
+       "portrait"
+      ],
+      "avoid": [
+       "modern",
+       "drama"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -41548,7 +44000,25 @@
        "yomi": "しばい けんぶつの おともに、さあ、いちまい いかが！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sharaku Otani Oniji III",
+       "Toshusai Sharaku actor print"
+      ],
+      "hints": [
+       "sharaku",
+       "oniji",
+       "otani",
+       "yakusha",
+       "okubi"
+      ],
+      "avoid": [
+       "modern",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -41609,7 +44079,28 @@
        "yomi": "さあ、ちきゅう さいずの ものさしを、あなたも！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mètre étalon Paris rue de Vaugirard",
+       "Metre standard platinum 1799"
+      ],
+      "hints": [
+       "mètre étalon",
+       "metre",
+       "mètre",
+       "étalon",
+       "vaugirard",
+       "standard"
+      ],
+      "avoid": [
+       "svg",
+       "diagram",
+       "modern",
+       "tape"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -42071,7 +44562,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Rosetta Stone British Museum",
+       "Rosetta Stone"
+      ],
+      "hints": [
+       "rosetta",
+       "stone",
+       "british museum",
+       "hieroglyph"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "cast",
+       "software"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -42255,7 +44765,25 @@
        "yomi": "さあ、おへやに いちまい、いかがですか！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Utamaro Three Beauties of the Present Day",
+       "Kitagawa Utamaro okubi-e"
+      ],
+      "hints": [
+       "utamaro",
+       "kitagawa",
+       "bijin",
+       "okubi",
+       "beauties"
+      ],
+      "avoid": [
+       "modern",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -42691,7 +45219,25 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Louisiana Purchase treaty",
+       "Louisiana Purchase transfer New Orleans"
+      ],
+      "hints": [
+       "louisiana purchase",
+       "1803",
+       "treaty",
+       "cabildo"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -42879,7 +45425,24 @@
        "yomi": "さあ、あなたの おりものに、じまんの もようを！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Jacquard loom",
+       "Jacquard loom punched cards"
+      ],
+      "hints": [
+       "jacquard",
+       "loom",
+       "punched card",
+       "métier"
+      ],
+      "avoid": [
+       "modern",
+       "diagram"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -43335,7 +45898,27 @@
        "n": 15
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Toussaint Louverture portrait",
+       "Haitian Declaration of Independence",
+       "Citadelle Laferrière"
+      ],
+      "hints": [
+       "toussaint",
+       "louverture",
+       "haiti",
+       "dessalines",
+       "laferrière"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -43521,7 +46104,25 @@
        "yomi": "さあ、むねの たかなりを、ぜひ えんそうかいで！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Eroica title page Beethoven",
+       "Beethoven Symphony 3 title page Bonaparte"
+      ],
+      "hints": [
+       "eroica",
+       "beethoven",
+       "sinfonia",
+       "bonaparte",
+       "symphony"
+      ],
+      "avoid": [
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -43996,7 +46597,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c16-18"
+     "image": "g-west-asia-c16-18",
+     "photoQuery": {
+      "q": [
+       "Muhammad Ali of Egypt portrait",
+       "Mosque of Muhammad Ali Cairo"
+      ],
+      "hints": [
+       "muhammad ali",
+       "mehmet ali",
+       "pasha",
+       "egypt",
+       "citadel"
+      ],
+      "avoid": [
+       "boxer",
+       "cassius",
+       "clay"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -44184,7 +46804,26 @@
        "yomi": "さあ、れきしの いちばめんを、その めで！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Coronation of Napoleon David Louvre",
+       "Le Sacre de Napoléon"
+      ],
+      "hints": [
+       "coronation",
+       "sacre",
+       "napoleon",
+       "napoléon",
+       "david",
+       "louvre"
+      ],
+      "avoid": [
+       "versailles",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -44600,7 +47239,27 @@
        "n": 12
       }
      ],
-     "image": "s-231"
+     "image": "s-231",
+     "photoQuery": {
+      "q": [
+       "Storming of the Bastille Houel",
+       "Prise de la Bastille"
+      ],
+      "hints": [
+       "bastille",
+       "1789",
+       "prise",
+       "houel",
+       "storming"
+      ],
+      "avoid": [
+       "bastille day",
+       "festival",
+       "opera",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -44667,7 +47326,27 @@
        "n": 15
       }
      ],
-     "image": "s-231"
+     "image": "s-231",
+     "photoQuery": {
+      "q": [
+       "Toussaint Louverture portrait",
+       "Haitian Declaration of Independence",
+       "Citadelle Laferrière"
+      ],
+      "hints": [
+       "toussaint",
+       "louverture",
+       "haiti",
+       "dessalines",
+       "laferrière"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -44712,7 +47391,23 @@
        "n": 18
       }
      ],
-     "image": "s-231"
+     "image": "s-231",
+     "photoQuery": {
+      "q": [
+       "Code civil des Français 1804",
+       "Napoleonic Code first edition"
+      ],
+      "hints": [
+       "code civil",
+       "code napoléon",
+       "napoleonic code",
+       "1804"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -44763,7 +47458,25 @@
        "n": 22
       }
      ],
-     "image": "s-231"
+     "image": "s-231",
+     "photoQuery": {
+      "q": [
+       "Miguel Hidalgo y Costilla portrait",
+       "Parroquia de Dolores Hidalgo"
+      ],
+      "hints": [
+       "hidalgo",
+       "dolores",
+       "grito",
+       "parroquia"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "texas"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -45131,7 +47844,25 @@
        "n": 13
       }
      ],
-     "image": "g-americas-c16-18"
+     "image": "g-americas-c16-18",
+     "photoQuery": {
+      "q": [
+       "Miguel Hidalgo y Costilla portrait",
+       "Parroquia de Dolores Hidalgo"
+      ],
+      "hints": [
+       "hidalgo",
+       "dolores",
+       "grito",
+       "parroquia"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "texas"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -45370,7 +48101,25 @@
        "yomi": "さあ、ながい たびの おともに、びんづめを どうぞ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Nicolas Appert",
+       "Appert L'art de conserver 1810"
+      ],
+      "hints": [
+       "appert",
+       "bocal",
+       "conserver",
+       "1810",
+       "conserve"
+      ],
+      "avoid": [
+       "modern",
+       "mason"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -45431,7 +48180,26 @@
        "yomi": "さあ、おうちで、おはなしの じかんを！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Kinder- und Hausmärchen 1812 first edition",
+       "Brothers Grimm 1812"
+      ],
+      "hints": [
+       "kinder- und hausmärchen",
+       "hausmärchen",
+       "grimm",
+       "1812",
+       "märchen"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "disney"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -45886,7 +48654,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c16-18"
+     "image": "g-europe-c16-18",
+     "photoQuery": {
+      "q": [
+       "Congress of Vienna Isabey",
+       "Congress of Vienna painting"
+      ],
+      "hints": [
+       "congress of vienna",
+       "wiener kongress",
+       "isabey",
+       "1815",
+       "1814"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -46070,7 +48856,25 @@
        "yomi": "ぜひ、その まえに たって みて ください。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Third of May 1808 Goya",
+       "El tres de mayo Goya Prado"
+      ],
+      "hints": [
+       "tres de mayo",
+       "third of may",
+       "goya",
+       "prado",
+       "1808"
+      ],
+      "avoid": [
+       "manet",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -46131,7 +48935,24 @@
        "yomi": "ぺーじを めくるだけでも たのしい いっさつ、さあ、あなたも！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Hokusai Manga",
+       "Hokusai manga sketches"
+      ],
+      "hints": [
+       "hokusai",
+       "manga",
+       "hokusai manga",
+       "katsushika"
+      ],
+      "avoid": [
+       "anime",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",

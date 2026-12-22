@@ -1,7 +1,9 @@
 // クイズ！世界史ニュース速報
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
-const APP_VERSION = '0.6.3';
+import { studioSvg } from './studio.js';
+
+const APP_VERSION = '0.7.1';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -17,6 +19,7 @@ const store = {
     this.data.stages ??= {};
     this.data.learned ??= {};
     this.data.rush ??= { best: 0, plays: 0 };
+    this.data.souvenirs ??= {}; // 0.7.1〜 記念品（回の番号 → { tier, item, score, total, era, date }）
     return this.data;
   },
   save() {
@@ -45,15 +48,15 @@ const sound = {
     if (this.ctx.state === 'suspended') this.ctx.resume();
     return this.ctx;
   },
-  tone(freq, start, dur, { type = 'sine', gain = 0.18, attack = 0.01 } = {}) {
+  tone(freq, start, dur, { type = 'sine', gain = 0.18, attack = 0.01, dest = null, at = null } = {}) {
     const c = this.ctx; if (!c) return;
-    const t0 = c.currentTime + start;
+    const t0 = (at ?? c.currentTime) + start;
     const o = c.createOscillator(); const g = c.createGain();
     o.type = type; o.frequency.setValueAtTime(freq, t0);
     g.gain.setValueAtTime(0.0001, t0);
     g.gain.exponentialRampToValueAtTime(gain, t0 + attack);
     g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-    o.connect(g).connect(c.destination);
+    o.connect(g).connect(dest || c.destination);
     o.start(t0); o.stop(t0 + dur + 0.05);
   },
   // 柔らかいベル風の音（基音＋倍音）
@@ -95,6 +98,94 @@ const sound = {
   tap() {
     if (!this.ensure()) return;
     this.tone(1200, 0, 0.05, { gain: 0.05 });
+  },
+  /* ---- オープニングの曲 ----
+     明るいニュース番組風の、独自のメロディ（約20秒・テンポ120・ハ長調）。
+     和音は C–Am–F–G–C–Em–F–G のよくある進行で、旋律は既存の曲をもとにしていない。
+     オープニングの区切りの間だけ、ナレーションの下で小さく繰り返し、終わったらフェードアウトする。 */
+  bgm: null,
+  noiseBuf() {
+    const c = this.ctx;
+    if (this._noise && this._noise.sampleRate === c.sampleRate) return this._noise;
+    const b = c.createBuffer(1, Math.floor(c.sampleRate * 0.3), c.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    return (this._noise = b);
+  },
+  hit(t, out, { dur = 0.05, gain = 0.05, hp = 6000 } = {}) {
+    const c = this.ctx, src = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+    src.buffer = this.noiseBuf(); f.type = 'highpass'; f.frequency.value = hp;
+    g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(f).connect(g).connect(out); src.start(t); src.stop(t + dur + 0.02);
+  },
+  kick(t, out, gain = 0.16) {
+    const c = this.ctx, o = c.createOscillator(), g = c.createGain();
+    o.frequency.setValueAtTime(130, t); o.frequency.exponentialRampToValueAtTime(42, t + 0.14);
+    g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.2);
+    o.connect(g).connect(out); o.start(t); o.stop(t + 0.25);
+  },
+  bgmScore(t0, out) {
+    const B = 0.5, BAR = 4 * B;
+    const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+    const note = (m, at, len, o) => this.tone(hz(m), 0, len, { at, dest: out, ...o });
+    // 和音（各小節）：根音、和音の3音
+    const CH = [[48, [60, 64, 67]], [48, [60, 64, 67]], [45, [57, 60, 64]], [41, [57, 60, 65]], [43, [55, 59, 62]],
+      [48, [60, 64, 67]], [40, [55, 59, 64]], [41, [57, 60, 65]], [43, [55, 59, 62]], [48, [60, 64, 67]]];
+    // 旋律（小節, 拍, 音, 長さ[拍]）。2〜9小節目
+    const MEL = [
+      [1, 0, 76, 1], [1, 1, 79, .5], [1, 1.5, 84, 1], [1, 2.5, 83, .5], [1, 3, 79, 1],
+      [2, 0, 81, 1.5], [2, 1.5, 76, .5], [2, 2, 81, .5], [2, 2.5, 84, .5], [2, 3, 83, 1],
+      [3, 0, 81, 1], [3, 1, 77, .5], [3, 1.5, 81, .5], [3, 2, 84, 1], [3, 3, 86, .5], [3, 3.5, 84, .5],
+      [4, 0, 83, 1.5], [4, 1.5, 79, .5], [4, 2, 74, 1], [4, 3, 79, 1],
+      [5, 0, 76, .5], [5, .5, 79, .5], [5, 1, 84, 1], [5, 2, 88, 1], [5, 3, 86, 1],
+      [6, 0, 83, 1.5], [6, 1.5, 79, .5], [6, 2, 76, 1], [6, 3, 79, 1],
+      [7, 0, 81, .5], [7, .5, 84, .5], [7, 1, 86, 1], [7, 2, 84, .5], [7, 2.5, 81, .5], [7, 3, 77, 1],
+      [8, 0, 79, 1], [8, 1, 81, .5], [8, 1.5, 83, .5], [8, 2, 86, 1], [8, 3, 83, 1],
+      [9, 0, 84, 2.5]];
+    CH.forEach(([root, tri], bar) => {
+      const tb = t0 + bar * BAR;
+      // ベース：8分音符で根音とオクターブ
+      for (let k = 0; k < 8; k++) note(root + (k % 2 ? 12 : 0), tb + k * B / 2, B * 0.42, { type: 'triangle', gain: 0.07 });
+      // 和音：やわらかく伸ばす（前奏の小節は鳴らさない）
+      if (bar > 0) tri.forEach(m => note(m, tb, BAR * 0.95, { gain: 0.022, attack: 0.08 }));
+      // リズム：1・3拍目に低い打音、裏拍に軽い音、2・4拍目に少し強い音
+      for (let k = 0; k < 4; k++) {
+        if (k % 2 === 0) this.kick(tb + k * B, out);
+        else this.hit(tb + k * B, out, { dur: 0.12, gain: 0.05, hp: 1800 });
+        this.hit(tb + k * B + B / 2, out, { dur: 0.04, gain: 0.035 });
+      }
+    });
+    MEL.forEach(([bar, beat, m, len]) => {
+      const at = t0 + bar * BAR + beat * B;
+      note(m, at, len * B * 0.95, { type: 'triangle', gain: 0.085, attack: 0.015 });
+      note(m + 12, at, len * B * 0.6, { gain: 0.02 });
+    });
+    return CH.length * BAR;
+  },
+  // 鳴らし始める。前奏の長さ（秒）を返す（ナレーションはそのあとに始める）
+  bgmStart() {
+    const c = this.ensure(); if (!c) return 0;
+    this.bgmStop(0);
+    const out = c.createGain(), now = c.currentTime;
+    out.gain.setValueAtTime(0.0001, now); out.gain.exponentialRampToValueAtTime(0.6, now + 0.3);
+    out.connect(c.destination);
+    const st = { out, timer: 0, t: now + 0.08 };
+    this.bgm = st;
+    const sched = () => {
+      if (this.bgm !== st) return;
+      st.t += this.bgmScore(st.t, st.out);
+      st.timer = setTimeout(sched, Math.max(0, (st.t - c.currentTime - 1.5) * 1000));
+    };
+    sched();
+    return 2.0;
+  },
+  // フェードアウトして止める
+  bgmStop(fade = 1.5) {
+    const st = this.bgm; if (!st) return;
+    this.bgm = null; clearTimeout(st.timer);
+    const c = this.ctx, now = c.currentTime, g = st.out.gain;
+    g.cancelScheduledValues(now); g.setValueAtTime(Math.max(0.0001, g.value), now);
+    g.exponentialRampToValueAtTime(0.0001, now + Math.max(0.03, fade));
+    setTimeout(() => { try { st.out.disconnect(); } catch { /* 止め済み */ } }, (Math.max(0.03, fade) + 0.3) * 1000);
   }
 };
 
@@ -887,6 +978,57 @@ function nextEpisode() {
   const w = tvStore().watched;
   return readyEps().find(e => !w[e.no]) || null;
 }
+/* ---- 記念品 ---- */
+const TIER = {
+  gold: { rank: 3, name: '金', fill: '#e8b923', edge: '#9c7409', ribbon: '#b3261e', ink: '#4f3700' },
+  silver: { rank: 2, name: '銀', fill: '#d3d9de', edge: '#7c8892', ribbon: '#1e5bd8', ink: '#2f3b45' },
+  bronze: { rank: 1, name: '銅', fill: '#cf8c52', edge: '#874d1b', ribbon: '#1f8a3a', ink: '#45230a' },
+};
+// その回の記念品：CMの品（なければ運勢のアイテム）から、回の番号で決まった1つ。新しい事実は作らない
+function souvenirOf(no, ep) {
+  const cm = [], fo = [];
+  ep.segments.forEach(s => {
+    if (s.kind === 'cm' && s.card && s.card.title) cm.push(s.card.title);
+    if (s.kind === 'fortune' && s.fortune) (s.fortune.types || [s.fortune]).forEach(t => t && t.item && fo.push(t.item));
+  });
+  const u = [...new Set((cm.length ? cm : fo).map(x => String(x).trim()).filter(Boolean))];
+  return u.length ? u[no % u.length] : `${(ep.dateLabel || '').replace(/の世界$/, '')}の記念メダル`;
+}
+// メダルの形（リボンと円）。tier が無いときは空きの枠
+function medalSvg(tier) {
+  const t = TIER[tier];
+  if (!t) return '<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><circle cx="20" cy="32" r="15" fill="none" stroke="#a3b0a6" stroke-width="2" stroke-dasharray="4 3"/></svg>';
+  return `<svg class="medal" viewBox="0 0 40 52" aria-hidden="true"><path d="M9 0h9l5 17h-9z" fill="${t.ribbon}"/><path d="M31 0h-9l-5 17h9z" fill="${t.ribbon}" opacity=".8"/>` +
+    `<circle cx="20" cy="32" r="16" fill="${t.fill}" stroke="${t.edge}" stroke-width="2"/><circle cx="20" cy="32" r="11.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>` +
+    `<text x="20" y="37" text-anchor="middle" font-size="13" font-weight="800" fill="${t.ink}">${t.name}</text></svg>`;
+}
+function giftHtml(no, aw) {
+  if (!aw) return '';
+  if (!aw.tier) return `<p class="small muted">きょうのクイズは正解 0/${aw.total}。${aw.kept && TIER[aw.kept.tier] ? `前に取った${TIER[aw.kept.tier].name}の記念品（${esc(aw.kept.item)}）は、そのまま棚に飾っています。` : '1問以上正解すると記念品がもらえます。'}</p>`;
+  const kept = aw.kept ? `　前に取った${TIER[aw.kept.tier].name}の記念品をそのまま飾っています。` : '';
+  return `<div class="tvp-gift sv-${aw.tier}">${medalSvg(aw.tier)}<p>第${no}回の記念品：<b>${esc(aw.item)}</b>（${TIER[aw.tier].name}）<small>クイズ 正解 ${aw.n}/${aw.total}${kept}</small><a href="#/shelf">記念品の棚を見る ›</a></p></div>`;
+}
+async function viewShelf() {
+  setBack(() => go('#/')); setClock('記念品の棚'); setTicker('');
+  await loadTV();
+  const sv = store.data.souvenirs || {}, all = TV.index.episodes;
+  const cnt = t => Object.values(sv).filter(x => x.tier === t).length;
+  const slot = e => {
+    const g = sv[e.no], t = g && TIER[g.tier];
+    const inner = `${medalSvg(t ? g.tier : null)}<span class="sv-no">第${e.no}回</span>` +
+      (t ? `<b class="sv-item">${esc(g.item)}</b><span class="sv-tag">${t.name}</span>` : `<span class="sv-item sv-none">${e.ready ? 'まだ' : '準備中'}</span>`);
+    return `<li class="sv ${t ? 'sv-' + g.tier : 'sv-empty'}">${e.ready ? `<a href="#/ep/${e.no}" aria-label="第${e.no}回${t ? `　記念品 ${esc(g.item)}（${t.name}）` : '　記念品はまだ'}">${inner}</a>` : `<div>${inner}</div>`}</li>`;
+  };
+  const eras = TV.index.eras.map(er => {
+    const list = all.filter(e => e.era === er.key); if (!list.length) return '';
+    const got = list.filter(e => sv[e.no]).length;
+    return `<details class="shelf-era"${got ? ' open' : ''}><summary><span>${esc(er.name)}</span><small>${got}/${list.length}</small></summary><ol class="shelf">${list.map(slot).join('')}</ol></details>`;
+  }).join('');
+  render(`<div class="stack"><h1>記念品の棚</h1>
+    <p>番組のプレゼントクイズとクイズ大会の正解数で、その回にちなんだ記念品がもらえます。全問正解で金、半分以上で銀、1問以上で銅。もう一度見て良い結果を取ると、取りかえます。</p>
+    <div class="shelf-sum"><span class="sv-gold">${medalSvg('gold')}金 ${cnt('gold')}</span><span class="sv-silver">${medalSvg('silver')}銀 ${cnt('silver')}</span><span class="sv-bronze">${medalSvg('bronze')}銅 ${cnt('bronze')}</span><span class="muted">全${all.length}回中 ${Object.keys(sv).length}個</span></div>
+    ${eras}</div>`);
+}
 function watchedToday() { return Object.values(tvStore().watched).filter(d => d === todayStr()).length; }
 
 /* ---- ホーム ---- */
@@ -914,6 +1056,7 @@ async function viewHome() {
       ${seen ? `<p class="small muted">今日はすでに${seen}本見ました。1日1本が目安ですが、続けて見ることもできます。</p>` : ''}
       <nav class="menu" aria-label="メニュー">
         <a class="btn btn-primary" href="#/schedule"><span class="menu-label">番組表<small>全${all.length}回中 ${ready}回が完成／視聴 ${done}回</small></span><span aria-hidden="true">›</span></a>
+        <a class="btn" href="#/shelf"><span class="menu-label">記念品の棚<small>集めた記念品 ${Object.keys(store.data.souvenirs || {}).length}個</small></span><span aria-hidden="true">›</span></a>
         <a class="btn" href="#/quiz"><span class="menu-label">クイズコーナー<small>ステージ・速報ラッシュ・世界年表</small></span><span aria-hidden="true">›</span></a>
         <a class="btn btn-quiet" href="#/settings"><span class="menu-label">設定</span><span aria-hidden="true">›</span></a>
         <a class="btn btn-quiet" href="#/about"><span class="menu-label">出典と確認の方針</span><span aria-hidden="true">›</span></a>
@@ -931,6 +1074,7 @@ async function viewQuizCorner() {
       <a class="btn btn-primary" href="#/stages"><span class="menu-label">ステージを選ぶ<small>全${DB.index.stages.length}ステージ／クリア ${done}</small></span><span aria-hidden="true">›</span></a>
       <a class="btn" href="#/rush"><span class="menu-label">速報ラッシュ<small>速報問題だけを続けて復習</small></span><span aria-hidden="true">›</span></a>
       <a class="btn" href="#/table"><span class="menu-label">世界年表<small>学んだ出来事 ${learned}件</small></span><span aria-hidden="true">›</span></a>
+      <a class="btn" href="#/shelf"><span class="menu-label">記念品の棚<small>番組のクイズで集めた記念品</small></span><span aria-hidden="true">›</span></a>
     </nav></div>`);
 }
 
@@ -958,8 +1102,11 @@ async function viewSchedule() {
 
 /* ---- 地図（番組のテレビ画面） ---- */
 function fitAspect(v, aspect) {
+  // 画面が隠れていて幅や高さが0のときも、計算が壊れないようにする
+  if (!(aspect > 0) || !isFinite(aspect)) aspect = 16 / 9;
   let [lo1, la1, lo2, la2] = v;
-  const w = lo2 - lo1, h = la2 - la1;
+  const w = Math.max(1e-6, lo2 - lo1), h = Math.max(1e-6, la2 - la1);
+  lo2 = lo1 + w; la2 = la1 + h;
   if (w / h > aspect) { const a = (w / aspect - h) / 2; la1 -= a; la2 += a; } else { const a = (h * aspect - w) / 2; lo1 -= a; lo2 += a; }
   return [lo1, la1, lo2, la2];
 }
@@ -969,14 +1116,17 @@ function shapeOf(ref, era) {
 }
 function polyPath(poly) { return 'M' + poly.map(([lon, lat]) => `${(lon + 180).toFixed(2)} ${(90 - lat).toFixed(2)}`).join('L') + 'Z'; }
 function centroid(poly) { const n = poly.length; return [poly.reduce((a, p) => a + p[0], 0) / n, poly.reduce((a, p) => a + p[1], 0) / n]; }
+// 文字の幅のめやす（全角1、半角0.6）
+const textEm = t => [...String(t || '')].reduce((a, ch) => a + (/[\x00-\x7f]/.test(ch) ? 0.6 : 1), 0);
+const boxHit = (a, b) => a[0] < b[0] + b[2] && b[0] < a[0] + a[2] && a[1] < b[1] + b[3] && b[1] < a[1] + a[3];
 function mapLayers(m, era, vb) {
-  const w = vb[2], fs = w / 30, out = [];
+  const w = vb[2] > 0 ? vb[2] : 360, fs = w / 30, out = [], labels = [], obst = [];
   const area = (ref, cls) => {
     const s = shapeOf(ref, era); if (!s) return '';
     if (s.poly) {
       const [clon, clat] = centroid(s.poly);
-      const lab = cls === 'realm' ? `${s.label}（おおよその範囲）` : '';
-      return `<path class="ar ${cls}" d="${polyPath(s.poly)}"/>` + (lab ? `<text class="ar-lbl" x="${clon + 180}" y="${90 - clat}" font-size="${fs * 0.85}" stroke-width="${fs / 4}">${esc(lab)}</text>` : '');
+      if (cls === 'realm' && s.label) labels.push({ pri: 3, text: `${s.label}（おおよその範囲）`, x: clon + 180, y: 90 - clat, f: fs * 0.85, cls: '' });
+      return `<path class="ar ${cls}" d="${polyPath(s.poly)}"/>`;
     }
     const [x, y] = px(s.lat, s.lon);
     return `<circle class="ar ${cls}" cx="${x}" cy="${y}" r="${s.r || 1}"/>`;
@@ -988,9 +1138,35 @@ function mapLayers(m, era, vb) {
     const [x1, y1] = [a.from[0] + 180, 90 - a.from[1]], [x2, y2] = [a.to[0] + 180, 90 - a.to[1]];
     const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - Math.hypot(x2 - x1, y2 - y1) * 0.18;
     out.push(`<path class="tv-arrow" style="animation-delay:${0.3 + i * 0.5}s" d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" marker-end="url(#tvah)"/>`);
-    if (a.label) out.push(`<text class="ar-lbl arw" x="${mx}" y="${my - fs * 0.3}" font-size="${fs * 0.8}" stroke-width="${fs / 4}">${esc(a.label)}</text>`);
+    // 矢印の線を、文字を避ける障害物として登録する
+    const r = fs * 0.2;
+    for (let k = 0; k <= 12; k++) {
+      const t = k / 12, u = 1 - t;
+      const x = u * u * x1 + 2 * u * t * mx + t * t * x2, y = u * u * y1 + 2 * u * t * my + t * t * y2;
+      obst.push([x - r, y - r, r * 2, r * 2]);
+    }
+    if (a.label) labels.push({ pri: 1, text: a.label, x: mx, y: my - fs * 0.3, f: fs * 0.8, cls: ' arw' });
   });
-  (m.pins || []).forEach(p => { const [x, y] = px(p.lat, p.lon); out.push(`<circle class="pin" cx="${x}" cy="${y}" r="${w / 120}"/><text class="ar-lbl" x="${x}" y="${y - w / 60}" font-size="${fs * 0.75}" stroke-width="${fs / 4}">${esc(p.label)}</text>`); });
+  (m.pins || []).forEach(p => {
+    const [x, y] = px(p.lat, p.lon), r = w / 120;
+    out.push(`<circle class="pin" cx="${x}" cy="${y}" r="${r}"/>`);
+    obst.push([x - r, y - r, r * 2, r * 2]);
+    labels.push({ pri: 2, text: p.label, x, y: y - w / 60, f: fs * 0.75, cls: '' });
+  });
+  // 文字どうし・文字と矢印が重ならないよう、少しずつずらして置く（重なりがいちばん少ない位置を選ぶ）
+  const placed = [];
+  labels.sort((a, b) => a.pri - b.pri).forEach(L => {
+    const tw = textEm(L.text) * L.f, h = L.f * 1.2;
+    const C = [[0, 0], [0, -h], [0, h], [tw * 0.6, 0], [-tw * 0.6, 0], [tw * 0.55, -h], [-tw * 0.55, -h], [tw * 0.55, h], [-tw * 0.55, h], [0, -2 * h], [0, 2 * h]];
+    let best = C[0], bestN = Infinity;
+    for (const [dx, dy] of C) {
+      const b = [L.x + dx - tw / 2, L.y + dy - L.f * 0.95, tw, h];
+      const n = placed.filter(o => boxHit(b, o)).length * 3 + obst.filter(o => boxHit(b, o)).length;
+      if (n < bestN) { bestN = n; best = [dx, dy]; if (!n) break; }
+    }
+    placed.push([L.x + best[0] - tw / 2, L.y + best[1] - L.f * 0.95, tw, h]);
+    out.push(`<text class="ar-lbl${L.cls}" x="${(L.x + best[0]).toFixed(2)}" y="${(L.y + best[1]).toFixed(2)}" font-size="${L.f.toFixed(3)}" stroke-width="${(fs / 4).toFixed(3)}">${esc(L.text)}</text>`);
+  });
   return out.join('');
 }
 
@@ -1022,41 +1198,76 @@ async function viewEpisode(no) {
   const lines = [];
   ep.segments.forEach((s, si) => s.lines.forEach((l, li) => lines.push({ ...l, si, li, voice: l.speaker ? 'guest' : (l.voice || s.voice || 'anchor') })));
   const IMG = (TV.images ||= await fetch('data/images.json').then(r => r.json()).then(j => j.items || {}).catch(() => ({})));
+  // 写真（data/photos.json）と場面の絵（data/scenes.json ＋ js/scenes.js）。どちらも無くても動く
+  const loadItems = path => fetch(path).then(r => r.ok ? r.json() : {}).then(j => (j && j.items) || {}).catch(() => ({}));
+  const PH = (TV.photos ||= await loadItems('data/photos.json'));
+  const SCN = (TV.scenes ||= await loadItems('data/scenes.json'));
+  if (TV.sceneMod === undefined) TV.sceneMod = Object.keys(SCN).length ? await import('./scenes.js').catch(() => null) : null;
+  const photoOf = (s, si) => { const p = PH[`${no}-${si}`]; return p && p.file ? p : (s.photo || null); };
+  // エンディングで流す「取材協力」（その回の資料。重複は1回）
+  const rollItems = [...new Set(ep.segments.flatMap(s => s.sources || []).map(id => srcAll[id]).filter(Boolean).map(x => `${x.site}「${x.title}」`))];
+  const epClock = (ep.dateLabel || '').replace(/の世界$/, '').replace(/^紀元前/, '前').replace(/^西暦/, '');
   const stBadge = meta.status && meta.status !== '確認済み' ? statusBadge(meta.status) : '';
-  const quizHtml = (s, si) => s.kind === 'quiz' ? '' : s.kind === 'quiztime' ? `<ol class="qt">${s.quizIds.map((id, k) => { const q = findQuiz(id); if (!q) return ''; return `<li class="qt-q" data-qid="${esc(id)}"><p class="qt-p">${k + 1}．${esc(q.prompt)}</p><div class="qt-c">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}">${esc(c)}</button>`).join('')}</div><p class="qt-x" hidden></p></li>`; }).join('')}</ol>` : '';
+  // ---- 画面の中のクイズ：問題の一覧（gate＝その文を読み終えたところで出す） ----
+  const QS = [];
+  ep.segments.forEach((s, si) => {
+    const segL = lines.map((l, i) => ({ l, i })).filter(x => x.l.si === si);
+    if (s.kind === 'quiz') (s.questions || []).forEach((q, qi) => {
+      const x = segL.find(x => x.l.li === q.line - 1);
+      if (!x || !Array.isArray(q.choices) || !q.choices.length) return;
+      QS.push({ key: `p-${si}-${qi}`, gate: x.i, kind: 'quiz', no: qi + 1, of: s.questions.length,
+        prompt: x.l.text.replace(/^第[0-9０-９一二三四五六七八九十]+問[。．、：:\s]*/, ''), choices: q.choices, answer: q.answer, explain: q.explain || '' });
+    });
+    if (s.kind === 'quiztime' && segL.length) {
+      const list = (s.quizIds || []).map((id, k) => ({ k, q: findQuiz(id) })).filter(x => x.q && Array.isArray(x.q.choices));
+      list.forEach(({ k, q }, j) => QS.push({ key: `t-${si}-${k}`, gate: segL[segL.length - 1].i, kind: 'quiztime', no: j + 1, of: list.length,
+        prompt: q.prompt, choices: q.choices, answer: q.answer, explain: q.explain || '' }));
+    }
+  });
+  const qRes = {}; // この放送での答え（key → 正解か）
+  const gateAt = i => QS.find(q => q.gate === i && !(q.key in qRes)) || null;
+  const gift = souvenirOf(no, ep);
+  const quizHtml = (s, si) => s.kind === 'quiz' ? '' : s.kind === 'quiztime' ? `<ol class="qt">${s.quizIds.map((id, k) => { const q = findQuiz(id); if (!q) return ''; return `<li class="qt-q" data-qid="${esc(id)}" data-key="t-${si}-${k}"><p class="qt-p">${k + 1}．${esc(q.prompt)}</p><div class="qt-c">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}">${esc(c)}</button>`).join('')}</div><p class="qt-x" hidden></p></li>`; }).join('')}</ol>` : '';
   const lineHtml = (l, s) => {
-    const q = s.kind === 'quiz' ? (s.questions || []).find(q => q.line === l.li + 1) : null;
+    const qi = s.kind === 'quiz' ? (s.questions || []).findIndex(q => q.line === l.li + 1) : -1, q = qi >= 0 ? s.questions[qi] : null;
     const who = l.speaker ? `<span class="sl-who">${esc(l.speaker.title)}${l.speaker.place ? `（${esc(l.speaker.place)}）` : ''}<small>架空のインタビュー</small></span>` : '';
     return `<p class="sl${l.speaker ? ' sl-guest' : ''}" data-n="${l.n}" tabindex="-1"><span class="sl-n">${l.n}</span><span class="sl-t">${who}${esc(l.text)}</span></p>` +
-      (q ? `<div class="pq" data-n="${l.n}">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}" data-ans="${q.answer}">${esc(c)}</button>`).join('')}<p class="qt-x" hidden>${esc(q.explain || '')}</p></div>` : '');
+      (q ? `<div class="pq" data-n="${l.n}" data-key="p-${l.si}-${qi}">${q.choices.map((c, ci) => `<button class="qc" type="button" data-ci="${ci}" data-ans="${q.answer}">${esc(c)}</button>`).join('')}<p class="qt-x" hidden>${esc(q.explain || '')}</p></div>` : '');
   };
   const segHtml = ep.segments.map((s, si) => {
     const ls = lines.filter(l => l.si === si);
     const st = s.status && s.status !== '確認済み' ? statusBadge(s.status) : '';
     const src = (s.sources || []).map(id => srcAll[id]).filter(Boolean);
-    const credit = s.photo ? `<p class="seg-credit">写真：${esc(s.photo.title || s.photo.file)}／${esc(s.photo.author || '作者不明')}／${esc(s.photo.license)}（<a href="${esc(s.photo.page)}" target="_blank" rel="noopener">ウィキメディア・コモンズ</a>）</p>` : '';
+    const pc = photoOf(s, si);
+    const credit = pc ? `<p class="seg-credit">写真：${esc(pc.title || pc.commonsFile || pc.file)}／${esc(pc.author || '作者不明')}／${esc(pc.license)}${pc.page ? `（<a href="${esc(pc.page)}" target="_blank" rel="noopener">ウィキメディア・コモンズ</a>）` : '（ウィキメディア・コモンズ）'}</p>` : '';
     const play = s.kind === 'fortune' ? '<span class="seg-play">遊びのコーナーです</span>' : '';
     return `<section class="seg seg-${s.kind}" data-si="${si}"><h2 class="seg-h">${esc(s.title || '')}${s.yearLabel ? `<small>${esc(s.yearLabel)}</small>` : ''}${st}${play}</h2>
       ${ls.map(l => lineHtml(l, s)).join('')}${quizHtml(s, si)}${credit}
       ${src.length ? `<details class="seg-src"><summary>出典</summary><ul>${src.map(x => `<li>${esc(x.site)}「${esc(x.title)}」${x.works ? `（${esc(x.works.join('・'))}）` : ''} <a href="${esc(x.url)}" target="_blank" rel="noopener">開く</a></li>`).join('')}</ul>${s.note ? `<p class="small muted">${esc(s.note)}</p>` : ''}</details>` : ''}</section>`;
   }).join('');
   render(`<div class="tvp">
-    <div class="tvp-screen" id="tvs">
+    <div class="tvp-set"><div class="tvp-screen" id="tvs">
       <svg class="tvp-map" id="tvm" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs><marker id="tvah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
         <rect class="sea" x="-360" y="-180" width="1080" height="540"/><path class="grat" d="${GRAT}"/><path class="land" d="${DB.land}"/><path class="border" d="${TV.borders}"/><g id="tvl"></g></svg>
-      <div class="tv-img" id="tvImg" hidden><img alt=""><span class="tv-img-l">イメージ</span></div>
-      <div class="tv-bug"><span class="tv-bug-mark"></span>世界史速報</div>
-      <div class="tv-era" id="tvEra">${esc(ep.dateLabel)}</div>
-      <div class="tv-seg" id="tvSeg"></div>
+      <div class="tv-img" id="tvImg" hidden><div class="tv-img-v"></div></div>
+      <div class="tv-studio" id="tvStudio" aria-hidden="true"></div>
+      <div class="tv-roll" id="tvRoll" hidden style="--roll-d:${Math.max(16, rollItems.length * 2.6).toFixed(1)}s"><div class="tv-roll-in"><b class="tv-roll-h">取材協力</b><ul>${rollItems.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="tv-roll-f">世界史ニュース速報</p></div></div>
       <div class="tv-news" id="tvNews" hidden>ニュース速報</div>
       <div class="tv-flash" aria-hidden="true"><span>ニュース速報</span></div>
       <div class="tv-card" id="tvCard" hidden></div>
+      <div class="tv-quiz" id="tvQ" hidden role="group" aria-labelledby="tvQp"><span class="tq-k" id="tvQk"></span><p class="tq-p" id="tvQp" aria-live="polite"></p><p class="tq-r" id="tvQr" aria-live="polite" hidden></p></div>
       <svg class="tv-sil" id="tvSil" viewBox="0 0 100 120" aria-hidden="true" hidden><circle cx="50" cy="36" r="21"/><path d="M8 122c0-32 19-52 42-52s42 20 42 52z"/></svg>
-      <div class="tv-spk" id="tvSpk" hidden><b id="tvSpkName"></b><small>架空のインタビューです</small></div>
-      <div class="tv-lower" id="tvLower"><span class="tv-tag" id="tvTag"></span><span class="tv-label" id="tvTelop"></span></div>
-      <div class="tv-tick" id="tvTick"><span id="tvTickT"></span></div>
-    </div>
+      <div class="tv-tl"><div class="tv-clock" id="tvEra"><span class="ck-w" id="tvEraV"></span></div><div class="tv-place" id="tvPlace" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span id="tvPlaceT"></span></div></div>
+      <div class="tv-tr"><div class="tv-seg" id="tvSeg"></div><span class="tv-imgtag" id="tvImgTag" hidden></span><small class="tv-imgcr" id="tvImgCr" hidden></small></div>
+      <div class="tv-bot">
+        <div class="tv-spk" id="tvSpk" hidden><b id="tvSpkName"></b><small>架空のインタビューです</small></div>
+        <div class="tv-lower" id="tvLower"><span class="tv-tag" id="tvTag"></span><span class="tv-label" id="tvTelop"></span></div>
+        <div class="tv-sub" id="tvSub"></div>
+        <div class="tv-tick" id="tvTick"><span class="tv-bug"><span class="tv-bug-mark"></span>世界史速報</span><span class="tv-tick-w"><span id="tvTickT"></span></span></div>
+      </div>
+    </div></div>
+    <div class="tvq-pad" id="tvQpad" hidden><div class="tq-c" id="tvQc"></div><div class="tq-a"><button type="button" class="tq-skip" id="tvQskip">答えを見る</button><button type="button" class="tq-next" id="tvQnext" hidden>つぎへ ›</button></div></div>
     <div class="tvp-script" id="scr">
       <div class="tvp-head"><span class="tvp-no">第${no}回${ep.type === 'special' ? '　特集' : ''}</span><span class="tvp-d">${esc(ep.dateLabel)}</span>${stBadge}</div>
       ${ep.title ? `<h1 class="tvp-title">${esc(ep.title)}</h1>` : ''}
@@ -1073,7 +1284,8 @@ async function viewEpisode(no) {
   document.body.classList.add('tv-mode');
   setBack(() => { player.stop(); go('#/'); });
   const tvs = document.getElementById('tvs'), svg = document.getElementById('tvm'), layer = document.getElementById('tvl');
-  const aspect = () => tvs.clientWidth / Math.max(1, tvs.clientHeight);
+  // 画面が隠れて幅や高さが0のときは、ふつうの形として計算する
+  const aspect = () => (tvs.clientWidth > 1 && tvs.clientHeight > 1) ? tvs.clientWidth / tvs.clientHeight : 16 / 9;
   let curView = WORLD, raf = 0, curSeg = -1;
   const setVB = v => svg.setAttribute('viewBox', viewBox(v).map(n => n.toFixed(3)).join(' '));
   setVB(fitAspect(WORLD, aspect()));
@@ -1095,7 +1307,7 @@ async function viewEpisode(no) {
     };
     raf = requestAnimationFrame(tick);
   };
-  new ResizeObserver(() => setVB(fitAspect(curView, aspect()))).observe(tvs);
+  new ResizeObserver(() => { if (tvs.clientWidth > 1 && tvs.clientHeight > 1) setVB(fitAspect(curView, aspect())); }).observe(tvs);
   const SEGNAME = { opening: 'オープニング', recap: '前回のおさらい', top: 'トップニュース', local: '各地のニュース', bulletin: 'ニュース速報', cm: 'CM', link: '解説　つながり', japan: 'そのころ日本では', quiz: 'プレゼントクイズ', fortune: 'きょうの運勢', preview: '明日の予告', special: '特集', review: '今週の振り返り', quiztime: 'クイズ大会' };
   const NEWSK = new Set(['top', 'local', 'bulletin', 'japan', 'special']);
   const imgOK = {};
@@ -1111,44 +1323,127 @@ async function viewEpisode(no) {
     return 'このあと　また明日';
   };
   const lineupOf = () => ep.segments.filter(s => NEWSK.has(s.kind) && s.kind !== 'bulletin').map(s => s.telop).filter(Boolean);
-  const cardHtml = (s) => {
+  const $id = id => document.getElementById(id);
+  const card = $id('tvCard'), low = $id('tvLower'), studio = $id('tvStudio'), roll = $id('tvRoll'), im = $id('tvImg');
+  // ---- 写真・絵・場面の絵（優先：写真 → 絵 → 場面の絵 → 地図だけ） ----
+  const VISK = new Set(['top', 'local', 'japan', 'special', 'bulletin']);
+  const visualOf = async (s, si) => {
+    const cands = [];
+    const p = PH[`${no}-${si}`];
+    if (p && p.file) cands.push({ ...p, type: 'photo', src: p.file });
+    if (s.photo && s.photo.src) cands.push({ ...s.photo, type: 'photo' });
+    const reg = s.image && IMG[s.image];
+    if (reg && reg.file) cands.push({ type: 'image', src: reg.file });
+    for (const c of cands) if (await tryImg(c.src)) return c;
+    const sid = SCN[`${no}-${si}`];
+    if (sid && TV.sceneMod && TV.sceneMod.sceneSvg) { try { const svg = TV.sceneMod.sceneSvg(sid); if (svg) return { type: 'scene', svg }; } catch { /* 場面の絵が作れないときは地図だけ */ } }
+    return null;
+  };
+  const credit = v => v.type === 'photo' ? `写真：${v.author || '作者不明'}／${v.license || ''}／ウィキメディア・コモンズ` : '';
+  const visHtml = v => v.type === 'scene' ? `<div class="tv-scene">${v.svg}</div>` : `<img src="${esc(v.src)}" alt="${esc(v.title || '')}">`;
+  const showVisual = v => {
+    im.querySelector('.tv-img-v').innerHTML = visHtml(v);
+    im.hidden = false; void im.offsetWidth; im.classList.add('on');
+    const tag = $id('tvImgTag'), cr = $id('tvImgCr');
+    tag.textContent = v.type === 'photo' ? '写真' : 'イメージ'; tag.hidden = false;
+    cr.textContent = credit(v).replace(/^写真：/, ''); cr.hidden = v.type !== 'photo';
+  };
+  const hideVisual = (now = false) => { im.classList.remove('on'); if (now) im.hidden = true; $id('tvImgTag').hidden = true; $id('tvImgCr').hidden = true; };
+  // ---- スタジオ ----
+  const STUDIO_FULL = new Set(['opening', 'recap', 'review', 'preview', 'quiz', 'quiztime', 'fortune']);
+  const STUDIO_HEAD = new Set(['top', 'local', 'japan', 'special']);
+  let studioTimer = 0;
+  const studioOn = (on, opts) => { clearTimeout(studioTimer); if (on && opts) studio.innerHTML = studioSvg(opts); studio.classList.toggle('on', !!on); };
+  const studioOpts = s => s.kind === 'opening' ? { mode: 'opening', title: epClock, sub: 'きょうの世界' }
+    : s.kind === 'preview' ? { mode: 'ending', title: s.telop || 'また明日', sub: '明日の予告' }
+    : STUDIO_HEAD.has(s.kind) ? { mode: 'news', title: s.telop || '', sub: SEGNAME[s.kind] }
+    : { mode: 'talk', title: s.telop || SEGNAME[s.kind] || '', sub: SEGNAME[s.kind] || '' };
+  // ---- 年代の表示（朝の番組の時刻表示のように。数字は大きく、変わるときはめくる） ----
+  let clockCur = null;
+  const setEra = t => {
+    if (t === clockCur) return;
+    const first = clockCur === null; clockCur = t;
+    const box = $id('tvEraV'), nv = document.createElement('span');
+    nv.className = 'ck-v'; nv.innerHTML = esc(t).replace(/\d[\d,]*/g, d => `<b>${d}</b>`);
+    if (first || motionReduced()) { box.replaceChildren(nv); return; }
+    [...box.children].forEach(o => { o.classList.remove('in'); o.classList.add('out'); setTimeout(() => o.remove(), 650); });
+    nv.classList.add('in'); box.appendChild(nv);
+  };
+  // ---- 下の2段のテロップ（小見出し＋大見出し） ----
+  const SMALL = { opening: 'きょうの放送', recap: '前回のおさらい', link: '解説', preview: '明日の予告', review: '今週の振り返り', quiz: 'プレゼントクイズ', quiztime: 'クイズ大会', fortune: 'きょうの運勢', cm: 'CM' };
+  const smallOf = s => {
+    if (s.kind === 'bulletin') return ['速報', s.yearLabel].filter(Boolean).join('　');
+    if (NEWSK.has(s.kind)) return [s.region ? region(s.region).name.split('・')[0] : SEGNAME[s.kind], s.yearLabel].filter(Boolean).join('　');
+    return SMALL[s.kind] || '';
+  };
+  const setLower = s => {
+    let big = s.telop || '', small = smallOf(s);
+    if (!big) { big = small; small = ''; }
+    // 同じ言葉を二重に出さない（小見出しと大見出し、右上のコーナー名と大見出し）
+    if (small === big) small = '';
+    const dupCorner = !small && big === (SEGNAME[s.kind] || '');
+    $id('tvTag').textContent = small; $id('tvTag').hidden = !small;
+    $id('tvTelop').textContent = big;
+    low.dataset.empty = big && !dupCorner ? '' : '1';
+  };
+  const syncLower = () => low.classList.toggle('off', !card.hidden || low.dataset.empty === '1');
+  const cmCard = (s, v) => {
+    const t = s.card ? s.card.title : (s.telop || '');
+    if (v) return ['tv-card cm photo', `<span class="tc-k">CM</span>${visHtml(v)}<b>${esc(t)}</b>${s.card && s.card.sub ? `<span class="tc-sub">${esc(s.card.sub)}</span>` : ''}<small class="tc-cr">${v.type === 'photo' ? esc(credit(v)) : 'イメージ'}</small>`];
+    if (s.card) return ['tv-card cm', `<span class="tc-k">CM</span><b>${esc(s.card.title)}</b><span>${esc(s.card.sub || '')}</span><small>${esc(s.card.body || '')}</small>`];
+    return null;
+  };
+  const cardHtml = (s, si) => {
     if (s.kind === 'opening') {
       const L = s.lineup || lineupOf();
       return L.length ? ['tv-card lineup', `<span class="tc-k">きょうのラインナップ</span><ol>${L.map(t => `<li>${esc(t)}</li>`).join('')}</ol>`] : null;
     }
-    if (s.kind === 'cm' && s.photo) return ['tv-card cm photo', `<span class="tc-k">CM</span><img src="${esc(s.photo.src)}" alt="${esc(s.photo.title || '')}"><b>${esc(s.card ? s.card.title : '')}</b><small class="tc-cr">写真：${esc(s.photo.author || '作者不明')}／${esc(s.photo.license)}／ウィキメディア・コモンズ</small>`];
-    if (s.kind === 'cm' && s.card) return ['tv-card cm', `<span class="tc-k">CM</span><b>${esc(s.card.title)}</b><span>${esc(s.card.sub || '')}</span><small>${esc(s.card.body || '')}</small>`];
-    if (s.kind === 'quiz' || s.kind === 'quiztime') return ['tv-card quiz', `<span class="tc-k">${s.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}</span><b>下の原稿の答えを選んでください</b>`];
-    if (s.kind === 'fortune' && s.fortune && s.fortune.types) { return ['tv-card fortune bt', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small>` + s.fortune.types.map(t => `<span class="tc-bt"><em>${esc(t.type)}型</em><b>${esc(t.luck)}</b><small>アイテム：${esc(t.item)}／プレイス：${esc(t.place)}</small><small class="tc-why">${esc(t.why)}</small></span>`).join('')]; }
+    if (s.kind === 'cm') { const p = photoOf(s, si); return cmCard(s, p && (p.src || p.file) ? { ...p, type: 'photo', src: p.src || p.file } : null); }
+    if (s.kind === 'quiz' || s.kind === 'quiztime') return ['tv-card quiz', `<span class="tc-k">${s.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}</span><b>問題が出たら、4色のボタンで答えてください</b>`];
+    if (s.kind === 'fortune' && s.fortune && s.fortune.types) { return ['tv-card fortune bt', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><div class="tc-btg">` + s.fortune.types.map(t => `<span class="tc-bt"><em>${esc(t.type)}型</em><b>${esc(t.luck)}</b><small>アイテム：${esc(t.item)}／プレイス：${esc(t.place)}</small><small class="tc-why">${esc(t.why)}</small></span>`).join('') + '</div>']; }
     if (s.kind === 'fortune' && s.fortune) { const f = s.fortune; return ['tv-card fortune', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b><small>${esc(f.itemWhy || '')}</small></span><span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b><small>${esc(f.placeWhy || '')}</small></span>`]; }
     return null;
   };
-  let lastKind = '';
+  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; syncLower(); };
+  let lastKind = '', segCard = null;
   const showSeg = (si) => {
-    if (si === curSeg) return 0; curSeg = si;
+    if (si === curSeg) {
+      // 一時停止のあとオープニングの途中から再開したときは、曲をもう一度流す
+      if (player.playing && ep.segments[si].kind === 'opening' && !sound.bgm) return sound.bgmStart();
+      return 0;
+    }
+    curSeg = si;
     const s = ep.segments[si];
     const m = s.map || null;
-    document.getElementById('tvSeg').textContent = SEGNAME[s.kind] || s.title || '';
-    document.getElementById('tvTag').textContent = s.kind === 'bulletin' ? '速報' : s.kind === 'cm' ? 'CM' : (s.region ? region(s.region).name.split('・')[0] : (SEGNAME[s.kind] || ''));
-    document.getElementById('tvTelop').textContent = s.telop || '';
-    document.getElementById('tvTickT').textContent = nextLabel(si);
-    document.getElementById('tvNews').hidden = s.kind !== 'bulletin';
-    const low = document.getElementById('tvLower');
+    $id('tvSeg').textContent = SEGNAME[s.kind] || s.title || '';
+    setLower(s);
+    $id('tvTickT').textContent = nextLabel(si);
+    $id('tvNews').hidden = s.kind !== 'bulletin';
+    tvs.classList.toggle('is-bul', s.kind === 'bulletin');
     low.classList.toggle('news', s.kind === 'bulletin'); low.classList.toggle('big', NEWSK.has(s.kind)); low.classList.remove('in'); void low.offsetWidth; low.classList.add('in');
-    const card = document.getElementById('tvCard'), ch = cardHtml(s);
-    if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true;
-    const im = document.getElementById('tvImg'); im.hidden = true; im.classList.remove('on');
-    const reg = s.image && IMG[s.image];
-    if (reg && reg.file) tryImg(reg.file).then(ok => { if (ok && curSeg === si && curLi < 2) { im.querySelector('img').src = reg.file; im.hidden = false; void im.offsetWidth; im.classList.add('on'); } });
-    document.getElementById('tvEra').textContent = s.yearLabel ? `${ep.dateLabel}　${s.yearLabel}` : ep.dateLabel;
+    setEra(s.yearLabel || epClock);
+    const pl = $id('tvPlace'); $id('tvPlaceT').textContent = (s.place && s.place.name) || ''; pl.hidden = !(s.place && s.place.name);
+    // カード（オープニングのラインナップは、あいさつのあとに出す）
+    segCard = cardHtml(s, si);
+    setCard(s.kind === 'opening' ? null : segCard);
+    if (s.kind === 'cm') visualOf(s, si).then(v => { const img = card.querySelector('img'); if (v && curSeg === si && !(img && v.src && img.getAttribute('src') === v.src)) setCard(cmCard(s, v)); });
+    // 写真・絵（区切りの頭の2文の間だけ）
+    hideVisual(true);
+    if (VISK.has(s.kind)) visualOf(s, si).then(v => { if (v && curSeg === si && curLi < 2) showVisual(v); });
+    // スタジオ
+    if (STUDIO_FULL.has(s.kind) || s.kind === 'link') studioOn(true, studioOpts(s));
+    else if (STUDIO_HEAD.has(s.kind)) { studioOn(true, studioOpts(s)); studioTimer = setTimeout(() => studio.classList.remove('on'), motionReduced() ? 1200 : 1700); }
+    else studioOn(false);
+    roll.hidden = s.kind !== 'preview' || !rollItems.length;
     layer.innerHTML = '';
     const draw = () => { if (m) { const vb = viewBox(fitAspect(curView, aspect())); layer.innerHTML = mapLayers(m, era, vb); } };
     const go2 = () => { if (m && m.view) flyTo(m.view === 'world' ? WORLD : m.view, draw); else draw(); };
-    // ジングル（再生中だけ鳴らす）
+    // 音（再生中だけ鳴らす）。オープニングは曲、ほかは短いジングル
     let lead = 0;
+    if (s.kind !== 'opening') sound.bgmStop(1.5);
     if (player.playing) {
       if (s.kind === 'bulletin') { sound.bulletin(); lead = 1.4; }
-      else if (s.kind === 'opening') lead = sound.jingle('opening');
+      else if (s.kind === 'opening') lead = sound.bgmStart();
       else if (s.kind === 'cm' && lastKind !== 'cm') lead = sound.jingle('cmIn');
       else if (s.kind !== 'cm' && lastKind === 'cm') lead = sound.jingle('cmOut');
       else if (s.kind !== 'cm') lead = sound.jingle('corner');
@@ -1161,28 +1456,114 @@ async function viewEpisode(no) {
     return lead;
   };
   // 原稿の強調
-  const scr = document.getElementById('scr');
+  const scr = $id('scr');
   let curLi = 0;
   const mark = (i) => {
     scr.querySelectorAll('.sl.on').forEach(e => e.classList.remove('on'));
     const L = lines[i];
     const el = scr.querySelector(`.sl[data-n="${L.n}"]`);
     if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'center', behavior: motionReduced() ? 'auto' : 'smooth' }); }
-    document.getElementById('cPos').textContent = `${i + 1}/${lines.length}`;
+    $id('cPos').textContent = `${i + 1}/${lines.length}`;
     curLi = L.li;
     const lead = showSeg(L.si);
-    if (L.li >= 2) { const im = document.getElementById('tvImg'); im.classList.remove('on'); }
-    const spk = document.getElementById('tvSpk'), sil = document.getElementById('tvSil');
-    if (L.speaker) { document.getElementById('tvSpkName').textContent = `${L.speaker.title}${L.speaker.place ? '（' + L.speaker.place + '）' : ''}`; spk.hidden = false; sil.hidden = false; }
+    const s = ep.segments[L.si];
+    if (L.li >= 2) hideVisual();
+    if (s.kind === 'link') studio.classList.toggle('on', L.li < 1);
+    if (s.kind === 'opening') setCard(L.li >= 2 ? segCard : null);
+    // 横向きの全画面で出す字幕
+    $id('tvSub').textContent = (L.speaker ? `${L.speaker.title}：` : '') + L.text;
+    const spk = $id('tvSpk'), sil = $id('tvSil');
+    if (L.speaker) { $id('tvSpkName').textContent = `${L.speaker.title}${L.speaker.place ? '（' + L.speaker.place + '）' : ''}`; spk.hidden = false; sil.hidden = false; }
     else { spk.hidden = true; sil.hidden = true; }
     return lead;
   };
+  // ---- 画面の中のクイズ（4色のボタン。答えるまで先へ進まない） ----
+  const QCOL = ['blue', 'red', 'green', 'yellow'], QMARK = ['A', 'B', 'C', 'D'], QCNAME = ['青', '赤', '緑', '黄'];
+  const tq = $id('tvQ'), pad = $id('tvQpad');
+  let qShown = null, qTimer = 0;
+  const qResultHtml = (q) => {
+    const ok = qRes[q.key], a = q.choices[q.answer] ?? '';
+    return `<b class="tq-ox ${ok ? 'ok' : 'ng'}"><span aria-hidden="true">${ok ? '○' : '×'}</span>${ok ? '正解！' : '不正解'}</b>` +
+      `<span class="tq-ans">正解は ${QMARK[q.answer] || ''}（${QCNAME[q.answer] || ''}）${esc(a)}</span>` + (q.explain ? `<small class="tq-ex">${esc(q.explain)}</small>` : '');
+  };
+  const paintQ = (q) => {
+    const done = q.key in qRes;
+    pad.querySelectorAll('.tq-b').forEach(b => {
+      const ci = +b.dataset.ci; b.disabled = done;
+      b.classList.toggle('is-correct', done && ci === q.answer);
+      b.classList.toggle('is-wrong', done && ci === q.picked && ci !== q.answer);
+      b.classList.toggle('is-dim', done && ci !== q.answer && ci !== q.picked);
+    });
+    const r = $id('tvQr'); r.hidden = !done; r.innerHTML = done ? qResultHtml(q) : '';
+    tq.classList.toggle('done', done);
+    $id('tvQskip').hidden = done; $id('tvQnext').hidden = !done;
+  };
+  const showQ = (q) => {
+    clearTimeout(qTimer);
+    qShown = q; player.hold = q;
+    $id('tvQk').textContent = `${q.kind === 'quiz' ? 'プレゼントクイズ' : 'クイズ大会'}　第${q.no}問${q.of > 1 ? `／全${q.of}問` : ''}`;
+    $id('tvQp').textContent = q.prompt;
+    $id('tvQc').innerHTML = q.choices.map((c, ci) => `<button type="button" class="tq-b tq-${QCOL[ci % 4]}" data-ci="${ci}" aria-label="${QMARK[ci] || ''}（${QCNAME[ci % 4]}）${esc(c)}"><i aria-hidden="true">${QMARK[ci] || ci + 1}</i><span>${esc(c)}</span></button>`).join('');
+    tq.hidden = false; pad.hidden = false; tvs.classList.add('is-quiz'); document.body.classList.add('tv-quiz-on');
+    paintQ(q);
+    if (!(q.key in qRes)) setTimeout(() => { const b = pad.querySelector('.tq-b'); if (b && qShown === q) b.focus({ preventScroll: true }); }, 0);
+  };
+  const hideQ = () => {
+    clearTimeout(qTimer); qShown = null; player.hold = null;
+    tq.hidden = true; pad.hidden = true; tvs.classList.remove('is-quiz'); document.body.classList.remove('tv-quiz-on');
+  };
+  // 答え（ci = -1 は「答えを見る」で、不正解の扱い）
+  const answerQ = (q, ci) => {
+    if (q.key in qRes) return;
+    const ok = ci === q.answer; qRes[q.key] = ok; q.picked = ci;
+    ok ? sound.correct() : sound.wrong();
+    const box = scr.querySelector(`[data-key="${q.key}"]`);
+    if (box) {
+      box.dataset.done = 1;
+      box.querySelectorAll('.qc').forEach(x => { x.disabled = true; if (+x.dataset.ci === q.answer) x.classList.add('is-correct'); else if (+x.dataset.ci === ci) x.classList.add('is-wrong'); });
+      const x = box.querySelector('.qt-x'); if (x) { x.hidden = false; x.textContent = `${ok ? '正解' : '不正解'}。${q.explain || ''}`; }
+    }
+    if (Object.keys(qRes).length === QS.length) lastAward = award();
+    if (qShown === q) {
+      paintQ(q);
+      if (lastAward && lastAward.tier && Object.keys(qRes).length === QS.length) $id('tvQr').insertAdjacentHTML('beforeend', `<span class="tq-gift sv-${lastAward.tier}">記念品：${esc(lastAward.item)}（${TIER[lastAward.tier].name}）</span>`);
+      $id('tvQnext').focus({ preventScroll: true });
+      if (player.hold === q && player.playing) qTimer = setTimeout(() => contQ(q), player.qwait(q) * 1000);
+    }
+  };
+  // 答えたあと、続きへ（同じ所にまだ問題があれば、それを出す）
+  const contQ = (q) => {
+    if (q && player.hold !== q) return;
+    hideQ();
+    if (player.playing) player.next();
+    else { const n = gateAt(player.i); if (n) showQ(n); }
+  };
+  // 記念品
+  let lastAward = null;
+  const award = () => {
+    const total = QS.length; if (!total) return null;
+    const n = Object.values(qRes).filter(Boolean).length;
+    const tier = n === total ? 'gold' : n * 2 >= total ? 'silver' : n >= 1 ? 'bronze' : null;
+    if (!tier) return { tier: null, n, total, kept: store.data.souvenirs[no] || null };
+    const sv = store.data.souvenirs, old = sv[no];
+    const better = !old || TIER[tier].rank > (TIER[old.tier]?.rank || 0) || (old.tier === tier && n > (old.score || 0));
+    if (better) { sv[no] = { tier, item: gift, score: n, total, era: meta.era, date: todayStr() }; store.save(); }
+    return { tier, item: gift, n, total, better, kept: better ? null : old };
+  };
+  pad.addEventListener('click', e => {
+    const b = e.target.closest('.tq-b'), q = qShown; if (!q) return;
+    if (b) return answerQ(q, +b.dataset.ci);
+    if (e.target.closest('#tvQskip')) return answerQ(q, -1);
+    if (e.target.closest('#tvQnext')) return contQ(q);
+  });
   // 読み上げの仕組み：音声ファイル → 端末の読み上げ → 文字だけ
   const hasTTS = 'speechSynthesis' in window;
   const player = {
     i: 0, playing: false, ended: false, audio: null, timer: 0, poll: 0, token: 0, startedAt: 0, cancelledAt: 0,
-    missing: new Set(), noAudio: null, unlocked: false,
+    missing: new Set(), noAudio: null, unlocked: false, hold: null,
     rate() { return +document.getElementById('cRate').value || 1; },
+    // 答えたあと、正解と解説を見せておく長さ（秒）
+    qwait(q) { return Math.max(2.8, (q.explain || '').length / 9 + 1.5) / this.rate(); },
     est(i) { return Math.max(1.5, lines[i].yomi.replace(/\s/g, '').length / 7.5) / this.rate(); },
     stopOut() {
       this.token++; clearTimeout(this.timer); clearInterval(this.poll);
@@ -1190,6 +1571,7 @@ async function viewEpisode(no) {
       if (hasTTS && (speechSynthesis.speaking || speechSynthesis.pending)) { speechSynthesis.cancel(); this.cancelledAt = performance.now(); }
     },
     say(i, offset = 0) {
+      if (qShown) hideQ();
       this.stopOut(); const tk = this.token; this.i = i; this.ended = false; this.startedAt = performance.now();
       const lead = (this.playing ? mark(i) : (mark(i), 0)) * 1000;
       const L = lines[i];
@@ -1233,6 +1615,8 @@ async function viewEpisode(no) {
       lead > 0 ? setTimeout(startA, lead) : startA();
     },
     next() {
+      // 読み終えた文に問題があれば、答えるまでここで止まる
+      const g = gateAt(this.i); if (g) { this.stopOut(); showQ(g); return; }
       if (this.i + 1 >= lines.length) { this.playing = false; this.ended = true; this.icon(); finish(); return; }
       this.say(this.i + 1);
     },
@@ -1240,51 +1624,54 @@ async function viewEpisode(no) {
       sound.ensure();
       // iPhone では、最初の読み上げをボタンを押した瞬間に始めないと声が出ないので、空の文で解錠する
       if (hasTTS && !this.unlocked && set.voiceMode !== 'text') { const u = new SpeechSynthesisUtterance(''); u.volume = 0; speechSynthesis.speak(u); this.unlocked = true; this.cancelledAt = performance.now(); }
+      if (this.hold) { const q = this.hold; this.playing = true; this.icon(); if (q.key in qRes) contQ(q); return; }
       if (this.ended) { this.i = 0; document.getElementById('tvEnd').hidden = true; }
       this.playing = true; this.icon(); this.say(this.i);
     },
-    pause() { this.playing = false; this.stopOut(); this.icon(); },
-    stop() { this.playing = false; this.stopOut(); document.body.classList.remove('tv-mode'); },
+    pause() { this.playing = false; clearTimeout(qTimer); this.stopOut(); sound.bgmStop(0.4); this.icon(); },
+    stop() { this.playing = false; clearTimeout(qTimer); this.stopOut(); sound.bgmStop(0.2); document.body.classList.remove('tv-mode'); },
     back10() {
       if (this.audio && this.audio.currentTime >= 10) { this.audio.currentTime -= 10; return; }
       let acc = this.audio ? this.audio.currentTime : (this.playing ? (performance.now() - this.startedAt) / 1000 : 0), j = this.i;
       while (j > 0 && acc < 10) { j--; acc += this.est(j); }
       if (this.playing) this.say(j);
-      else { this.stopOut(); this.i = j; this.ended = false; mark(j); }
+      else { this.stopOut(); if (qShown) hideQ(); this.i = j; this.ended = false; mark(j); }
     },
     icon() { document.getElementById('cPlayIcon').setAttribute('d', this.playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); document.getElementById('cPlay').setAttribute('aria-label', this.playing ? '一時停止' : '再生'); }
   };
   // 音声ファイルが置かれているかを最初に一度だけ確かめる（なければ端末の読み上げだけを使う）
   if (set.voiceMode === 'auto') fetch(`audio/${pad3(no)}-001.mp3`, { method: 'HEAD', cache: 'no-store' }).then(r => { player.noAudio = !r.ok; }).catch(() => { player.noAudio = true; });
   const finish = () => {
-    sound.jingle('ending');
+    sound.bgmStop(0.5); sound.jingle('ending');
+    // 終わりはスタジオと「取材協力」のロール
+    studioOn(true, { mode: 'ending', title: 'また明日', sub: `第${no}回　おわり` });
+    setCard(null); hideVisual(true); roll.hidden = !rollItems.length;
     tvStore().watched[no] = todayStr(); store.save();
+    const aw = lastAward && Object.keys(qRes).length === QS.length ? lastAward : award();
     const nx = nextEpisode();
     const end = document.getElementById('tvEnd'); end.hidden = false;
-    end.innerHTML = `<p class="tvp-fin">第${no}回の放送は以上です。</p>
+    end.innerHTML = `<p class="tvp-fin">第${no}回の放送は以上です。</p>${giftHtml(no, aw)}
       <div class="btn-row">${nx ? `<a class="btn btn-primary" href="#/ep/${nx.no}">もう1本見る（第${nx.no}回）</a>` : ''}<a class="btn btn-quiet" href="#/schedule">番組表へ</a></div>
       <p class="small muted">新しい回は1日1本が目安です。過去の回は番組表からいつでも見返せます。</p>`;
     end.scrollIntoView({ block: 'center', behavior: 'smooth' });
   };
   document.getElementById('cPlay').onclick = () => player.playing ? player.pause() : player.play();
   document.getElementById('cBack').onclick = () => player.back10();
-  document.getElementById('cSnd').onclick = (e) => { store.data.settings.sound = !store.data.settings.sound; store.save(); const on = store.data.settings.sound; e.currentTarget.setAttribute('aria-pressed', on ? 'true' : 'false'); document.getElementById('cSndW').setAttribute('d', on ? 'M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12' : 'M16 9l5 6M21 9l-5 6'); if (on) sound.jingle('corner'); };
-  document.getElementById('cRate').onchange = e => { set.rate = +e.target.value; store.save(); if (player.playing) { if (player.audio) player.audio.playbackRate = set.rate; else player.say(player.i); } };
+  document.getElementById('cSnd').onclick = (e) => { store.data.settings.sound = !store.data.settings.sound; store.save(); const on = store.data.settings.sound; e.currentTarget.setAttribute('aria-pressed', on ? 'true' : 'false'); document.getElementById('cSndW').setAttribute('d', on ? 'M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12' : 'M16 9l5 6M21 9l-5 6'); if (on) sound.jingle('corner'); else sound.bgmStop(0.3); };
+  document.getElementById('cRate').onchange = e => { set.rate = +e.target.value; store.save(); if (player.playing && !player.hold) { if (player.audio) player.audio.playbackRate = set.rate; else player.say(player.i); } };
   scr.addEventListener('click', e => {
     const b = e.target.closest('.qc');
     if (b) {
-      const box = b.closest('.pq, .qt-q'); if (box.dataset.done) return; box.dataset.done = 1;
-      let ans, exp;
-      if (box.classList.contains('qt-q')) { const q = findQuiz(box.dataset.qid); ans = q.answer; exp = q.explain; }
-      else { ans = +b.dataset.ans; }
-      box.querySelectorAll('.qc').forEach(x => { x.disabled = true; if (+x.dataset.ci === ans) x.classList.add('is-correct'); });
-      const ok = +b.dataset.ci === ans; if (!ok) b.classList.add('is-wrong');
-      ok ? sound.correct() : sound.wrong();
-      const x = box.querySelector('.qt-x'); x.hidden = false; x.textContent = `${ok ? '正解' : '不正解'}。${exp || x.textContent}`;
+      const box = b.closest('[data-key]'), q = box && QS.find(x => x.key === box.dataset.key);
+      if (q) answerQ(q, +b.dataset.ci);
       return;
     }
     const l = e.target.closest('.sl');
-    if (l) { const i = lines.findIndex(x => x.n === +l.dataset.n); if (player.playing) player.say(i); else { player.i = i; mark(i); } }
+    if (l) {
+      const i = lines.findIndex(x => x.n === +l.dataset.n);
+      if (player.playing) player.say(i);
+      else { if (qShown) hideQ(); player.stopOut(); player.i = i; player.ended = false; mark(i); const g = gateAt(i); if (g) showQ(g); }
+    }
   });
   mark(0);
   window.__player = player;
@@ -1299,7 +1686,7 @@ function findQuiz(id) {
 function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
 async function route() {
   $telop.innerHTML = '';
-  window.__player?.stop(); window.__player = null; document.body.classList.remove('tv-mode');
+  window.__player?.stop(); window.__player = null; sound.bgmStop(0.2); document.body.classList.remove('tv-mode');
   const h = location.hash || '#/';
   const epm = h.match(/^#\/ep\/(\d+)$/);
   const m = h.match(/^#\/stage\/([\w-]+)$/);
@@ -1308,6 +1695,7 @@ async function route() {
     if (epm) await viewEpisode(+epm[1]);
     else if (h === '#/schedule') await viewSchedule();
     else if (h === '#/quiz') await viewQuizCorner();
+    else if (h === '#/shelf') await viewShelf();
     else if (m) await viewStageIntro(m[1]);
     else if (rv) { await loadBase(); const st = await loadStage(rv[1]); setBack(() => go(`#/stage/${st.id}`)); setTicker(''); await viewSummary(st, null); }
     else if (h === '#/stages') await viewStages();

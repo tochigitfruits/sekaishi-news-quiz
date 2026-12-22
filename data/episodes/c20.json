@@ -2968,7 +2968,23 @@
       "e1-wm-sarajevo",
       "e1-ebsco-sarajevo"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Latin Bridge Sarajevo",
+       "Franz Ferdinand Sophie Sarajevo 1914 car"
+      ],
+      "hints": [
+       "sarajevo",
+       "franz ferdinand",
+       "1914",
+       "latin bridge"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -3181,7 +3197,24 @@
       "c20-e1-chaplin-keystone",
       "c20-e1-pdr-kidauto"
      ],
-     "note": "観客が初めて見たのは2月7日公開の『ヴェニスの子供自動車競走』。衣装を初めて着たのは先に撮影された『メイベルの窮境』（2月9日公開）。"
+     "note": "観客が初めて見たのは2月7日公開の『ヴェニスの子供自動車競走』。衣装を初めて着たのは先に撮影された『メイベルの窮境』（2月9日公開）。",
+     "photoQuery": {
+      "q": [
+       "Charlie Chaplin The Tramp 1915",
+       "Charlie Chaplin Kid Auto Races at Venice 1914"
+      ],
+      "hints": [
+       "chaplin",
+       "tramp",
+       "1914",
+       "1915"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -3619,7 +3652,24 @@
       "e1-whe-marne",
       "e1-iwm-schlieffen"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "First Battle of the Marne 1914",
+       "Marne taxis 1914"
+      ],
+      "hints": [
+       "marne",
+       "1914",
+       "bataille"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -3807,7 +3857,24 @@
       "c20-e1-hist-signal",
       "c20-e1-cwru-signal"
      ],
-     "note": "HISTORYは赤と緑の灯りで、ブースの係が手でスイッチを切り替えたとし、考案者をジェームズ・ホッジとする（1資料のため台本では色と考案者を言わない）。"
+     "note": "HISTORYは赤と緑の灯りで、ブースの係が手でスイッチを切り替えたとし、考案者をジェームズ・ホッジとする（1資料のため台本では色と考案者を言わない）。",
+     "photoQuery": {
+      "q": [
+       "Traffic signal 1914 Cleveland",
+       "Early electric traffic light"
+      ],
+      "hints": [
+       "traffic",
+       "signal",
+       "light",
+       "1914"
+      ],
+      "avoid": [
+       "modern",
+       "led"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -4252,7 +4319,22 @@
       "e1-wp-en-21"
      ],
      "note": "日本は顧問の受け入れなどの部分を取り下げ、5月に最後通牒を出して大部分を受け入れさせた。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Twenty-One Demands 1915",
+       "Yuan Shikai portrait"
+      ],
+      "hints": [
+       "twenty-one demands",
+       "yuan shikai",
+       "1915"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4433,7 +4515,24 @@
       "c20-e1-ebsco-kafka",
       "c20-e1-encyc-kafka"
      ],
-     "note": "EBSCOは1912年までに書き上げ、1915年に雑誌『ディ・ヴァイセン・ブレッター』に載ったとし、Encyclopedia.comは1915年10月とする。"
+     "note": "EBSCOは1912年までに書き上げ、1915年に雑誌『ディ・ヴァイセン・ブレッター』に載ったとし、Encyclopedia.comは1915年10月とする。",
+     "photoQuery": {
+      "q": [
+       "Die Verwandlung 1915 first edition",
+       "Franz Kafka portrait 1910s"
+      ],
+      "hints": [
+       "verwandlung",
+       "kafka",
+       "metamorphosis",
+       "1915"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -4494,7 +4593,23 @@
       "c20-e1-kb-rashomon",
       "c20-e1-ebsco-rashomon"
      ],
-     "note": "日本大百科全書は、柳川隆之介の筆名で発表したとする。"
+     "note": "日本大百科全書は、柳川隆之介の筆名で発表したとする。",
+     "photoQuery": {
+      "q": [
+       "Ryunosuke Akutagawa portrait",
+       "Rashomon Teikoku Bungaku 1915"
+      ],
+      "hints": [
+       "akutagawa",
+       "rashomon",
+       "rashōmon"
+      ],
+      "avoid": [
+       "film",
+       "kurosawa"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -4939,7 +5054,22 @@
       "e1-wp-en-mcmahon"
      ],
      "note": "1916年1月に大筋で合意し、5月に正式に取り決めたとされる。1917年12月にロシアのソヴィエト政権が内容を公表した。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Sykes–Picot Agreement 1916 document",
+       "Mark Sykes François Georges-Picot"
+      ],
+      "hints": [
+       "sykes",
+       "picot",
+       "1916"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -5122,7 +5252,23 @@
       "c20-e1-ebsco-dada",
       "c20-e1-wp-voltaire"
      ],
-     "note": "店を開いたのはフーゴ・バルとエミー・ヘニングス。Wikipediaは開店を1916年2月5日とするが、EBSCOは1915年2月5日と書いており食い違うため、台本では日付を言わない。"
+     "note": "店を開いたのはフーゴ・バルとエミー・ヘニングス。Wikipediaは開店を1916年2月5日とするが、EBSCOは1915年2月5日と書いており食い違うため、台本では日付を言わない。",
+     "photoQuery": {
+      "q": [
+       "Cabaret Voltaire Zurich",
+       "Hugo Ball Cabaret Voltaire 1916"
+      ],
+      "hints": [
+       "cabaret voltaire",
+       "dada",
+       "zurich",
+       "hugo ball"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5544,7 +5690,24 @@
       "c20-e1-wp-mexico"
      ],
      "note": "1917年の憲法は改正を重ねながら今も使われている（両資料）。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Constitution of Mexico 1917 Querétaro",
+       "Teatro de la República Querétaro"
+      ],
+      "hints": [
+       "constitución",
+       "1917",
+       "querétaro",
+       "queretaro",
+       "mexico"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -5747,7 +5910,23 @@
       "c20-e1-smith-jazz",
       "c20-r-wp-livery"
      ],
-     "note": "バンドはオリジナル・ディキシーランド・ジャス・バンド。2月26日はNational Geographic Educationによる。Smithsonianは100万枚を超えて売れたとし、綴りは1917年の終わりに jazz に改めたとする。 【確かめ直し】2月26日は録音の日（Wikipedia英語版。Smithsonianも2月の録音とする）。発売はWikipedia英語版で3月7日のため、「2月26日に売り出された」を「録音した」に改めた。"
+     "note": "バンドはオリジナル・ディキシーランド・ジャス・バンド。2月26日はNational Geographic Educationによる。Smithsonianは100万枚を超えて売れたとし、綴りは1917年の終わりに jazz に改めたとする。 【確かめ直し】2月26日は録音の日（Wikipedia英語版。Smithsonianも2月の録音とする）。発売はWikipedia英語版で3月7日のため、「2月26日に売り出された」を「録音した」に改めた。",
+     "photoQuery": {
+      "q": [
+       "Original Dixieland Jass Band 1917",
+       "Livery Stable Blues Victor record"
+      ],
+      "hints": [
+       "original dixieland",
+       "jass",
+       "1917",
+       "livery stable"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6206,7 +6385,23 @@
      "links": [
       "l-e1-c"
      ],
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Woodrow Wilson asks Congress for declaration of war 1917",
+       "Woodrow Wilson 1917"
+      ],
+      "hints": [
+       "wilson",
+       "1917",
+       "declaration of war",
+       "congress"
+      ],
+      "avoid": [
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6389,7 +6584,24 @@
       "c20-e1-pma-fountain",
       "c20-e1-wp-fountain"
      ],
-     "note": "フィラデルフィア美術館は、デュシャンが便器を買って署名し、匿名で出品したとする。Wikipediaは、エルザ・フォン・フライターク＝ローリングホーフェンが作った、または出品したとする説もあり、決着していないとする。元の作品は失われ、のちの複製が残る。"
+     "note": "フィラデルフィア美術館は、デュシャンが便器を買って署名し、匿名で出品したとする。Wikipediaは、エルザ・フォン・フライターク＝ローリングホーフェンが作った、または出品したとする説もあり、決着していないとする。元の作品は失われ、のちの複製が残る。",
+     "photoQuery": {
+      "q": [
+       "Fountain Duchamp Stieglitz 1917",
+       "Fountain (Duchamp) photograph Alfred Stieglitz"
+      ],
+      "hints": [
+       "fountain",
+       "duchamp",
+       "stieglitz",
+       "1917"
+      ],
+      "avoid": [
+       "replica",
+       "drinking"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6817,7 +7029,24 @@
       "c20-e1-tna-india"
      ],
      "note": "WFAは、大戦全体でインドから約150万人が志願し、約85万人が海外で従軍したとする（1資料のため台本では数を言わない）。",
-     "image": "s-294"
+     "image": "s-294",
+     "photoQuery": {
+      "q": [
+       "Indian Army Marseille 1914",
+       "Indian soldiers France 1914"
+      ],
+      "hints": [
+       "indian",
+       "marseille",
+       "1914",
+       "troops"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -6857,7 +7086,24 @@
       "c20-e1-iwm-munitions",
       "c20-e1-nrs-munitions"
      ],
-     "image": "s-294"
+     "image": "s-294",
+     "photoQuery": {
+      "q": [
+       "Munitionettes World War I factory",
+       "Women munition workers 1917 shell factory"
+      ],
+      "hints": [
+       "munition",
+       "women",
+       "1917",
+       "shell",
+       "factory"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -6902,7 +7148,24 @@
       "c20-e1-wp-centralasia",
       "c20-e1-rferl-urkun"
      ],
-     "image": "s-294"
+     "image": "s-294",
+     "photoQuery": {
+      "q": [
+       "Central Asian revolt of 1916",
+       "Kazakh nomads early 20th century"
+      ],
+      "hints": [
+       "1916",
+       "central asian",
+       "kazakh",
+       "kyrgyz"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -6942,7 +7205,24 @@
       "c20-e1-nam-eastafrica",
       "c20-e1-wp-carrier"
      ],
-     "image": "s-294"
+     "image": "s-294",
+     "photoQuery": {
+      "q": [
+       "Carrier Corps East Africa World War I",
+       "East African Campaign porters"
+      ],
+      "hints": [
+       "carrier",
+       "porters",
+       "east africa",
+       "1916"
+      ],
+      "avoid": [
+       "dead",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -7316,7 +7596,22 @@
      "links": [
       "l-e1-d"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Treaty of Brest-Litovsk signing 1918",
+       "Brest-Litovsk peace negotiations 1918"
+      ],
+      "hints": [
+       "brest-litovsk",
+       "1918",
+       "treaty"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -7516,7 +7811,24 @@
       "c20-e1-smith-trench",
       "c20-e1-vam-trench"
      ],
-     "note": "Smithsonianは、トレンチコート自体は大戦より前からあったが、今の形は大戦で生まれ、1916年までにイギリスの将校に広まったとする。V&Aは、将校に納められたコートが戦後に流行したとする。"
+     "note": "Smithsonianは、トレンチコート自体は大戦より前からあったが、今の形は大戦で生まれ、1916年までにイギリスの将校に広まったとする。V&Aは、将校に納められたコートが戦後に流行したとする。",
+     "photoQuery": {
+      "q": [
+       "British officer trench coat World War I",
+       "Trench coat 1917"
+      ],
+      "hints": [
+       "trench coat",
+       "officer",
+       "1916",
+       "1917"
+      ],
+      "avoid": [
+       "modern",
+       "fashion"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -7973,7 +8285,25 @@
       "e1-wm-germanrev",
       "e1-ushmm-kiel"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Kiel mutiny 1918 sailors",
+       "Armistice of 11 November 1918 Compiègne"
+      ],
+      "hints": [
+       "kiel",
+       "1918",
+       "armistice",
+       "compiègne",
+       "matrosen"
+      ],
+      "avoid": [
+       "dead",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8148,7 +8478,22 @@
       "c20-e1-wp-planets",
       "c20-e1-cfm-planets"
      ],
-     "note": "Wikipediaは会場をクイーンズ・ホール、指揮をエイドリアン・ボールトとし、約250人を招いた半ば非公開の演奏だったとする。Classic FMは、ロンドンの音楽家たちを招いた演奏とする。地球が含まれないこと、七つの楽章はWikipediaによる。"
+     "note": "Wikipediaは会場をクイーンズ・ホール、指揮をエイドリアン・ボールトとし、約250人を招いた半ば非公開の演奏だったとする。Classic FMは、ロンドンの音楽家たちを招いた演奏とする。地球が含まれないこと、七つの楽章はWikipediaによる。",
+     "photoQuery": {
+      "q": [
+       "Gustav Holst portrait",
+       "Holst The Planets manuscript"
+      ],
+      "hints": [
+       "holst",
+       "planets"
+      ],
+      "avoid": [
+       "nasa",
+       "planet"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8609,7 +8954,24 @@
       "e2-wp-en-march1"
      ],
      "note": "統治の方針は「文化政治」に改められた（世界史の窓）。運動を抑えた際の死傷者の数は資料で幅があるため台本では言っていない。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "March 1st Movement 1919",
+       "Tapgol Park Pagoda Seoul"
+      ],
+      "hints": [
+       "march 1st",
+       "1919",
+       "samil",
+       "tapgol"
+      ],
+      "avoid": [
+       "dead",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8807,7 +9169,23 @@
       "c20-e2-met-bauhaus",
       "c20-e2-ebsco-bauhaus"
      ],
-     "note": "開校は1919年4月1日（EBSCO）。1925年にデッサウへ移った（両資料）。"
+     "note": "開校は1919年4月1日（EBSCO）。1925年にデッサウへ移った（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Bauhaus-Universität Weimar main building",
+       "Bauhaus Weimar 1919"
+      ],
+      "hints": [
+       "bauhaus",
+       "weimar",
+       "van de velde"
+      ],
+      "avoid": [
+       "dessau",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9227,7 +9605,24 @@
       "e2-wp-ja-league"
      ],
      "note": "最後の文は連盟の目的の言い換え。のちにドイツが1926年に加盟する（第303回の解説）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "League of Nations first assembly Geneva 1920",
+       "Palais Wilson Geneva"
+      ],
+      "hints": [
+       "league of nations",
+       "1920",
+       "geneva",
+       "palais wilson"
+      ],
+      "avoid": [
+       "united nations",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -9430,7 +9825,23 @@
       "c20-e2-fcc-kdka",
       "c20-e2-ethw-kdka"
      ],
-     "note": "放送したのはウェスティングハウス社の局。選挙はハーディングとコックスの争い（両資料）。"
+     "note": "放送したのはウェスティングハウス社の局。選挙はハーディングとコックスの争い（両資料）。",
+     "photoQuery": {
+      "q": [
+       "KDKA 1920 broadcast",
+       "KDKA radio station Pittsburgh 1920"
+      ],
+      "hints": [
+       "kdka",
+       "1920",
+       "pittsburgh",
+       "broadcast"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9839,7 +10250,23 @@
       "e2-wp-ja-washington"
      ],
      "note": "会議は1921年11月から1922年2月まで（世界史の窓）。見通しの3つの取り決めは、いずれも会議の中で結ばれた。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Washington Naval Conference 1921",
+       "Washington Conference 1921 Memorial Continental Hall"
+      ],
+      "hints": [
+       "washington",
+       "naval",
+       "conference",
+       "1921"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10040,7 +10467,22 @@
       "c20-e2-wp-ahq",
       "c20-e2-encyc-ahq"
      ],
-     "note": "連載は1921年12月4日から1922年2月12日まで（Wikipedia英語版）。1923年に小説集『吶喊』に収められた（Encyclopedia.com）。"
+     "note": "連載は1921年12月4日から1922年2月12日まで（Wikipedia英語版）。1923年に小説集『吶喊』に収められた（Encyclopedia.com）。",
+     "photoQuery": {
+      "q": [
+       "Lu Xun portrait",
+       "The True Story of Ah Q first edition"
+      ],
+      "hints": [
+       "lu xun",
+       "ah q"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10466,7 +10908,22 @@
       "e2-wm-rome",
       "e2-wp-ja-rome"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "March on Rome 1922",
+       "Marcia su Roma 1922"
+      ],
+      "hints": [
+       "march on rome",
+       "marcia su roma",
+       "1922"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10663,7 +11120,23 @@
       "c20-e2-ebsco-ulysses",
       "c20-e2-lapl-ulysses"
      ],
-     "note": "書店を営むシルヴィア・ビーチが出版を引き受けた（両資料）。物語はダブリンの一日を描く（EBSCO）。アメリカでの自由な出版は1933年の判決のあと（両資料）。"
+     "note": "書店を営むシルヴィア・ビーチが出版を引き受けた（両資料）。物語はダブリンの一日を描く（EBSCO）。アメリカでの自由な出版は1933年の判決のあと（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Ulysses 1922 first edition Shakespeare and Company",
+       "James Joyce portrait 1918"
+      ],
+      "hints": [
+       "ulysses",
+       "joyce",
+       "1922",
+       "shakespeare and company"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11071,7 +11544,23 @@
       "e2-wm-sanichi",
       "e2-wp-en-march1"
      ],
-     "image": "s-301"
+     "image": "s-301",
+     "photoQuery": {
+      "q": [
+       "March 1st Movement 1919",
+       "Korean Declaration of Independence 1919"
+      ],
+      "hints": [
+       "march 1st",
+       "1919",
+       "samil",
+       "declaration"
+      ],
+      "avoid": [
+       "dead"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -11124,7 +11613,23 @@
       "e2-wp-ja-goshi"
      ],
      "note": "黄色は山東省のおおよその位置。",
-     "image": "s-301"
+     "image": "s-301",
+     "photoQuery": {
+      "q": [
+       "May Fourth Movement 1919 Beijing students",
+       "May Fourth Movement"
+      ],
+      "hints": [
+       "may fourth",
+       "1919",
+       "beijing",
+       "students"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -11169,7 +11674,24 @@
       "e2-wm-gandhi",
       "e2-ebsco-gandhi"
      ],
-     "image": "s-301"
+     "image": "s-301",
+     "photoQuery": {
+      "q": [
+       "Mahatma Gandhi 1920s",
+       "Non-cooperation movement 1921 India"
+      ],
+      "hints": [
+       "gandhi",
+       "non-cooperation",
+       "khadi",
+       "1921"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -11219,7 +11741,23 @@
       "e2-wp-ja-turkey"
      ],
      "note": "最後のスルタン、メフメト6世は国外へ逃れた（世界史の窓）。共和国の成立（1923年）は第302回で扱う。",
-     "image": "s-301"
+     "image": "s-301",
+     "photoQuery": {
+      "q": [
+       "Grand National Assembly of Turkey first building Ankara",
+       "Mustafa Kemal 1922"
+      ],
+      "hints": [
+       "grand national assembly",
+       "ankara",
+       "mustafa kemal",
+       "1922"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -11627,7 +12165,24 @@
       "c20-e2-whe-nep"
      ],
      "note": "連邦結成条約の調印日を12月29日や12月21日とする記述もある（Wikipedia英語版）。成立は通説の12月30日とした。ネップは1928年ごろまで続いた（世界史の窓・World History Encyclopedia）。黄色はウクライナ・ベラルーシ・ザカフカースのおおよその位置。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Treaty on the Creation of the USSR 1922",
+       "First Congress of Soviets of the USSR 1922"
+      ],
+      "hints": [
+       "ussr",
+       "1922",
+       "soviet",
+       "union"
+      ],
+      "avoid": [
+       "map",
+       "flag"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11814,7 +12369,23 @@
       "c20-e2-kb-rhapsody",
       "c20-e2-loc-rhapsody"
      ],
-     "note": "会場はエオリアン・ホール、演奏会の名前は「現代音楽の実験」（アメリカ議会図書館）。初演のピアノは作曲者が弾き、管弦楽の編曲はグローフェ（日本大百科全書）。"
+     "note": "会場はエオリアン・ホール、演奏会の名前は「現代音楽の実験」（アメリカ議会図書館）。初演のピアノは作曲者が弾き、管弦楽の編曲はグローフェ（日本大百科全書）。",
+     "photoQuery": {
+      "q": [
+       "George Gershwin portrait",
+       "Paul Whiteman Aeolian Hall 1924"
+      ],
+      "hints": [
+       "gershwin",
+       "rhapsody",
+       "whiteman",
+       "aeolian"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12265,7 +12836,23 @@
       "c20-e2-wp-caliphate"
      ],
      "note": "同じ日に宗教・宗教財団の省の廃止や教育の一本化の法律も決まり、オスマン家の人々も国外へ出るよう求められた（Wikipedia英語版）。世界史の窓は、カリフ制の廃止を共和国の世俗化政策の一つとする。インドなど国外のムスリムには、カリフ制を守るよう求める声もあった（Wikipedia英語版）。黄色はイスタンブル。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Abolition of the Caliphate 1924",
+       "Abdulmejid II last caliph"
+      ],
+      "hints": [
+       "caliphate",
+       "1924",
+       "abdulmejid ii",
+       "caliph"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -12463,7 +13050,23 @@
       "c20-r-vam-artdeco",
       "c20-r-wp-artdeco"
      ],
-     "note": "「1925年様式」とも呼ばれる（世界大百科事典・日本大百科全書）。曲線のアール・ヌーヴォーに対し、直線や幾何学的な形を好んだ（同）。 【確かめ直し】「アール・デコ」の語は1960年代に生まれた（V&A）、1966年に初めて印刷物に現れ1968年から広まった、名は1925年の博覧会から（Wikipedia英語版）。当時は「スタイル・モデルヌ」などと呼ばれたため、1925年に名が広まったという言い方を改めた。"
+     "note": "「1925年様式」とも呼ばれる（世界大百科事典・日本大百科全書）。曲線のアール・ヌーヴォーに対し、直線や幾何学的な形を好んだ（同）。 【確かめ直し】「アール・デコ」の語は1960年代に生まれた（V&A）、1966年に初めて印刷物に現れ1968年から広まった、名は1925年の博覧会から（Wikipedia英語版）。当時は「スタイル・モデルヌ」などと呼ばれたため、1925年に名が広まったという言い方を改めた。",
+     "photoQuery": {
+      "q": [
+       "Exposition internationale des arts décoratifs 1925 Paris",
+       "Art Deco 1925 Paris exposition poster"
+      ],
+      "hints": [
+       "1925",
+       "arts décoratifs",
+       "art deco",
+       "exposition"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12892,7 +13495,23 @@
       "e2-wm-kellogg",
       "e2-wp-ja-kellogg"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Kellogg–Briand Pact signing 1928",
+       "Kellogg-Briand Pact"
+      ],
+      "hints": [
+       "kellogg",
+       "briand",
+       "1928",
+       "pact"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13093,7 +13712,23 @@
       "c20-e2-kb-jazz",
       "c20-r-wp-jazzsinger"
      ],
-     "note": "映画は1927年のアメリカ映画で、ワーナー・ブラザースの本格的なトーキー第1作（世界大百科事典（旧版））。歌の場面などが音声付きの「パート・トーキー」で、全編に音声が付いた最初の映画は翌年の作品（同）。 【確かめ直し】1927年、ワーナー、アル・ジョルソン主演、部分トーキーで無声映画の時代の終わりを告げたことはWikipedia英語版でも一致。"
+     "note": "映画は1927年のアメリカ映画で、ワーナー・ブラザースの本格的なトーキー第1作（世界大百科事典（旧版））。歌の場面などが音声付きの「パート・トーキー」で、全編に音声が付いた最初の映画は翌年の作品（同）。 【確かめ直し】1927年、ワーナー、アル・ジョルソン主演、部分トーキーで無声映画の時代の終わりを告げたことはWikipedia英語版でも一致。",
+     "photoQuery": {
+      "q": [
+       "The Jazz Singer 1927 poster",
+       "Al Jolson The Jazz Singer"
+      ],
+      "hints": [
+       "jazz singer",
+       "jolson",
+       "1927"
+      ],
+      "avoid": [
+       "1980",
+       "remake"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -13149,7 +13784,24 @@
       "c20-e2-kb-penicillin",
       "c20-r-wp-penicillin"
      ],
-     "note": "発見は1928年、発表は1929年（辞典によって1929年を発見の年とするものもある）。1940年代にフローリーとチェーンが薬としての利用を進め、1945年に3人がノーベル生理学・医学賞を受けた（世界大百科事典・マイペディア）。 【確かめ直し】1928年、ブドウ球菌の皿にカビが入り周りで菌が育たず、ペニシリンと名づけ、薬になるのは1940年代であることはWikipedia英語版でも一致。"
+     "note": "発見は1928年、発表は1929年（辞典によって1929年を発見の年とするものもある）。1940年代にフローリーとチェーンが薬としての利用を進め、1945年に3人がノーベル生理学・医学賞を受けた（世界大百科事典・マイペディア）。 【確かめ直し】1928年、ブドウ球菌の皿にカビが入り周りで菌が育たず、ペニシリンと名づけ、薬になるのは1940年代であることはWikipedia英語版でも一致。",
+     "photoQuery": {
+      "q": [
+       "Alexander Fleming laboratory",
+       "Penicillin mould Fleming original culture"
+      ],
+      "hints": [
+       "fleming",
+       "penicillin",
+       "penicillium",
+       "mould"
+      ],
+      "avoid": [
+       "modern",
+       "pill"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13596,7 +14248,23 @@
       "e3-wp-ja-crash"
      ],
      "note": "失業率は1933年に24.9％（世界史の窓、1283万人）、1933年春に25％・約1200万人（Wikipedia日本語版）。29日にも再び暴落したことは世界史の窓だけのため言っていない。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Crowd at Wall Street 1929 crash",
+       "New York Stock Exchange October 1929"
+      ],
+      "hints": [
+       "wall street",
+       "1929",
+       "crash",
+       "stock exchange"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13779,7 +14447,23 @@
       "c20-e3-moma-1929",
       "c20-e3-ebsco-moma"
      ],
-     "note": "最初の展覧会の会期は1929年11月7日〜12月7日（MoMA）。開館を11月8日とする資料もある（EBSCO）。場所は5番街のヘクシャー・ビルの12階（MoMA）。"
+     "note": "最初の展覧会の会期は1929年11月7日〜12月7日（MoMA）。開館を11月8日とする資料もある（EBSCO）。場所は5番街のヘクシャー・ビルの12階（MoMA）。",
+     "photoQuery": {
+      "q": [
+       "Heckscher Building New York 1929",
+       "Crown Building Fifth Avenue"
+      ],
+      "hints": [
+       "heckscher",
+       "crown building",
+       "fifth avenue",
+       "museum of modern art"
+      ],
+      "avoid": [
+       "modern logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14240,7 +14924,24 @@
       "e3-wp-ja-salt"
      ],
      "note": "完全な独立の目標は「プールナ・スワラージ」。インドの独立は1947年。",
-     "image": "g-south-asia-c20"
+     "image": "g-south-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Salt March Gandhi 1930",
+       "Gandhi Dandi 1930"
+      ],
+      "hints": [
+       "salt march",
+       "dandi",
+       "gandhi",
+       "1930"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14420,7 +15121,23 @@
       "c20-e3-fifa-1930",
       "c20-e3-wp-en-wc1930"
      ],
-     "note": "大会は7月13日〜30日（FIFA）。決勝は7月30日、エスタディオ・センテナリオ（Wikipedia英語版）。参加は13チーム（Wikipedia英語版）。"
+     "note": "大会は7月13日〜30日（FIFA）。決勝は7月30日、エスタディオ・センテナリオ（Wikipedia英語版）。参加は13チーム（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "1930 FIFA World Cup Estadio Centenario",
+       "1930 World Cup final Montevideo"
+      ],
+      "hints": [
+       "1930",
+       "world cup",
+       "centenario",
+       "montevideo"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14863,7 +15580,24 @@
       "e3-wm-note",
       "e3-wm-lytton"
      ],
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Puyi Manchukuo 1932",
+       "Manchukuo founding 1932 Changchun"
+      ],
+      "hints": [
+       "manchukuo",
+       "puyi",
+       "1932",
+       "changchun",
+       "hsinking"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15044,7 +15778,24 @@
       "c20-e3-ebsco-esb",
       "c20-r-wpja-esb"
      ],
-     "note": "高さは1250フィート（約381メートル、両資料）。工事は1年と45日（EBSCO）。1972年に世界貿易センタービルに抜かれた（両資料）。開業の日、フーヴァー大統領がワシントンからボタンを押した（両資料）。"
+     "note": "高さは1250フィート（約381メートル、両資料）。工事は1年と45日（EBSCO）。1972年に世界貿易センタービルに抜かれた（両資料）。開業の日、フーヴァー大統領がワシントンからボタンを押した（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Empire State Building 1931",
+       "Empire State Building construction 1930 Lewis Hine"
+      ],
+      "hints": [
+       "empire state",
+       "1931",
+       "1930",
+       "hine"
+      ],
+      "avoid": [
+       "modern",
+       "night"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15449,7 +16200,22 @@
       "e3-wm-crash",
       "e3-wp-ja-crash"
      ],
-     "image": "s-308"
+     "image": "s-308",
+     "photoQuery": {
+      "q": [
+       "Crowd at Wall Street 1929",
+       "Wall Street Crash 1929"
+      ],
+      "hints": [
+       "wall street",
+       "1929",
+       "crash"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -15485,7 +16251,23 @@
       "e3-wm-crash",
       "e3-wp-ja-crash"
      ],
-     "image": "s-308"
+     "image": "s-308",
+     "photoQuery": {
+      "q": [
+       "Smoot–Hawley Tariff Act 1930",
+       "Reed Smoot Willis Hawley"
+      ],
+      "hints": [
+       "smoot",
+       "hawley",
+       "tariff",
+       "1930"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -15540,7 +16322,23 @@
       "e3-wp-ja-crash",
       "c20-e3-kb-showa"
      ],
-     "image": "s-308"
+     "image": "s-308",
+     "photoQuery": {
+      "q": [
+       "Herbert Hoover portrait",
+       "Hoover moratorium 1931"
+      ],
+      "hints": [
+       "hoover",
+       "moratorium",
+       "1931"
+      ],
+      "avoid": [
+       "dam",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -15596,7 +16394,23 @@
       "c20-e3-wp-en-ottawa",
       "e3-wm-crash"
      ],
-     "image": "s-308"
+     "image": "s-308",
+     "photoQuery": {
+      "q": [
+       "Imperial Economic Conference Ottawa 1932",
+       "British Empire Economic Conference 1932"
+      ],
+      "hints": [
+       "ottawa",
+       "1932",
+       "imperial",
+       "economic conference"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -15997,7 +16811,23 @@
       "e3-wm-crash"
      ],
      "note": "会期は7月21日〜8月20日（Wikipedia英語版の本文。表では8月18日まで）。マクドナルドの挙国一致内閣が招集した（世界史の窓）。協定はイギリスと各自治領の個別の協定の集まり（両資料）。通貨のまとまりはスターリング・ブロック（世界史の窓）。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Imperial Economic Conference Ottawa 1932",
+       "Ottawa Conference 1932 delegates"
+      ],
+      "hints": [
+       "ottawa",
+       "1932",
+       "imperial",
+       "conference"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16187,7 +17017,23 @@
       "c20-e3-ebsco-bnw",
       "c20-e3-wp-en-bnw"
      ],
-     "note": "舞台は「フォード紀元632年」（西暦2540年、Wikipedia英語版）。薬の名は「ソーマ」（両資料）。"
+     "note": "舞台は「フォード紀元632年」（西暦2540年、Wikipedia英語版）。薬の名は「ソーマ」（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Aldous Huxley portrait",
+       "Brave New World 1932 first edition"
+      ],
+      "hints": [
+       "huxley",
+       "brave new world",
+       "1932"
+      ],
+      "avoid": [
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16606,7 +17452,24 @@
       "e3-wp-ja-crash",
       "e3-wm-note"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Hitler appointed Chancellor 30 January 1933",
+       "Reich Chancellery 1933 Berlin"
+      ],
+      "hints": [
+       "1933",
+       "chancellor",
+       "reichskanzlei",
+       "hindenburg"
+      ],
+      "avoid": [
+       "swastika flag",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16823,7 +17686,23 @@
       "c20-e3-fdr-fireside",
       "c20-e3-loc-fireside"
      ],
-     "note": "初めての放送は1933年3月12日の夜10時（東部時間、ローズヴェルト図書館）。炉辺談話は全部で30回（アメリカ議会図書館）。"
+     "note": "初めての放送は1933年3月12日の夜10時（東部時間、ローズヴェルト図書館）。炉辺談話は全部で30回（アメリカ議会図書館）。",
+     "photoQuery": {
+      "q": [
+       "Franklin D. Roosevelt fireside chat",
+       "Fireside chat microphone 1933"
+      ],
+      "hints": [
+       "fireside chat",
+       "roosevelt",
+       "1933",
+       "fdr"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17269,7 +18148,24 @@
       "e3-wm-ethiopia",
       "e3-wp-ja-ethiopia"
      ],
-     "image": "g-africa-c20"
+     "image": "g-africa-c20",
+     "photoQuery": {
+      "q": [
+       "Second Italo-Ethiopian War 1935",
+       "Haile Selassie League of Nations 1936"
+      ],
+      "hints": [
+       "ethiopia",
+       "1935",
+       "haile selassie",
+       "italo-ethiopian"
+      ],
+      "avoid": [
+       "dead",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -17487,7 +18383,24 @@
       "c20-e3-ebsco-porgy",
       "c20-e3-wp-en-porgy"
      ],
-     "note": "ブロードウェーでの初日は1935年10月10日、アルヴィン劇場（両資料）。その前の9月30日にボストンで上演（Wikipedia英語版）。台本はデュボーズ・ヘイワード、作詞にはアイラ・ガーシュウィンも加わった（両資料）。"
+     "note": "ブロードウェーでの初日は1935年10月10日、アルヴィン劇場（両資料）。その前の9月30日にボストンで上演（Wikipedia英語版）。台本はデュボーズ・ヘイワード、作詞にはアイラ・ガーシュウィンも加わった（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Porgy and Bess 1935 original production",
+       "Todd Duncan Anne Brown Porgy and Bess 1935"
+      ],
+      "hints": [
+       "porgy",
+       "bess",
+       "1935",
+       "gershwin"
+      ],
+      "avoid": [
+       "film",
+       "1959"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17943,7 +18856,24 @@
       "e3-wm-spain",
       "e3-wp-ja-spain"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Spanish Civil War 1936 Madrid",
+       "Madrid 1936 militia"
+      ],
+      "hints": [
+       "spanish civil war",
+       "1936",
+       "madrid",
+       "guerra civil"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18149,7 +19079,23 @@
       "c20-e3-ioc-torch",
       "c20-e3-ushmm-torch"
      ],
-     "note": "発案は大会組織委員会のカール・ディーム（両資料）。走者は7か国の3000人以上（IOC）、3422人（ホロコースト記念博物館）。ナチ党の政権は大会を宣伝に利用した（ホロコースト記念博物館）。"
+     "note": "発案は大会組織委員会のカール・ディーム（両資料）。走者は7か国の3000人以上（IOC）、3422人（ホロコースト記念博物館）。ナチ党の政権は大会を宣伝に利用した（ホロコースト記念博物館）。",
+     "photoQuery": {
+      "q": [
+       "1936 Olympic torch relay",
+       "Olympic torch relay 1936 Olympia"
+      ],
+      "hints": [
+       "torch relay",
+       "1936",
+       "olympia",
+       "fackellauf"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18600,7 +19546,22 @@
       "e3-wm-note",
       "e3-wm-xian"
      ],
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Marco Polo Bridge",
+       "Lugou Bridge"
+      ],
+      "hints": [
+       "marco polo bridge",
+       "lugou",
+       "lugouqiao"
+      ],
+      "avoid": [
+       "modern night"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18789,7 +19750,25 @@
       "c20-e3-wm-guernica",
       "c20-e3-kb-guernica"
      ],
-     "note": "爆撃は1937年4月26日、ドイツ空軍のコンドル軍団などによる（世界史の窓・日本大百科全書）。絵は5月初めから描き始め6月初めに完成（両資料）。大きさは縦約3.5メートル、横約7.8メートル（辞典で少しずつ違う）。いまはマドリードのソフィア王妃芸術センターにある（両資料）。"
+     "note": "爆撃は1937年4月26日、ドイツ空軍のコンドル軍団などによる（世界史の窓・日本大百科全書）。絵は5月初めから描き始め6月初めに完成（両資料）。大きさは縦約3.5メートル、横約7.8メートル（辞典で少しずつ違う）。いまはマドリードのソフィア王妃芸術センターにある（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Spanish Pavilion 1937 Paris Exposition",
+       "Exposition Internationale 1937 Paris"
+      ],
+      "hints": [
+       "pavilion",
+       "1937",
+       "exposition",
+       "paris",
+       "guernica"
+      ],
+      "avoid": [
+       "parody",
+       "mural copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19231,7 +20210,25 @@
       "c20-e4-wp-nomonhan"
      ],
      "note": "停戦協定は9月15日にモスクワで成立（Wikipedia日本語版）、9月に休戦協定（世界史の窓）。世界史の窓は、広い草原での機甲部隊どうしの戦いで、関東軍が大敗したとする。犠牲者の数は台本では扱わない。",
-     "image": "g-central-asia-c20"
+     "image": "g-central-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Battles of Khalkhin Gol 1939",
+       "Khalkhin Gol 1939 Soviet tanks"
+      ],
+      "hints": [
+       "khalkhin gol",
+       "nomonhan",
+       "1939",
+       "halha"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19419,7 +20416,23 @@
       "c20-e4-nge-gwtw",
       "c20-e4-ht-gwtw"
      ],
-     "note": "初公開は1939年12月15日、アトランタ（両資料）。のちにアカデミー賞8部門（New Georgia Encyclopedia）。"
+     "note": "初公開は1939年12月15日、アトランタ（両資料）。のちにアカデミー賞8部門（New Georgia Encyclopedia）。",
+     "photoQuery": {
+      "q": [
+       "Gone with the Wind 1939 premiere Atlanta Loew's Grand",
+       "Gone with the Wind 1939 poster"
+      ],
+      "hints": [
+       "gone with the wind",
+       "1939",
+       "loew's grand",
+       "premiere"
+      ],
+      "avoid": [
+       "book cover modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19811,7 +20824,23 @@
       "e3-wp-ja-ethiopia"
      ],
      "note": "「アメリカから買えるので効き目がない」という主張はWikipedia日本語版。石油禁輸に英仏が消極的だったことは両資料。",
-     "image": "s-315"
+     "image": "s-315",
+     "photoQuery": {
+      "q": [
+       "League of Nations sanctions Italy 1935",
+       "League of Nations Assembly Geneva 1935"
+      ],
+      "hints": [
+       "league of nations",
+       "1935",
+       "sanctions",
+       "assembly"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -19862,7 +20891,25 @@
       "c20-e4-ebsco-mexoil"
      ],
      "note": "アメリカの会社との補償の合意は1942年、イギリス側は1947年（米国務省歴史室）。国営会社はペメックス（両資料）。",
-     "image": "s-315"
+     "image": "s-315",
+     "photoQuery": {
+      "q": [
+       "Mexican oil expropriation 1938",
+       "Lázaro Cárdenas portrait"
+      ],
+      "hints": [
+       "expropiación",
+       "petrolera",
+       "1938",
+       "cárdenas",
+       "cardenas"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -19916,7 +20963,23 @@
       "e4-wm-note"
      ],
      "note": "通告はハル国務長官から堀内大使への書簡（ibiblio収録の文書）。失効は1940年1月26日（世界史の窓）。破棄の理由（中国での米国の通商権益）は1資料のため台本では言っていない。",
-     "image": "s-315"
+     "image": "s-315",
+     "photoQuery": {
+      "q": [
+       "Treaty of Commerce and Navigation United States Japan 1911",
+       "Cordell Hull portrait"
+      ],
+      "hints": [
+       "treaty of commerce",
+       "navigation",
+       "1911",
+       "cordell hull"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -20329,7 +21392,25 @@
       "e4-wm-note",
       "e4-wm-dokuso"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Invasion of Poland 1939 Westerplatte",
+       "Schleswig-Holstein Westerplatte 1939"
+      ],
+      "hints": [
+       "westerplatte",
+       "poland",
+       "1939",
+       "invasion"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "swastika"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20575,7 +21656,24 @@
       "c20-e4-smithsonian-nylon",
       "c20-e4-hagley-nylon"
      ],
-     "note": "万国博覧会でのお披露目は1939年（Smithsonian）。売り切れまでの日数は資料で異なる（4日：Smithsonian、2日：Hagley）。のちに戦争でナイロンはパラシュートなどに回された（両資料）。"
+     "note": "万国博覧会でのお披露目は1939年（Smithsonian）。売り切れまでの日数は資料で異なる（4日：Smithsonian、2日：Hagley）。のちに戦争でナイロンはパラシュートなどに回された（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Nylon stockings 1940s",
+       "Nylon stockings 1939 New York World's Fair"
+      ],
+      "hints": [
+       "nylon",
+       "stockings",
+       "1940",
+       "hosiery"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21014,7 +22112,24 @@
       "e4-wm-note",
       "e4-wm-tripartite"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Arc de Triomphe Paris June 1940",
+       "Armistice of 22 June 1940 Compiègne"
+      ],
+      "hints": [
+       "1940",
+       "paris",
+       "armistice",
+       "compiègne"
+      ],
+      "avoid": [
+       "swastika",
+       "dead"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21203,7 +22318,27 @@
       "c20-e4-culture-lascaux",
       "c20-e4-whe-lascaux"
      ],
-     "note": "発見は1940年9月12日（両資料）。World History Encyclopedia は、絵が前1万7000〜前1万5000年ごろのもので、600点近い絵があるとする。"
+     "note": "発見は1940年9月12日（両資料）。World History Encyclopedia は、絵が前1万7000〜前1万5000年ごろのもので、600点近い絵があるとする。",
+     "photoQuery": {
+      "q": [
+       "Lascaux painting",
+       "Lascaux cave horse"
+      ],
+      "hints": [
+       "lascaux",
+       "cave",
+       "painting",
+       "horse",
+       "aurochs"
+      ],
+      "avoid": [
+       "replica",
+       "lascaux ii",
+       "lascaux iv",
+       "facsimile"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21644,7 +22779,23 @@
       "c20-e4-ibiblio-treaty"
      ],
      "note": "Wikipedia日本語版（仏印進駐）は、8月1日の石油禁輸の前、7月26日に日本の資産が凍結されたとする（1資料のため台本では言っていない）。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Oil tanker 1940s",
+       "Franklin D. Roosevelt 1941"
+      ],
+      "hints": [
+       "oil",
+       "embargo",
+       "1941",
+       "tanker"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21855,7 +23006,22 @@
       "c20-e4-ht-kane",
       "c20-e4-smithsonian-kane"
      ],
-     "note": "公開は1941年5月1日、ニューヨーク（両資料）。25歳はSmithsonian、History Todayは20代とする。ウェルズは脚本・監督・主演を務めた（Smithsonian）。"
+     "note": "公開は1941年5月1日、ニューヨーク（両資料）。25歳はSmithsonian、History Todayは20代とする。ウェルズは脚本・監督・主演を務めた（Smithsonian）。",
+     "photoQuery": {
+      "q": [
+       "Citizen Kane 1941 trailer screenshot",
+       "Orson Welles Citizen Kane"
+      ],
+      "hints": [
+       "citizen kane",
+       "welles",
+       "1941"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22336,7 +23502,26 @@
       "c20-e4-wp-en-evac"
      ],
      "note": "移された大きな工場は、1941〜42年に1523（ミシガン州立大学の Seventeen Moments）、1941年末までに1500以上（Wikipedia英語版）。移動した人の数は資料で幅がある（約1600万人〜2500万人）。タシケントの駅が避難の人々で混み合ったことはWikipedia英語版。",
-     "image": "g-central-asia-c20"
+     "image": "g-central-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Soviet factory evacuation 1941",
+       "Tashkent 1940s factory"
+      ],
+      "hints": [
+       "evacuation",
+       "1941",
+       "soviet",
+       "factory",
+       "tashkent",
+       "ural"
+      ],
+      "avoid": [
+       "dead",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22525,7 +23710,23 @@
       "c20-e4-wp-en-leningrad7",
       "c20-e4-yc-leningrad7"
      ],
-     "note": "初演はボリショイ劇場の管弦楽団、サモスードの指揮（両資料）。アメリカ初演は1942年7月19日、トスカニーニの指揮（両資料）。"
+     "note": "初演はボリショイ劇場の管弦楽団、サモスードの指揮（両資料）。アメリカ初演は1942年7月19日、トスカニーニの指揮（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Dmitri Shostakovich 1942",
+       "Leningrad Symphony 1942 Kuibyshev premiere"
+      ],
+      "hints": [
+       "shostakovich",
+       "leningrad",
+       "1942",
+       "symphony"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22971,7 +24172,23 @@
       "c20-r-whe-kursk"
      ],
      "note": "犠牲者の数は台本では扱わない。 【確かめ直し】ドイツは1943年7月にクルスクで東部戦線最後の大きな攻勢をかけ、その失敗のあとソ連軍が主導権を握った（World History Encyclopedia）。「大きな攻勢に出られなくなる」はその後の事実と合わないため、見通しを改めた。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Battle of Stalingrad central square 1943",
+       "Stalingrad 1943 Barmaley fountain"
+      ],
+      "hints": [
+       "stalingrad",
+       "1943",
+       "1942"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23147,7 +24364,25 @@
       "c20-e4-acs-penicillin",
       "c20-e4-usda-penicillin"
      ],
-     "note": "トウモロコシの浸し液を加えると生産量が大きく増えた（両資料）。ノルマンディー上陸の負傷者の手当てに間に合った（両資料）。"
+     "note": "トウモロコシの浸し液を加えると生産量が大きく増えた（両資料）。ノルマンディー上陸の負傷者の手当てに間に合った（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Northern Regional Research Laboratory Peoria penicillin",
+       "Penicillin production 1943 USDA"
+      ],
+      "hints": [
+       "penicillin",
+       "peoria",
+       "1943",
+       "production",
+       "usda"
+      ],
+      "avoid": [
+       "modern",
+       "pill"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23571,7 +24806,24 @@
       "e4-wm-note",
       "e4-wp-ja-potsdam"
      ],
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Cairo Conference 1943 Chiang Roosevelt Churchill",
+       "Cairo Conference 1943"
+      ],
+      "hints": [
+       "cairo conference",
+       "1943",
+       "chiang",
+       "roosevelt",
+       "churchill"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23774,7 +25026,25 @@
       "c20-e4-morgan-prince",
       "c20-e4-npr-prince"
      ],
-     "note": "出版は1943年4月、ニューヨークのレイナル＆ヒッチコック社から英語版とフランス語版（モルガン図書館・博物館）。番組表のもう一つのCM（ハーヴァード・マークⅠ）は、資料の確認の手間を考えて入れていない。"
+     "note": "出版は1943年4月、ニューヨークのレイナル＆ヒッチコック社から英語版とフランス語版（モルガン図書館・博物館）。番組表のもう一つのCM（ハーヴァード・マークⅠ）は、資料の確認の手間を考えて入れていない。",
+     "photoQuery": {
+      "q": [
+       "Antoine de Saint-Exupéry portrait",
+       "The Little Prince 1943 first edition"
+      ],
+      "hints": [
+       "saint-exupéry",
+       "little prince",
+       "petit prince",
+       "1943"
+      ],
+      "avoid": [
+       "film",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24174,7 +25444,25 @@
       "c20-e4-osti-fission"
      ],
      "note": "フリッシュは生物学の binary fission から fission と名付けた（両資料）。日本語では核分裂と呼ぶ。",
-     "image": "s-322"
+     "image": "s-322",
+     "photoQuery": {
+      "q": [
+       "Otto Hahn Lise Meitner",
+       "Hahn Strassmann nuclear fission apparatus Deutsches Museum"
+      ],
+      "hints": [
+       "hahn",
+       "fission",
+       "strassmann",
+       "meitner",
+       "kernspaltung"
+      ],
+      "avoid": [
+       "modern",
+       "mushroom"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -24230,7 +25518,24 @@
       "c20-e4-osti-cp1",
       "c20-e4-uchicago-cp1"
      ],
-     "image": "s-322"
+     "image": "s-322",
+     "photoQuery": {
+      "q": [
+       "Einstein–Szilárd letter",
+       "Chicago Pile-1"
+      ],
+      "hints": [
+       "einstein",
+       "szilard",
+       "letter",
+       "1939",
+       "chicago pile"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -24294,7 +25599,26 @@
       "c20-e4-uchicago-cp1"
      ],
      "note": "実験はアラモゴード爆撃試験場、1945年7月16日午前5時30分（両資料）。犠牲者の数は台本では扱わない。",
-     "image": "s-322"
+     "image": "s-322",
+     "photoQuery": {
+      "q": [
+       "Trinity site obelisk",
+       "Trinity test site marker"
+      ],
+      "hints": [
+       "trinity",
+       "site",
+       "obelisk",
+       "marker"
+      ],
+      "avoid": [
+       "mushroom",
+       "explosion",
+       "victim",
+       "hiroshima"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -24657,7 +25981,23 @@
       "e4-wp-ja-yalta"
      ],
      "note": "対日参戦の時期を、Wikipedia日本語版は「ドイツ降伏の2〜3か月後」、世界史の窓は「3か月後までに」と書いている。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Yalta Conference 1945",
+       "Livadia Palace Yalta 1945"
+      ],
+      "hints": [
+       "yalta",
+       "1945",
+       "livadia",
+       "conference"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24842,7 +26182,24 @@
       "c20-e4-ushmm-annefrank",
       "c20-e4-afh-annefrank"
      ],
-     "note": "日記を受け取ったのは1942年6月12日、13歳の誕生日（ホロコースト記念博物館）。一家は1944年8月4日に逮捕された。台本ではその後を扱わず、CMは落ち着いた言い方にした。"
+     "note": "日記を受け取ったのは1942年6月12日、13歳の誕生日（ホロコースト記念博物館）。一家は1944年8月4日に逮捕された。台本ではその後を扱わず、CMは落ち着いた言い方にした。",
+     "photoQuery": {
+      "q": [
+       "Anne Frank House Prinsengracht",
+       "Anne Frank 1940"
+      ],
+      "hints": [
+       "anne frank",
+       "prinsengracht",
+       "achterhuis",
+       "diary"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25298,7 +26655,24 @@
       "e5-wp-ja-un",
       "e5-wm-note"
      ],
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "United Nations Charter signing San Francisco 1945",
+       "War Memorial Opera House 1945 United Nations Conference"
+      ],
+      "hints": [
+       "united nations",
+       "1945",
+       "charter",
+       "san francisco"
+      ],
+      "avoid": [
+       "new york",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25499,7 +26873,24 @@
       "c20-e5-chm-eniac",
       "c20-r-wp-eniac"
      ],
-     "note": "2月14日に発表（両資料）。大砲の射撃の表を計算するために造られた（ペンシルヴェニア大学）。"
+     "note": "2月14日に発表（両資料）。大砲の射撃の表を計算するために造られた（ペンシルヴェニア大学）。",
+     "photoQuery": {
+      "q": [
+       "ENIAC US Army photo",
+       "ENIAC Penn"
+      ],
+      "hints": [
+       "eniac",
+       "1946",
+       "electronic",
+       "computer"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25954,7 +27345,23 @@
       "e5-wp-ja-marshall",
       "e5-wm-note"
      ],
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "George C. Marshall Harvard 1947",
+       "George Marshall portrait"
+      ],
+      "hints": [
+       "marshall",
+       "1947",
+       "harvard",
+       "european recovery"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -26150,7 +27557,24 @@
       "c20-e5-vam-dior",
       "c20-e5-hc-dior"
      ],
-     "note": "1947年2月12日、クリスチャン・ディオールの最初のコレクション（両資料）。台本では実在の会社名・商標になっている名前を言わない方針で「フランスのデザイナー」とした。ロンドンでの反発はV&A、配給の続くヨーロッパで無駄づかいと見られたことはHISTORY.com。"
+     "note": "1947年2月12日、クリスチャン・ディオールの最初のコレクション（両資料）。台本では実在の会社名・商標になっている名前を言わない方針で「フランスのデザイナー」とした。ロンドンでの反発はV&A、配給の続くヨーロッパで無駄づかいと見られたことはHISTORY.com。",
+     "photoQuery": {
+      "q": [
+       "New Look 1947 fashion",
+       "1947 Dior Bar suit"
+      ],
+      "hints": [
+       "new look",
+       "1947",
+       "fashion",
+       "bar suit"
+      ],
+      "avoid": [
+       "logo",
+       "perfume"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26597,7 +28021,25 @@
       "e5-wm-note"
      ],
      "note": "1948年1月30日、デリーのビルラー邸で、祈りの集まりに向かう途中に撃たれた（Wikipedia英語版・History Today）。撃ったのはヒンドゥー至上主義の男ナトゥラム・ゴードセー（両資料、世界史の窓は「急進的なヒンドゥー教徒」）。ネルー首相がラジオで国民に語りかけた（両資料）。台本では撃たれた様子は詳しく言わない。",
-     "image": "g-south-asia-c20"
+     "image": "g-south-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Gandhi Smriti Birla House",
+       "Mahatma Gandhi 1940s"
+      ],
+      "hints": [
+       "gandhi",
+       "birla house",
+       "smriti",
+       "1948"
+      ],
+      "avoid": [
+       "dead",
+       "funeral",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -26774,7 +28216,24 @@
       "c20-e5-lm-london",
       "c20-r-wp-london1948"
      ],
-     "note": "1936年のベルリン大会以来（両資料）。59か国、4000人あまり（両資料）。会場はすでにある施設を使い、選手村もなかった（両資料）。ドイツと日本は招かれなかった（両資料）。会期は7月29日〜8月14日（ロンドン博物館）。"
+     "note": "1936年のベルリン大会以来（両資料）。59か国、4000人あまり（両資料）。会場はすでにある施設を使い、選手村もなかった（両資料）。ドイツと日本は招かれなかった（両資料）。会期は7月29日〜8月14日（ロンドン博物館）。",
+     "photoQuery": {
+      "q": [
+       "1948 Summer Olympics Wembley",
+       "1948 London Olympics opening ceremony"
+      ],
+      "hints": [
+       "1948",
+       "olympic",
+       "wembley",
+       "london"
+      ],
+      "avoid": [
+       "2012",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27192,7 +28651,25 @@
       "e5-wp-ja-1stwar",
       "e5-wm-note"
      ],
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Israeli Declaration of Independence 1948 Ben-Gurion",
+       "Independence Hall Tel Aviv"
+      ],
+      "hints": [
+       "declaration",
+       "israel",
+       "1948",
+       "ben-gurion",
+       "independence hall"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27400,7 +28877,24 @@
       "c20-e5-loc-lp",
       "c20-e5-hoi-lp"
      ],
-     "note": "1948年6月にニューヨークで発表（アメリカ議会図書館）。33と3分の1回転、細い溝（両資料）。片面の長さは約23分（アメリカ議会図書館）と17分（HistoryofInformation）で分かれるため言っていない。発売した会社の名前は言っていない。"
+     "note": "1948年6月にニューヨークで発表（アメリカ議会図書館）。33と3分の1回転、細い溝（両資料）。片面の長さは約23分（アメリカ議会図書館）と17分（HistoryofInformation）で分かれるため言っていない。発売した会社の名前は言っていない。",
+     "photoQuery": {
+      "q": [
+       "LP record 1948 Columbia microgroove",
+       "33⅓ rpm long playing record"
+      ],
+      "hints": [
+       "lp",
+       "long playing",
+       "microgroove",
+       "33"
+      ],
+      "avoid": [
+       "cd",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27860,7 +29354,23 @@
       "e5-wm-note"
      ],
      "note": "西ドイツの成立を、基本法ができた1949年5月とする資料（Wikipedia日本語版など）と、政府が発足した9月とする資料（世界史の窓「ドイツの東西分断」）があるため、台本では月を言っていない。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Konrad Adenauer 1949",
+       "Basic Law for the Federal Republic of Germany 1949 signing"
+      ],
+      "hints": [
+       "adenauer",
+       "1949",
+       "grundgesetz",
+       "bonn"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -28070,7 +29580,23 @@
       "c20-e5-hc-1984",
       "c20-e5-ebsco-1984"
      ],
-     "note": "1949年6月に出版（HISTORY.comは6月8日）。オーウェルは1950年1月に亡くなった（EBSCO、HISTORY.comは1950年）。"
+     "note": "1949年6月に出版（HISTORY.comは6月8日）。オーウェルは1950年1月に亡くなった（EBSCO、HISTORY.comは1950年）。",
+     "photoQuery": {
+      "q": [
+       "Nineteen Eighty-Four 1949 first edition",
+       "George Orwell portrait"
+      ],
+      "hints": [
+       "nineteen eighty-four",
+       "1984",
+       "orwell"
+      ],
+      "avoid": [
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28482,7 +30008,23 @@
       "e5-wp-ja-marshall",
       "e5-wm-note"
      ],
-     "image": "s-329"
+     "image": "s-329",
+     "photoQuery": {
+      "q": [
+       "Harry S. Truman 1947 address Congress",
+       "Truman Doctrine 1947"
+      ],
+      "hints": [
+       "truman",
+       "1947",
+       "doctrine",
+       "congress"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -28541,7 +30083,24 @@
       "e5-wp-ja-nato",
       "e5-wm-note"
      ],
-     "image": "s-329"
+     "image": "s-329",
+     "photoQuery": {
+      "q": [
+       "Berlin Airlift C-54 Tempelhof",
+       "Berlin Blockade 1948 airlift"
+      ],
+      "hints": [
+       "berlin airlift",
+       "luftbrücke",
+       "1948",
+       "tempelhof",
+       "c-54"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -28606,7 +30165,24 @@
       "e5-wp-ja-korea",
       "e5-wm-note"
      ],
-     "image": "s-329"
+     "image": "s-329",
+     "photoQuery": {
+      "q": [
+       "Proclamation of the People's Republic of China 1949",
+       "Chinese Civil War 1949"
+      ],
+      "hints": [
+       "1949",
+       "people's republic",
+       "proclamation",
+       "civil war"
+      ],
+      "avoid": [
+       "dead",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -28989,7 +30565,25 @@
       "e5-wm-prc"
      ],
      "note": "中国の参戦は1950年10月、休戦協定は1953年7月に板門店で結ばれた（番組表の確認済みの出来事）。犠牲の数は台本では扱わない。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "38th parallel Korea 1950",
+       "Korean War 1950 Seoul"
+      ],
+      "hints": [
+       "38th parallel",
+       "korea",
+       "1950",
+       "korean war"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29183,7 +30777,24 @@
       "c20-e5-ebsco-rashomon",
       "c20-e5-bfi-rashomon"
      ],
-     "note": "1951年のヴェネツィア国際映画祭で最高賞の金獅子賞（BFI、EBSCOは最高の栄誉とする）。原作が芥川龍之介の小説であることはEBSCOのみのため言っていない。撮影は京都で行われた（EBSCO）。"
+     "note": "1951年のヴェネツィア国際映画祭で最高賞の金獅子賞（BFI、EBSCOは最高の栄誉とする）。原作が芥川龍之介の小説であることはEBSCOのみのため言っていない。撮影は京都で行われた（EBSCO）。",
+     "photoQuery": {
+      "q": [
+       "Rashomon 1950 film poster",
+       "Rashomon 1950 Kurosawa"
+      ],
+      "hints": [
+       "rashomon",
+       "rashōmon",
+       "1950",
+       "kurosawa"
+      ],
+      "avoid": [
+       "akutagawa",
+       "gate"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29628,7 +31239,25 @@
       "e5-wm-note2"
      ],
      "note": "協定は7月20日付とされるが、実際の署名は7月21日の朝だった（Wikipedia英語版）。そのため台本では「7月」とした。",
-     "image": "g-southeast-asia-c20"
+     "image": "g-southeast-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Geneva Conference 1954",
+       "Dien Bien Phu 1954"
+      ],
+      "hints": [
+       "geneva",
+       "1954",
+       "dien bien phu",
+       "conference"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29832,7 +31461,24 @@
       "c20-e5-nz-everest",
       "c20-e5-hc-everest"
      ],
-     "note": "登山隊を率いたのはジョン・ハント（両資料）。山頂到達は戴冠式（6月2日）の4日前（NZHistory）、知らせは戴冠式の日に世界に伝わった（HISTORY.com）。"
+     "note": "登山隊を率いたのはジョン・ハント（両資料）。山頂到達は戴冠式（6月2日）の4日前（NZHistory）、知らせは戴冠式の日に世界に伝わった（HISTORY.com）。",
+     "photoQuery": {
+      "q": [
+       "Edmund Hillary Tenzing Norgay 1953",
+       "Mount Everest North Face"
+      ],
+      "hints": [
+       "hillary",
+       "tenzing",
+       "1953",
+       "everest"
+      ],
+      "avoid": [
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -29888,7 +31534,25 @@
       "c20-e5-cpl-elvis",
       "c20-e5-npr-elvis"
      ],
-     "note": "録音は1954年7月5日（両資料）、発売は7月19日（シカゴ公共図書館）。曲はブルース歌手アーサー・クルーダップの作（両資料）。"
+     "note": "録音は1954年7月5日（両資料）、発売は7月19日（シカゴ公共図書館）。曲はブルース歌手アーサー・クルーダップの作（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Elvis Presley 1954 Sun Records",
+       "Sun Studio Memphis"
+      ],
+      "hints": [
+       "elvis",
+       "presley",
+       "sun",
+       "1954",
+       "memphis"
+      ],
+      "avoid": [
+       "modern",
+       "impersonator"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30354,7 +32018,23 @@
       "c20-e6-wm-note3"
      ],
      "note": "会期は1955年4月18〜24日（Wikipedia英語版）。参加29か国は世界史の窓・Wikipedia英語版。会議が非同盟諸国の運動への一歩となったことはWikipedia英語版。",
-     "image": "g-southeast-asia-c20"
+     "image": "g-southeast-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Bandung Conference 1955",
+       "Gedung Merdeka Bandung"
+      ],
+      "hints": [
+       "bandung",
+       "1955",
+       "asian-african",
+       "merdeka"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30559,7 +32239,24 @@
       "c20-e6-wp-heartbreak",
       "c20-e6-ebsco-elvis"
      ],
-     "note": "発売は1956年1月27日、全米チャートで7週1位（Wikipedia英語版）。EBSCOはすぐにチャートの首位に立ったとする。全国放送のテレビへの出演は1956年1月から（両資料）。"
+     "note": "発売は1956年1月27日、全米チャートで7週1位（Wikipedia英語版）。EBSCOはすぐにチャートの首位に立ったとする。全国放送のテレビへの出演は1956年1月から（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Elvis Presley 1956",
+       "Heartbreak Hotel 1956 single"
+      ],
+      "hints": [
+       "elvis",
+       "presley",
+       "1956",
+       "heartbreak"
+      ],
+      "avoid": [
+       "impersonator",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -31021,7 +32718,24 @@
       "e6-c",
       "e6-d"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Hungarian Revolution of 1956 Budapest",
+       "Budapest 1956 Stalin statue toppled"
+      ],
+      "hints": [
+       "1956",
+       "hungarian revolution",
+       "budapest",
+       "forradalom"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31216,7 +32930,24 @@
       "c20-r-wp-tr55",
       "c20-r-sony-radio"
      ],
-     "note": "1955年9月の発売は両資料。トランジスタが真空管より小さく電力も少ないことは大阪市立科学館、持ち運べるラジオになったことは電気学会。会社名・製品名は言っていない。 【確かめ直し】発売の月は資料で分かれる（電気学会・大阪市立科学館は9月、Wikipedia英語版は8月）ため、台本とクイズの解説では年だけを言う形に改めた。1955年に日本初のトランジスタラジオが出たことはソニーのページでも一致。"
+     "note": "1955年9月の発売は両資料。トランジスタが真空管より小さく電力も少ないことは大阪市立科学館、持ち運べるラジオになったことは電気学会。会社名・製品名は言っていない。 【確かめ直し】発売の月は資料で分かれる（電気学会・大阪市立科学館は9月、Wikipedia英語版は8月）ため、台本とクイズの解説では年だけを言う形に改めた。1955年に日本初のトランジスタラジオが出たことはソニーのページでも一致。",
+     "photoQuery": {
+      "q": [
+       "Sony TR-55 transistor radio",
+       "TR-55 1955 transistor radio"
+      ],
+      "hints": [
+       "tr-55",
+       "transistor",
+       "radio",
+       "1955"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -31706,7 +33437,24 @@
       "c20-e6-wm-note3"
      ],
      "note": "停戦の受け入れは11月6日（米国務省）、発効は11月7日午前2時（Wikipedia英語版）。国連の平和維持の部隊（最初の国連緊急軍）は米国務省・Wikipedia英語版。英仏軍の撤退はWikipedia英語版が1956年12月22日まで、世界史の窓は1957年とする。エジプトが運河を保ったことはWikipedia英語版、ナセルの勝利とされたことは世界史の窓。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Suez Crisis Port Said 1956",
+       "Port Said 1956"
+      ],
+      "hints": [
+       "suez crisis",
+       "port said",
+       "1956"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31893,7 +33641,25 @@
       "c20-e6-gov-ramen",
       "c20-e6-osaka-ramen"
      ],
-     "note": "1958年の発売は両資料（政府広報オンラインは8月）。大阪府池田市で生まれたこと、世界初であることは大阪観光局。油で揚げて乾かす製法は両資料、常温で6か月保存でき湯を注いで2分で食べられることは政府広報オンライン。商品名・会社名は言っていない。"
+     "note": "1958年の発売は両資料（政府広報オンラインは8月）。大阪府池田市で生まれたこと、世界初であることは大阪観光局。油で揚げて乾かす製法は両資料、常温で6か月保存でき湯を注いで2分で食べられることは政府広報オンライン。商品名・会社名は言っていない。",
+     "photoQuery": {
+      "q": [
+       "Instant Ramen Museum Ikeda",
+       "Chicken Ramen 1958"
+      ],
+      "hints": [
+       "ramen",
+       "instant",
+       "ikeda",
+       "1958",
+       "chicken ramen"
+      ],
+      "avoid": [
+       "modern cup",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32334,7 +34100,25 @@
       "c20-e6-wm-note3",
       "c20-r-wpja-africa"
      ],
-     "image": "g-africa-c20"
+     "image": "g-africa-c20",
+     "photoQuery": {
+      "q": [
+       "Nigerian independence 1960 Lagos",
+       "Year of Africa 1960 independence ceremony"
+      ],
+      "hints": [
+       "1960",
+       "independence",
+       "nigeria",
+       "lagos",
+       "africa"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -32530,7 +34314,24 @@
       "c20-e6-unesco-brasilia",
       "c20-e6-ebsco-brasilia"
      ],
-     "note": "開所は1960年4月21日（EBSCO）、1960年（UNESCO）。1956〜60年に国の中央に一から造られた（UNESCO）。1987年に世界遺産。"
+     "note": "開所は1960年4月21日（EBSCO）、1960年（UNESCO）。1956〜60年に国の中央に一から造られた（UNESCO）。1987年に世界遺産。",
+     "photoQuery": {
+      "q": [
+       "Brasília 1960 inauguration",
+       "National Congress of Brazil Brasília"
+      ],
+      "hints": [
+       "brasília",
+       "brasilia",
+       "1960",
+       "congress",
+       "niemeyer"
+      ],
+      "avoid": [
+       "night"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32945,7 +34746,22 @@
       }
      ],
      "note": "NASAは、この打ち上げがアメリカの世論に大きな衝撃を与え、宇宙や科学技術の教育への支出が増えたとする（1資料のため台本では言い方を抑えた）。",
-     "image": "s-336"
+     "image": "s-336",
+     "photoQuery": {
+      "q": [
+       "Sputnik 1",
+       "Sputnik-1 replica"
+      ],
+      "hints": [
+       "sputnik",
+       "1957",
+       "satellite"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -33010,7 +34826,23 @@
        "n": 14
       }
      ],
-     "image": "s-336"
+     "image": "s-336",
+     "photoQuery": {
+      "q": [
+       "Yuri Gagarin 1961",
+       "Vostok 1"
+      ],
+      "hints": [
+       "gagarin",
+       "vostok",
+       "1961"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -33057,7 +34889,24 @@
       }
      ],
      "note": "目標の発表は1961年5月25日（NASA）。EBSCOは、ガガーリンの飛行のすぐ後にケネディが月着陸の目標を発表したとする。",
-     "image": "s-336"
+     "image": "s-336",
+     "photoQuery": {
+      "q": [
+       "John F. Kennedy speech Congress May 25 1961",
+       "Apollo 11 Aldrin NASA"
+      ],
+      "hints": [
+       "kennedy",
+       "1961",
+       "apollo 11",
+       "moon",
+       "nasa"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -33422,7 +35271,25 @@
       "e5-wm-note2"
      ],
      "note": "壁は1989年まで続いた（世界史の窓）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Berlin Wall construction 1961",
+       "Berlin Wall 1961 Bernauer Strasse"
+      ],
+      "hints": [
+       "berlin wall",
+       "1961",
+       "mauerbau",
+       "bernauer"
+      ],
+      "avoid": [
+       "1989",
+       "graffiti",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -33615,7 +35482,24 @@
       "c20-e6-oup-beatles",
       "c20-e6-wp-lovemedo"
      ],
-     "note": "発売日と最初のシングルであることは両資料。リヴァプールで人気だったことはオックスフォード大学出版局のブログ。最初の発売で全英17位（Wikipedia英語版）。"
+     "note": "発売日と最初のシングルであることは両資料。リヴァプールで人気だったことはオックスフォード大学出版局のブログ。最初の発売で全英17位（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "The Beatles 1964 JFK airport",
+       "The Beatles 1963"
+      ],
+      "hints": [
+       "beatles",
+       "1963",
+       "1964"
+      ],
+      "avoid": [
+       "statue",
+       "tribute",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -34065,7 +35949,24 @@
       "e6-r"
      ],
      "note": "ソ連がミサイルの撤去を発表したのは1962年10月28日（世界史の窓・アメリカ国立公文書館）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Partial Nuclear Test Ban Treaty signing 1963 Moscow",
+       "Kennedy signs Nuclear Test Ban Treaty 1963"
+      ],
+      "hints": [
+       "test ban",
+       "1963",
+       "treaty",
+       "nuclear"
+      ],
+      "avoid": [
+       "mushroom",
+       "explosion"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -34263,7 +36164,23 @@
       "c20-e6-wp-soup",
       "c20-e6-moma-soup"
      ],
-     "note": "1962年7月、ロサンゼルスのフェラス画廊で展示（両資料、Wikipedia英語版は7月9日）。32枚はそれぞれ違う種類のスープ（Wikipedia英語版）。いまはニューヨーク近代美術館が所蔵。商品名は言っていない。"
+     "note": "1962年7月、ロサンゼルスのフェラス画廊で展示（両資料、Wikipedia英語版は7月9日）。32枚はそれぞれ違う種類のスープ（Wikipedia英語版）。いまはニューヨーク近代美術館が所蔵。商品名は言っていない。",
+     "photoQuery": {
+      "q": [
+       "Andy Warhol portrait",
+       "Ferus Gallery Los Angeles"
+      ],
+      "hints": [
+       "warhol",
+       "ferus",
+       "pop art"
+      ],
+      "avoid": [
+       "logo",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -34770,7 +36687,24 @@
       "e5-wm-note2"
      ],
      "note": "ECの発足は1967年7月（世界史の窓）。1973年にイギリスなどが加わり拡大ECとなる（世界史の窓の2ページ）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Berlaymont building Brussels",
+       "European Communities 1967 merger treaty"
+      ],
+      "hints": [
+       "berlaymont",
+       "european communities",
+       "1967",
+       "brussels"
+      ],
+      "avoid": [
+       "map",
+       "flag"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -34967,7 +36901,24 @@
       "c20-e6-vam-mini",
       "c20-e6-lm-mini"
      ],
-     "note": "ミニスカートという言葉は1965年に新聞に現れ、本格的な丈の短いものは1966年から（ヴィクトリア&アルバート博物館）。ひとりのデザイナーの発明とするのは俗説とされる（両資料）。"
+     "note": "ミニスカートという言葉は1965年に新聞に現れ、本格的な丈の短いものは1966年から（ヴィクトリア&アルバート博物館）。ひとりのデザイナーの発明とするのは俗説とされる（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Miniskirt 1960s London",
+       "Mary Quant 1966"
+      ],
+      "hints": [
+       "miniskirt",
+       "1966",
+       "1960s",
+       "quant",
+       "london"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -35423,7 +37374,25 @@
       "e6-x",
       "c20-e6-wm-note4"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Prague Spring 1968 Wenceslas Square",
+       "Alexander Dubček 1968"
+      ],
+      "hints": [
+       "prague",
+       "1968",
+       "dubček",
+       "dubcek",
+       "spring"
+      ],
+      "avoid": [
+       "dead",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -35630,7 +37599,23 @@
       "c20-e6-chm-arpanet",
       "c20-e6-ucla-arpanet"
      ],
-     "note": "カリフォルニア大学ロサンゼルス校からスタンフォード研究所への通信（両資料）。国防総省の高等研究計画局（ARPA）の資金による網（コンピュータ歴史博物館）。番組表のもう1つの題材（コンコルドの初飛行）は、長さと確かめの手間から使わなかった。"
+     "note": "カリフォルニア大学ロサンゼルス校からスタンフォード研究所への通信（両資料）。国防総省の高等研究計画局（ARPA）の資金による網（コンピュータ歴史博物館）。番組表のもう1つの題材（コンコルドの初飛行）は、長さと確かめの手間から使わなかった。",
+     "photoQuery": {
+      "q": [
+       "ARPANET first IMP UCLA",
+       "Interface Message Processor"
+      ],
+      "hints": [
+       "arpanet",
+       "imp",
+       "interface message processor",
+       "ucla"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -36066,7 +38051,22 @@
       "c20-e7-nak-nixonshock"
      ],
      "note": "発表は1971年8月15日（世界史の窓・国務省・国立公文書館）。ドルが金と結びつき基軸通貨だったことは世界史の窓と国務省（国務省は金1オンス35ドルとするが、1資料のため言っていない）。背景のベトナム戦争の戦費・貿易赤字・金の流出は世界史の窓、ドルの売りと金の流出は国務省。308円は1971年12月のスミソニアン協定（世界史の窓・国立公文書館）。",
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "Richard Nixon 1971",
+       "Nixon shock 1971 address"
+      ],
+      "hints": [
+       "nixon",
+       "1971",
+       "gold"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -36263,7 +38263,25 @@
       "c20-e7-wp-expo70",
       "c20-r-bie-osaka"
      ],
-     "note": "会場は大阪府吹田市（両資料）。会期は1970年3月15日〜9月13日（Wikipedia英語版）。入場者は約6421万人（両資料）。アジアで初めての万博はWikipedia英語版、テーマは両資料。"
+     "note": "会場は大阪府吹田市（両資料）。会期は1970年3月15日〜9月13日（Wikipedia英語版）。入場者は約6421万人（両資料）。アジアで初めての万博はWikipedia英語版、テーマは両資料。",
+     "photoQuery": {
+      "q": [
+       "Expo '70 Osaka 1970",
+       "Japan World Exposition 1970 Suita"
+      ],
+      "hints": [
+       "expo '70",
+       "expo 70",
+       "osaka",
+       "1970",
+       "suita"
+      ],
+      "avoid": [
+       "2025",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -36736,7 +38754,24 @@
       "c20-e7-eu-1970s"
      ],
      "note": "加盟は1973年1月1日、6か国から9か国に（EU公式）。世界史の窓も1973年に3か国が加盟し9か国体制になったとする。イギリスの加盟にはド=ゴール大統領が反対していた（世界史の窓のみのため台本では言っていない）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Accession of the United Kingdom to the European Communities 1973",
+       "Edward Heath signs Treaty of Accession 1972"
+      ],
+      "hints": [
+       "accession",
+       "1973",
+       "european communities",
+       "heath"
+      ],
+      "avoid": [
+       "map",
+       "flag"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -36923,7 +38958,24 @@
       "c20-e7-chm-4004",
       "c20-e7-ieee-4004"
      ],
-     "note": "1971年、日本の計算機の会社（ビジコン）の注文から、アメリカの半導体の会社が開発した4004（両資料）。ビジコンの嶋正利が設計に加わった（両資料）。会社名・製品名は台本では言っていない。"
+     "note": "1971年、日本の計算機の会社（ビジコン）の注文から、アメリカの半導体の会社が開発した4004（両資料）。ビジコンの嶋正利が設計に加わった（両資料）。会社名・製品名は台本では言っていない。",
+     "photoQuery": {
+      "q": [
+       "Intel 4004 microprocessor",
+       "4004 microprocessor die"
+      ],
+      "hints": [
+       "4004",
+       "microprocessor",
+       "1971",
+       "chip"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -37335,7 +39387,23 @@
       "c20-e7-wm-dollar",
       "c20-e7-nak-nixonshock"
      ],
-     "image": "s-343"
+     "image": "s-343",
+     "photoQuery": {
+      "q": [
+       "Richard Nixon 1971 address",
+       "Nixon 1971 Oval Office"
+      ],
+      "hints": [
+       "nixon",
+       "1971",
+       "gold",
+       "dollar"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -37389,7 +39457,24 @@
       "e7-b",
       "e7-c"
      ],
-     "image": "s-343"
+     "image": "s-343",
+     "photoQuery": {
+      "q": [
+       "1973 oil crisis gas line",
+       "Gas station line 1973 DOCUMERICA"
+      ],
+      "hints": [
+       "oil crisis",
+       "1973",
+       "gas line",
+       "documerica",
+       "gasoline"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -37432,7 +39517,23 @@
       "e7-f"
      ],
      "note": "経済成長率の数字は、暦年で見るか年度で見るかで扱いが異なる。",
-     "image": "s-343"
+     "image": "s-343",
+     "photoQuery": {
+      "q": [
+       "1973 oil crisis Japan",
+       "Oil shock Japan 1973 toilet paper"
+      ],
+      "hints": [
+       "oil shock",
+       "1973",
+       "japan",
+       "toilet paper"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -37485,7 +39586,23 @@
       "c20-r-breg-g7"
      ],
      "note": "世界史の窓は参加国をG5（5か国）と書くが、外務省の外交青書はイタリアを含む6か国としている。台本は外交青書に合わせ、国の数は言っていない。 ドイツ連邦政府も6か国の首脳としている（確かめ直し）。",
-     "image": "s-343"
+     "image": "s-343",
+     "photoQuery": {
+      "q": [
+       "Rambouillet summit 1975",
+       "Château de Rambouillet"
+      ],
+      "hints": [
+       "rambouillet",
+       "1975",
+       "summit",
+       "g6"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -37889,7 +40006,24 @@
       "c20-e7-state-vietnam"
      ],
      "note": "番組表の場所はハノイだが、調印はパリ（パリ和平協定）のため、place と地図はパリにした。調印は1973年1月27日（両資料）。世界史の窓は、北ベトナム・南ベトナム臨時革命政府・南ベトナム・アメリカの4者、停戦・米軍撤退・捕虜の相互解放で合意、米軍の撤退は3月29日までに完了とする。国務省は交渉役をキッシンジャーとレ=ドク=トとする。",
-     "image": "g-southeast-asia-c20"
+     "image": "g-southeast-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Paris Peace Accords 1973 signing",
+       "Paris Peace Accords Kissinger Le Duc Tho"
+      ],
+      "hints": [
+       "paris peace accords",
+       "1973",
+       "vietnam",
+       "le duc tho"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -38074,7 +40208,24 @@
       "c20-e7-shof-marley",
       "c20-e7-wp-marley"
      ],
-     "note": "レゲエがキングストン西部の人々から生まれたこと、不正や愛を歌うことはユネスコ（2018年に無形文化遺産に登録）。ボブ=マーリーが世界にレゲエを広めたことはソングライターの殿堂とWikipedia英語版。アルバム『キャッチ・ア・ファイアー』の世界発売は1973年4月（Wikipedia英語版）。"
+     "note": "レゲエがキングストン西部の人々から生まれたこと、不正や愛を歌うことはユネスコ（2018年に無形文化遺産に登録）。ボブ=マーリーが世界にレゲエを広めたことはソングライターの殿堂とWikipedia英語版。アルバム『キャッチ・ア・ファイアー』の世界発売は1973年4月（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "Bob Marley 1970s concert",
+       "Kingston Jamaica 1970s"
+      ],
+      "hints": [
+       "bob marley",
+       "reggae",
+       "kingston",
+       "jamaica"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -38531,7 +40682,23 @@
       "e7-c"
      ],
      "note": "EUの歴史のページも、中東の産油国が値段を大きく引き上げ、一部のヨーロッパの国への販売を制限したと伝える。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "1973 oil crisis gas line",
+       "OAPEC 1973 oil embargo"
+      ],
+      "hints": [
+       "oil crisis",
+       "embargo",
+       "1973",
+       "oapec"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -38723,7 +40890,25 @@
       "c20-e7-ethw-vhs",
       "c20-r-si-betamax"
      ],
-     "note": "1975年に日本の会社が最初の家庭用ビデオデッキを発売（両資料）。1976年に別の会社が2時間録画できる新しい方式を発表（ETHW、IEEE Spectrumも1976年の新方式に触れる）。会社名・方式の名前は台本では言っていない。 1975年5月に最初の家庭用VCRを発売、1976年に別の会社の2時間録画の方式（Smithsonian Magazine、確かめ直し）。"
+     "note": "1975年に日本の会社が最初の家庭用ビデオデッキを発売（両資料）。1976年に別の会社が2時間録画できる新しい方式を発表（ETHW、IEEE Spectrumも1976年の新方式に触れる）。会社名・方式の名前は台本では言っていない。 1975年5月に最初の家庭用VCRを発売、1976年に別の会社の2時間録画の方式（Smithsonian Magazine、確かめ直し）。",
+     "photoQuery": {
+      "q": [
+       "Betamax SL-6300 1975",
+       "Video cassette recorder 1975"
+      ],
+      "hints": [
+       "betamax",
+       "1975",
+       "video cassette",
+       "recorder",
+       "sl-6300"
+      ],
+      "avoid": [
+       "modern",
+       "dvd"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -39175,7 +41360,24 @@
       "e7-i",
       "e7-j"
      ],
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Iranian Revolution 1979 Tehran",
+       "Shah leaves Iran January 1979"
+      ],
+      "hints": [
+       "iranian revolution",
+       "1979",
+       "tehran",
+       "shah"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -39379,7 +41581,24 @@
       "c20-e7-ice-pompidou",
       "c20-e7-merimee-pompidou"
      ],
-     "note": "開館は1977年（両資料）、落成式は1977年1月31日（フランス文化省）。設計はレンゾ・ピアノとリチャード・ロジャースら（両資料）。骨組みや設備が外に出ていること、色分け（水は緑）は両資料。"
+     "note": "開館は1977年（両資料）、落成式は1977年1月31日（フランス文化省）。設計はレンゾ・ピアノとリチャード・ロジャースら（両資料）。骨組みや設備が外に出ていること、色分け（水は緑）は両資料。",
+     "photoQuery": {
+      "q": [
+       "Centre Georges Pompidou",
+       "Centre Pompidou Paris façade"
+      ],
+      "hints": [
+       "pompidou",
+       "beaubourg",
+       "centre"
+      ],
+      "avoid": [
+       "metz",
+       "malaga",
+       "interior"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -39854,7 +42073,25 @@
       "e7-m"
      ],
      "note": "侵攻の理由として、イラン革命の影響がソ連国内のイスラーム系の人々に及ぶのを恐れたことを挙げる説明もある。",
-     "image": "g-central-asia-c20"
+     "image": "g-central-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Soviet–Afghan War 1979 Kabul",
+       "Soviet troops Afghanistan 1980"
+      ],
+      "hints": [
+       "soviet",
+       "afghanistan",
+       "1979",
+       "kabul"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -40054,7 +42291,24 @@
       "c20-e7-nippon-walkman",
       "c20-e7-ebsco-walkman"
      ],
-     "note": "発売は1979年7月1日（両資料）。小さなステレオのヘッドホンと組み合わせたことはEBSCO、音楽を持ち歩けるようにしたことは両資料。会社名・商品名は言っていない。番組表のもう1つの題材（CDの発売）は、長さと確かめの手間から使わなかった。"
+     "note": "発売は1979年7月1日（両資料）。小さなステレオのヘッドホンと組み合わせたことはEBSCO、音楽を持ち歩けるようにしたことは両資料。会社名・商品名は言っていない。番組表のもう1つの題材（CDの発売）は、長さと確かめの手間から使わなかった。",
+     "photoQuery": {
+      "q": [
+       "Sony Walkman TPS-L2",
+       "TPS-L2 cassette player 1979"
+      ],
+      "hints": [
+       "tps-l2",
+       "walkman",
+       "1979",
+       "cassette"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -40499,7 +42753,26 @@
       "c20-e7-wm-chernobyl"
      ],
      "note": "事故は1986年4月26日、4号炉（両資料）。炉心の溶融は両資料。低出力の試験中に制御を失い爆発と火災が起き、大量の放射線が大気中に出た（IAEA）。世界史の窓は、事故翌日にスウェーデンで異常な放射性物質が検出され、ソ連の公表は28日だったこと、ゴルバチョフ政権が情報公開（グラスノスチ）を強く指示したことを伝える。犠牲者・避難者の数は資料で確かめていないため言っていない。IAEAは、被害の大きかった国としてウクライナ・ベラルーシ・ロシアを挙げ、国際的な調査や支援を続けたとする。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Chernobyl Nuclear Power Plant sarcophagus",
+       "Chernobyl Nuclear Power Plant 2013"
+      ],
+      "hints": [
+       "chernobyl",
+       "chornobyl",
+       "nuclear",
+       "power plant",
+       "reactor"
+      ],
+      "avoid": [
+       "victim",
+       "child",
+       "modern art"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -40694,7 +42967,24 @@
       "c20-e7-si-liveaid",
       "c20-e7-hist-liveaid"
      ],
-     "note": "会場はロンドンのウェンブリー・スタジアムとフィラデルフィアのJFKスタジアム（両資料）。中継は110か国（両資料）。呼びかけたのはボブ・ゲルドフ（両資料）。集まった金額は資料で言い方が違うため言っていない。"
+     "note": "会場はロンドンのウェンブリー・スタジアムとフィラデルフィアのJFKスタジアム（両資料）。中継は110か国（両資料）。呼びかけたのはボブ・ゲルドフ（両資料）。集まった金額は資料で言い方が違うため言っていない。",
+     "photoQuery": {
+      "q": [
+       "Live Aid 1985 Wembley",
+       "Live Aid JFK Stadium 1985"
+      ],
+      "hints": [
+       "live aid",
+       "1985",
+       "wembley",
+       "jfk stadium"
+      ],
+      "avoid": [
+       "2005",
+       "live 8"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -41162,7 +43452,24 @@
       "e8-b",
       "e8-a"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Berlin Wall November 1989",
+       "Fall of the Berlin Wall 1989 Brandenburg Gate"
+      ],
+      "hints": [
+       "berlin wall",
+       "1989",
+       "mauerfall",
+       "brandenburg"
+      ],
+      "avoid": [
+       "1961",
+       "graffiti modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -41378,7 +43685,26 @@
       "c20-e8-cern-web",
       "c20-e8-w3c-proposal"
      ],
-     "note": "提案は1989年3月（両資料）。1990年末にCERNで最初のウェブサーバーとブラウザが動いた（CERN）。"
+     "note": "提案は1989年3月（両資料）。1990年末にCERNで最初のウェブサーバーとブラウザが動いた（CERN）。",
+     "photoQuery": {
+      "q": [
+       "Tim Berners-Lee proposal 1989",
+       "NeXT computer CERN first web server"
+      ],
+      "hints": [
+       "berners-lee",
+       "proposal",
+       "1989",
+       "cern",
+       "next computer",
+       "web server"
+      ],
+      "avoid": [
+       "logo",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -41770,7 +44096,23 @@
        "n": 11
       }
      ],
-     "image": "s-350"
+     "image": "s-350",
+     "photoQuery": {
+      "q": [
+       "Berlin Wall November 1989",
+       "Fall of the Berlin Wall 1989"
+      ],
+      "hints": [
+       "berlin wall",
+       "1989",
+       "mauerfall"
+      ],
+      "avoid": [
+       "1961",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -41816,7 +44158,24 @@
       }
      ],
      "note": "冷戦がいつ終わったと見るかについては、この会談のほかにも見方がある。",
-     "image": "s-350"
+     "image": "s-350",
+     "photoQuery": {
+      "q": [
+       "Malta Summit 1989 Bush Gorbachev",
+       "Maxim Gorkiy ship Malta 1989"
+      ],
+      "hints": [
+       "malta",
+       "1989",
+       "summit",
+       "gorbachev",
+       "bush"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -41863,7 +44222,25 @@
        "n": 16
       }
      ],
-     "image": "s-350"
+     "image": "s-350",
+     "photoQuery": {
+      "q": [
+       "German reunification 3 October 1990 Reichstag",
+       "Tag der Deutschen Einheit 1990"
+      ],
+      "hints": [
+       "reunification",
+       "1990",
+       "einheit",
+       "reichstag",
+       "wiedervereinigung"
+      ],
+      "avoid": [
+       "map",
+       "flag only"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -41913,7 +44290,24 @@
        "n": 20
       }
      ],
-     "image": "s-350"
+     "image": "s-350",
+     "photoQuery": {
+      "q": [
+       "Belovezha Accords 1991 Viskuli",
+       "Mikhail Gorbachev resignation 1991"
+      ],
+      "hints": [
+       "belovezha",
+       "1991",
+       "viskuli",
+       "cis",
+       "gorbachev"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -42269,7 +44663,24 @@
       "e8-d"
      ],
      "note": "冷戦がいつ終わったと見るかについては、この会談のほかにも見方がある。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Malta Summit 1989 Bush Gorbachev",
+       "Malta Summit 1989"
+      ],
+      "hints": [
+       "malta",
+       "1989",
+       "summit",
+       "gorbachev",
+       "bush"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -42469,7 +44880,24 @@
       "c20-e8-breg-freiheit",
       "c20-e8-cfm-bernstein"
      ],
-     "note": "1989年12月25日、ジャンダルメンマルクトのシャウシュピールハウス（現在のコンツェルトハウス）での演奏（ドイツ連邦政府）。ドレスデン、レニングラード、ロンドン、ニューヨーク、パリなどの音楽家が加わった（両資料）。20か国以上に中継された（ドイツ連邦政府）。"
+     "note": "1989年12月25日、ジャンダルメンマルクトのシャウシュピールハウス（現在のコンツェルトハウス）での演奏（ドイツ連邦政府）。ドレスデン、レニングラード、ロンドン、ニューヨーク、パリなどの音楽家が加わった（両資料）。20か国以上に中継された（ドイツ連邦政府）。",
+     "photoQuery": {
+      "q": [
+       "Leonard Bernstein Berlin 1989 Ode to Freedom",
+       "Konzerthaus Berlin Gendarmenmarkt"
+      ],
+      "hints": [
+       "bernstein",
+       "1989",
+       "freiheit",
+       "konzerthaus",
+       "gendarmenmarkt"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -42945,7 +45373,25 @@
       "l-e8-d"
      ],
      "note": "戦闘はほぼ100時間で決着した（世界史の窓）。日本の資金協力は総額110億ドル（世界史の窓）、130億ドル（nippon.com）と資料で異なるため、台本では額を言っていない。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Operation Desert Storm 1991 F-117",
+       "Gulf War 1991 coalition aircraft"
+      ],
+      "hints": [
+       "desert storm",
+       "1991",
+       "gulf war",
+       "f-117"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "highway of death"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -43145,7 +45591,25 @@
       "c20-e8-yle-gsm",
       "c20-e8-ericsson-gsm"
      ],
-     "note": "1991年7月1日の開業は世界初のGSM網（Yle）。記念の通話はフィンランドの元首相ハリ=ホルケリがヘルシンキからかけた（エリクソン）。"
+     "note": "1991年7月1日の開業は世界初のGSM網（Yle）。記念の通話はフィンランドの元首相ハリ=ホルケリがヘルシンキからかけた（エリクソン）。",
+     "photoQuery": {
+      "q": [
+       "GSM mobile phone 1991",
+       "Nokia 1011"
+      ],
+      "hints": [
+       "gsm",
+       "1991",
+       "1992",
+       "mobile phone",
+       "1011"
+      ],
+      "avoid": [
+       "smartphone",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -43597,7 +46061,24 @@
       "e8-h",
       "e8-i"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Kremlin Senate flag 25 December 1991",
+       "Mikhail Gorbachev 1991"
+      ],
+      "hints": [
+       "1991",
+       "gorbachev",
+       "kremlin",
+       "soviet union",
+       "dissolution"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -43788,7 +46269,24 @@
       "c20-e8-ebsco-1992",
       "c20-r-hist-barcelona"
      ],
-     "note": "開会式は7月25日（両資料）。旧ソ連の共和国の多くは統一チームとして参加し、南アフリカも久しぶりに復帰した（両資料）。"
+     "note": "開会式は7月25日（両資料）。旧ソ連の共和国の多くは統一チームとして参加し、南アフリカも久しぶりに復帰した（両資料）。",
+     "photoQuery": {
+      "q": [
+       "1992 Summer Olympics Barcelona Estadi Olímpic",
+       "Barcelona 1992 Olympic Stadium Montjuïc"
+      ],
+      "hints": [
+       "1992",
+       "barcelona",
+       "olympic",
+       "montjuïc"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -44243,7 +46741,24 @@
       "e8-j",
       "e8-k"
      ],
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "Maastricht Treaty signing 1992",
+       "Maastricht Treaty"
+      ],
+      "hints": [
+       "maastricht",
+       "1992",
+       "treaty",
+       "european union"
+      ],
+      "avoid": [
+       "flag",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -44462,7 +46977,24 @@
       "c20-r-wp-eurostar",
       "c20-r-mirror-eurostar"
      ],
-     "note": "全長50.45km、うち海底部分37.9km（英国土木学会）。開通式は5月6日で、エリザベス2世とミッテラン大統領が出席した（HISTORY.com）。 1994年11月14日の最初の旅客列車はロンドン〜パリを2時間58分（Daily Mirror）、1995年の通常の所要は2時間55分（Wikipedia英語版）。2時間15分になったのは2007年のセント・パンクラス駅への移転後のため、「およそ2時間半」を「およそ3時間」に改めた（確かめ直し）。"
+     "note": "全長50.45km、うち海底部分37.9km（英国土木学会）。開通式は5月6日で、エリザベス2世とミッテラン大統領が出席した（HISTORY.com）。 1994年11月14日の最初の旅客列車はロンドン〜パリを2時間58分（Daily Mirror）、1995年の通常の所要は2時間55分（Wikipedia英語版）。2時間15分になったのは2007年のセント・パンクラス駅への移転後のため、「およそ2時間半」を「およそ3時間」に改めた（確かめ直し）。",
+     "photoQuery": {
+      "q": [
+       "Channel Tunnel Folkestone terminal",
+       "Eurotunnel Shuttle Coquelles"
+      ],
+      "hints": [
+       "channel tunnel",
+       "eurotunnel",
+       "folkestone",
+       "coquelles"
+      ],
+      "avoid": [
+       "map",
+       "diagram"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -44926,7 +47458,24 @@
       "c20-e8-state-apartheid"
      ],
      "note": "世界史の窓は投票日を4月26日とし、アフリカ民族会議（ANC）が第一党となったとする。大統領の就任式は5月10日（世界史の窓）。1991年2月にアパルトヘイトの根幹となる3つの法律が廃止された（世界史の窓）。",
-     "image": "g-africa-c20"
+     "image": "g-africa-c20",
+     "photoQuery": {
+      "q": [
+       "Nelson Mandela 1994",
+       "Union Buildings Pretoria"
+      ],
+      "hints": [
+       "mandela",
+       "1994",
+       "union buildings",
+       "pretoria"
+      ],
+      "avoid": [
+       "statue",
+       "mural"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -45118,7 +47667,24 @@
       "c20-e8-ebsco-dvd",
       "c20-e8-wp-dvd"
      ],
-     "note": "規格は1995年9月15日に発表（EBSCO）、12月8日に仕様が確定（Wikipedia）。日本での発売は1996年11月1日（Wikipedia、1資料のため台本では言っていない）。"
+     "note": "規格は1995年9月15日に発表（EBSCO）、12月8日に仕様が確定（Wikipedia）。日本での発売は1996年11月1日（Wikipedia、1資料のため台本では言っていない）。",
+     "photoQuery": {
+      "q": [
+       "DVD disc",
+       "DVD-Video disc"
+      ],
+      "hints": [
+       "dvd",
+       "disc",
+       "optical"
+      ],
+      "avoid": [
+       "logo",
+       "blu-ray",
+       "cd"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -45599,7 +48165,23 @@
       "c20-e8-wm-asia"
      ],
      "note": "世界史の窓は、ヘッジファンドなどの投機筋が一斉にバーツを売ったことを引き金とし、アメリカ連邦準備制度の解説は、国内の急な貸し出しの増加や短期の対外借り入れなどを背景に挙げる。タイ、インドネシア、韓国には合計1180億ドルの融資が行われた（Federal Reserve History）。インドネシアでは1998年5月にスハルト大統領が退陣した（世界史の窓）。",
-     "image": "g-southeast-asia-c20"
+     "image": "g-southeast-asia-c20",
+     "photoQuery": {
+      "q": [
+       "1997 Asian financial crisis Bangkok",
+       "Sathorn Unique Tower Bangkok"
+      ],
+      "hints": [
+       "1997",
+       "asian financial crisis",
+       "bangkok",
+       "baht"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -45790,7 +48372,23 @@
       "c20-e8-snl-bilbao",
       "c20-e8-wp-bilbao"
      ],
-     "note": "開館は1997年10月18日（Wikipedia）。"
+     "note": "開館は1997年10月18日（Wikipedia）。",
+     "photoQuery": {
+      "q": [
+       "Guggenheim Museum Bilbao",
+       "Guggenheim Bilbao Gehry"
+      ],
+      "hints": [
+       "guggenheim",
+       "bilbao",
+       "gehry"
+      ],
+      "avoid": [
+       "new york",
+       "puppy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -45847,7 +48445,23 @@
       "c20-e8-kobenp-akashi",
       "c20-r-wp-akashi"
      ],
-     "note": "開通は4月5日（両資料）。全長は約3.8km（EBSCO）。"
+     "note": "開通は4月5日（両資料）。全長は約3.8km（EBSCO）。",
+     "photoQuery": {
+      "q": [
+       "Akashi Kaikyō Bridge",
+       "Akashi Kaikyo Bridge"
+      ],
+      "hints": [
+       "akashi",
+       "kaikyō",
+       "kaikyo",
+       "bridge"
+      ],
+      "avoid": [
+       "night"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -46241,7 +48855,24 @@
        "n": 11
       }
      ],
-     "image": "s-357"
+     "image": "s-357",
+     "photoQuery": {
+      "q": [
+       "Maastricht Treaty signing 1992",
+       "Maastricht Treaty"
+      ],
+      "hints": [
+       "maastricht",
+       "1992",
+       "1993",
+       "treaty"
+      ],
+      "avoid": [
+       "flag",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -46291,7 +48922,24 @@
        "n": 13
       }
      ],
-     "image": "s-357"
+     "image": "s-357",
+     "photoQuery": {
+      "q": [
+       "NAFTA signing 1992",
+       "North American Free Trade Agreement initialing 1992"
+      ],
+      "hints": [
+       "nafta",
+       "1992",
+       "1994",
+       "free trade"
+      ],
+      "avoid": [
+       "map",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -46343,7 +48991,23 @@
        "n": 16
       }
      ],
-     "image": "s-357"
+     "image": "s-357",
+     "photoQuery": {
+      "q": [
+       "Centre William Rappard Geneva",
+       "World Trade Organization headquarters Geneva"
+      ],
+      "hints": [
+       "william rappard",
+       "wto",
+       "world trade organization",
+       "geneva"
+      ],
+      "avoid": [
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -46405,7 +49069,23 @@
        "n": 20
       }
      ],
-     "image": "s-357"
+     "image": "s-357",
+     "photoQuery": {
+      "q": [
+       "1997 Asian financial crisis",
+       "Bangkok 1997 baht"
+      ],
+      "hints": [
+       "1997",
+       "asian financial crisis",
+       "baht",
+       "bangkok"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -46783,7 +49463,25 @@
       "c20-r-ustr-china"
      ],
      "note": "加盟日と143番目の加盟国はWTO、加盟日はRIETIの記事でも一致。「改革が新しい段階に入った」は、RIETIに掲載された中国の研究者の論評による。加盟交渉が15年にわたったことはRIETIのみのため台本では言っていない。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "China WTO accession 2001 Doha",
+       "China joins WTO 2001"
+      ],
+      "hints": [
+       "wto",
+       "2001",
+       "china",
+       "doha",
+       "accession"
+      ],
+      "avoid": [
+       "logo",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -46959,7 +49657,8 @@
       "c20-e9-history-wiki",
       "c20-e9-lapl-wiki"
      ],
-     "note": "公開日は両資料。だれでも書けることはHISTORY.com、ボランティアの集まりが書くことはロサンゼルス公共図書館。商標のため名前は言っていない。"
+     "note": "公開日は両資料。だれでも書けることはHISTORY.com、ボランティアの集まりが書くことはロサンゼルス公共図書館。商標のため名前は言っていない。",
+     "photoQuery": null
     },
     {
      "kind": "link",
@@ -47392,7 +50091,23 @@
       "e9-d",
       "e9-c"
      ],
-     "image": "g-central-asia-c20"
+     "image": "g-central-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Operation Enduring Freedom 2001",
+       "Operation Enduring Freedom October 2001 aircraft carrier"
+      ],
+      "hints": [
+       "enduring freedom",
+       "2001",
+       "afghanistan"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -47573,7 +50288,23 @@
       "c20-e9-sb-camera",
       "c20-e9-itm-camera"
      ],
-     "note": "2000年の発売はSoftBank NewsとITmedia。写真をメールにつけて送れたこと、他社も続いたことはSoftBank News。2001年に別の会社からもカメラ付き携帯電話が出たことはITmedia。「世界初」はSoftBank Newsのみのため言っていない。"
+     "note": "2000年の発売はSoftBank NewsとITmedia。写真をメールにつけて送れたこと、他社も続いたことはSoftBank News。2001年に別の会社からもカメラ付き携帯電話が出たことはITmedia。「世界初」はSoftBank Newsのみのため言っていない。",
+     "photoQuery": {
+      "q": [
+       "J-SH04 camera phone",
+       "Sharp J-SH04"
+      ],
+      "hints": [
+       "j-sh04",
+       "camera phone",
+       "2000"
+      ],
+      "avoid": [
+       "smartphone",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -48015,7 +50746,24 @@
       "e9-f"
      ],
      "note": "開戦の理由とされた大量破壊兵器は、その後の調査で見つからなかった（世界史の窓・Wikipedia英語版）。占領中に古い化学兵器が見つかったことはあるが、開戦前に言われていた保有は確認されなかったとされる。",
-     "image": "g-west-asia-c20"
+     "image": "g-west-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Operation Iraqi Freedom 2003 Baghdad",
+       "Firdos Square 2003 statue"
+      ],
+      "hints": [
+       "iraqi freedom",
+       "2003",
+       "baghdad",
+       "firdos"
+      ],
+      "avoid": [
+       "dead",
+       "corpse"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -48213,7 +50961,8 @@
       "c20-e9-history-fb",
       "c20-e9-ebsco-fb"
      ],
-     "note": "2004年2月4日の開設、ハーバード大学の学生向けに始まったこと、年内に約100万人は両資料。2006年9月に13歳以上のだれでも参加できるようになった（EBSCO）。商標のため名前は言っていない。"
+     "note": "2004年2月4日の開設、ハーバード大学の学生向けに始まったこと、年内に約100万人は両資料。2006年9月に13歳以上のだれでも参加できるようになった（EBSCO）。商標のため名前は言っていない。",
+     "photoQuery": null
     },
     {
      "kind": "link",
@@ -48670,7 +51419,25 @@
       "c20-e9-olympedia-beijing"
      ],
      "note": "開会8月8日・204の国内オリンピック委員会（過去最多）・302種目、競泳と陸上の世界記録は両資料。閉会8月24日はOlympedia。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "2008 Summer Olympics opening ceremony Beijing National Stadium",
+       "Beijing National Stadium 2008"
+      ],
+      "hints": [
+       "2008",
+       "beijing",
+       "olympic",
+       "national stadium",
+       "bird's nest"
+      ],
+      "avoid": [
+       "2022",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -48842,7 +51609,23 @@
       "c20-e9-history-iphone",
       "c20-e9-cch-iphone"
      ],
-     "note": "2007年1月9日の発表、6月29日の発売、タッチパネル、ウェブの閲覧は両資料。商標のため名前は言っていない。"
+     "note": "2007年1月9日の発表、6月29日の発売、タッチパネル、ウェブの閲覧は両資料。商標のため名前は言っていない。",
+     "photoQuery": {
+      "q": [
+       "Smartphone touchscreen 2007",
+       "Multi-touch smartphone 2007"
+      ],
+      "hints": [
+       "smartphone",
+       "touchscreen",
+       "2007"
+      ],
+      "avoid": [
+       "logo",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -49296,7 +52079,23 @@
       "e9-j",
       "e9-i"
      ],
-     "image": "g-americas-c20"
+     "image": "g-americas-c20",
+     "photoQuery": {
+      "q": [
+       "G-20 Washington summit 2008",
+       "2008 G-20 Washington summit National Building Museum"
+      ],
+      "hints": [
+       "g-20",
+       "g20",
+       "2008",
+       "washington summit"
+      ],
+      "avoid": [
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -49492,7 +52291,23 @@
       "c20-e9-gwr-burj",
       "c20-e9-enr-burj"
      ],
-     "note": "開業日・高さ・世界一は両資料。開業前の名前はブルジュ・ドバイ（両資料）。"
+     "note": "開業日・高さ・世界一は両資料。開業前の名前はブルジュ・ドバイ（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Burj Khalifa",
+       "Burj Khalifa 2010"
+      ],
+      "hints": [
+       "burj khalifa",
+       "dubai",
+       "828"
+      ],
+      "avoid": [
+       "night",
+       "fireworks"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -49948,7 +52763,25 @@
       "c20-e9-wef-bri"
      ],
      "note": "2013年にカザフスタンとインドネシアで示したこと、陸の「シルクロード経済ベルト」と海の「海上シルクロード」は両資料。世界経済フォーラムは両国での演説を「その年の9月」とするが、月は資料で確かめきれなかったため言っていない。番組表の中立の方針により、構想の評価は扱わない。",
-     "image": "g-east-asia-c20"
+     "image": "g-east-asia-c20",
+     "photoQuery": {
+      "q": [
+       "Xi Jinping Nazarbayev University 2013",
+       "Xi Jinping 2013 Astana"
+      ],
+      "hints": [
+       "xi jinping",
+       "2013",
+       "astana",
+       "nazarbayev university",
+       "belt and road"
+      ],
+      "avoid": [
+       "map",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -50131,7 +52964,24 @@
       "c20-e9-gwr-skytree",
       "c20-e9-nippon-skytree"
      ],
-     "note": "開業日・高さ・世界一高いタワーは両資料。電波塔としての役割はギネス世界記録（地上デジタル放送の電波塔として計画されたことはnippon.com）。"
+     "note": "開業日・高さ・世界一高いタワーは両資料。電波塔としての役割はギネス世界記録（地上デジタル放送の電波塔として計画されたことはnippon.com）。",
+     "photoQuery": {
+      "q": [
+       "Tokyo Skytree",
+       "Tokyo Sky Tree Sumida"
+      ],
+      "hints": [
+       "skytree",
+       "sky tree",
+       "tokyo",
+       "sumida"
+      ],
+      "avoid": [
+       "night",
+       "illumination"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -50551,7 +53401,24 @@
       }
      ],
      "note": "患者数・死者数・29の国と地域はWHOの集計とCDC。7月5日の終息発表はCDC。世界の結びつきと広がる速さはWHO（2007年の発表）とUN News、国々の協力でおさえこんだことは両資料。 国と地域の数は、Wikipedia英語版が30とする（数え方の違い）。台本はWHOの集計の29のまま（確かめ直し）。",
-     "image": "s-364"
+     "image": "s-364",
+     "photoQuery": {
+      "q": [
+       "SARS coronavirus electron micrograph CDC",
+       "SARS virus transmission electron micrograph"
+      ],
+      "hints": [
+       "sars",
+       "coronavirus",
+       "micrograph",
+       "cdc"
+      ],
+      "avoid": [
+       "covid",
+       "sars-cov-2"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -50591,7 +53458,24 @@
       }
      ],
      "note": "改正規則は2005年の世界保健総会で採択され、2007年6月15日に発効（WHO・UN News）。評価から24時間以内の通報や窓口の設置はWHO。",
-     "image": "s-364"
+     "image": "s-364",
+     "photoQuery": {
+      "q": [
+       "World Health Organization headquarters Geneva",
+       "WHO headquarters Geneva"
+      ],
+      "hints": [
+       "world health organization",
+       "who",
+       "headquarters",
+       "geneva"
+      ],
+      "avoid": [
+       "logo",
+       "modern art"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -50644,7 +53528,25 @@
       }
      ],
      "note": "名前の発表は2020年2月11日（WHO・Scientific American）。病気の名前はWHO、ウイルスの名前は国際ウイルス分類委員会。",
-     "image": "s-364"
+     "image": "s-364",
+     "photoQuery": {
+      "q": [
+       "SARS-CoV-2 CDC illustration",
+       "SARS-CoV-2 electron micrograph NIAID"
+      ],
+      "hints": [
+       "sars-cov-2",
+       "coronavirus",
+       "2019-ncov",
+       "cdc",
+       "niaid"
+      ],
+      "avoid": [
+       "sars 2003",
+       "mers"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -51014,7 +53916,23 @@
       "c20-r-cidrap-pandemic"
      ],
      "note": "東京オリンピックは2020年7月24日に始まる予定だったが、3月24日に延期が決まった（Olympedia・nippon.com）。",
-     "image": "g-europe-c20"
+     "image": "g-europe-c20",
+     "photoQuery": {
+      "q": [
+       "World Health Organization headquarters Geneva",
+       "WHO headquarters Geneva Avenue Appia"
+      ],
+      "hints": [
+       "world health organization",
+       "who",
+       "headquarters",
+       "geneva"
+      ],
+      "avoid": [
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -51193,7 +54111,8 @@
       "c20-e9-soumu-telework",
       "c20-e9-jil-telework"
      ],
-     "note": "総務省（情報通信白書）は2020年4月の正社員の実施率を27.9%とする調査を紹介。労働政策研究・研修機構は、内閣府の調査で就業者の34.6%が何らかの形でテレワークを実施したと紹介。"
+     "note": "総務省（情報通信白書）は2020年4月の正社員の実施率を27.9%とする調査を紹介。労働政策研究・研修機構は、内閣府の調査で就業者の34.6%が何らかの形でテレワークを実施したと紹介。",
+     "photoQuery": null
     },
     {
      "kind": "cm",
@@ -51237,7 +54156,8 @@
       "c20-e9-soumu-genai",
       "c20-e9-polyu-genai"
      ],
-     "note": "2022年の公開と、約2か月で利用者1億人は総務省（情報通信白書）と香港理工大学。画像生成AIが2022年9月に一般公開されて人気を集めたことは香港理工大学。商標のため名前は言っていない。"
+     "note": "2022年の公開と、約2か月で利用者1億人は総務省（情報通信白書）と香港理工大学。画像生成AIが2022年9月に一般公開されて人気を集めたことは香港理工大学。商標のため名前は言っていない。",
+     "photoQuery": null
     },
     {
      "kind": "link",

@@ -1,7 +1,11 @@
 # 汎用の絵（地域×時代）。feature は絵のファイル名にも入る見分け用の特徴。
-STYLE = ("Painterly editorial illustration for a history news program, soft natural light, muted greens and warm earth tones, "
+STYLE = ("Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, "
+         "muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, "
          "wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, "
          "people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.")
+# 19世紀以降の絵（汎用の c19・c20、第234回以降の特集と速報）に足す文（2026-12-22 本人の指示）
+MODERN = ("Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, "
+          "not imitating an archival or vintage photograph, no black-and-white, no sepia.")
 G = {
  ('west-asia','kodai'): ('ziggurat-reed-boats', '古代の西アジア・エジプト', 'A mud-brick ziggurat beside a wide river with reed boats and date palms, irrigated barley fields; a white ibis standing in the shallow water in the foreground.'),
  ('europe','kodai'): ('marble-temple-olive', '古代のヨーロッパ・地中海', 'A hilltop marble temple with columns above a Mediterranean harbor with oared galleys; an olive tree with a clay amphora leaning on its trunk in the foreground.'),

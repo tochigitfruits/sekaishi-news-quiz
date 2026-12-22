@@ -2605,7 +2605,23 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Congress of Vienna Isabey",
+       "Final Act of the Congress of Vienna 1815"
+      ],
+      "hints": [
+       "congress",
+       "vienna",
+       "1815",
+       "isabey"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -2809,7 +2825,25 @@
        "yomi": "とっておきの おはなしを、さあ、ごかぞくで！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Kinder- und Hausmärchen 1812 first edition",
+       "Grimm Kinder- und Hausmärchen title page"
+      ],
+      "hints": [
+       "grimm",
+       "hausmärchen",
+       "kinder",
+       "1812",
+       "märchen"
+      ],
+      "avoid": [
+       "modern",
+       "illustration 20th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -3274,7 +3308,25 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Greek War of Independence painting",
+       "Bishop Germanos raises the flag Agia Lavra"
+      ],
+      "hints": [
+       "greek",
+       "independence",
+       "1821",
+       "lavra",
+       "germanos"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -3481,7 +3533,25 @@
        "yomi": "さあ、あなたも かんきの うたごえを、うぃーんで！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Beethoven Symphony No. 9 autograph manuscript",
+       "Beethoven Symphony 9 score first edition"
+      ],
+      "hints": [
+       "beethoven",
+       "symphony",
+       "9",
+       "autograph",
+       "manuscript"
+      ],
+      "avoid": [
+       "recording",
+       "cd"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -3935,7 +4005,25 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Stockton and Darlington Railway opening 1825",
+       "Locomotion No. 1"
+      ],
+      "hints": [
+       "stockton",
+       "darlington",
+       "locomotion",
+       "1825",
+       "railway"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4179,7 +4267,25 @@
        "yomi": "みらいの のりもので、さあ、しゅっぱつ しんこう！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Stephenson's Rocket Science Museum",
+       "Rocket locomotive 1829"
+      ],
+      "hints": [
+       "rocket",
+       "stephenson",
+       "locomotive",
+       "1829"
+      ],
+      "avoid": [
+       "replica",
+       "toy",
+       "model"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -4625,7 +4731,24 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "July Revolution 1830 painting",
+       "Combat devant l'Hôtel de Ville 28 juillet 1830"
+      ],
+      "hints": [
+       "july",
+       "revolution",
+       "1830",
+       "juillet",
+       "paris"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4842,7 +4965,25 @@
        "yomi": "さあ、あなたも じゆうの はたの もとへ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Liberty Leading the People Delacroix",
+       "La Liberté guidant le peuple Louvre"
+      ],
+      "hints": [
+       "liberty",
+       "delacroix",
+       "liberté",
+       "peuple"
+      ],
+      "avoid": [
+       "detail",
+       "copy",
+       "graffiti"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -4910,7 +5051,25 @@
        "yomi": "ついかの じゅうずと あわせて ぜん よんじゅうろくず。あつめて たのしい ふじさん めぐりです！",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Great Wave off Kanagawa Hokusai",
+       "Fine Wind, Clear Morning Hokusai"
+      ],
+      "hints": [
+       "hokusai",
+       "fuji",
+       "kanagawa",
+       "thirty-six",
+       "wave"
+      ],
+      "avoid": [
+       "parody",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5342,7 +5501,23 @@
        "n": 12
       }
      ],
-     "image": "s-238"
+     "image": "s-238",
+     "photoQuery": {
+      "q": [
+       "Tea clipper ship 19th century",
+       "Canton tea trade painting"
+      ],
+      "hints": [
+       "tea",
+       "canton",
+       "clipper",
+       "trade"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -5435,7 +5610,24 @@
        "n": 15
       }
      ],
-     "image": "s-238"
+     "image": "s-238",
+     "photoQuery": {
+      "q": [
+       "Opium godown Patna",
+       "Stacking room opium factory Patna"
+      ],
+      "hints": [
+       "opium",
+       "patna",
+       "factory",
+       "ghazipur"
+      ],
+      "avoid": [
+       "poppy flower",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -5494,7 +5686,24 @@
        "n": 18
       }
      ],
-     "image": "s-238"
+     "image": "s-238",
+     "photoQuery": {
+      "q": [
+       "Chinese silver sycee ingot",
+       "Qing dynasty silver sycee"
+      ],
+      "hints": [
+       "sycee",
+       "silver",
+       "qing",
+       "ingot"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -5552,7 +5761,22 @@
        "n": 21
       }
      ],
-     "image": "s-238"
+     "image": "s-238",
+     "photoQuery": {
+      "q": [
+       "Lin Zexu destroying opium Humen",
+       "Lin Zexu portrait"
+      ],
+      "hints": [
+       "lin zexu",
+       "humen",
+       "opium"
+      ],
+      "avoid": [
+       "statue modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -5913,7 +6137,23 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Reform Act 1832 House of Commons Hayter",
+       "The House of Commons 1833 Hayter"
+      ],
+      "hints": [
+       "reform",
+       "1832",
+       "house of commons",
+       "hayter"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6141,7 +6381,24 @@
        "yomi": "さあ、あなたの ゆびで、あらしを まきおこしましょう！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Chopin Etude Op. 10 No. 12 manuscript",
+       "Chopin portrait Delacroix"
+      ],
+      "hints": [
+       "chopin",
+       "etude",
+       "op. 10",
+       "revolutionary"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6582,7 +6839,22 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Zollverein 1834",
+       "Deutscher Zollverein"
+      ],
+      "hints": [
+       "zollverein",
+       "customs",
+       "1834"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6820,7 +7092,24 @@
        "yomi": "ろんどんで しょうねんを まつ うんめいは？つづきは ざっしで、どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Oliver Twist Cruikshank Please sir I want some more",
+       "Oliver Twist 1838 first edition"
+      ],
+      "hints": [
+       "oliver twist",
+       "cruikshank",
+       "dickens",
+       "more"
+      ],
+      "avoid": [
+       "film",
+       "musical"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -7262,7 +7551,23 @@
        "n": 14
       }
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Edict of Gülhane",
+       "Abdulmejid I portrait"
+      ],
+      "hints": [
+       "gülhane",
+       "tanzimat",
+       "abdulmejid",
+       "1839"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -7482,7 +7787,23 @@
        "yomi": "たいせつな けしきを、きねんの いちまいに。さあ、あなたも！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Boulevard du Temple Daguerre",
+       "Daguerreotype camera Giroux"
+      ],
+      "hints": [
+       "daguerre",
+       "daguerreotype",
+       "1838",
+       "giroux"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -7936,7 +8257,23 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Signing of the Treaty of Nanking",
+       "Treaty of Nanking 1842 painting"
+      ],
+      "hints": [
+       "nanking",
+       "nanjing",
+       "treaty",
+       "1842"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8144,7 +8481,24 @@
        "yomi": "ねむって いる あいだに しゅじゅつを。えーてる ますい、ここに とうじょうです！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ether Dome Massachusetts General Hospital",
+       "First operation under ether Hinckley"
+      ],
+      "hints": [
+       "ether",
+       "1846",
+       "morton",
+       "massachusetts general",
+       "ether dome"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8571,7 +8925,24 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "French Revolution of 1848 painting",
+       "Lamartine Hôtel de Ville 1848 drapeau rouge"
+      ],
+      "hints": [
+       "1848",
+       "revolution",
+       "février",
+       "lamartine",
+       "paris"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8770,7 +9141,23 @@
        "yomi": "ありのままの はくりょくを、さあ、その めで！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "A Burial At Ornans Courbet",
+       "Un enterrement à Ornans"
+      ],
+      "hints": [
+       "ornans",
+       "courbet",
+       "burial",
+       "enterrement"
+      ],
+      "avoid": [
+       "detail"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9239,7 +9626,22 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Hong Xiuquan portrait",
+       "Taiping Heavenly Kingdom seal"
+      ],
+      "hints": [
+       "hong xiuquan",
+       "taiping",
+       "jintian"
+      ],
+      "avoid": [
+       "statue modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -9436,7 +9838,25 @@
        "yomi": "せかいの しなじなが まつ おおひろまへ、さあ、おでかけ ください！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Crystal Palace Hyde Park 1851",
+       "Crystal Palace Great Exhibition interior"
+      ],
+      "hints": [
+       "crystal palace",
+       "1851",
+       "great exhibition",
+       "hyde park"
+      ],
+      "avoid": [
+       "sydenham",
+       "fire",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9862,7 +10282,22 @@
        "n": 13
       }
      ],
-     "image": "s-245"
+     "image": "s-245",
+     "photoQuery": {
+      "q": [
+       "Treaty of Nanking signing ceremony",
+       "Cornwallis ship Treaty of Nanking"
+      ],
+      "hints": [
+       "nanking",
+       "treaty",
+       "1842"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -9908,7 +10343,21 @@
        "n": 16
       }
      ],
-     "image": "s-245"
+     "image": "s-245",
+     "photoQuery": {
+      "q": [
+       "Hong Xiuquan",
+       "Taiping Rebellion painting"
+      ],
+      "hints": [
+       "taiping",
+       "hong xiuquan"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -9973,7 +10422,23 @@
        "n": 19
       }
      ],
-     "image": "s-245"
+     "image": "s-245",
+     "photoQuery": {
+      "q": [
+       "Heavenly King's Palace Nanjing",
+       "Taiping Heavenly Kingdom Nanjing palace"
+      ],
+      "hints": [
+       "taiping",
+       "nanjing",
+       "heavenly king",
+       "tianjing"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -10041,7 +10506,23 @@
        "n": 23
       }
      ],
-     "image": "s-245"
+     "image": "s-245",
+     "photoQuery": {
+      "q": [
+       "Arrow War painting",
+       "Second Opium War Guangzhou"
+      ],
+      "hints": [
+       "arrow",
+       "second opium war",
+       "canton",
+       "1856"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -10400,7 +10881,23 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Taiping Heavenly Kingdom palace Nanjing",
+       "Taiping Rebellion Nanjing"
+      ],
+      "hints": [
+       "taiping",
+       "nanjing",
+       "tianjing",
+       "heavenly"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10609,7 +11106,22 @@
        "yomi": "ゔぇるでぃの うたに、さあ、こころゆくまで よいしれて！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "La traviata 1853 poster",
+       "Teatro La Fenice"
+      ],
+      "hints": [
+       "traviata",
+       "verdi",
+       "fenice"
+      ],
+      "avoid": [
+       "modern production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11048,7 +11560,23 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Florence Nightingale Scutari hospital",
+       "Selimiye Barracks Üsküdar"
+      ],
+      "hints": [
+       "nightingale",
+       "scutari",
+       "selimiye",
+       "lady with the lamp"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11237,7 +11765,23 @@
        "yomi": "うえの かいへも、さあ、あんしん して どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Otis safety elevator 1854 Crystal Palace",
+       "Elisha Otis elevator demonstration"
+      ],
+      "hints": [
+       "otis",
+       "elevator",
+       "safety",
+       "1854"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11693,7 +12237,23 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Second Opium War Canton 1856",
+       "Arrow incident"
+      ],
+      "hints": [
+       "arrow",
+       "canton",
+       "1856",
+       "opium war"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11918,7 +12478,22 @@
        "yomi": "さあ、はがねの じだいへ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Bessemer converter Kelham Island",
+       "Bessemer converter"
+      ],
+      "hints": [
+       "bessemer",
+       "converter",
+       "steel"
+      ],
+      "avoid": [
+       "diagram"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -11979,7 +12554,23 @@
        "yomi": "あつめて たのしい えどめぐり、さあ、いちまいから どうぞ！",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "One Hundred Famous Views of Edo Hiroshige",
+       "Sudden Shower over Shin-Ōhashi Bridge"
+      ],
+      "hints": [
+       "hiroshige",
+       "edo",
+       "hundred famous views",
+       "meisho"
+      ],
+      "avoid": [
+       "van gogh"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12428,7 +13019,24 @@
        "n": 15
       }
      ],
-     "image": "g-south-asia-c19"
+     "image": "g-south-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Red Fort Delhi",
+       "Bahadur Shah Zafar photograph"
+      ],
+      "hints": [
+       "red fort",
+       "delhi",
+       "bahadur shah",
+       "mughal"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -12616,7 +13224,22 @@
        "yomi": "さあ、じっくり、その めで ごらん ください！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Gleaners Millet",
+       "Des glaneuses Millet Orsay"
+      ],
+      "hints": [
+       "gleaners",
+       "millet",
+       "glaneuses"
+      ],
+      "avoid": [
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13065,7 +13688,23 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Treaty of Tianjin 1858 signing",
+       "Treaty of Tientsin"
+      ],
+      "hints": [
+       "tianjin",
+       "tientsin",
+       "treaty",
+       "1858"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13273,7 +13912,22 @@
        "yomi": "ふたつの みやこの ものがたりを、さあ、まいしゅう どうぞ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "A Tale of Two Cities first edition",
+       "A Tale of Two Cities Phiz illustration"
+      ],
+      "hints": [
+       "tale of two cities",
+       "dickens",
+       "phiz"
+      ],
+      "avoid": [
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13740,7 +14394,24 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Convention of Peking 1860 Prince Gong",
+       "Prince Gong Felice Beato"
+      ],
+      "hints": [
+       "peking",
+       "1860",
+       "prince gong",
+       "beato",
+       "convention"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13936,7 +14607,24 @@
        "yomi": "しきょうの やさしさに ふれて、うまれかわる ものがたり。ながい よるの おともに、さあ、どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Les Misérables Bayard Cosette",
+       "Les Misérables 1862 first edition"
+      ],
+      "hints": [
+       "misérables",
+       "hugo",
+       "cosette",
+       "valjean"
+      ],
+      "avoid": [
+       "musical",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14355,7 +15043,23 @@
        "n": 13
       }
      ],
-     "image": "s-252"
+     "image": "s-252",
+     "photoQuery": {
+      "q": [
+       "Cotton plantation Mississippi 19th century",
+       "Cotton mill Lancashire 19th century"
+      ],
+      "hints": [
+       "cotton",
+       "lancashire",
+       "plantation",
+       "mill"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -14409,7 +15113,22 @@
        "n": 16
       }
      ],
-     "image": "s-252"
+     "image": "s-252",
+     "photoQuery": {
+      "q": [
+       "Lancashire Cotton Famine",
+       "Union blockade ship Civil War"
+      ],
+      "hints": [
+       "cotton famine",
+       "lancashire",
+       "blockade"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -14463,7 +15182,23 @@
        "n": 19
       }
      ],
-     "image": "s-252"
+     "image": "s-252",
+     "photoQuery": {
+      "q": [
+       "Cotton market Bombay 19th century",
+       "Egyptian cotton 19th century"
+      ],
+      "hints": [
+       "cotton",
+       "bombay",
+       "egypt",
+       "1860s"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -14510,7 +15245,22 @@
        "n": 22
       }
      ],
-     "image": "s-252"
+     "image": "s-252",
+     "photoQuery": {
+      "q": [
+       "Thirteenth Amendment National Archives",
+       "Appomattox Court House McLean House"
+      ],
+      "hints": [
+       "thirteenth amendment",
+       "appomattox",
+       "1865"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -14870,7 +15620,23 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Emancipation reform of 1861 manifesto",
+       "Alexander II of Russia portrait"
+      ],
+      "hints": [
+       "emancipation",
+       "serf",
+       "alexander ii",
+       "1861"
+      ],
+      "avoid": [
+       "statue modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15068,7 +15834,23 @@
        "yomi": "ふどうとくか、あたらしい げいじゅつか。さあ、ごじぶんの めで たしかめて！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Le Déjeuner sur l'herbe Manet",
+       "Luncheon on the Grass Manet Orsay"
+      ],
+      "hints": [
+       "déjeuner",
+       "herbe",
+       "manet"
+      ],
+      "avoid": [
+       "monet",
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15481,7 +16263,23 @@
        "n": 13
       }
      ],
-     "image": "g-americas-c19"
+     "image": "g-americas-c19",
+     "photoQuery": {
+      "q": [
+       "Emancipation Proclamation National Archives",
+       "Abraham Lincoln portrait 1863"
+      ],
+      "hints": [
+       "emancipation proclamation",
+       "lincoln",
+       "1863"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15681,7 +16479,22 @@
        "yomi": "ぺだるつき じてんしゃで、さあ、まちを かぜのように はしりましょう！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Michaux velocipede",
+       "Boneshaker velocipede 1860s"
+      ],
+      "hints": [
+       "michaux",
+       "velocipede",
+       "boneshaker"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16114,7 +16927,24 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Metropolitan Railway 1863 Baker Street",
+       "Metropolitan Railway opening 1863"
+      ],
+      "hints": [
+       "metropolitan railway",
+       "1863",
+       "underground",
+       "baker street"
+      ],
+      "avoid": [
+       "map",
+       "modern train"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16307,7 +17137,23 @@
        "yomi": "その なも ていおん さっきんほう。おいしさ ながもち、さあ、おためしを！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Louis Pasteur laboratory",
+       "Louis Pasteur Nadar portrait"
+      ],
+      "hints": [
+       "pasteur",
+       "pasteurization",
+       "laboratory"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16742,7 +17588,22 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "First Geneva Convention 1864 original",
+       "Signing of the First Geneva Convention"
+      ],
+      "hints": [
+       "geneva convention",
+       "1864",
+       "red cross"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16939,7 +17800,23 @@
        "yomi": "こどもも おとなも、さあ、ぺーじを めくって ぼうけんへ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Alice's Adventures in Wonderland Tenniel",
+       "Alice in Wonderland 1865 first edition"
+      ],
+      "hints": [
+       "alice",
+       "wonderland",
+       "tenniel"
+      ],
+      "avoid": [
+       "disney",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17359,7 +18236,23 @@
        "n": 14
       }
      ],
-     "image": "g-americas-c19"
+     "image": "g-americas-c19",
+     "photoQuery": {
+      "q": [
+       "Thirteenth Amendment National Archives",
+       "Thirteenth Amendment passage House 1865"
+      ],
+      "hints": [
+       "thirteenth amendment",
+       "13th",
+       "1865",
+       "slavery"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -17583,7 +18476,22 @@
        "yomi": "よみはじめたら とまらない、さあ、あなたも！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "War and Peace first edition 1869",
+       "Leo Tolstoy portrait 1868"
+      ],
+      "hints": [
+       "war and peace",
+       "tolstoy",
+       "1869"
+      ],
+      "avoid": [
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18037,7 +18945,24 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Coronation of Franz Joseph Budapest 1867",
+       "Austro-Hungarian Compromise 1867"
+      ],
+      "hints": [
+       "compromise",
+       "1867",
+       "franz joseph",
+       "coronation",
+       "ausgleich"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18246,7 +19171,22 @@
        "yomi": "かわの ながれの ような さんびょうしに のって、さあ、おどりましょう！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "An der schönen blauen Donau score",
+       "Johann Strauss II portrait"
+      ],
+      "hints": [
+       "donau",
+       "blue danube",
+       "strauss"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -18302,7 +19242,23 @@
        "yomi": "ちからは つよく、あつかいは あんぜんに。かたい いわも、これで ばっちり！",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Nobel dynamite patent",
+       "Alfred Nobel dynamite"
+      ],
+      "hints": [
+       "dynamite",
+       "nobel",
+       "1867"
+      ],
+      "avoid": [
+       "explosion",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18708,7 +19664,24 @@
        "n": 13
       }
      ],
-     "image": "s-259"
+     "image": "s-259",
+     "photoQuery": {
+      "q": [
+       "Victor Emmanuel II of Italy portrait",
+       "Palazzo Carignano Turin"
+      ],
+      "hints": [
+       "victor emmanuel",
+       "italy",
+       "1861",
+       "carignano"
+      ],
+      "avoid": [
+       "map",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -18773,7 +19746,22 @@
        "n": 16
       }
      ],
-     "image": "s-259"
+     "image": "s-259",
+     "photoQuery": {
+      "q": [
+       "Otto von Bismarck 1860s photograph",
+       "Bismarck portrait"
+      ],
+      "hints": [
+       "bismarck",
+       "prussia"
+      ],
+      "avoid": [
+       "statue",
+       "herring"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -18825,7 +19813,23 @@
        "n": 19
       }
      ],
-     "image": "s-259"
+     "image": "s-259",
+     "photoQuery": {
+      "q": [
+       "Coronation of Franz Joseph Budapest 1867",
+       "Franz Joseph Elisabeth coronation Hungary"
+      ],
+      "hints": [
+       "coronation",
+       "1867",
+       "budapest",
+       "franz joseph"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -18872,7 +19876,23 @@
        "n": 22
       }
      ],
-     "image": "s-259"
+     "image": "s-259",
+     "photoQuery": {
+      "q": [
+       "Taisei Hokan Nijo Castle painting",
+       "Tokugawa Yoshinobu photograph"
+      ],
+      "hints": [
+       "taisei",
+       "yoshinobu",
+       "nijo",
+       "tokugawa"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -19254,7 +20274,24 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Suez Canal inauguration 1869",
+       "Opening of the Suez Canal 1869"
+      ],
+      "hints": [
+       "suez",
+       "canal",
+       "1869",
+       "inauguration"
+      ],
+      "avoid": [
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19485,7 +20522,24 @@
        "yomi": "ぺーじを めくれば、そこは うみの そこ。さあ、ぼうけんへ しゅっぱつ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Twenty Thousand Leagues Under the Sea Neuville illustration",
+       "Nautilus Neuville"
+      ],
+      "hints": [
+       "nautilus",
+       "vingt mille lieues",
+       "verne",
+       "neuville"
+      ],
+      "avoid": [
+       "disney",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19906,7 +20960,24 @@
       "c19-d4-ech-bp"
      ],
      "note": "1870年1月10日、オハイオ州の法律にもとづいて会社となった（EBSCO）。1872年までに買い取ったクリーヴランドの製油所の数は、26のうち22（EBSCO）とも21（クリーヴランド歴史百科事典）ともされるため、台本では「大半」とした。",
-     "image": "g-americas-c19"
+     "image": "g-americas-c19",
+     "photoQuery": {
+      "q": [
+       "Standard Oil refinery Cleveland",
+       "John D. Rockefeller 1870s"
+      ],
+      "hints": [
+       "standard oil",
+       "cleveland",
+       "refinery",
+       "rockefeller"
+      ],
+      "avoid": [
+       "logo",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20146,7 +21217,23 @@
       "c19-d4-kb-aida",
       "c19-d4-met-aida"
      ],
-     "note": "初演は1871年12月24日（Wikipedia英語版）。依頼したのはエジプトの副王イスマーイール（メトロポリタン歌劇場・日本大百科全書）。歌劇場は1869年に開場した（メトロポリタン歌劇場）。"
+     "note": "初演は1871年12月24日（Wikipedia英語版）。依頼したのはエジプトの副王イスマーイール（メトロポリタン歌劇場・日本大百科全書）。歌劇場は1869年に開場した（メトロポリタン歌劇場）。",
+     "photoQuery": {
+      "q": [
+       "Aida 1871 Cairo premiere",
+       "Khedivial Opera House Cairo"
+      ],
+      "hints": [
+       "aida",
+       "verdi",
+       "khedivial",
+       "cairo"
+      ],
+      "avoid": [
+       "modern production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20594,7 +21681,24 @@
       "d4-ebsco-berlin"
      ],
      "note": "成立の宣言は1871年1月18日、戦闘が終わったのは1月28日（世界史の窓「普仏戦争」）。5月のフランクフルト講和条約で、フランスはアルザス・ロレーヌを手放し、50億フランの賠償金を負った（世界史の窓。台本では言っていない）。黄色の印はベルリン。",
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Proclamation of the German Empire Anton von Werner",
+       "Hall of Mirrors Versailles 1871"
+      ],
+      "hints": [
+       "proclamation",
+       "german empire",
+       "werner",
+       "1871",
+       "mirrors"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20794,7 +21898,23 @@
       "c19-d4-kb-impressionism",
       "c19-d4-ngv-monet"
      ],
-     "note": "制作年は1872年（デジタル大辞泉プラス）、1872〜73年（ヴィクトリア国立美術館）。描かれたのはル・アーヴルの港（ヴィクトリア国立美術館）。1874年にパリで開かれたグループ展（のちの第1回印象派展）に出品され、批評の記者がこの題をからかって使ったことが「印象派」の名の由来とされる（精選版 日本国語大辞典・ヴィクトリア国立美術館）。いまはパリのマルモッタン美術館にある（デジタル大辞泉プラス）。地図の印はパリ付近。"
+     "note": "制作年は1872年（デジタル大辞泉プラス）、1872〜73年（ヴィクトリア国立美術館）。描かれたのはル・アーヴルの港（ヴィクトリア国立美術館）。1874年にパリで開かれたグループ展（のちの第1回印象派展）に出品され、批評の記者がこの題をからかって使ったことが「印象派」の名の由来とされる（精選版 日本国語大辞典・ヴィクトリア国立美術館）。いまはパリのマルモッタン美術館にある（デジタル大辞泉プラス）。地図の印はパリ付近。",
+     "photoQuery": {
+      "q": [
+       "Impression, Sunrise Monet",
+       "Impression soleil levant Marmottan"
+      ],
+      "hints": [
+       "impression",
+       "soleil levant",
+       "monet",
+       "sunrise"
+      ],
+      "avoid": [
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21250,7 +22370,24 @@
       "c19-d4-habsburg-crash"
      ],
      "note": "暴落は1873年5月9日の金曜日で、「暗黒の金曜日」と呼ばれる（The World of the Habsburgs）。ちょうどウィーン万国博覧会が開かれていた（同）。原因は行き過ぎた投機とされる（The World of the Habsburgs。台本では言っていない）。不況はヨーロッパの国々に広がり、ドイツは1879年に保護関税法を定めた（世界史の窓）。",
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Vienna Stock Exchange 1873 crash",
+       "Wiener Börse Black Friday 1873"
+      ],
+      "hints": [
+       "vienna",
+       "1873",
+       "börse",
+       "crash",
+       "schwarzer freitag"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21440,7 +22577,23 @@
       "c19-d4-kb-galette",
       "c19-r-gac-renoir"
      ],
-     "note": "制作年1876年と、友人やモデルを描いた明るい作品であることは、ブリタニカ国際大百科事典 小項目事典とデジタル大辞泉プラスで確かめた。いまはパリのオルセー美術館にある（デジタル大辞泉プラス）。ダンスホールがあったモンマルトルの丘の名は、確かめきれず台本では言っていない。"
+     "note": "制作年1876年と、友人やモデルを描いた明るい作品であることは、ブリタニカ国際大百科事典 小項目事典とデジタル大辞泉プラスで確かめた。いまはパリのオルセー美術館にある（デジタル大辞泉プラス）。ダンスホールがあったモンマルトルの丘の名は、確かめきれず台本では言っていない。",
+     "photoQuery": {
+      "q": [
+       "Bal du moulin de la Galette Renoir",
+       "Dance at Le Moulin de la Galette Orsay"
+      ],
+      "hints": [
+       "moulin de la galette",
+       "renoir",
+       "bal"
+      ],
+      "avoid": [
+       "van gogh",
+       "photograph"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21894,7 +23047,25 @@
       "c19-d4-wp-en-famine"
      ],
      "note": "被害が出たのは山西のほか、直隷（いまの河北）・河南・山東・陝西（Disaster History・Wikipedia英語版）。亡くなった人の数は推計で、950万人は1879年の救援委員会の報告による（Disaster History）。日照りは原因のきっかけで、清の国の力が弱まっていたことも被害を大きくしたとする見方がある（Disaster History）。",
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Northern Chinese Famine of 1876–1879",
+       "Shanxi famine relief 1877 Taiyuan"
+      ],
+      "hints": [
+       "famine",
+       "1877",
+       "shanxi",
+       "taiyuan",
+       "relief"
+      ],
+      "avoid": [
+       "corpse",
+       "dead"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22098,7 +23269,24 @@
       "c19-d4-kb-edison",
       "c19-d4-nps-edison"
      ],
-     "note": "エジソンは1876年にニュージャージー州メンロパークに研究所をつくった（日本大百科全書・ブリタニカ国際大百科事典・米国国立公園局）。録音の材料は、はじめすず箔で、1878年に蝋管に変えた（日本大百科全書）。"
+     "note": "エジソンは1876年にニュージャージー州メンロパークに研究所をつくった（日本大百科全書・ブリタニカ国際大百科事典・米国国立公園局）。録音の材料は、はじめすず箔で、1878年に蝋管に変えた（日本大百科全書）。",
+     "photoQuery": {
+      "q": [
+       "Edison tinfoil phonograph 1877",
+       "Thomas Edison with phonograph Brady"
+      ],
+      "hints": [
+       "phonograph",
+       "edison",
+       "tinfoil",
+       "1877"
+      ],
+      "avoid": [
+       "gramophone",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22542,7 +23730,24 @@
       "d4-whe-congo"
      ],
      "note": "黄色の印は、ブルガリアとボスニア・ヘルツェゴヴィナのおおよその位置。",
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Congress of Berlin Anton von Werner",
+       "Congress of Berlin 1878"
+      ],
+      "hints": [
+       "congress of berlin",
+       "1878",
+       "werner",
+       "bismarck"
+      ],
+      "avoid": [
+       "1884",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22746,7 +23951,25 @@
       "c19-d4-kb-edison",
       "c19-d4-nps-edison"
      ],
-     "note": "ともり続けた時間は、40時間以上（日本大百科全書）とも13時間半（米国国立公園局）ともされるため、台本では「長い時間」とした。フィラメントには、はじめ炭にした縫い糸が使われ（米国国立公園局）、のちに日本の八幡の竹が使われた（日本大百科全書）。最初に人々に公開したのは1879年12月（米国国立公園局）。"
+     "note": "ともり続けた時間は、40時間以上（日本大百科全書）とも13時間半（米国国立公園局）ともされるため、台本では「長い時間」とした。フィラメントには、はじめ炭にした縫い糸が使われ（米国国立公園局）、のちに日本の八幡の竹が使われた（日本大百科全書）。最初に人々に公開したのは1879年12月（米国国立公園局）。",
+     "photoQuery": {
+      "q": [
+       "Edison incandescent lamp 1879",
+       "Edison carbon filament lamp"
+      ],
+      "hints": [
+       "edison",
+       "lamp",
+       "filament",
+       "incandescent",
+       "bulb"
+      ],
+      "avoid": [
+       "led",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23198,7 +24421,24 @@
       "d3-history-suez"
      ],
      "note": "工事が始まったのは1859年（世界史の窓）。",
-     "image": "s-266"
+     "image": "s-266",
+     "photoQuery": {
+      "q": [
+       "Suez Canal inauguration 1869",
+       "Ferdinand de Lesseps portrait"
+      ],
+      "hints": [
+       "suez",
+       "canal",
+       "1869",
+       "lesseps"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -23243,7 +24483,23 @@
       "c19-d4-met-aida",
       "d4-wm-suez"
      ],
-     "image": "s-266"
+     "image": "s-266",
+     "photoQuery": {
+      "q": [
+       "Khedivial Opera House Cairo",
+       "Aida 1871 Cairo"
+      ],
+      "hints": [
+       "khedivial",
+       "opera",
+       "cairo",
+       "aida"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -23309,7 +24565,24 @@
       "d4-history-suez",
       "d4-wm-indianempire"
      ],
-     "image": "s-266"
+     "image": "s-266",
+     "photoQuery": {
+      "q": [
+       "Suez Canal Company share certificate",
+       "Disraeli Suez Canal shares 1875"
+      ],
+      "hints": [
+       "suez",
+       "share",
+       "1875",
+       "canal company",
+       "disraeli"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -23357,7 +24630,23 @@
      "links": [
       "l-d4-c"
      ],
-     "image": "s-266"
+     "image": "s-266",
+     "photoQuery": {
+      "q": [
+       "Isma'il Pasha khedive portrait",
+       "Caisse de la Dette Publique Egypt"
+      ],
+      "hints": [
+       "ismail pasha",
+       "khedive",
+       "egypt",
+       "dette"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -23723,7 +25012,24 @@
       "d4-wm-egypt",
       "d4-wp-en-urabi"
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Ahmed Urabi portrait",
+       "Ahmed Urabi Abdeen Palace 1881"
+      ],
+      "hints": [
+       "urabi",
+       "orabi",
+       "arabi",
+       "egypt"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23909,7 +25215,23 @@
       "c19-d4-history-brooklyn",
       "c19-d4-nycdot-brooklyn"
      ],
-     "note": "開通は1883年5月24日（HISTORY.com）。工事は1869年に始まり（ニューヨーク市交通局）、14年かかった（HISTORY.com）。中央の径間はおよそ486メートル（1595フィート）。設計者のジョン・ローブリングは工事の前に亡くなり、息子のワシントンと、その妻エミリーが工事を引き継いだ（HISTORY.com）。「世界でいちばん長い」は完成した当時のこと。"
+     "note": "開通は1883年5月24日（HISTORY.com）。工事は1869年に始まり（ニューヨーク市交通局）、14年かかった（HISTORY.com）。中央の径間はおよそ486メートル（1595フィート）。設計者のジョン・ローブリングは工事の前に亡くなり、息子のワシントンと、その妻エミリーが工事を引き継いだ（HISTORY.com）。「世界でいちばん長い」は完成した当時のこと。",
+     "photoQuery": {
+      "q": [
+       "Brooklyn Bridge 1883",
+       "Brooklyn Bridge opening lithograph"
+      ],
+      "hints": [
+       "brooklyn bridge",
+       "1883",
+       "roebling"
+      ],
+      "avoid": [
+       "modern",
+       "night"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24347,7 +25669,24 @@
       "d4-whe-congo"
      ],
      "note": "黄色の円は、コンゴ自由国のおおよその位置。",
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Berlin Conference 1884",
+       "Kongokonferenz 1884"
+      ],
+      "hints": [
+       "berlin conference",
+       "kongokonferenz",
+       "1884",
+       "africa"
+      ],
+      "avoid": [
+       "map",
+       "1878"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24563,7 +25902,23 @@
       "c19-d4-kb-seurat",
       "c19-r-artic-seurat"
      ],
-     "note": "1886年の第8回（最後）の印象派展に出品された（ブリタニカ国際大百科事典・日本大百科全書）。いまはシカゴ美術館にある（百科事典マイペディア・ブリタニカ国際大百科事典）。グランド・ジャット島はパリ近くのセーヌ川の中州。"
+     "note": "1886年の第8回（最後）の印象派展に出品された（ブリタニカ国際大百科事典・日本大百科全書）。いまはシカゴ美術館にある（百科事典マイペディア・ブリタニカ国際大百科事典）。グランド・ジャット島はパリ近くのセーヌ川の中州。",
+     "photoQuery": {
+      "q": [
+       "A Sunday Afternoon on the Island of La Grande Jatte",
+       "Seurat Grande Jatte Art Institute"
+      ],
+      "hints": [
+       "grande jatte",
+       "seurat",
+       "sunday"
+      ],
+      "avoid": [
+       "detail",
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25000,7 +26355,24 @@
       "c19-d4-kb-rand"
      ],
      "note": "金の発見は1886年2月、オーストラリア人の探鉱者ジョージ・ハリソンによるとされる（World History Encyclopedia）。金鉱には外から多くの白人の働き手（ウイトランダー）が集まり、イギリスの資本も入って、のちの南アフリカ戦争の原因の一つとなった（World History Encyclopedia。台本では言っていない）。黄色の円はトランスヴァールのおおよその位置。",
-     "image": "g-africa-c19"
+     "image": "g-africa-c19",
+     "photoQuery": {
+      "q": [
+       "Witwatersrand gold rush 1886",
+       "Johannesburg 1889 gold mine"
+      ],
+      "hints": [
+       "witwatersrand",
+       "johannesburg",
+       "gold",
+       "1886",
+       "rand"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25191,7 +26563,25 @@
       "c19-d4-eiffel-history",
       "c19-d4-kb-eiffel"
      ],
-     "note": "工事は1887年1月から1889年3月まで（エッフェル塔公式サイト）。技師のケクランとヌーギエ、建築家のソーヴェストルが設計にかかわった（エッフェル塔公式サイト）。建設のときの高さは、300メートル（日本大百科全書）、312メートル余り（世界の観光地名がわかる事典・百科事典マイペディア）などとされ、いまはアンテナを含めてさらに高い。番組表にあったゴッホ「ひまわり」のCMは、この回では取り上げていない。"
+     "note": "工事は1887年1月から1889年3月まで（エッフェル塔公式サイト）。技師のケクランとヌーギエ、建築家のソーヴェストルが設計にかかわった（エッフェル塔公式サイト）。建設のときの高さは、300メートル（日本大百科全書）、312メートル余り（世界の観光地名がわかる事典・百科事典マイペディア）などとされ、いまはアンテナを含めてさらに高い。番組表にあったゴッホ「ひまわり」のCMは、この回では取り上げていない。",
+     "photoQuery": {
+      "q": [
+       "Eiffel Tower 1889 Exposition Universelle",
+       "Eiffel Tower construction 1888"
+      ],
+      "hints": [
+       "eiffel",
+       "1889",
+       "exposition",
+       "tour"
+      ],
+      "avoid": [
+       "modern",
+       "night",
+       "las vegas"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25631,7 +27021,23 @@
        "n": 14
       }
      ],
-     "image": "g-americas-c19"
+     "image": "g-americas-c19",
+     "photoQuery": {
+      "q": [
+       "Census of 1890 Frontier line",
+       "Eleventh Census of the United States 1890"
+      ],
+      "hints": [
+       "census",
+       "1890",
+       "frontier",
+       "eleventh"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25841,7 +27247,23 @@
        "yomi": "ゆめの ぶたいへ、さあ、ごかぞく そろって どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Nutcracker 1892 original production",
+       "Nutcracker 1892 Mariinsky"
+      ],
+      "hints": [
+       "nutcracker",
+       "1892",
+       "mariinsky",
+       "tchaikovsky"
+      ],
+      "avoid": [
+       "modern production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26263,7 +27685,23 @@
        "n": 13
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Alfred Dreyfus degradation 1895",
+       "Alfred Dreyfus portrait"
+      ],
+      "hints": [
+       "dreyfus",
+       "1894",
+       "1895",
+       "degradation"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -26459,7 +27897,23 @@
        "yomi": "あふりかけい あめりかじんの うたにも まなんだ しらべを、かーねぎー ほーるで どうぞ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Dvořák Symphony No. 9 From the New World manuscript",
+       "Antonín Dvořák 1890s portrait"
+      ],
+      "hints": [
+       "dvořák",
+       "dvorak",
+       "new world",
+       "symphony"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -26515,7 +27969,25 @@
        "yomi": "しぜんを つらぬく さけびを、さあ、その めで かんじて ください！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Scream Munch 1893 National Gallery Oslo",
+       "Edvard Munch The Scream"
+      ],
+      "hints": [
+       "scream",
+       "munch",
+       "skrik",
+       "1893"
+      ],
+      "avoid": [
+       "emoji",
+       "parody",
+       "mask"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26957,7 +28429,23 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Triple Intervention 1895",
+       "Port Arthur Lüshun 1890s"
+      ],
+      "hints": [
+       "triple intervention",
+       "liaodong",
+       "port arthur",
+       "1895"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27149,7 +28637,23 @@
        "yomi": "うごく おもいでを、さあ、あなたも！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Cinématographe Lumière",
+       "Lumière cinematograph camera"
+      ],
+      "hints": [
+       "cinématographe",
+       "cinematographe",
+       "lumière",
+       "lumiere"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27573,7 +29077,22 @@
        "n": 12
       }
      ],
-     "image": "s-273"
+     "image": "s-273",
+     "photoQuery": {
+      "q": [
+       "Treaty of Shimonoseki signing",
+       "Shunpanrō Shimonoseki"
+      ],
+      "hints": [
+       "shimonoseki",
+       "1895",
+       "treaty"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -27647,7 +29166,24 @@
        "n": 16
       }
      ],
-     "image": "s-273"
+     "image": "s-273",
+     "photoQuery": {
+      "q": [
+       "Kiautschou Bay Tsingtao 1898",
+       "Port Arthur Russian 1898"
+      ],
+      "hints": [
+       "kiautschou",
+       "tsingtao",
+       "port arthur",
+       "1898"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -27702,7 +29238,24 @@
        "n": 20
       }
      ],
-     "image": "s-273"
+     "image": "s-273",
+     "photoQuery": {
+      "q": [
+       "John Hay Secretary of State portrait",
+       "Boxer Rebellion Beijing 1900 legation"
+      ],
+      "hints": [
+       "john hay",
+       "open door",
+       "boxer",
+       "1900"
+      ],
+      "avoid": [
+       "map",
+       "execution"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -28067,7 +29620,24 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "1896 Summer Olympics Panathenaic Stadium",
+       "1896 Athens Olympics opening"
+      ],
+      "hints": [
+       "1896",
+       "olympic",
+       "athens",
+       "panathenaic"
+      ],
+      "avoid": [
+       "2004",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -28254,7 +29824,23 @@
        "yomi": "わかものたちの うたごえに、さあ、むねを あつく して ください！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "La bohème 1896 poster Hohenstein",
+       "La bohème Puccini first edition"
+      ],
+      "hints": [
+       "bohème",
+       "boheme",
+       "puccini",
+       "1896"
+      ],
+      "avoid": [
+       "modern production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28718,7 +30304,24 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Kiautschou Bay concession Tsingtao",
+       "Tsingtao 1898 German"
+      ],
+      "hints": [
+       "kiautschou",
+       "tsingtao",
+       "qingdao",
+       "1898"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -28946,7 +30549,22 @@
        "yomi": "みなみの しまからの といかけを、さあ、ゆっくり ごらん ください！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Where Do We Come From? What Are We? Where Are We Going? Gauguin",
+       "Gauguin Museum of Fine Arts Boston D'où venons-nous"
+      ],
+      "hints": [
+       "gauguin",
+       "where do we come from",
+       "d'où venons"
+      ],
+      "avoid": [
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29377,7 +30995,24 @@
        "n": 15
       }
      ],
-     "image": "g-southeast-asia-c19"
+     "image": "g-southeast-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Emilio Aguinaldo portrait",
+       "Philippine–American War 1899"
+      ],
+      "hints": [
+       "aguinaldo",
+       "philippine",
+       "1899"
+      ],
+      "avoid": [
+       "dead",
+       "corpse",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29609,7 +31244,23 @@
        "yomi": "せんはっぴゃくきゅうじゅうきゅうねん、どいつで なまえを とうろく したばかりの あたらしい おくすりです！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Aspirin Bayer 1899 bottle",
+       "Aspirin bottle 1899"
+      ],
+      "hints": [
+       "aspirin",
+       "1899",
+       "acetylsalicylic"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30072,7 +31723,22 @@
        "n": 14
       }
      ],
-     "image": "g-americas-c19"
+     "image": "g-americas-c19",
+     "photoQuery": {
+      "q": [
+       "John Hay Secretary of State portrait",
+       "John Hay 1890s"
+      ],
+      "hints": [
+       "john hay",
+       "secretary of state",
+       "open door"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30281,7 +31947,22 @@
        "yomi": "わだいの あたらしい げいじゅつ、あーる ぬーゔぉーを、さあ、あなたの おへやにも！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Alphonse Mucha poster 1900",
+       "Mucha Gismonda poster"
+      ],
+      "hints": [
+       "mucha",
+       "poster",
+       "nouveau"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30746,7 +32427,23 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Boxer Protocol 1901",
+       "Boxer Protocol signing Peking 1901"
+      ],
+      "hints": [
+       "boxer protocol",
+       "1901",
+       "peking"
+      ],
+      "avoid": [
+       "execution",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30959,7 +32656,24 @@
        "yomi": "さあ、そらの じだいへ、ようこそ！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Wright Flyer first flight 1903",
+       "Wright Flyer Kitty Hawk December 17 1903"
+      ],
+      "hints": [
+       "wright",
+       "flyer",
+       "1903",
+       "kitty hawk"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -31020,7 +32734,23 @@
        "yomi": "こころに しみる ものがたりを、さあ、げきじょうで！",
        "n": 34
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Cherry Orchard Moscow Art Theatre 1904",
+       "Anton Chekhov portrait"
+      ],
+      "hints": [
+       "cherry orchard",
+       "chekhov",
+       "moscow art theatre",
+       "1904"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -31470,7 +33200,24 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Bloody Sunday 1905 Saint Petersburg",
+       "Georgy Gapon 1905"
+      ],
+      "hints": [
+       "bloody sunday",
+       "1905",
+       "petersburg",
+       "gapon"
+      ],
+      "avoid": [
+       "corpse",
+       "dead"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31669,7 +33416,23 @@
        "yomi": "めでも みみでも、さあ、うみを どうぞ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "La Mer Debussy 1905 cover",
+       "Debussy La Mer first edition"
+      ],
+      "hints": [
+       "la mer",
+       "debussy",
+       "1905",
+       "cover"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32093,7 +33856,23 @@
        "n": 13
       }
      ],
-     "image": "s-280"
+     "image": "s-280",
+     "photoQuery": {
+      "q": [
+       "Treaty of Portsmouth 1905",
+       "Portsmouth Peace Conference 1905"
+      ],
+      "hints": [
+       "portsmouth",
+       "1905",
+       "treaty",
+       "russo-japanese"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32136,7 +33915,23 @@
        "n": 15
       }
      ],
-     "image": "s-280"
+     "image": "s-280",
+     "photoQuery": {
+      "q": [
+       "Tongmenghui 1905 Tokyo",
+       "Sun Yat-sen 1900s portrait"
+      ],
+      "hints": [
+       "tongmenghui",
+       "sun yat-sen",
+       "1905"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32188,7 +33983,24 @@
        "n": 18
       }
      ],
-     "image": "s-280"
+     "image": "s-280",
+     "photoQuery": {
+      "q": [
+       "Phan Bội Châu",
+       "Partition of Bengal 1905 swadeshi"
+      ],
+      "hints": [
+       "phan bội châu",
+       "phan boi chau",
+       "swadeshi",
+       "bengal"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32249,7 +34061,24 @@
        "n": 22
       }
      ],
-     "image": "s-280"
+     "image": "s-280",
+     "photoQuery": {
+      "q": [
+       "Persian Constitutional Revolution Majlis 1906",
+       "First Majlis Iran 1906"
+      ],
+      "hints": [
+       "majlis",
+       "constitutional",
+       "1906",
+       "iran",
+       "persia"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -32614,7 +34443,23 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Imperial examination hall Beijing",
+       "Gongyuan examination cells Beijing"
+      ],
+      "hints": [
+       "examination",
+       "gongyuan",
+       "keju",
+       "imperial"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -32823,7 +34668,23 @@
        "yomi": "ざっし 『ほととぎす』で れんさいちゅう。さあ、ぺーじを ひらいて みて ください！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Wagahai wa Neko de Aru first edition 1905",
+       "Natsume Soseki portrait"
+      ],
+      "hints": [
+       "wagahai",
+       "neko",
+       "soseki",
+       "natsume"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -33240,7 +35101,24 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Persian Constitutional Revolution 1906",
+       "Majlis building Tehran Baharestan"
+      ],
+      "hints": [
+       "majlis",
+       "1906",
+       "constitution",
+       "persia",
+       "baharestan"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -33429,7 +35307,24 @@
        "yomi": "あたらしい すまいの かんせいを、さあ、おたのしみに！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Casa Milà Barcelona",
+       "La Pedrera Gaudí"
+      ],
+      "hints": [
+       "casa milà",
+       "pedrera",
+       "gaudí",
+       "gaudi"
+      ],
+      "avoid": [
+       "night",
+       "interior"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -33878,7 +35773,23 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c19"
+     "image": "g-europe-c19",
+     "photoQuery": {
+      "q": [
+       "Anglo-Russian Convention 1907",
+       "Anglo-Russian Entente 1907 Saint Petersburg"
+      ],
+      "hints": [
+       "anglo-russian",
+       "1907",
+       "convention",
+       "entente"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -34079,7 +35990,24 @@
        "yomi": "きんいろの ときめきを、さあ、その めで！",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Kiss Klimt Belvedere",
+       "Der Kuss Klimt"
+      ],
+      "hints": [
+       "klimt",
+       "kuss",
+       "kiss"
+      ],
+      "avoid": [
+       "rodin",
+       "detail",
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -34520,7 +36448,23 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c19"
+     "image": "g-west-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Young Turk Revolution 1908 Salonica",
+       "1908 Ottoman constitution celebration"
+      ],
+      "hints": [
+       "young turk",
+       "1908",
+       "salonica",
+       "meşrutiyet"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -34728,7 +36672,24 @@
        "yomi": "ひこうきで かいきょうを わたったのは、これが はじめて。うみの むこうへ、そらの みちが ひらけました！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Blériot XI Calais 1909",
+       "Louis Blériot English Channel 1909"
+      ],
+      "hints": [
+       "blériot",
+       "bleriot",
+       "1909",
+       "channel"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -35178,7 +37139,23 @@
        "n": 14
       }
      ],
-     "image": "g-south-asia-c19"
+     "image": "g-south-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Delhi Durbar 1911",
+       "Coronation Durbar 1911 Delhi"
+      ],
+      "hints": [
+       "durbar",
+       "1911",
+       "delhi"
+      ],
+      "avoid": [
+       "map",
+       "2011"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -35387,7 +37364,22 @@
        "yomi": "あたらしい えの せかいへ、さあ、とびこんで！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Composition V Kandinsky 1911",
+       "Kandinsky Komposition V"
+      ],
+      "hints": [
+       "kandinsky",
+       "composition v",
+       "komposition"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -35818,7 +37810,24 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c19"
+     "image": "g-east-asia-c19",
+     "photoQuery": {
+      "q": [
+       "Sun Yat-sen provisional president 1912 Nanjing",
+       "Founding of the Republic of China 1912"
+      ],
+      "hints": [
+       "sun yat-sen",
+       "1912",
+       "nanjing",
+       "republic of china"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -36024,7 +38033,23 @@
        "yomi": "うわさの ぶたいを、さあ、その めで！",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "The Rite of Spring 1913 dancers",
+       "Le Sacre du printemps 1913 Ballets Russes"
+      ],
+      "hints": [
+       "rite of spring",
+       "sacre",
+       "1913",
+       "ballets russes"
+      ],
+      "avoid": [
+       "modern production"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -36428,7 +38453,24 @@
        "n": 12
       }
      ],
-     "image": "s-287"
+     "image": "s-287",
+     "photoQuery": {
+      "q": [
+       "Ford Model T 1910",
+       "Ford assembly line 1913 Highland Park"
+      ],
+      "hints": [
+       "model t",
+       "ford",
+       "assembly",
+       "highland park"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -36494,7 +38536,23 @@
        "n": 15
       }
      ],
-     "image": "s-287"
+     "image": "s-287",
+     "photoQuery": {
+      "q": [
+       "Rubber plantation Malaya 1910",
+       "Rubber tapping Malaya early 20th century"
+      ],
+      "hints": [
+       "rubber",
+       "malaya",
+       "plantation",
+       "tapping"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -36552,7 +38610,25 @@
        "n": 18
       }
      ],
-     "image": "s-287"
+     "image": "s-287",
+     "photoQuery": {
+      "q": [
+       "Masjed Soleyman oil well 1908",
+       "Anglo-Persian Oil Company Masjed Soleyman"
+      ],
+      "hints": [
+       "masjed soleyman",
+       "masjid-i-sulaiman",
+       "1908",
+       "oil",
+       "anglo-persian"
+      ],
+      "avoid": [
+       "modern",
+       "logo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",

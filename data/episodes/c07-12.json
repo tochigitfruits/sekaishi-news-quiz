@@ -4035,7 +4035,29 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Kaaba Mecca 19th century",
+       "Mecca Kaaba",
+       "Kaaba photograph"
+      ],
+      "hints": [
+       "kaaba",
+       "mecca",
+       "makkah",
+       "haram"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "model",
+       "crowd"
+      ],
+      "files": [
+       "Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -4270,7 +4292,27 @@
        "yomi": "ずいの じだいの せっきょう、ちょうしゅうきょう。さあ、あなたも わたって みませんか。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Zhaozhou Bridge",
+       "Anji Bridge Zhaoxian"
+      ],
+      "hints": [
+       "zhaozhou",
+       "anji",
+       "bridge",
+       "hebei"
+      ],
+      "avoid": [
+       "drawing",
+       "model",
+       "stamp"
+      ],
+      "files": [
+       "Zhaozhou Bridge.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -4713,7 +4755,27 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Emperor Gaozu of Tang portrait",
+       "Li Yuan Tang Gaozu"
+      ],
+      "hints": [
+       "gaozu",
+       "li yuan",
+       "tang",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "TangGaozu.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -4920,7 +4982,25 @@
        "yomi": "さあ、あなたも めいしの せかいへ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mu'allaqat manuscript",
+       "Mu'allaqat",
+       "Imru' al-Qais"
+      ],
+      "hints": [
+       "mu'allaqat",
+       "muallaqat",
+       "imru",
+       "poetry"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5369,7 +5449,28 @@
        "n": 11
       }
      ],
-     "image": "s-084"
+     "image": "s-084",
+     "photoQuery": {
+      "q": [
+       "Kaaba Mecca 19th century",
+       "Quba Mosque",
+       "Al-Masjid an-Nabawi"
+      ],
+      "hints": [
+       "kaaba",
+       "mecca",
+       "medina",
+       "quba"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "crowd"
+      ],
+      "files": [
+       "Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04 CROP.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -5455,7 +5556,27 @@
        "n": 14
       }
      ],
-     "image": "s-084"
+     "image": "s-084",
+     "photoQuery": {
+      "q": [
+       "Rashidun coin",
+       "Arab-Sasanian drachm",
+       "Arab-Byzantine coin"
+      ],
+      "hints": [
+       "rashidun",
+       "arab-sasanian",
+       "drachm",
+       "caliphate",
+       "coin"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -5507,7 +5628,27 @@
        "n": 17
       }
      ],
-     "image": "s-084"
+     "image": "s-084",
+     "photoQuery": {
+      "q": [
+       "Battle of Karbala painting",
+       "Imam Husayn Shrine Karbala",
+       "Umayyad coin"
+      ],
+      "hints": [
+       "karbala",
+       "husayn",
+       "umayyad"
+      ],
+      "avoid": [
+       "modern",
+       "blood",
+       "drawing"
+      ],
+      "files": [
+       "Battle of Karbala.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -5902,7 +6043,25 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Quba Mosque",
+       "Medina 19th century"
+      ],
+      "hints": [
+       "quba",
+       "medina",
+       "mosque"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Qubaorig.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -6119,7 +6278,27 @@
        "yomi": "いんぐらんどの ふねの はかに ねむる、さっとん・ふーの かぶと。つよさと かがやきを、その あたまに。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sutton Hoo helmet",
+       "Sutton Hoo helmet British Museum"
+      ],
+      "hints": [
+       "sutton",
+       "hoo",
+       "helmet",
+       "anglo-saxon"
+      ],
+      "avoid": [
+       "replica",
+       "reconstruction",
+       "drawing"
+      ],
+      "files": [
+       "Sutton Hoo helmet 2016.png"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -6181,7 +6360,26 @@
        "yomi": "さあ、あなたも ここで まなんで みませんか。",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Nalanda ruins",
+       "Nalanda Mahavihara",
+       "Nalanda University ruins"
+      ],
+      "hints": [
+       "nalanda",
+       "mahavihara",
+       "bihar",
+       "ruins"
+      ],
+      "avoid": [
+       "modern",
+       "university new",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6629,7 +6827,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Al-Masjid an-Nabawi",
+       "Prophet's Mosque Medina 19th century",
+       "Medina"
+      ],
+      "hints": [
+       "medina",
+       "nabawi",
+       "prophet's mosque",
+       "madinah"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "crowd"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6850,7 +7067,28 @@
        "yomi": "いわの かべ いっぱいの おおうきぼり、「がんじすがわの こうか」は ひっけんです！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Arjuna's Penance Mahabalipuram",
+       "Shore Temple Mahabalipuram",
+       "Pancha Rathas Mahabalipuram"
+      ],
+      "hints": [
+       "mahabalipuram",
+       "mamallapuram",
+       "arjuna",
+       "penance",
+       "rathas"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "1825 painting of the rock sculpture of Arjuna's Penance and Panchpandava mandapam, Mahabalipuram, Tamil Nadu.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -7321,7 +7559,27 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Nestorian Stele",
+       "Xi'an Stele"
+      ],
+      "hints": [
+       "nestorian",
+       "stele",
+       "xi'an",
+       "jingjiao"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "rubbing modern"
+      ],
+      "files": [
+       "Nestorian-Stele-Budge-plate-III (cropped).jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -7533,7 +7791,26 @@
        "yomi": "とうの がか、えんりっぽんの さくと つたわる「れきだい ていおう ずかん」。じっくり おたのしみ ください。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Thirteen Emperors Scroll Yan Liben",
+       "Yan Liben Thirteen Emperors"
+      ],
+      "hints": [
+       "yan liben",
+       "thirteen",
+       "emperors",
+       "scroll"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": [
+       "Yan Liben. Thirteen Emperors Scroll, detail. Boston MFA.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -7608,7 +7885,28 @@
        "yomi": "にしの くにの たびきぶんを、あなたの てもとに。",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Great Tang Records on the Western Regions",
+       "Da Tang Xiyu Ji",
+       "Xuanzang"
+      ],
+      "hints": [
+       "xiyu",
+       "xuanzang",
+       "western regions",
+       "da tang"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "大唐西域記（四庫）.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -8078,7 +8376,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Yazdegerd III coin",
+       "Sasanian drachm Yazdegerd III",
+       "Merv ancient city"
+      ],
+      "hints": [
+       "yazdegerd",
+       "sasanian",
+       "drachm",
+       "merv"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8301,7 +8618,29 @@
        "yomi": "たいせつな ことばを、いつでも そばに。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Birmingham Quran manuscript",
+       "early Quran manuscript Hijazi",
+       "Quran parchment 7th century"
+      ],
+      "hints": [
+       "quran",
+       "qur'an",
+       "manuscript",
+       "hijazi",
+       "birmingham"
+      ],
+      "avoid": [
+       "modern",
+       "printed",
+       "drawing"
+      ],
+      "files": [
+       "Birmingham Quran manuscript.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -8751,7 +9090,28 @@
        "n": 14
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Arab-Sasanian drachm Muawiya",
+       "Umayyad coin",
+       "Umayyad Mosque Damascus"
+      ],
+      "hints": [
+       "muawiya",
+       "umayyad",
+       "drachm",
+       "arab-sasanian"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Emperor Khosrow II and Caliph ʿAbd al-Malik on a Late Arab-Sasanian Drachm.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -8999,7 +9359,29 @@
        "yomi": "とうの みやこから、いろの まほうを おとどけ します。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tang sancai camel",
+       "Tang sancai",
+       "sancai horse Metropolitan Museum"
+      ],
+      "hints": [
+       "sancai",
+       "tang",
+       "camel",
+       "glazed",
+       "horse"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Tang Sancai Camel.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -9476,7 +9858,27 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Greek fire Madrid Skylitzes",
+       "Skylitzes Greek fire"
+      ],
+      "hints": [
+       "greek fire",
+       "skylitzes",
+       "madrid",
+       "byzantine"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "film"
+      ],
+      "files": [
+       "Greekfire-madridskylitzes1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -9672,7 +10074,28 @@
        "yomi": "えるされむを おとずれたら、ぜひ みあげて ください。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Dome of the Rock",
+       "Dome of the Rock 19th century photograph"
+      ],
+      "hints": [
+       "dome",
+       "rock",
+       "jerusalem",
+       "qubbat"
+      ],
+      "avoid": [
+       "model",
+       "drawing",
+       "replica",
+       "modern"
+      ],
+      "files": [
+       "Jerusalem. Mosquée d'Omar LCCN2003653104.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -9733,7 +10156,25 @@
        "yomi": "みつりんの しんぴを、あなたの めで。",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Temple of the Inscriptions Palenque",
+       "Palenque"
+      ],
+      "hints": [
+       "palenque",
+       "inscriptions",
+       "temple",
+       "pakal"
+      ],
+      "avoid": [
+       "drawing",
+       "model",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10137,7 +10578,28 @@
        "n": 10
       }
      ],
-     "image": "s-091"
+     "image": "s-091",
+     "photoQuery": {
+      "q": [
+       "Emperor Taizong of Tang portrait",
+       "Tang Taizong",
+       "Emperor Taizong Receiving the Tibetan Envoy"
+      ],
+      "hints": [
+       "taizong",
+       "tang",
+       "emperor",
+       "envoy"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "TangTaizong.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -10238,7 +10700,26 @@
        "n": 14
       }
      ],
-     "image": "s-091"
+     "image": "s-091",
+     "photoQuery": {
+      "q": [
+       "Nestorian Stele",
+       "Xi'an Stele front"
+      ],
+      "hints": [
+       "nestorian",
+       "stele",
+       "xi'an",
+       "chang'an"
+      ],
+      "avoid": [
+       "replica",
+       "drawing"
+      ],
+      "files": [
+       "Nestorian Stele (front).JPG"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -10323,7 +10804,27 @@
        "n": 17
       }
      ],
-     "image": "s-091"
+     "image": "s-091",
+     "photoQuery": {
+      "q": [
+       "Baekje gilt-bronze incense burner",
+       "Gyeongju",
+       "Silla gold crown"
+      ],
+      "hints": [
+       "baekje",
+       "silla",
+       "gyeongju",
+       "goguryeo"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -10693,7 +11194,27 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Tang dynasty armored warrior figurine",
+       "Tang guardian figure Metropolitan Museum",
+       "Tang soldier figurine"
+      ],
+      "hints": [
+       "tang",
+       "warrior",
+       "figurine",
+       "armored",
+       "guardian"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10925,7 +11446,28 @@
        "yomi": "はなやかな いろを、あなたの そばにも。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tang sancai camel and rider",
+       "Tang sancai",
+       "sancai Metropolitan Museum"
+      ],
+      "hints": [
+       "sancai",
+       "tang",
+       "camel",
+       "rider",
+       "glazed"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": [
+       "Tang Sancai Camel & Rider.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -11377,7 +11919,28 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Emperor Xuanzong of Tang portrait",
+       "Tang Xuanzong",
+       "Emperor Minghuang's Journey to Shu"
+      ],
+      "hints": [
+       "xuanzong",
+       "minghuang",
+       "tang",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "Tang-xuanzong.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -11553,7 +12116,26 @@
        "yomi": "やがて こうていの きゅうていにも まねかれる、その ことばの ちからを どうぞ。",
        "n": 25
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Li Bai",
+       "Li Bai Strolling",
+       "Shangyangtai calligraphy Li Bai"
+      ],
+      "hints": [
+       "li bai",
+       "li po",
+       "poet",
+       "shangyangtai"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -11614,7 +12196,27 @@
        "yomi": "だますくすに おこしの さいは、ぜひ。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Umayyad Mosque Damascus",
+       "Great Mosque of Damascus mosaic",
+       "Umayyad Mosque 19th century"
+      ],
+      "hints": [
+       "umayyad",
+       "mosque",
+       "damascus",
+       "mosaic"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)-LCCN2002724978.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -12054,7 +12656,28 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Battle of Tours Grandes Chroniques",
+       "Charles Martel Battle of Poitiers manuscript",
+       "Charles Martel"
+      ],
+      "hints": [
+       "tours",
+       "poitiers",
+       "charles martel",
+       "chroniques"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": [
+       "Charles Martel fighting the Saracens at Tours-Poitiers in 732, Great Chronicles of France (27408010460).jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -12239,7 +12862,28 @@
        "yomi": "さあ、あなたも こふくで、さっそうと おでかけを。",
        "n": 26
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tang dynasty figurine foreign dress",
+       "Tang female figurine hufu",
+       "Tang dynasty horse rider figurine"
+      ],
+      "hints": [
+       "tang",
+       "figurine",
+       "hufu",
+       "rider",
+       "costume"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "cosplay",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12688,7 +13332,27 @@
       "kb-abbasid",
       "wm-abbasid"
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Abbasid dinar",
+       "Abbasid coin",
+       "Abbasid dirham"
+      ],
+      "hints": [
+       "abbasid",
+       "dinar",
+       "dirham",
+       "caliphate"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "imitation",
+       "offa"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -12905,7 +13569,28 @@
      "sources": [
       "c07-12-smarthistory-mogao",
       "c07-12-wiki-mogao"
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mogao Caves mural",
+       "Mogao Cave 322 mural",
+       "Dunhuang mural Tang"
+      ],
+      "hints": [
+       "mogao",
+       "dunhuang",
+       "mural",
+       "cave"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Bhaisajyaguru mural from Mogao Cave 322, Dunhuang.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -13381,7 +14066,26 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c07-12"
+     "image": "g-central-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Arabic paper manuscript",
+       "Samarkand paper",
+       "early Arabic paper"
+      ],
+      "hints": [
+       "paper",
+       "samarkand",
+       "arabic",
+       "manuscript"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "book cover"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13618,7 +14322,26 @@
        "yomi": "こころ しずかな ひとときを、けいしゅうで。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Seokguram",
+       "Bulguksa",
+       "Bulguksa temple Gyeongju"
+      ],
+      "hints": [
+       "seokguram",
+       "bulguksa",
+       "gyeongju",
+       "silla"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14083,7 +14806,26 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c07-12"
+     "image": "g-central-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Uyghur Khaganate",
+       "Ordu-Baliq",
+       "Uyghur princes Bezeklik"
+      ],
+      "hints": [
+       "uyghur",
+       "uighur",
+       "ordu-baliq",
+       "bezeklik"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14280,7 +15022,25 @@
        "yomi": "くにが みだれても、かわらない やまや かわ。その すがたが、むねに しみます。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Du Fu",
+       "Du Fu portrait",
+       "Du Fu Thatched Cottage Chengdu"
+      ],
+      "hints": [
+       "du fu",
+       "tu fu",
+       "poet",
+       "chengdu"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14677,7 +15437,26 @@
       "kb-talas2",
       "wp-en-talas"
      ],
-     "image": "s-098"
+     "image": "s-098",
+     "photoQuery": {
+      "q": [
+       "Battle of Talas",
+       "Talas River",
+       "Abbasid coin"
+      ],
+      "hints": [
+       "talas",
+       "abbasid",
+       "tang"
+      ],
+      "avoid": [
+       "map",
+       "diagram",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -14747,7 +15526,26 @@
      "links": [
       "l-talas-paper"
      ],
-     "image": "s-098"
+     "image": "s-098",
+     "photoQuery": {
+      "q": [
+       "Samarkand paper",
+       "Arabic paper manuscript",
+       "Afrasiab Samarkand"
+      ],
+      "hints": [
+       "samarkand",
+       "paper",
+       "afrasiab",
+       "arabic"
+      ],
+      "avoid": [
+       "modern",
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -14804,7 +15602,27 @@
       "wp-en-roundcity",
       "ebsco-paper"
      ],
-     "image": "s-098"
+     "image": "s-098",
+     "photoQuery": {
+      "q": [
+       "Abbasid Baghdad",
+       "Baghdad Abbasid Palace",
+       "Round City of Baghdad"
+      ],
+      "hints": [
+       "baghdad",
+       "abbasid",
+       "round city",
+       "palace"
+      ],
+      "avoid": [
+       "map",
+       "reconstruction",
+       "drawing",
+       "model"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -15171,7 +15989,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Kaiyuan Tongbao",
+       "Tang dynasty coin Kaiyuan Tongbao"
+      ],
+      "hints": [
+       "kaiyuan",
+       "tongbao",
+       "tang",
+       "coin"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15380,7 +16216,25 @@
        "yomi": "しられる かぎり、せかいで さいしょの、おちゃの せんもんの ほんです。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Classic of Tea Lu Yu",
+       "Cha Jing",
+       "Lu Yu"
+      ],
+      "hints": [
+       "cha jing",
+       "classic of tea",
+       "lu yu",
+       "tea"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15825,7 +16679,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Coronation of Charlemagne Grandes Chroniques",
+       "Charlemagne coronation manuscript",
+       "Charlemagne denier"
+      ],
+      "hints": [
+       "charlemagne",
+       "coronation",
+       "chroniques",
+       "karolus"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "painting 19th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16028,7 +16901,25 @@
        "yomi": "あーへんに おたちよりの さいは、ぜひ みあげて みて ください。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Palatine Chapel Aachen",
+       "Aachen Cathedral octagon"
+      ],
+      "hints": [
+       "aachen",
+       "palatine",
+       "chapel",
+       "octagon",
+       "pfalzkapelle"
+      ],
+      "avoid": [
+       "drawing",
+       "model"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16449,7 +17340,27 @@
        "n": 13
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "House of Wisdom Baghdad manuscript",
+       "Arabic translation Galen manuscript",
+       "Abbasid scholars manuscript"
+      ],
+      "hints": [
+       "house of wisdom",
+       "baghdad",
+       "abbasid",
+       "translation",
+       "manuscript"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16650,7 +17561,26 @@
        "yomi": "うみを こえて、ながく あいされて いく いっぺんです。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Song of Everlasting Sorrow",
+       "Bai Juyi",
+       "Bai Juyi portrait"
+      ],
+      "hints": [
+       "bai juyi",
+       "everlasting",
+       "sorrow",
+       "changhen"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -16711,7 +17641,27 @@
        "yomi": "これからは、くらいどりの じだいです！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "al-Khwarizmi manuscript",
+       "Bakhshali manuscript",
+       "Hindu-Arabic numerals manuscript"
+      ],
+      "hints": [
+       "khwarizmi",
+       "bakhshali",
+       "numerals",
+       "zero",
+       "algebra"
+      ],
+      "avoid": [
+       "modern",
+       "stamp",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17180,7 +18130,26 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Lothair I",
+       "Louis the German",
+       "Charles the Bald"
+      ],
+      "hints": [
+       "lothair",
+       "louis the german",
+       "charles the bald",
+       "verdun"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -17396,7 +18365,26 @@
        "yomi": "この じの かたちが、ずっと さきの じだいの こもじの もとに なって いきますよ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Carolingian minuscule manuscript",
+       "Carolingian minuscule",
+       "Godescalc Evangelistary"
+      ],
+      "hints": [
+       "carolingian",
+       "minuscule",
+       "manuscript",
+       "evangelistary"
+      ],
+      "avoid": [
+       "modern",
+       "font",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17871,7 +18859,26 @@
        "n": 13
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Louis the German",
+       "Charles the Bald",
+       "Lothair II"
+      ],
+      "hints": [
+       "louis the german",
+       "charles the bald",
+       "lothair",
+       "meerssen"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18090,7 +19097,24 @@
        "yomi": "すった としの わかる いんさつぼんと して、のちに せかいで いちばん ふるい いっさつと よばれますよ。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Diamond Sutra Dunhuang British Library",
+       "Diamond Sutra 868"
+      ],
+      "hints": [
+       "diamond",
+       "sutra",
+       "dunhuang",
+       "868"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18536,7 +19560,26 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Huang Chao",
+       "Zhu Wen",
+       "Emperor Taizu of Later Liang"
+      ],
+      "hints": [
+       "huang chao",
+       "zhu wen",
+       "later liang",
+       "tang"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18769,7 +19812,26 @@
        "yomi": "はなしは どんどん ふえて、のちに『せんや いちや ものがたり』に。こんやも ねむれませんよ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "One Thousand and One Nights manuscript",
+       "Arabian Nights Galland manuscript",
+       "Alf Layla wa-Layla manuscript"
+      ],
+      "hints": [
+       "thousand",
+       "nights",
+       "alf layla",
+       "manuscript"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "disney"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19179,7 +20241,27 @@
        "n": 12
       }
      ],
-     "image": "s-105"
+     "image": "s-105",
+     "photoQuery": {
+      "q": [
+       "Oseberg ship",
+       "Viking ship Museum Oslo",
+       "Gokstad ship"
+      ],
+      "hints": [
+       "oseberg",
+       "gokstad",
+       "viking",
+       "ship"
+      ],
+      "avoid": [
+       "replica",
+       "reconstruction",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -19260,7 +20342,27 @@
        "n": 15
       }
      ],
-     "image": "s-105"
+     "image": "s-105",
+     "photoQuery": {
+      "q": [
+       "Siege of Paris 845 Vikings",
+       "Viking siege of Paris",
+       "Rollo Normandy"
+      ],
+      "hints": [
+       "paris",
+       "viking",
+       "siege",
+       "rollo",
+       "normandy"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "painting 19th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -19369,7 +20471,27 @@
        "n": 18
       }
      ],
-     "image": "s-105"
+     "image": "s-105",
+     "photoQuery": {
+      "q": [
+       "Rus' Varangians",
+       "Staraya Ladoga",
+       "Rurik"
+      ],
+      "hints": [
+       "varangian",
+       "rus",
+       "ladoga",
+       "rurik",
+       "novgorod"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "painting 19th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -19468,7 +20590,25 @@
        "n": 22
       }
      ],
-     "image": "s-105"
+     "image": "s-105",
+     "photoQuery": {
+      "q": [
+       "L'Anse aux Meadows",
+       "L'Anse aux Meadows Newfoundland"
+      ],
+      "hints": [
+       "anse",
+       "meadows",
+       "newfoundland",
+       "norse"
+      ],
+      "avoid": [
+       "replica",
+       "reconstruction",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -19838,7 +20978,26 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Zhu Wen",
+       "Emperor Taizu of Later Liang",
+       "Kaifeng"
+      ],
+      "hints": [
+       "zhu wen",
+       "later liang",
+       "kaifeng",
+       "taizu"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20050,7 +21209,27 @@
        "yomi": "ひろい うみの むこうへも、かわを さかのぼった ないりくの まちへも、この いっせきで。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Oseberg ship",
+       "Gokstad ship",
+       "Viking Ship Museum Oslo"
+      ],
+      "hints": [
+       "oseberg",
+       "gokstad",
+       "viking",
+       "ship"
+      ],
+      "avoid": [
+       "replica",
+       "reconstruction",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -20118,7 +21297,26 @@
        "yomi": "のちに らてんごに やくされ、よーろっぱでも まなばれて いきます。",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Rhazes manuscript",
+       "al-Razi manuscript",
+       "Razi Gerard of Cremona"
+      ],
+      "hints": [
+       "razi",
+       "rhazes",
+       "manuscript",
+       "medicine"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20574,7 +21772,26 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c07-12"
+     "image": "g-central-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Abaoji",
+       "Yelü Abaoji",
+       "Liao dynasty"
+      ],
+      "hints": [
+       "abaoji",
+       "yelü",
+       "liao",
+       "khitan"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20782,7 +21999,24 @@
        "yomi": "えの かきかたを ろんじた しょもつも のこした けいこう。きたの さんすいがの ながれを ひらいた ひとりと よばれて いきます。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mount Kuanglu Jing Hao",
+       "Jing Hao landscape"
+      ],
+      "hints": [
+       "jing hao",
+       "kuanglu",
+       "landscape",
+       "five dynasties"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21221,7 +22455,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Emperor Taizu of Song portrait",
+       "Zhao Kuangyin"
+      ],
+      "hints": [
+       "taizu",
+       "zhao kuangyin",
+       "song",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21450,7 +22702,27 @@
        "yomi": "みあげれば、おもわず ためいき。こるどばへ、ぜひ どうぞ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mezquita Cordoba al-Hakam II mihrab",
+       "Mosque-Cathedral of Cordoba",
+       "Cordoba Mezquita arches"
+      ],
+      "hints": [
+       "mezquita",
+       "cordoba",
+       "córdoba",
+       "mihrab",
+       "mosque"
+      ],
+      "avoid": [
+       "model",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21895,7 +23167,24 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Hugh Capet",
+       "Hugh Capet coronation manuscript"
+      ],
+      "hints": [
+       "hugh",
+       "capet",
+       "capetian"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22112,7 +23401,26 @@
        "yomi": "きゅうひゃくはちじゅうさんねんに かんせいする、のちに かいほうぞうと よばれる いんさつぼん。どうぞ ごきたい ください。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Kaibao Tripitaka",
+       "Song dynasty woodblock printed sutra",
+       "Kaibao Canon"
+      ],
+      "hints": [
+       "kaibao",
+       "tripitaka",
+       "woodblock",
+       "sutra"
+      ],
+      "avoid": [
+       "modern",
+       "korea",
+       "haeinsa"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22560,7 +23868,26 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Chanyuan Treaty",
+       "Emperor Zhenzong of Song",
+       "Liao dynasty"
+      ],
+      "hints": [
+       "chanyuan",
+       "zhenzong",
+       "liao",
+       "song"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22759,7 +24086,27 @@
        "yomi": "けいとくちんの うつわを、どうぞ しょくたくに。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Jingdezhen porcelain Song dynasty",
+       "Qingbai porcelain",
+       "Jingdezhen qingbai"
+      ],
+      "hints": [
+       "jingdezhen",
+       "qingbai",
+       "porcelain",
+       "song"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "ming",
+       "qing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23198,7 +24545,26 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Jiaozi banknote",
+       "Song dynasty paper money",
+       "Jiaozi"
+      ],
+      "hints": [
+       "jiaozi",
+       "banknote",
+       "paper money",
+       "song"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23394,7 +24760,26 @@
        "yomi": "せんじゅうねん、ついに かんせい。よみごたえは、ばつぐんです！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Shahnameh manuscript",
+       "Shahnameh Ferdowsi",
+       "Shahnama illustrated page"
+      ],
+      "hints": [
+       "shahnameh",
+       "shahnama",
+       "ferdowsi",
+       "firdausi"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23827,7 +25212,24 @@
        "n": 13
       }
      ],
-     "image": "s-112"
+     "image": "s-112",
+     "photoQuery": {
+      "q": [
+       "Hagia Sophia",
+       "Hagia Sophia interior 19th century"
+      ],
+      "hints": [
+       "hagia",
+       "sophia",
+       "constantinople",
+       "schism"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -23902,7 +25304,26 @@
        "n": 16
       }
      ],
-     "image": "s-112"
+     "image": "s-112",
+     "photoQuery": {
+      "q": [
+       "Battle of Manzikert manuscript",
+       "Romanos IV Diogenes coin",
+       "Alp Arslan"
+      ],
+      "hints": [
+       "manzikert",
+       "romanos",
+       "alp arslan",
+       "diogenes"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -23950,7 +25371,26 @@
        "n": 19
       }
      ],
-     "image": "s-112"
+     "image": "s-112",
+     "photoQuery": {
+      "q": [
+       "Walk to Canossa",
+       "Henry IV Canossa Matilda manuscript",
+       "Canossa castle"
+      ],
+      "hints": [
+       "canossa",
+       "henry iv",
+       "matilda",
+       "gregory"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "painting 19th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -24034,7 +25474,26 @@
        "n": 22
       }
      ],
-     "image": "s-112"
+     "image": "s-112",
+     "photoQuery": {
+      "q": [
+       "Council of Clermont manuscript",
+       "Siege of Jerusalem 1099 manuscript",
+       "Urban II Clermont"
+      ],
+      "hints": [
+       "clermont",
+       "urban ii",
+       "jerusalem",
+       "crusade"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -24425,7 +25884,26 @@
        "n": 16
       }
      ],
-     "image": "g-central-asia-c07-12"
+     "image": "g-central-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Western Xia tombs",
+       "Western Xia",
+       "Western Xia script"
+      ],
+      "hints": [
+       "western xia",
+       "xixia",
+       "tangut",
+       "yinchuan"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24627,7 +26105,26 @@
        "yomi": "せいいぶつを おまいりする じゅんれいの ひとたちも、おおぜい おむかえ します。のちに ろまねすく ようしきと よばれる たてかたです。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Cluny Abbey",
+       "Romanesque church",
+       "Sainte-Foy de Conques"
+      ],
+      "hints": [
+       "cluny",
+       "romanesque",
+       "abbey",
+       "conques"
+      ],
+      "avoid": [
+       "model",
+       "reconstruction",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25078,7 +26575,26 @@
        "n": 13
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Hagia Sophia",
+       "Great Schism 1054",
+       "Hagia Sophia Constantinople"
+      ],
+      "hints": [
+       "hagia",
+       "sophia",
+       "constantinople",
+       "schism"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25279,7 +26795,24 @@
        "yomi": "みぎしたの このはの あいだには、がかの なまえが そっと かくれて います。さあ、さがして みて ください。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Travelers among Mountains and Streams Fan Kuan",
+       "Fan Kuan"
+      ],
+      "hints": [
+       "fan kuan",
+       "travelers",
+       "mountains",
+       "streams"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25717,7 +27250,26 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Bayeux Tapestry Battle of Hastings",
+       "Battle Abbey Hastings",
+       "Bayeux Tapestry Harold"
+      ],
+      "hints": [
+       "bayeux",
+       "hastings",
+       "william",
+       "harold"
+      ],
+      "avoid": [
+       "replica",
+       "reenactment",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25912,7 +27464,25 @@
        "yomi": "しかも おりものでは なく、ぜんぶ ししゅう。こんきの たいさくを ごらん あれ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Bayeux Tapestry",
+       "Bayeux Tapestry scene"
+      ],
+      "hints": [
+       "bayeux",
+       "tapestry",
+       "embroidery"
+      ],
+      "avoid": [
+       "replica",
+       "reading",
+       "modern",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26366,7 +27936,26 @@
        "n": 13
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Romanos IV Diogenes coin",
+       "Battle of Manzikert manuscript",
+       "Alp Arslan"
+      ],
+      "hints": [
+       "manzikert",
+       "romanos",
+       "diogenes",
+       "alp arslan"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -26574,7 +28163,26 @@
        "yomi": "せんななじゅうきゅうねんから つかわれて います。あたらしい としを、あたらしい こよみで。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Omar Khayyam",
+       "Isfahan Jameh Mosque",
+       "Persian astrolabe"
+      ],
+      "hints": [
+       "khayyam",
+       "isfahan",
+       "jalali",
+       "astrolabe"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27004,7 +28612,27 @@
        "n": 13
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Siege of Jerusalem 1099 manuscript",
+       "Capture of Jerusalem First Crusade",
+       "Church of the Holy Sepulchre"
+      ],
+      "hints": [
+       "jerusalem",
+       "1099",
+       "crusade",
+       "siege"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film",
+       "massacre"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27199,7 +28827,26 @@
        "yomi": "くわしい かんさつが じまんの いっさつです。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Dream Pool Essays",
+       "Shen Kuo",
+       "Chinese compass"
+      ],
+      "hints": [
+       "dream pool",
+       "mengxi",
+       "shen kuo",
+       "compass"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -27260,7 +28907,26 @@
        "yomi": "ふらんすごで かかれた、いちばん ふるい ぶんがくの ひとつ。むねが あつく なりますよ。",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Song of Roland manuscript",
+       "Chanson de Roland",
+       "Roland Roncevaux manuscript"
+      ],
+      "hints": [
+       "roland",
+       "chanson",
+       "roncevaux",
+       "roncesvalles"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27696,7 +29362,27 @@
        "n": 12
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Wanyan Aguda",
+       "Jin dynasty Jurchen",
+       "Emperor Taizu of Jin"
+      ],
+      "hints": [
+       "aguda",
+       "wanyan",
+       "jurchen",
+       "jin"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27894,7 +29580,25 @@
        "yomi": "きゅうていの びを、どうぞ ごらん ください。",
        "n": 26
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Emperor Huizong painting",
+       "Huizong Auspicious Cranes",
+       "Huizong bird and flower"
+      ],
+      "hints": [
+       "huizong",
+       "cranes",
+       "bird",
+       "song"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -27955,7 +29659,26 @@
        "yomi": "うみの うえで じしゃくの はりを つかった ことを つたえる、はやい じきの きろくです。",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Chinese compass",
+       "Song dynasty compass",
+       "Pingzhou Ketan"
+      ],
+      "hints": [
+       "compass",
+       "pingzhou",
+       "song",
+       "needle"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28380,7 +30103,27 @@
        "n": 13
       }
      ],
-     "image": "s-119"
+     "image": "s-119",
+     "photoQuery": {
+      "q": [
+       "Siege of Jerusalem 1099 manuscript",
+       "Church of the Holy Sepulchre",
+       "Kingdom of Jerusalem"
+      ],
+      "hints": [
+       "jerusalem",
+       "1099",
+       "crusade",
+       "holy sepulchre"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film",
+       "massacre"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -28446,7 +30189,27 @@
        "n": 16
       }
      ],
-     "image": "s-119"
+     "image": "s-119",
+     "photoQuery": {
+      "q": [
+       "Saladin dinar",
+       "Saladin coin",
+       "Cairo Citadel Saladin"
+      ],
+      "hints": [
+       "saladin",
+       "salah",
+       "dinar",
+       "citadel"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -28508,7 +30271,26 @@
        "n": 18
       }
      ],
-     "image": "s-119"
+     "image": "s-119",
+     "photoQuery": {
+      "q": [
+       "Horns of Hattin",
+       "Saladin Jerusalem 1187 manuscript",
+       "Battle of Hattin manuscript"
+      ],
+      "hints": [
+       "hattin",
+       "saladin",
+       "jerusalem",
+       "1187"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -28569,7 +30351,28 @@
        "n": 21
       }
      ],
-     "image": "s-119"
+     "image": "s-119",
+     "photoQuery": {
+      "q": [
+       "Richard the Lionheart",
+       "Acre siege Third Crusade manuscript",
+       "Treaty of Jaffa"
+      ],
+      "hints": [
+       "richard",
+       "lionheart",
+       "acre",
+       "jaffa",
+       "third crusade"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -28955,7 +30758,26 @@
        "n": 13
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Jingkang incident",
+       "Kaifeng Song dynasty",
+       "Emperor Huizong"
+      ],
+      "hints": [
+       "jingkang",
+       "kaifeng",
+       "huizong",
+       "qinzong"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29164,7 +30986,26 @@
        "yomi": "すこしずつ ひろげて、まちあるきを おたのしみ ください。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Along the River During the Qingming Festival",
+       "Qingming Shanghe Tu Zhang Zeduan"
+      ],
+      "hints": [
+       "qingming",
+       "zhang zeduan",
+       "river",
+       "shanghe"
+      ],
+      "avoid": [
+       "qing",
+       "replica",
+       "animated",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29621,7 +31462,26 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Emperor Gaozong of Song",
+       "Yue Fei",
+       "Hangzhou West Lake"
+      ],
+      "hints": [
+       "gaozong",
+       "shaoxing",
+       "yue fei",
+       "southern song"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29820,7 +31680,26 @@
        "yomi": "のちに ごしっくと よばれる、あたらしい たてかたの はじまりです。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Basilica of Saint-Denis",
+       "Saint-Denis ambulatory stained glass",
+       "Abbot Suger"
+      ],
+      "hints": [
+       "saint-denis",
+       "suger",
+       "basilica",
+       "ambulatory"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "stade"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30256,7 +32135,26 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Huizi paper money",
+       "Southern Song banknote",
+       "Song dynasty paper money"
+      ],
+      "hints": [
+       "huizi",
+       "banknote",
+       "paper money",
+       "southern song"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30439,7 +32337,25 @@
        "yomi": "はじまりは あきてーぬこう ぎよーむ くせいの まわりから。あなたも くちずさんで みませんか。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "troubadour manuscript",
+       "Chansonnier troubadour",
+       "Bernart de Ventadorn"
+      ],
+      "hints": [
+       "troubadour",
+       "chansonnier",
+       "occitan",
+       "ventadorn"
+      ],
+      "avoid": [
+       "modern",
+       "painting 19th"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30884,7 +32800,27 @@
        "n": 13
       }
      ],
-     "image": "g-west-asia-c07-12"
+     "image": "g-west-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Saladin dinar",
+       "Cairo Citadel",
+       "Fatimid Cairo"
+      ],
+      "hints": [
+       "saladin",
+       "cairo",
+       "fatimid",
+       "citadel"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31095,7 +33031,26 @@
        "yomi": "すこしずつ そらへ のびて いく すがたを、どうぞ おたのしみに。",
        "n": 26
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Notre-Dame de Paris",
+       "Notre-Dame de Paris 19th century"
+      ],
+      "hints": [
+       "notre-dame",
+       "notre dame",
+       "paris",
+       "cathedral"
+      ],
+      "avoid": [
+       "fire",
+       "model",
+       "drawing",
+       "lego"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -31524,7 +33479,24 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c07-12"
+     "image": "g-east-asia-c07-12",
+     "photoQuery": {
+      "q": [
+       "Zhu Xi portrait",
+       "Zhu Xi",
+       "Wuyi Mountains"
+      ],
+      "hints": [
+       "zhu xi",
+       "neo-confucian",
+       "wuyi"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31741,7 +33713,26 @@
        "yomi": "のちに らてんごに やくされ、よーろっぱの がくしゃたちにも。あゔぇろえすの なで、どうぞ よろしく！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Averroes manuscript",
+       "Averroes commentary Aristotle",
+       "Averroes"
+      ],
+      "hints": [
+       "averroes",
+       "ibn rushd",
+       "aristotle",
+       "commentary"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "painting"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32212,7 +34203,26 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c07-12"
+     "image": "g-europe-c07-12",
+     "photoQuery": {
+      "q": [
+       "Siege of Acre 1189 manuscript",
+       "Acre crusader",
+       "Richard the Lionheart Acre"
+      ],
+      "hints": [
+       "acre",
+       "akko",
+       "siege",
+       "third crusade"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -32426,7 +34436,27 @@
        "yomi": "こうはんは、つま くりーむひるとの そうだいな ふくしゅうげき。さくしゃ ふめいの だいちょうへん、いっきよみ ひっしです！",
        "n": 26
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Nibelungenlied manuscript",
+       "Nibelungenlied Codex C",
+       "Nibelungenlied Hundeshagen"
+      ],
+      "hints": [
+       "nibelungenlied",
+       "nibelungen",
+       "codex",
+       "manuscript"
+      ],
+      "avoid": [
+       "opera",
+       "wagner",
+       "modern",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32838,7 +34868,25 @@
        "n": 13
       }
      ],
-     "image": "s-126"
+     "image": "s-126",
+     "photoQuery": {
+      "q": [
+       "Toledo Spain",
+       "Toledo cathedral",
+       "Toledo School of Translators"
+      ],
+      "hints": [
+       "toledo",
+       "translators",
+       "castile"
+      ],
+      "avoid": [
+       "ohio",
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32884,7 +34932,26 @@
        "n": 15
       }
      ],
-     "image": "s-126"
+     "image": "s-126",
+     "photoQuery": {
+      "q": [
+       "Canon of Medicine Avicenna manuscript",
+       "Avicenna",
+       "al-Biruni manuscript"
+      ],
+      "hints": [
+       "avicenna",
+       "ibn sina",
+       "canon",
+       "medicine"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "stamp"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32931,7 +34998,26 @@
        "n": 18
       }
      ],
-     "image": "s-126"
+     "image": "s-126",
+     "photoQuery": {
+      "q": [
+       "Laurentius de Voltolina lecture",
+       "University of Bologna medieval",
+       "Liber ethicorum Henricus de Alemannia"
+      ],
+      "hints": [
+       "voltolina",
+       "bologna",
+       "university",
+       "lecture"
+      ],
+      "avoid": [
+       "modern",
+       "campus",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -32991,7 +35077,26 @@
        "n": 21
       }
      ],
-     "image": "s-126"
+     "image": "s-126",
+     "photoQuery": {
+      "q": [
+       "medieval fair Champagne",
+       "Provins",
+       "florin coin Florence"
+      ],
+      "hints": [
+       "champagne",
+       "fair",
+       "provins",
+       "florin"
+      ],
+      "avoid": [
+       "modern",
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",

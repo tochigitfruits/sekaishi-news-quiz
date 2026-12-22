@@ -3983,7 +3983,27 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Horses of Saint Mark Venice",
+       "Theodosian Walls Constantinople"
+      ],
+      "hints": [
+       "horses",
+       "saint mark",
+       "san marco",
+       "quadriga",
+       "constantinople",
+       "theodosian"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4178,7 +4198,25 @@
        "yomi": "さあ、あなたも ひかりの ものがたりを みあげて みませんか。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Chartres Cathedral stained glass",
+       "Chartres Notre-Dame de la Belle Verrière"
+      ],
+      "hints": [
+       "chartres",
+       "stained glass",
+       "window",
+       "vitrail",
+       "belle verrière"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -4677,7 +4715,27 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Genghis Khan portrait National Palace Museum",
+       "Yuan Taizu portrait"
+      ],
+      "hints": [
+       "genghis",
+       "chinggis",
+       "khan",
+       "taizu",
+       "portrait",
+       "yuan"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "monument"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4890,7 +4948,25 @@
        "yomi": "さあ、あなたの おへやにも、きゅうていの やまと みずを どうぞ。",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ma Yuan Walking on a Mountain Path in Spring",
+       "Xia Gui landscape",
+       "Ma Yuan painting"
+      ],
+      "hints": [
+       "ma yuan",
+       "xia gui",
+       "song",
+       "landscape",
+       "ink"
+      ],
+      "avoid": [
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5373,7 +5449,25 @@
        "n": 15
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Afrasiyab Samarkand",
+       "Otrar ruins"
+      ],
+      "hints": [
+       "afrasiyab",
+       "samarkand",
+       "otrar",
+       "khwarazm",
+       "ruins"
+      ],
+      "avoid": [
+       "registan",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -5591,7 +5685,25 @@
        "yomi": "はりだした ばるこにーから、いのりの ときを おしらせ。さあ、でりーで みあげて みませんか。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Qutb Minar",
+       "Qutb Minar Delhi"
+      ],
+      "hints": [
+       "qutb",
+       "qutub",
+       "minar",
+       "delhi",
+       "mehrauli"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6048,7 +6160,26 @@
        "n": 15
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Ogedei Khan portrait National Palace Museum",
+       "Yuan Taizong portrait"
+      ],
+      "hints": [
+       "ogedei",
+       "ögedei",
+       "taizong",
+       "khan",
+       "portrait",
+       "yuan"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -6290,7 +6421,25 @@
        "yomi": "そうげんを うつる くらしに、げるが ぴったりです。",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Mongolian ger yurt",
+       "yurt Mongolia steppe"
+      ],
+      "hints": [
+       "ger",
+       "yurt",
+       "mongolia",
+       "steppe",
+       "felt"
+      ],
+      "avoid": [
+       "hotel",
+       "interior"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6777,7 +6926,25 @@
        "n": 13
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Jin dynasty Jurchen",
+       "Kaifeng Iron Pagoda"
+      ],
+      "hints": [
+       "jin dynasty",
+       "jurchen",
+       "kaifeng",
+       "pagoda"
+      ],
+      "avoid": [
+       "map",
+       "later jin",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -7036,7 +7203,27 @@
        "yomi": "ひびきわたる、その なも しんてんらい。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Takashima shipwreck tetsuhau bomb",
+       "thunder crash bomb",
+       "Huolongjing thunder crash bomb"
+      ],
+      "hints": [
+       "tetsuhau",
+       "bomb",
+       "thunder",
+       "takashima",
+       "huolongjing",
+       "gunpowder"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -7471,7 +7658,25 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Karakorum stone turtle",
+       "Erdene Zuu Monastery",
+       "Kharkhorin Karakorum ruins"
+      ],
+      "hints": [
+       "karakorum",
+       "turtle",
+       "erdene zuu",
+       "kharkhorin"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -7686,7 +7891,24 @@
        "yomi": "できあがりは せんにひゃくよんじゅうねんごろと されますが、べつの せつも。どうぞ おたのしみに！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Secret History of the Mongols manuscript",
+       "Yuanchao Bishi"
+      ],
+      "hints": [
+       "secret history",
+       "mongols",
+       "yuan chao bi shi",
+       "manuscript"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8121,7 +8343,26 @@
        "n": 12
       }
      ],
-     "image": "s-133"
+     "image": "s-133",
+     "photoQuery": {
+      "q": [
+       "Mongol warriors Jami al-Tawarikh",
+       "Mongolian steppe Orkhon Valley"
+      ],
+      "hints": [
+       "mongol",
+       "jami al-tawarikh",
+       "rashid",
+       "steppe",
+       "orkhon"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -8169,7 +8410,24 @@
       }
      ],
      "note": "チンギス=ハンがゲルで暮らしたことは、World History Encyclopedia と National Geographic がいずれも伝え聞きとして書いている。",
-     "image": "s-133"
+     "image": "s-133",
+     "photoQuery": {
+      "q": [
+       "Mongol tent Jami al-Tawarikh",
+       "Mongolian ger yurt"
+      ],
+      "hints": [
+       "ger",
+       "yurt",
+       "tent",
+       "mongol"
+      ],
+      "avoid": [
+       "hotel",
+       "interior"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -8248,7 +8506,25 @@
       }
      ],
      "note": "世界史の窓は、交通網の発達と治安の安定により陸路・海路の東西交易が活発になったとする。World History Encyclopedia は、オゴデイが使者の制度を大きく広げ、道の安全を守らせたとする。",
-     "image": "s-133"
+     "image": "s-133",
+     "photoQuery": {
+      "q": [
+       "Sultan Han caravanserai Aksaray",
+       "Mongol paiza"
+      ],
+      "hints": [
+       "caravanserai",
+       "sultanhanı",
+       "sultan han",
+       "aksaray",
+       "paiza"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -8619,7 +8895,25 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Tripitaka Koreana woodblocks Haeinsa",
+       "Haeinsa Janggyeong Panjeon"
+      ],
+      "hints": [
+       "tripitaka",
+       "koreana",
+       "haeinsa",
+       "woodblock",
+       "janggyeong"
+      ],
+      "avoid": [
+       "map",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -8857,7 +9151,26 @@
        "yomi": "みなみの かんじんや ぷあんの かまから、あなたの しょくたくへ どうぞ。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Goryeo celadon inlaid maebyeong",
+       "Goryeo celadon"
+      ],
+      "hints": [
+       "goryeo",
+       "celadon",
+       "inlaid",
+       "sanggam",
+       "maebyeong",
+       "korea"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -9346,7 +9659,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Guyuk Khan letter to Pope Innocent IV",
+       "Giovanni da Pian del Carpine"
+      ],
+      "hints": [
+       "guyuk",
+       "güyük",
+       "innocent",
+       "carpine",
+       "carpini",
+       "letter"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -9570,7 +9902,24 @@
        "yomi": "おおきな すてんどぐらすの まどに かこまれて、いのりの ひとときを どうぞ。",
        "n": 30
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sainte-Chapelle upper chapel",
+       "Sainte-Chapelle Paris"
+      ],
+      "hints": [
+       "sainte-chapelle",
+       "sainte chapelle",
+       "chapel",
+       "paris"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10003,7 +10352,25 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Mongke Khan Jami al-Tawarikh",
+       "Möngke Khan"
+      ],
+      "hints": [
+       "mongke",
+       "möngke",
+       "khan",
+       "rashid",
+       "enthronement"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10199,7 +10566,24 @@
        "yomi": "さあ、ひかりに つつまれる れいはいどうへ、ぜひ いちど。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sainte-Chapelle stained glass",
+       "Sainte-Chapelle windows"
+      ],
+      "hints": [
+       "sainte-chapelle",
+       "stained glass",
+       "window",
+       "vitrail"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10653,7 +11037,25 @@
        "n": 14
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "William of Rubruck",
+       "Rubruck manuscript"
+      ],
+      "hints": [
+       "rubruck",
+       "rubruquis",
+       "william",
+       "friar"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -10867,7 +11269,24 @@
        "yomi": "てっぺんでは、らっぱを もった てんしが あいず。うたげを もりあげるなら、ぎんの きで きまりです！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Silver Tree Karakorum",
+       "Silver tree of Karakorum illustration"
+      ],
+      "hints": [
+       "silver tree",
+       "karakorum",
+       "fountain",
+       "boucher"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11332,7 +11751,24 @@
        "n": 13
       }
      ],
-     "image": "g-west-asia-c13-15"
+     "image": "g-west-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Spring of Harod Ein Harod",
+       "Ain Jalut Harod spring"
+      ],
+      "hints": [
+       "harod",
+       "ain jalut",
+       "spring",
+       "jezreel"
+      ],
+      "avoid": [
+       "map",
+       "kibbutz"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11552,7 +11988,27 @@
        "yomi": "さあ、ぴさの せんれいどうで、その はくりょくを ごらんください。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Nicola Pisano pulpit Pisa Baptistery",
+       "Pisa Baptistery pulpit"
+      ],
+      "hints": [
+       "pisano",
+       "pulpit",
+       "pulpito",
+       "baptistery",
+       "battistero",
+       "pisa"
+      ],
+      "avoid": [
+       "siena",
+       "giovanni",
+       "cast"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12004,7 +12460,24 @@
        "n": 15
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Kaidu Khan",
+       "Talas valley Kyrgyzstan"
+      ],
+      "hints": [
+       "kaidu",
+       "qaidu",
+       "talas"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -12199,7 +12672,26 @@
        "yomi": "すうがくから ひかりの がくもんまで つまった いっさつを、あなたにも。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Opus Majus Roger Bacon manuscript",
+       "Roger Bacon Opus maius"
+      ],
+      "hints": [
+       "opus",
+       "majus",
+       "maius",
+       "roger bacon",
+       "bacon"
+      ],
+      "avoid": [
+       "francis bacon",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12655,7 +13147,26 @@
        "n": 12
       }
      ],
-     "image": "s-140"
+     "image": "s-140",
+     "photoQuery": {
+      "q": [
+       "Guyuk Khan letter to Pope Innocent IV",
+       "William of Rubruck"
+      ],
+      "hints": [
+       "guyuk",
+       "güyük",
+       "letter",
+       "innocent",
+       "rubruck",
+       "carpine"
+      ],
+      "avoid": [
+       "map",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -12719,7 +13230,24 @@
        "n": 15
       }
      ],
-     "image": "s-140"
+     "image": "s-140",
+     "photoQuery": {
+      "q": [
+       "Silver Tree Karakorum",
+       "Silver tree of Karakorum illustration"
+      ],
+      "hints": [
+       "silver tree",
+       "karakorum",
+       "fountain",
+       "boucher"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -12783,7 +13311,25 @@
        "n": 18
       }
      ],
-     "image": "s-140"
+     "image": "s-140",
+     "photoQuery": {
+      "q": [
+       "Mongol paiza Metropolitan Museum",
+       "Paiza Phags-pa script"
+      ],
+      "hints": [
+       "paiza",
+       "paizi",
+       "passport",
+       "phags-pa",
+       "yam"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -13130,7 +13676,25 @@
        "n": 13
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Kublai Khan portrait National Palace Museum",
+       "Yuan Shizu portrait"
+      ],
+      "hints": [
+       "kublai",
+       "khubilai",
+       "shizu",
+       "yuan",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -13331,7 +13895,25 @@
        "yomi": "ていこくの あたらしい もじ、ぱすぱもじを、どうぞ よろしく！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Phags-pa script paiza",
+       "Phags-pa script inscription"
+      ],
+      "hints": [
+       "phags-pa",
+       "phagspa",
+       "script",
+       "paiza"
+      ],
+      "avoid": [
+       "font",
+       "unicode",
+       "chart"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13800,7 +14382,26 @@
        "n": 13
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Marco Polo Livre des merveilles",
+       "Marco Polo portrait"
+      ],
+      "hints": [
+       "marco polo",
+       "polo",
+       "merveilles",
+       "kublai"
+      ],
+      "avoid": [
+       "airport",
+       "modern",
+       "statue",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14015,7 +14616,25 @@
        "yomi": "さあ、あなたの おへやにも、ひとつ おいて みませんか。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Longquan celadon",
+       "Longquan ware vase"
+      ],
+      "hints": [
+       "longquan",
+       "celadon",
+       "song",
+       "yuan",
+       "vase"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14446,7 +15065,26 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Qingjing Mosque Quanzhou",
+       "Kaiyuan Temple Quanzhou pagoda"
+      ],
+      "hints": [
+       "quanzhou",
+       "qingjing",
+       "kaiyuan",
+       "zayton",
+       "mosque",
+       "pagoda"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14635,7 +15273,25 @@
        "yomi": "さあ、めがねで、くっきりの まいにちを！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tommaso da Modena Hugh of Provence spectacles",
+       "earliest eyeglasses painting Treviso"
+      ],
+      "hints": [
+       "spectacles",
+       "eyeglasses",
+       "tommaso da modena",
+       "hugh",
+       "treviso"
+      ],
+      "avoid": [
+       "modern",
+       "sunglasses"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15047,7 +15703,25 @@
        "n": 14
       }
      ],
-     "image": "g-west-asia-c13-15"
+     "image": "g-west-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Ghazan conversion to Islam Jami al-Tawarikh",
+       "Ghazan Khan"
+      ],
+      "hints": [
+       "ghazan",
+       "conversion",
+       "islam",
+       "jami al-tawarikh",
+       "rashid"
+      ],
+      "avoid": [
+       "map",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15243,7 +15917,26 @@
        "yomi": "せんにひゃくきゅうじゅうさんねんごろの さくと される、とっておきの えまきです。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Moko Shurai Ekotoba",
+       "Mongol invasion scroll Takezaki Suenaga"
+      ],
+      "hints": [
+       "moko",
+       "shurai",
+       "ekotoba",
+       "takezaki",
+       "suenaga",
+       "mongol invasion"
+      ],
+      "avoid": [
+       "modern",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -15704,7 +16397,24 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Palais des Papes Avignon",
+       "Palace of the Popes Avignon"
+      ],
+      "hints": [
+       "palais des papes",
+       "papes",
+       "avignon",
+       "palace"
+      ],
+      "avoid": [
+       "map",
+       "bridge"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15901,7 +16611,27 @@
        "yomi": "さあ、あなたも だんてと いっしょに、たびに でませんか。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Dante Domenico di Michelino Divine Comedy fresco",
+       "Divine Comedy manuscript"
+      ],
+      "hints": [
+       "dante",
+       "divina commedia",
+       "divine comedy",
+       "michelino",
+       "commedia"
+      ],
+      "avoid": [
+       "doré",
+       "dore",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -15962,7 +16692,25 @@
        "yomi": "へきがの れきしを おおきく かえたと いわれる あたらしい えがきかた、ぜひ その めで！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Scrovegni Chapel Giotto",
+       "Giotto Lamentation Scrovegni"
+      ],
+      "hints": [
+       "scrovegni",
+       "giotto",
+       "arena chapel",
+       "padua",
+       "padova"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16450,7 +17198,24 @@
        "n": 15
       }
      ],
-     "image": "g-africa-c13-15"
+     "image": "g-africa-c13-15",
+     "photoQuery": {
+      "q": [
+       "Mansa Musa Catalan Atlas",
+       "Catalan Atlas Mansa Musa detail"
+      ],
+      "hints": [
+       "mansa musa",
+       "catalan atlas",
+       "mali",
+       "musa"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -16674,7 +17439,25 @@
        "yomi": "とんぶくとぅへ おこしの さいは、ぜひ おたちより ください！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Djinguereber Mosque Timbuktu",
+       "Djingareyber Mosque"
+      ],
+      "hints": [
+       "djinguereber",
+       "djingareyber",
+       "timbuktu",
+       "tombouctou",
+       "mosque"
+      ],
+      "avoid": [
+       "djenne",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17101,7 +17884,28 @@
        "n": 12
       }
      ],
-     "image": "s-147"
+     "image": "s-147",
+     "photoQuery": {
+      "q": [
+       "Yersinia pestis micrograph CDC",
+       "Xenopsylla cheopis flea"
+      ],
+      "hints": [
+       "yersinia",
+       "pestis",
+       "plague",
+       "cdc",
+       "flea",
+       "bacteria"
+      ],
+      "avoid": [
+       "victim",
+       "bubo",
+       "corpse",
+       "patient"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -17189,7 +17993,25 @@
        "n": 16
       }
      ],
-     "image": "s-147"
+     "image": "s-147",
+     "photoQuery": {
+      "q": [
+       "Genoese fortress Feodosia",
+       "Kaffa fortress Feodosia"
+      ],
+      "hints": [
+       "feodosia",
+       "kaffa",
+       "caffa",
+       "genoese",
+       "fortress"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -17249,7 +18071,26 @@
        "n": 19
       }
      ],
-     "image": "s-147"
+     "image": "s-147",
+     "photoQuery": {
+      "q": [
+       "Froissart Peasants' Revolt John Ball",
+       "Danse Macabre fresco"
+      ],
+      "hints": [
+       "peasants' revolt",
+       "john ball",
+       "froissart",
+       "danse macabre",
+       "dance of death"
+      ],
+      "avoid": [
+       "corpse",
+       "victim",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -17624,7 +18465,24 @@
        "n": 14
       }
      ],
-     "image": "g-south-asia-c13-15"
+     "image": "g-south-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Hampi Virupaksha Temple",
+       "Vijayanagara Hampi Vittala Temple"
+      ],
+      "hints": [
+       "hampi",
+       "vijayanagara",
+       "virupaksha",
+       "vittala"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -17836,7 +18694,26 @@
        "yomi": "さあ、あなたの しょくたくにも、けいとくちんの あおを どうぞ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Yuan dynasty blue and white porcelain",
+       "Jingdezhen blue and white Yuan"
+      ],
+      "hints": [
+       "blue and white",
+       "yuan",
+       "jingdezhen",
+       "porcelain",
+       "cobalt"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "delft"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18281,7 +19158,26 @@
        "n": 15
       }
      ],
-     "image": "g-west-asia-c13-15"
+     "image": "g-west-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Mosque-Madrasa of Sultan Hassan",
+       "Sultan Hassan Mosque Cairo"
+      ],
+      "hints": [
+       "sultan hassan",
+       "hasan",
+       "cairo",
+       "madrasa",
+       "mosque"
+      ],
+      "avoid": [
+       "al-rifa'i",
+       "rifai",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -18480,7 +19376,24 @@
        "yomi": "どこから よんでも たのしめます。さあ、あなたも いちわ いかがですか。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Decameron manuscript illumination",
+       "Boccaccio Decameron"
+      ],
+      "hints": [
+       "decameron",
+       "boccaccio",
+       "decamerone"
+      ],
+      "avoid": [
+       "film",
+       "movie",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -18954,7 +19867,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Hongwu Emperor portrait National Palace Museum",
+       "Zhu Yuanzhang portrait"
+      ],
+      "hints": [
+       "hongwu",
+       "zhu yuanzhang",
+       "ming",
+       "taizu",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19143,7 +20074,26 @@
        "yomi": "みずと ひかりと ちょうこくが おりなす いすらーむけんちくの けっさくを、ぜひ どうぞ。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Court of the Lions Alhambra",
+       "Fountain of Lions Alhambra"
+      ],
+      "hints": [
+       "lions",
+       "leones",
+       "alhambra",
+       "granada",
+       "court",
+       "fountain"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19597,7 +20547,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Western Schism miniature",
+       "Pope Urban VI",
+       "Antipope Clement VII"
+      ],
+      "hints": [
+       "schism",
+       "urban vi",
+       "clement vii",
+       "pope",
+       "antipope"
+      ],
+      "avoid": [
+       "map",
+       "medici"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19791,7 +20760,27 @@
        "yomi": "さあ、つづきは また あしたの ひろばで！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sanguozhi pinghua Yuan",
+       "Romance of the Three Kingdoms illustration"
+      ],
+      "hints": [
+       "three kingdoms",
+       "sanguo",
+       "pinghua",
+       "guan yu",
+       "liu bei"
+      ],
+      "avoid": [
+       "game",
+       "film",
+       "modern",
+       "koei"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20236,7 +21225,27 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Taejo of Joseon portrait",
+       "Yi Seong-gye royal portrait Gyeonggijeon"
+      ],
+      "hints": [
+       "taejo",
+       "joseon",
+       "yi seong-gye",
+       "eojin",
+       "portrait",
+       "gyeonggijeon"
+      ],
+      "avoid": [
+       "drama",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20482,7 +21491,26 @@
        "yomi": "ちょーさーが えいごで つづる『かんたべりー ものがたり』、じゅんれいの みちの おともに どうぞ。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ellesmere Chaucer",
+       "Canterbury Tales Ellesmere manuscript"
+      ],
+      "hints": [
+       "ellesmere",
+       "chaucer",
+       "canterbury",
+       "tales",
+       "pilgrim"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -20543,7 +21571,25 @@
        "yomi": "いけに うつる かがやきを、ぜひ その めで！",
        "n": 32
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Kinkaku-ji",
+       "Rokuon-ji golden pavilion"
+      ],
+      "hints": [
+       "kinkaku",
+       "kinkakuji",
+       "rokuon",
+       "golden pavilion",
+       "kyoto"
+      ],
+      "avoid": [
+       "ginkaku",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -20991,7 +22037,26 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Yongle Emperor portrait National Palace Museum",
+       "Zhu Di portrait"
+      ],
+      "hints": [
+       "yongle",
+       "zhu di",
+       "ming",
+       "chengzu",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "encyclopedia"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21219,7 +22284,26 @@
        "yomi": "かったのは ぎべるてぃ。まちの ほこりと なる とびらに、どうぞ ごきたい ください！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ghiberti Brunelleschi Sacrifice of Isaac competition panel",
+       "Ghiberti Sacrifice of Isaac Bargello"
+      ],
+      "hints": [
+       "sacrifice of isaac",
+       "ghiberti",
+       "brunelleschi",
+       "competition",
+       "bargello",
+       "1401"
+      ],
+      "avoid": [
+       "gates of paradise",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21639,7 +22723,26 @@
        "n": 12
       }
      ],
-     "image": "s-154"
+     "image": "s-154",
+     "photoQuery": {
+      "q": [
+       "Zheng He ships woodblock print",
+       "Zheng He"
+      ],
+      "hints": [
+       "zheng he",
+       "cheng ho",
+       "treasure",
+       "fleet"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "replica",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -21734,7 +22837,25 @@
        "n": 15
       }
      ],
-     "image": "s-154"
+     "image": "s-154",
+     "photoQuery": {
+      "q": [
+       "Tribute Giraffe with Attendant",
+       "Shen Du giraffe qilin painting"
+      ],
+      "hints": [
+       "giraffe",
+       "qilin",
+       "tribute",
+       "shen du",
+       "bengal"
+      ],
+      "avoid": [
+       "zoo",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -21780,7 +22901,25 @@
        "n": 18
       }
      ],
-     "image": "s-154"
+     "image": "s-154",
+     "photoQuery": {
+      "q": [
+       "Malacca River",
+       "Melaka Sultanate Palace"
+      ],
+      "hints": [
+       "malacca",
+       "melaka",
+       "parameswara",
+       "sultanate"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "hotel"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -21858,7 +22997,8 @@
        "n": 21
       }
      ],
-     "image": "s-154"
+     "image": "s-154",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -22234,7 +23374,26 @@
        "n": 13
       }
      ],
-     "image": "g-central-asia-c13-15"
+     "image": "g-central-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Gur-e-Amir Samarkand",
+       "Gur-e Amir mausoleum"
+      ],
+      "hints": [
+       "gur-e-amir",
+       "gur-i amir",
+       "guri amir",
+       "timur",
+       "samarkand",
+       "mausoleum"
+      ],
+      "avoid": [
+       "map",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -22485,7 +23644,25 @@
        "yomi": "みんの ふねづくりの わざを、どうぞ ごらん ください。",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Zheng He treasure ship",
+       "Treasure ship rudder post Nanjing"
+      ],
+      "hints": [
+       "treasure ship",
+       "zheng he",
+       "baochuan",
+       "rudder"
+      ],
+      "avoid": [
+       "replica",
+       "modern",
+       "toy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -22986,7 +24163,25 @@
        "n": 15
       }
      ],
-     "image": "g-southeast-asia-c13-15"
+     "image": "g-southeast-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Malacca River",
+       "Melaka Sultanate Palace"
+      ],
+      "hints": [
+       "malacca",
+       "melaka",
+       "parameswara",
+       "sultanate"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "hotel"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23187,7 +24382,25 @@
        "yomi": "さあ、ぺーじを めくって、いちねんの たびへ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Tres Riches Heures du Duc de Berry",
+       "Très Riches Heures janvier"
+      ],
+      "hints": [
+       "très riches heures",
+       "tres riches heures",
+       "berry",
+       "limbourg",
+       "chantilly"
+      ],
+      "avoid": [
+       "facsimile",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23652,7 +24865,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Forbidden City Beijing",
+       "Forbidden City Ming painting"
+      ],
+      "hints": [
+       "forbidden city",
+       "beijing",
+       "palace museum",
+       "zijincheng",
+       "meridian"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23865,7 +25096,26 @@
        "yomi": "かんせいまで、どうぞ おたのしみに！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Florence Cathedral dome Brunelleschi",
+       "Santa Maria del Fiore dome"
+      ],
+      "hints": [
+       "brunelleschi",
+       "dome",
+       "cupola",
+       "duomo",
+       "santa maria del fiore",
+       "florence"
+      ],
+      "avoid": [
+       "map",
+       "model"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24322,7 +25572,26 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Joan of Arc Orleans miniature",
+       "Joan of Arc 1429 Fauquembergue sketch",
+       "Joan of Arc portrait"
+      ],
+      "hints": [
+       "joan of arc",
+       "jeanne d'arc",
+       "orleans",
+       "orléans"
+      ],
+      "avoid": [
+       "statue",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24543,7 +25812,25 @@
        "yomi": "ひとも くさばなも、まるで ほんものの よう。こまやかな かきこみを、どうぞ ちかくで！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Ghent Altarpiece",
+       "Adoration of the Mystic Lamb"
+      ],
+      "hints": [
+       "ghent altarpiece",
+       "mystic lamb",
+       "van eyck",
+       "lam gods",
+       "bavo"
+      ],
+      "avoid": [
+       "copy",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24971,7 +26258,27 @@
        "n": 14
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Hunminjeongeum Haerye",
+       "Hunmin Jeongeum"
+      ],
+      "hints": [
+       "hunminjeongeum",
+       "hunmin",
+       "haerye",
+       "hangul",
+       "jeongeum"
+      ],
+      "avoid": [
+       "font",
+       "statue",
+       "modern",
+       "chart"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25196,7 +26503,24 @@
        "yomi": "あめの りょうを はかるなら、そくうきに おまかせ！",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Cheugugi rain gauge",
+       "Korean rain gauge Joseon"
+      ],
+      "hints": [
+       "cheugugi",
+       "rain gauge",
+       "joseon",
+       "rain"
+      ],
+      "avoid": [
+       "replica",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25650,7 +26974,25 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Zhengtong Emperor portrait",
+       "Yingzong of Ming portrait"
+      ],
+      "hints": [
+       "zhengtong",
+       "yingzong",
+       "tianshun",
+       "ming",
+       "portrait"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25883,7 +27225,24 @@
        "yomi": "しゅうどういんの たてなおしを ささえたのは、めでぃちけの こじも。しずかな いのりの えを、ぜひ いちど。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Fra Angelico Annunciation San Marco",
+       "Annunciation Fra Angelico corridor"
+      ],
+      "hints": [
+       "fra angelico",
+       "annunciation",
+       "annunciazione",
+       "san marco"
+      ],
+      "avoid": [
+       "cortona",
+       "prado"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -26317,7 +27676,26 @@
        "n": 13
       }
      ],
-     "image": "s-161"
+     "image": "s-161",
+     "photoQuery": {
+      "q": [
+       "Henry the Navigator Saint Vincent Panels",
+       "Infante Dom Henrique"
+      ],
+      "hints": [
+       "henry the navigator",
+       "henrique",
+       "saint vincent",
+       "nuno gonçalves",
+       "infante"
+      ],
+      "avoid": [
+       "monument",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26394,7 +27772,24 @@
        "n": 16
       }
      ],
-     "image": "s-161"
+     "image": "s-161",
+     "photoQuery": {
+      "q": [
+       "Cape Bojador",
+       "Madeira coast"
+      ],
+      "hints": [
+       "bojador",
+       "boujdour",
+       "madeira",
+       "cape"
+      ],
+      "avoid": [
+       "map",
+       "hotel"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26453,7 +27848,24 @@
        "n": 19
       }
      ],
-     "image": "s-161"
+     "image": "s-161",
+     "photoQuery": {
+      "q": [
+       "Mercado de Escravos Lagos",
+       "Lagos Portugal slave market"
+      ],
+      "hints": [
+       "mercado de escravos",
+       "lagos",
+       "slave market",
+       "algarve"
+      ],
+      "avoid": [
+       "nigeria",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -26516,7 +27928,8 @@
        "n": 21
       }
      ],
-     "image": "s-161"
+     "image": "s-161",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -26883,7 +28296,25 @@
       "c15b-wm-hundred",
       "c15b-ht-hundred"
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Porte Cailhau Bordeaux",
+       "Hundred Years' War Castillon miniature"
+      ],
+      "hints": [
+       "bordeaux",
+       "cailhau",
+       "castillon",
+       "hundred years"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "wine"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27119,7 +28550,27 @@
       "c13-15-c15b-whe-ghiberti",
       "c13-15-c15b-sm-ghiberti"
      ],
-     "note": "制作は1425年の依頼から1452年の完成まで。「天国の門」の名はミケランジェロの言葉によると伝えられる。"
+     "note": "制作は1425年の依頼から1452年の完成まで。「天国の門」の名はミケランジェロの言葉によると伝えられる。",
+     "photoQuery": {
+      "q": [
+       "Gates of Paradise Ghiberti",
+       "Porta del Paradiso"
+      ],
+      "hints": [
+       "gates of paradise",
+       "porta del paradiso",
+       "ghiberti",
+       "baptistery",
+       "battistero"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "cast",
+       "grace cathedral"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27551,7 +29002,25 @@
       "c13-15-c15b-tdv-buyukcarsi"
      ],
      "note": "建物（ジェヴァーヒル・ベデステン）の建設は1455/56年の冬に始まり1460/61年の冬に終わった（Wikipedia 英語版）。TDV イスラーム百科事典は、征服の直後に市場の中心ができ、メフメト2世が自分のワクフの財源として建てたとする。Wikipedia 英語版は、建物がアヤソフィア・モスクのワクフに寄進されたとする。",
-     "image": "g-west-asia-c13-15"
+     "image": "g-west-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Grand Bazaar Istanbul",
+       "Kapalıçarşı"
+      ],
+      "hints": [
+       "grand bazaar",
+       "kapalıçarşı",
+       "kapalicarsi",
+       "bazaar",
+       "bedesten",
+       "istanbul"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27768,7 +29237,25 @@
       "c13-15-c15b-wp-iznik",
       "c13-15-c15b-met-iznik"
      ],
-     "note": "質の高い焼き物づくりが始まったのは15世紀の最後の四半世紀（Wikipedia 英語版）。メトロポリタン美術館の解説も、イズニクの陶器は中国の磁器にならった青と白から始まったとする。のちにトルコ石色や赤が加わる。"
+     "note": "質の高い焼き物づくりが始まったのは15世紀の最後の四半世紀（Wikipedia 英語版）。メトロポリタン美術館の解説も、イズニクの陶器は中国の磁器にならった青と白から始まったとする。のちにトルコ石色や赤が加わる。",
+     "photoQuery": {
+      "q": [
+       "Iznik pottery",
+       "Iznik ware dish"
+      ],
+      "hints": [
+       "iznik",
+       "pottery",
+       "dish",
+       "ottoman",
+       "tile"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28230,7 +29717,24 @@
       "c13-15-c15b-am-chimu"
      ],
      "note": "征服の年は「1470年ごろ」（両資料）。World History Encyclopedia は、インカのトゥパック=ユパンキがチムーの王ミンチャンサマンを捕らえ、クスコにとどめたとする。",
-     "image": "g-americas-c13-15"
+     "image": "g-americas-c13-15",
+     "photoQuery": {
+      "q": [
+       "Chan Chan",
+       "Chan Chan Trujillo"
+      ],
+      "hints": [
+       "chan chan",
+       "chimu",
+       "chimú",
+       "trujillo"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -28456,7 +29960,26 @@
       "c13-15-c15b-kb-sesshu",
       "c13-15-r-nippon-sesshu"
      ],
-     "note": "1467年（応仁元年）に遣明船で入明、1469年（文明元年）に寧波を経て帰国（日本大百科全書、改訂新版 世界大百科事典、ブリタニカ国際大百科事典 小項目事典など）。北京の礼部院中堂に壁画を描いた（同じ3辞典）。確かめ直し（2026-12-22）：nippon.com も、雪舟が大内氏の使節とともに明に渡り、1469年に帰国したとする。"
+     "note": "1467年（応仁元年）に遣明船で入明、1469年（文明元年）に寧波を経て帰国（日本大百科全書、改訂新版 世界大百科事典、ブリタニカ国際大百科事典 小項目事典など）。北京の礼部院中堂に壁画を描いた（同じ3辞典）。確かめ直し（2026-12-22）：nippon.com も、雪舟が大内氏の使節とともに明に渡り、1469年に帰国したとする。",
+     "photoQuery": {
+      "q": [
+       "Sesshu Autumn and Winter Landscapes",
+       "Sesshu Long Landscape Scroll",
+       "Sesshu Toyo landscape"
+      ],
+      "hints": [
+       "sesshu",
+       "sesshū",
+       "toyo",
+       "landscape",
+       "sansui"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -28889,7 +30412,25 @@
       "c13-15-c15b-cssn-greatwall"
      ],
      "note": "Wikipedia 英語版は、余子俊の城壁を寧夏の霊武から陝西北東部の清水営まで2000里余り（約1100km）とする。中国社会科学網の記事は「楡林の長城」とする。長さは言わなかった。",
-     "image": "g-east-asia-c13-15"
+     "image": "g-east-asia-c13-15",
+     "photoQuery": {
+      "q": [
+       "Zhenbeitai Yulin",
+       "Great Wall Ming Shaanxi Yulin"
+      ],
+      "hints": [
+       "zhenbeitai",
+       "yulin",
+       "great wall",
+       "ming",
+       "shaanxi"
+      ],
+      "avoid": [
+       "map",
+       "badaling"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29100,7 +30641,26 @@
       "c13-15-c15b-unesco-qhapaqnan",
       "c13-15-c15b-nist-inca"
      ],
-     "note": "道の長さは、約3万km（UNESCO）、4万km以上（World History Encyclopedia、NIST）と資料で分かれるため「数万キロ」とした。道は15世紀に最も広がった（UNESCO）。"
+     "note": "道の長さは、約3万km（UNESCO）、4万km以上（World History Encyclopedia、NIST）と資料で分かれるため「数万キロ」とした。道は15世紀に最も広がった（UNESCO）。",
+     "photoQuery": {
+      "q": [
+       "Quipu Inca",
+       "Qhapaq Nan Inca road"
+      ],
+      "hints": [
+       "quipu",
+       "khipu",
+       "qhapaq",
+       "inca",
+       "road"
+      ],
+      "avoid": [
+       "modern",
+       "map",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29555,7 +31115,25 @@
       "c13-15-c15b-whe-ivan3"
      ],
      "note": "このにらみ合いで大きく情勢が変わったわけではないとして、意味を小さく見る研究者もいる。",
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Great Stand on the Ugra River",
+       "Ivan III of Russia",
+       "Moscow Kremlin"
+      ],
+      "hints": [
+       "ugra",
+       "ivan iii",
+       "kremlin",
+       "moscow"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -29753,7 +31331,25 @@
       "c13-15-c15b-uffizi-venus",
       "c13-15-c15b-smarthistory-venus"
      ],
-     "note": "制作年はウフィツィ美術館が1485年ごろ、Smarthistory が1483〜85年とする。注文主はメディチ家の一員とみられるが確かではない（ウフィツィ美術館）。いまはフィレンツェのウフィツィ美術館にある。"
+     "note": "制作年はウフィツィ美術館が1485年ごろ、Smarthistory が1483〜85年とする。注文主はメディチ家の一員とみられるが確かではない（ウフィツィ美術館）。いまはフィレンツェのウフィツィ美術館にある。",
+     "photoQuery": {
+      "q": [
+       "The Birth of Venus Botticelli",
+       "Botticelli Venus Uffizi"
+      ],
+      "hints": [
+       "birth of venus",
+       "nascita di venere",
+       "botticelli",
+       "venus"
+      ],
+      "avoid": [
+       "cabanel",
+       "bouguereau",
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30220,7 +31816,25 @@
       "c15b-wm-dias",
       "c15b-joh-dias"
      ],
-     "image": "g-africa-c13-15"
+     "image": "g-africa-c13-15",
+     "photoQuery": {
+      "q": [
+       "Cape of Good Hope",
+       "Bartolomeu Dias padrão"
+      ],
+      "hints": [
+       "cape of good hope",
+       "good hope",
+       "dias",
+       "cape point",
+       "padrão"
+      ],
+      "avoid": [
+       "map",
+       "hotel"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -30457,7 +32071,26 @@
       "c13-15-c15b-gnm-behaim",
       "c13-15-c15b-ox-behaim"
      ],
-     "note": "作られた年を、ゲルマン国立博物館は1492年、オックスフォード大学の資料ページは1492〜1494年とする。アメリカ大陸は描かれていない（ゲルマン国立博物館）。いまはニュルンベルクのゲルマン国立博物館にある。"
+     "note": "作られた年を、ゲルマン国立博物館は1492年、オックスフォード大学の資料ページは1492〜1494年とする。アメリカ大陸は描かれていない（ゲルマン国立博物館）。いまはニュルンベルクのゲルマン国立博物館にある。",
+     "photoQuery": {
+      "q": [
+       "Behaim Globe Erdapfel",
+       "Martin Behaim globe Nuremberg"
+      ],
+      "hints": [
+       "behaim",
+       "erdapfel",
+       "globe",
+       "nuremberg",
+       "nürnberg"
+      ],
+      "avoid": [
+       "replica",
+       "facsimile",
+       "copy"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -30905,7 +32538,24 @@
       "c15b-wm-dias",
       "c15b-joh-dias"
      ],
-     "image": "s-168"
+     "image": "s-168",
+     "photoQuery": {
+      "q": [
+       "Elmina Castle",
+       "São Jorge da Mina"
+      ],
+      "hints": [
+       "elmina",
+       "são jorge da mina",
+       "sao jorge",
+       "castle",
+       "ghana"
+      ],
+      "avoid": [
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -30983,7 +32633,26 @@
       "c15b-ebsco-catholic",
       "c15b-ng-columbus"
      ],
-     "image": "s-168"
+     "image": "s-168",
+     "photoQuery": {
+      "q": [
+       "Christopher Columbus portrait Sebastiano del Piombo",
+       "Christopher Columbus portrait"
+      ],
+      "hints": [
+       "columbus",
+       "colón",
+       "colombo",
+       "piombo"
+      ],
+      "avoid": [
+       "statue",
+       "monument",
+       "film",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -31038,7 +32707,24 @@
       "c15b-rug-tordesillas"
      ],
      "note": "前年の1493年に教皇が引いた境界線を、さらに西へ動かしたもの。",
-     "image": "s-168"
+     "image": "s-168",
+     "photoQuery": {
+      "q": [
+       "Treaty of Tordesillas document",
+       "Tratado de Tordesillas"
+      ],
+      "hints": [
+       "tordesillas",
+       "tratado",
+       "treaty",
+       "1494"
+      ],
+      "avoid": [
+       "map",
+       "museo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -31125,7 +32811,27 @@
       "c13-15-c15b-ht-cabral",
       "c13-15-c15b-eve-cabral"
      ],
-     "image": "s-168"
+     "image": "s-168",
+     "photoQuery": {
+      "q": [
+       "Vasco da Gama portrait",
+       "Livro das Armadas Cabral fleet"
+      ],
+      "hints": [
+       "vasco da gama",
+       "gama",
+       "cabral",
+       "armadas",
+       "fleet"
+      ],
+      "avoid": [
+       "bridge",
+       "tower",
+       "statue",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -31510,7 +33216,25 @@
       "c13-15-c15b-wp-joao1kongo"
      ],
      "note": "洗礼は1491年5月3日（Wikipedia 英語版。EBSCOは年だけ）。ポルトガル船の来航は、EBSCO が1482年、ベルギー王立中央アフリカ博物館と Wikipedia 英語版が1483年とする。王はまもなく元の信仰に戻った（EBSCOは1494年まで、Wikipedia 英語版は1495年とする）。",
-     "image": "g-africa-c13-15"
+     "image": "g-africa-c13-15",
+     "photoQuery": {
+      "q": [
+       "Kulumbimbi cathedral Mbanza Kongo",
+       "Mbanza Kongo"
+      ],
+      "hints": [
+       "kulumbimbi",
+       "mbanza kongo",
+       "kongo",
+       "cathedral",
+       "são salvador"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -31724,7 +33448,26 @@
       "c13-15-c15b-bunka-jishoji",
       "c13-15-c15b-mlit-kannonden"
      ],
-     "note": "文化庁の資料は1489年に建てられたとし、観光庁の多言語解説文は義政の死後の1490年に完成したとする。銀ぱくがはられたことはない（観光庁の多言語解説文）。銀閣と東求堂は国宝。"
+     "note": "文化庁の資料は1489年に建てられたとし、観光庁の多言語解説文は義政の死後の1490年に完成したとする。銀ぱくがはられたことはない（観光庁の多言語解説文）。銀閣と東求堂は国宝。",
+     "photoQuery": {
+      "q": [
+       "Ginkaku-ji Kannon-den",
+       "Jisho-ji Silver Pavilion"
+      ],
+      "hints": [
+       "ginkaku",
+       "ginkakuji",
+       "jisho",
+       "jishō",
+       "silver pavilion",
+       "kannon"
+      ],
+      "avoid": [
+       "kinkaku",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -31788,7 +33531,27 @@
       "c13-15-c15b-unesco-grazie",
       "c13-15-c15b-italia-grazie"
      ],
-     "note": "制作は1495〜1497年（UNESCO）。フレスコ（塗りたての漆喰に描く方法）ではなく、乾いた漆喰の上にテンペラで描かれた（UNESCO。イタリア政府観光局の案内も、フレスコではないとする）。そのため早くから傷みが進んだ。"
+     "note": "制作は1495〜1497年（UNESCO）。フレスコ（塗りたての漆喰に描く方法）ではなく、乾いた漆喰の上にテンペラで描かれた（UNESCO。イタリア政府観光局の案内も、フレスコではないとする）。そのため早くから傷みが進んだ。",
+     "photoQuery": {
+      "q": [
+       "The Last Supper Leonardo da Vinci",
+       "Leonardo Last Supper Santa Maria delle Grazie"
+      ],
+      "hints": [
+       "last supper",
+       "ultima cena",
+       "cenacolo",
+       "leonardo",
+       "grazie"
+      ],
+      "avoid": [
+       "copy",
+       "tintoretto",
+       "replica",
+       "parody"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -32250,7 +34013,24 @@
      "links": [
       "l-c15b-b"
      ],
-     "image": "g-europe-c13-15"
+     "image": "g-europe-c13-15",
+     "photoQuery": {
+      "q": [
+       "Treaty of Tordesillas document",
+       "Tratado de Tordesillas"
+      ],
+      "hints": [
+       "tordesillas",
+       "tratado",
+       "treaty",
+       "1494"
+      ],
+      "avoid": [
+       "map",
+       "museo"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -32513,7 +34293,27 @@
       "c13-15-c15b-pin-durer",
       "c13-15-c15b-smarthistory-durer"
      ],
-     "note": "絵には、28歳の自分を描いたというラテン語の書き込みがある（両資料）。いまはミュンヘンのアルテ・ピナコテークにある。"
+     "note": "絵には、28歳の自分を描いたというラテン語の書き込みがある（両資料）。いまはミュンヘンのアルテ・ピナコテークにある。",
+     "photoQuery": {
+      "q": [
+       "Dürer Self-Portrait 1500 Alte Pinakothek",
+       "Albrecht Dürer self-portrait fur collar"
+      ],
+      "hints": [
+       "dürer",
+       "durer",
+       "self-portrait",
+       "selbstbildnis",
+       "1500",
+       "pinakothek"
+      ],
+      "avoid": [
+       "1493",
+       "1498",
+       "engraving"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -32598,7 +34398,26 @@
       "c13-15-c15b-whe-columbian",
       "c13-15-c15b-history-chile"
      ],
-     "note": "トウガラシがヨーロッパに着いたのは1493年以降で、南アジアや東アジアに広がった（World History Encyclopedia）。およそ200年のうちにアジア・アフリカ・ヨーロッパ・中東に広がり、ポルトガルの交易が大きな役割を果たした（HISTORY.com）。トウモロコシも大西洋を渡った作物の一つ（World History Encyclopedia）だが、1資料だけなので台本では言わなかった。"
+     "note": "トウガラシがヨーロッパに着いたのは1493年以降で、南アジアや東アジアに広がった（World History Encyclopedia）。およそ200年のうちにアジア・アフリカ・ヨーロッパ・中東に広がり、ポルトガルの交易が大きな役割を果たした（HISTORY.com）。トウモロコシも大西洋を渡った作物の一つ（World History Encyclopedia）だが、1資料だけなので台本では言わなかった。",
+     "photoQuery": {
+      "q": [
+       "Capsicum annuum",
+       "Capsicum Fuchs 1543 woodcut",
+       "chili pepper"
+      ],
+      "hints": [
+       "capsicum",
+       "chili",
+       "chilli",
+       "pepper",
+       "fuchs"
+      ],
+      "avoid": [
+       "sauce",
+       "pizza"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",

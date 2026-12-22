@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>場面の絵の確認</title>
+<style>
+  body { margin: 0; padding: 16px; font-family: system-ui, sans-serif; background: #f2f0ec; color: #222; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 4px 0 12px; font-size: 14px; color: #555; }
+  .bar { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  figure { margin: 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  figure .pic { aspect-ratio: 16 / 9; }
+  figure .pic svg { width: 100%; height: 100%; display: block; }
+  figcaption { padding: 6px 10px; font-size: 14px; display: flex; justify-content: space-between; gap: 8px; }
+  figcaption code { color: #777; font-size: 12px; }
+  figcaption small { color: #b3261e; }
+</style>
+</head>
+<body>
+<h1>場面の絵の確認（js/scenes.js）</h1>
+<p>ニュースの背景に出す手描きのSVGの一覧です。ローカルのサーバーで開いてください（例：<code>cd /home/user/snq && python3 -m http.server</code> のあと <code>http://localhost:8000/tools/scenes-preview.html</code>）。</p>
+<div class="bar">
+  <label>時刻 <select id="time"><option value="">それぞれの既定</option><option value="day">昼</option><option value="morning">朝</option><option value="evening">夕</option><option value="night">夜</option></select></label>
+  <label>地面 <select id="ground"><option value="">それぞれの既定</option><option value="grass">草地</option><option value="desert">砂漠</option><option value="steppe">草原</option><option value="snow">雪</option><option value="field">畑</option><option value="dirt">土</option><option value="city">石だたみ</option><option value="water">水辺</option></select></label>
+  <span id="count"></span>
+</div>
+<div class="grid" id="grid"></div>
+<script type="module">
+import { sceneSvg, SCENES } from '../js/scenes.js';
+const $g = document.getElementById('grid');
+let uses = {};
+try {
+  const j = await fetch('../data/scenes.json').then(r => r.json());
+  for (const v of Object.values(j.items || {})) uses[v] = (uses[v] || 0) + 1;
+} catch { uses = {}; }
+function draw() {
+  const time = document.getElementById('time').value, ground = document.getElementById('ground').value;
+  const ids = Object.keys(SCENES);
+  document.getElementById('count').textContent = `${ids.length}場面`;
+  $g.innerHTML = ids.map(id => `<figure><div class="pic">${sceneSvg(id, { time, ground })}</div><figcaption><span>${SCENES[id]} <code>${id}</code></span><small>${uses[id] ? `${uses[id]}回` : '未使用'}</small></figcaption></figure>`).join('');
+}
+document.getElementById('time').addEventListener('change', draw);
+document.getElementById('ground').addEventListener('change', draw);
+draw();
+</script>
+</body>
+</html>

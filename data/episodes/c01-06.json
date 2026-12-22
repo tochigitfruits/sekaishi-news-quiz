@@ -3264,7 +3264,26 @@
       "c01-06-r-ency-wangmang"
      ],
      "note": "建国の年は世界史の窓が8年、Wikipedia英語版が9年1月10日とする（暦の換算の違いとみられる）。",
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Wang Mang knife coin",
+       "Xin dynasty coin Wang Mang"
+      ],
+      "hints": [
+       "wang mang",
+       "xin",
+       "knife",
+       "coin"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Chinese Money 9 - Xin (Wang Mang) Knife Coin.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -3460,7 +3479,29 @@
       "c01-06-b1-met-glass",
       "c01-06-b1-whe-glass"
      ],
-     "note": "吹きガラスは前1世紀に生まれた（メトロポリタン美術館は前1世紀前半、WHEは最古の例を前1世紀とする）。ローマのガラス産業は1世紀前半に大きく育った（メトロポリタン美術館）。"
+     "note": "吹きガラスは前1世紀に生まれた（メトロポリタン美術館は前1世紀前半、WHEは最古の例を前1世紀とする）。ローマのガラス産業は1世紀前半に大きく育った（メトロポリタン美術館）。",
+     "photoQuery": {
+      "q": [
+       "Roman free-blown glass bottle",
+       "ancient blown glass Eastern Mediterranean",
+       "Sidonian glass"
+      ],
+      "hints": [
+       "blown",
+       "glass",
+       "roman",
+       "bottle",
+       "flask"
+      ],
+      "avoid": [
+       "modern",
+       "glassblower",
+       "drawing"
+      ],
+      "files": [
+       "Perfume Bottle, Eastern Mediterranean, 100 BC - 200 AD, free-blown glass, rolled and flared rim - Huntington Museum of Art - DSC04829.JPG"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -3936,7 +3977,27 @@
       "b1-b",
       "b1-c"
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Liu Xiu portrait",
+       "Emperor Guangwu of Han"
+      ],
+      "hints": [
+       "liu xiu",
+       "guangwu",
+       "han",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "Portraits of Famous Men - Liu Xiu.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -4157,7 +4218,27 @@
       "c01-06-b1-pdg-history",
       "c01-06-r-francefr-pontdugard"
      ],
-     "note": "建造の時期は資料で分かれる。公式サイトは50年ごろ（クラウディウスかネロの時代）、UNESCOは1世紀半ばとする記述と紀元前後とする記述がある。 確かめ直し：およそ50キロは水源のユゼスからニームまでの水道全体の長さ（公式サイト・France.fr）。橋からニームまでの距離ではないため、言い方を直した。高さ49メートル・三段のアーチもFrance.frで一致。"
+     "note": "建造の時期は資料で分かれる。公式サイトは50年ごろ（クラウディウスかネロの時代）、UNESCOは1世紀半ばとする記述と紀元前後とする記述がある。 確かめ直し：およそ50キロは水源のユゼスからニームまでの水道全体の長さ（公式サイト・France.fr）。橋からニームまでの距離ではないため、言い方を直した。高さ49メートル・三段のアーチもFrance.frで一致。",
+     "photoQuery": {
+      "q": [
+       "Pont du Gard"
+      ],
+      "hints": [
+       "pont",
+       "gard",
+       "aqueduct",
+       "nimes"
+      ],
+      "avoid": [
+       "drawing",
+       "model",
+       "night",
+       "modern"
+      ],
+      "files": [
+       "Roman bridge over the Gard, constructed by Agrippa, Nîmes, France-LCCN2001698495.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -4575,7 +4656,28 @@
        "n": 11
       }
      ],
-     "image": "s-049"
+     "image": "s-049",
+     "photoQuery": {
+      "q": [
+       "Han dynasty silk fragment",
+       "Western Han silk textile",
+       "Mawangdui silk"
+      ],
+      "hints": [
+       "silk",
+       "han",
+       "textile",
+       "mawangdui"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Western Han Silk Textile Fragments (9967411673).jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -4651,7 +4753,27 @@
        "n": 14
       }
      ],
-     "image": "s-049"
+     "image": "s-049",
+     "photoQuery": {
+      "q": [
+       "Roman coin hoard India",
+       "Arikamedu",
+       "Muziris papyrus"
+      ],
+      "hints": [
+       "arikamedu",
+       "muziris",
+       "roman",
+       "coin",
+       "india"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -4736,7 +4858,27 @@
        "n": 17
       }
      ],
-     "image": "s-049"
+     "image": "s-049",
+     "photoQuery": {
+      "q": [
+       "Obelisk of Axum",
+       "Aksum stelae"
+      ],
+      "hints": [
+       "axum",
+       "aksum",
+       "obelisk",
+       "stele"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "rome replica"
+      ],
+      "files": [
+       "AxumObelisk1.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -5108,7 +5250,28 @@
       "c01-06-b1-whe-siege70"
      ],
      "note": "神殿が焼けたのは70年8月下旬、町の陥落は9月（EBSCO。世界史の窓も陥落を9月とする）。戦争は73〜74年まで続いた。",
-     "image": "g-west-asia-c01-06"
+     "image": "g-west-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Arch of Titus relief spoils of Jerusalem",
+       "Arch of Titus menorah relief"
+      ],
+      "hints": [
+       "arch",
+       "titus",
+       "spoils",
+       "menorah",
+       "jerusalem"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "painting"
+      ],
+      "files": [
+       "Arch-titus-relief.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -5311,7 +5474,28 @@
       "c01-06-b1-whe-pliny",
       "c01-06-b1-pbs-pliny"
      ],
-     "note": "WHEは77年ごろに書き始めたとする。"
+     "note": "WHEは77年ごろに書き始めたとする。",
+     "photoQuery": {
+      "q": [
+       "Pliny Natural History manuscript",
+       "Naturalis Historia manuscript",
+       "Pliny the Elder Natural History"
+      ],
+      "hints": [
+       "pliny",
+       "naturalis",
+       "historia",
+       "natural history"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "painting"
+      ],
+      "files": [
+       "Pliny the Elder, Leiden, Voss. Lat. F. 4.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -5762,7 +5946,26 @@
       "b1-r"
      ],
      "note": "甘英が着いた「条支」の場所はペルシア湾岸、シリア、黒海方面など諸説ある。",
-     "image": "g-central-asia-c01-06"
+     "image": "g-central-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Ban Chao",
+       "Ban Chao statue"
+      ],
+      "hints": [
+       "ban chao",
+       "han",
+       "general"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "汉班超立像.png"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -5948,7 +6151,25 @@
       "c01-06-b1-jk-kanjo",
       "c01-06-b1-wp-bangu"
      ],
-     "note": "ジャパンナレッジ（国史大辞典など）は、明帝の永平年間に編纂を始め、章帝の建初年間に完成したとする。表と天文志は班昭が書いたとされる。"
+     "note": "ジャパンナレッジ（国史大辞典など）は、明帝の永平年間に編纂を始め、章帝の建初年間に完成したとする。表と天文志は班昭が書いたとされる。",
+     "photoQuery": {
+      "q": [
+       "Book of Han Song edition",
+       "Hanshu manuscript",
+       "Book of Han"
+      ],
+      "hints": [
+       "hanshu",
+       "book of han",
+       "ban gu"
+      ],
+      "avoid": [
+       "southern",
+       "nanhan",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -6388,7 +6609,26 @@
       "b1-u",
       "b1-aa"
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Cai Lun",
+       "Cai Lun papermaking"
+      ],
+      "hints": [
+       "cai lun",
+       "paper",
+       "papermaking"
+      ],
+      "avoid": [
+       "modern",
+       "stamp",
+       "statue"
+      ],
+      "files": [
+       "Cai-lun.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -6625,7 +6865,25 @@
       "c01-06-b1-wp-shuowen",
       "c01-06-b1-zdic-shuowen"
      ],
-     "note": "完成は100年ごろ、子の許沖による安帝への献上は121年（Wikipedia英語版）。"
+     "note": "完成は100年ごろ、子の許沖による安帝への献上は121年（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "Shuowen Jiezi",
+       "Shuowen Jiezi manuscript Tang"
+      ],
+      "hints": [
+       "shuowen",
+       "jiezi",
+       "xu shen"
+      ],
+      "avoid": [
+       "modern",
+       "app"
+      ],
+      "files": [
+       "Shuowen Jiezi Takeda.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -7089,7 +7347,28 @@
       "c01-06-r2-eh-hadrian"
      ],
      "note": "建設の開始は122年とするのが一般的だが、少し早い時期に始まった可能性も指摘されている（World History Encyclopedia）。 確かめ直し（2026-12-22）：English Heritage は長さ73マイル（約117.5キロ）、122年に建設が始まったとみられるとし、一致。",
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Hadrian's Wall",
+       "Hadrian's Wall Housesteads",
+       "Hadrian's Wall Cumbria"
+      ],
+      "hints": [
+       "hadrian",
+       "wall",
+       "housesteads",
+       "milecastle"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Pike Hill signal tower, Hadrian's Wall, Banks, Cumbria.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -7276,7 +7555,28 @@
       "c01-06-b1-wm-kanishka",
       "c01-06-b1-ebsco-kanishka"
      ],
-     "note": "世界史の窓はヘレニズムの影響を受けたガンダーラ様式の仏像がカニシカ王の時代に盛んに造られたとし、EBSCOはギリシア・ローマとイランの要素を合わせた写実的な仏像とする。"
+     "note": "世界史の窓はヘレニズムの影響を受けたガンダーラ様式の仏像がカニシカ王の時代に盛んに造られたとし、EBSCOはギリシア・ローマとイランの要素を合わせた写実的な仏像とする。",
+     "photoQuery": {
+      "q": [
+       "Gandhara Buddha standing",
+       "Gandhara Buddha statue",
+       "Takht-i-Bahi Buddha"
+      ],
+      "hints": [
+       "gandhara",
+       "buddha",
+       "schist",
+       "standing"
+      ],
+      "avoid": [
+       "modern",
+       "thailand",
+       "drawing"
+      ],
+      "files": [
+       "Standing Buddha, Takht-i-Bahi, Gandhara, 2nd-3rd century AD, schist - Ethnological Museum, Berlin - DSC01654.JPG"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -7713,7 +8013,27 @@
       "c01-06-b1-whe-ptolemy"
      ],
      "note": "WHEは『アルマゲスト』の完成を150年ごろとし、プトレマイオスの生没を100年ごろ〜170年ごろとする。",
-     "image": "g-west-asia-c01-06"
+     "image": "g-west-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Almagest manuscript",
+       "Ptolemy Almagest",
+       "Ptolemaeus Almagest Vaticanus"
+      ],
+      "hints": [
+       "almagest",
+       "ptolemy",
+       "ptolemaeus",
+       "syntaxis"
+      ],
+      "avoid": [
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "Almageste de Ptolémée - BNF Lat16200 f1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -7905,7 +8225,24 @@
       "c01-06-b1-wm-zhangheng",
       "c01-06-b1-smg-seismoscope"
      ],
-     "note": "世界史の窓は、都で揺れが感じられないのに玉が落ち、数日後に西の隴西で地震があったと知らせが届いたという話を伝える。"
+     "note": "世界史の窓は、都で揺れが感じられないのに玉が落ち、数日後に西の隴西で地震があったと知らせが届いたという話を伝える。",
+     "photoQuery": {
+      "q": [
+       "Zhang Heng seismoscope",
+       "Zhang Heng"
+      ],
+      "hints": [
+       "zhang heng",
+       "seismoscope",
+       "seismograph",
+       "houfeng"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8325,7 +8662,26 @@
       "b1-y"
      ],
      "note": "党錮の禁（166年）から18年後の出来事。",
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Zhang Jue portrait",
+       "Yellow Turban Rebellion"
+      ],
+      "hints": [
+       "zhang jue",
+       "zhang jiao",
+       "yellow turban"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "Zhang Jue Qing portrait.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -8556,7 +8912,26 @@
       "b1-z",
       "b1-i"
      ],
-     "note": "WHEは、皇帝がゲルマニアへの遠征の中で書いたとする。世界史の窓は、ゲルマン人の侵入との戦いが続く中、ウィンドボナ（今のウィーン）付近で亡くなったとする。"
+     "note": "WHEは、皇帝がゲルマニアへの遠征の中で書いたとする。世界史の窓は、ゲルマン人の侵入との戦いが続く中、ウィンドボナ（今のウィーン）付近で亡くなったとする。",
+     "photoQuery": {
+      "q": [
+       "Marcus Aurelius equestrian statue Capitoline",
+       "Marcus Aurelius bust",
+       "Meditations Marcus Aurelius manuscript"
+      ],
+      "hints": [
+       "marcus",
+       "aurelius",
+       "meditations",
+       "capitoline"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -8986,7 +9361,28 @@
        "n": 12
       }
      ],
-     "image": "s-056"
+     "image": "s-056",
+     "photoQuery": {
+      "q": [
+       "Good Shepherd catacomb Callixtus",
+       "Catacomb of Callixtus fresco",
+       "early Christian Good Shepherd"
+      ],
+      "hints": [
+       "good shepherd",
+       "catacomb",
+       "callixtus",
+       "christian"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "stained glass"
+      ],
+      "files": [
+       "Good Shepherd (Callisto catacomb).jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -9069,7 +9465,27 @@
        "n": 15
       }
      ],
-     "image": "s-056"
+     "image": "s-056",
+     "photoQuery": {
+      "q": [
+       "Kanishka coin Buddha",
+       "Kanishka Buddha coin",
+       "Kushan coin Kanishka"
+      ],
+      "hints": [
+       "kanishka",
+       "coin",
+       "buddha",
+       "kushan"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": [
+       "Coin of Kanishka depicting Gautam Buddha.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -9117,7 +9533,27 @@
        "n": 18
       }
      ],
-     "image": "s-056"
+     "image": "s-056",
+     "photoQuery": {
+      "q": [
+       "Gandhara Maitreya Metropolitan Museum",
+       "Gandhara Bodhisattva",
+       "Gandhara Buddha"
+      ],
+      "hints": [
+       "gandhara",
+       "bodhisattva",
+       "maitreya",
+       "buddha"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Standing Bodisattva Maitreya (Buddha of the Future) MET DP-15581-001.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -9480,7 +9916,27 @@
       "b2-c",
       "b2-d"
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Caracalla bust",
+       "Caracalla portrait"
+      ],
+      "hints": [
+       "caracalla",
+       "bust",
+       "portrait",
+       "emperor"
+      ],
+      "avoid": [
+       "baths",
+       "drawing",
+       "film"
+      ],
+      "files": [
+       "(Venice) Portrait of Caracalla - Venice National Archaeological Museum.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -9692,7 +10148,26 @@
       "c01-06-b2-wp-caracalla",
       "c01-06-r2-ahs-caracalla"
      ],
-     "note": "Wikipedia英語版は212年ごろ着工・216年に開設とし、Smarthistoryは212〜217年に主に建設し、全体の完成は235年とする。1600人は同時に入れる最大の人数とされる数字。 確かめ直し（2026-12-22）：Ancient History Sites も同時に約1600人、216年の開設、床下暖房、図書室を記し、一致。"
+     "note": "Wikipedia英語版は212年ごろ着工・216年に開設とし、Smarthistoryは212〜217年に主に建設し、全体の完成は235年とする。1600人は同時に入れる最大の人数とされる数字。 確かめ直し（2026-12-22）：Ancient History Sites も同時に約1600人、216年の開設、床下暖房、図書室を記し、一致。",
+     "photoQuery": {
+      "q": [
+       "Baths of Caracalla",
+       "Terme di Caracalla"
+      ],
+      "hints": [
+       "caracalla",
+       "baths",
+       "terme",
+       "thermae"
+      ],
+      "avoid": [
+       "reconstruction",
+       "drawing",
+       "opera",
+       "concert"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10146,7 +10621,27 @@
       "b2-f",
       "b2-g"
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Cao Pi portrait",
+       "Emperor Wen of Wei"
+      ],
+      "hints": [
+       "cao pi",
+       "wei",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film",
+       "game"
+      ],
+      "files": [
+       "Cao Pi Tang.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -10327,7 +10822,27 @@
       "c01-06-b2-kb-kenan",
       "c01-06-b2-wp-jianan"
      ],
-     "note": "建安は196〜220年の年号。文学史では233年ごろまでを建安文学とする説明もある（世界大百科事典）。五言の形が詩の主な形として定着した（同）。"
+     "note": "建安は196〜220年の年号。文学史では233年ごろまでを建安文学とする説明もある（世界大百科事典）。五言の形が詩の主な形として定着した（同）。",
+     "photoQuery": {
+      "q": [
+       "Cao Cao",
+       "Cao Zhi",
+       "Luoshen Fu"
+      ],
+      "hints": [
+       "cao cao",
+       "cao zhi",
+       "jian'an",
+       "luoshen"
+      ],
+      "avoid": [
+       "modern",
+       "film",
+       "game",
+       "opera"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10758,7 +11273,27 @@
       "c01-06-b2-ebsco-mani"
      ],
      "note": "世界史の窓は、216年生まれのマニが24歳で再び啓示を受けて教えを立てたとし、EBSCOはマニ教の伝えでは240年に布教を始めたとする。シャープール1世はマニを保護したが、マニ教を公認したわけではない（世界史の窓）。説いた場所が都クテシフォンだったかは確かめていないため、地図は都の位置で示した。",
-     "image": "g-west-asia-c01-06"
+     "image": "g-west-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Mani Buddha of Light Cao'an",
+       "Manichaean manuscript",
+       "Mani Manichaeism"
+      ],
+      "hints": [
+       "mani",
+       "manichaean",
+       "cao'an",
+       "light"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Mani of Cao'an; the Buddha of Light.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -10945,7 +11480,28 @@
       "c01-06-b2-bm-amaravati",
       "c01-06-b2-wp-amaravati"
      ],
-     "note": "浮彫の年代は前1世紀から後8世紀まで何期にも分かれる（Wikipedia英語版）。大英博物館は、前50年ごろの面と、250年ごろの大改修のときに彫り直された面を紹介している。"
+     "note": "浮彫の年代は前1世紀から後8世紀まで何期にも分かれる（Wikipedia英語版）。大英博物館は、前50年ごろの面と、250年ごろの大改修のときに彫り直された面を紹介している。",
+     "photoQuery": {
+      "q": [
+       "Amaravati stupa relief British Museum",
+       "Amaravati stupa relief",
+       "Amaravati marbles"
+      ],
+      "hints": [
+       "amaravati",
+       "stupa",
+       "relief",
+       "buddha"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "model"
+      ],
+      "files": [
+       "KITLV 88119 - Unknown - Relief from the Amaravati stupa in British India - 1897.tif"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -10997,7 +11553,26 @@
       "c01-06-b2-wm-chikurin",
       "c01-06-b2-wp-sevensages"
      ],
-     "note": "七賢の活動は3世紀、魏から西晋にかけて。嵆康はのちに司馬昭のもとで処刑された（263年、262年説もある、世界史の窓）。"
+     "note": "七賢の活動は3世紀、魏から西晋にかけて。嵆康はのちに司馬昭のもとで処刑された（263年、262年説もある、世界史の窓）。",
+     "photoQuery": {
+      "q": [
+       "Seven Sages of the Bamboo Grove",
+       "Seven Sages Bamboo Grove brick relief Nanjing"
+      ],
+      "hints": [
+       "seven",
+       "sages",
+       "bamboo",
+       "grove"
+      ],
+      "avoid": [
+       "modern",
+       "film"
+      ],
+      "files": [
+       "Seven Sages in Bamboo Glove 1.JPG"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -11480,7 +12055,27 @@
       "b2-e",
       "b2-p"
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Liu Shan portrait",
+       "Liu Shan"
+      ],
+      "hints": [
+       "liu shan",
+       "shu",
+       "emperor"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film",
+       "game"
+      ],
+      "files": [
+       "Liu Shan.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -11669,7 +12264,25 @@
       "c01-06-b2-wp-liuhui",
       "c01-06-r2-kurims-pi"
      ],
-     "note": "263年は伝えによる年で、劉徽が自分で年を記したものではない（MacTutor）。96角形から3.14を得たとする説明もある（MacTutor）。 確かめ直し（2026-12-22）：杉本敏夫「中国古代の円周率（上）」（京都大学数理解析研究所講究録）は、劉徽の結論を96角形（192角形）による3.141＜π＜3.142とし、3.14159の水準は祖沖之の不等式として扱う。3072角形・3.14159を劉徽のものと言い切らず、「とも伝えられます」に弱め、カードも直して諸説ありにした。"
+     "note": "263年は伝えによる年で、劉徽が自分で年を記したものではない（MacTutor）。96角形から3.14を得たとする説明もある（MacTutor）。 確かめ直し（2026-12-22）：杉本敏夫「中国古代の円周率（上）」（京都大学数理解析研究所講究録）は、劉徽の結論を96角形（192角形）による3.141＜π＜3.142とし、3.14159の水準は祖沖之の不等式として扱う。3072角形・3.14159を劉徽のものと言い切らず、「とも伝えられます」に弱め、カードも直して諸説ありにした。",
+     "photoQuery": {
+      "q": [
+       "Nine Chapters on the Mathematical Art",
+       "Liu Hui pi",
+       "Jiuzhang Suanshu"
+      ],
+      "hints": [
+       "nine chapters",
+       "jiuzhang",
+       "liu hui",
+       "suanshu"
+      ],
+      "avoid": [
+       "modern",
+       "diagram modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12143,7 +12756,28 @@
       "c01-06-r-ahs-bandekaisar"
      ],
      "note": "ローマ人捕虜が築いたという話は、9〜10世紀のアラブ・ペルシアの歴史家の記録による伝え。ローマのコンクリートなどの工法を証拠とする見方がある一方、記録はそのまま信じられないとする見方もある（Wikipedia英語版）。建設をWikipedia英語版は260〜270年ごろ、Archnetはシャープール1世の時代の可能性とする。長さはおよそ500メートル（Wikipedia英語版）、550メートル近く（Archnet）。",
-     "image": "g-west-asia-c01-06"
+     "image": "g-west-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Band-e Kaisar Shushtar",
+       "Shushtar bridge",
+       "Shushtar Historical Hydraulic System"
+      ],
+      "hints": [
+       "shushtar",
+       "band-e kaisar",
+       "bridge",
+       "dam"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Shushtar-bridge1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -12338,7 +12972,27 @@
       "c01-06-b2-wp-naqsh",
       "c01-06-b2-livius-naqsh"
      ],
-     "note": "Livius.orgは浮彫の年代を260〜272年とする。人物の見分けはWikipedia英語版による（馬の下に若い皇帝ゴルディアヌス3世がいるとする説明もある）。"
+     "note": "Livius.orgは浮彫の年代を260〜272年とする。人物の見分けはWikipedia英語版による（馬の下に若い皇帝ゴルディアヌス3世がいるとする説明もある）。",
+     "photoQuery": {
+      "q": [
+       "Naqsh-e Rostam Shapur I Valerian relief",
+       "Triumph of Shapur I",
+       "Naqsh-e Rustam relief"
+      ],
+      "hints": [
+       "naqsh",
+       "rostam",
+       "rustam",
+       "shapur",
+       "valerian"
+      ],
+      "avoid": [
+       "drawing",
+       "replica",
+       "cropped"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12814,7 +13468,27 @@
       "b2-q",
       "b2-r"
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Sima Yan Emperor Wu of Jin",
+       "Emperor Wu of Jin portrait"
+      ],
+      "hints": [
+       "sima yan",
+       "jin",
+       "emperor wu"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film",
+       "game"
+      ],
+      "files": [
+       "Sima Yan (Emperor Wu of Jin).png"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -13006,7 +13680,25 @@
       "c01-06-b2-mt-diophantus",
       "c01-06-b2-wp-diophantus"
      ],
-     "note": "ディオファントスの生きた年代ははっきりせず、3世紀ごろとされる（MacTutorは200〜284年ごろとしつつ不確か、Wikipedia英語版は前170年〜後350年の幅を挙げる）。13巻のうちギリシア語で6巻、アラビア語訳とされるもので4巻が残る（Wikipedia英語版）。17世紀のフェルマーも読んだ（両資料）。"
+     "note": "ディオファントスの生きた年代ははっきりせず、3世紀ごろとされる（MacTutorは200〜284年ごろとしつつ不確か、Wikipedia英語版は前170年〜後350年の幅を挙げる）。13巻のうちギリシア語で6巻、アラビア語訳とされるもので4巻が残る（Wikipedia英語版）。17世紀のフェルマーも読んだ（両資料）。",
+     "photoQuery": {
+      "q": [
+       "Diophantus Arithmetica manuscript",
+       "Diophantus Arithmetica"
+      ],
+      "hints": [
+       "diophantus",
+       "arithmetica",
+       "manuscript"
+      ],
+      "avoid": [
+       "modern",
+       "fermat"
+      ],
+      "files": [
+       "Diophantus, Arithmetica, Vaticanus graecus 191.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -13067,7 +13759,26 @@
       "c01-06-b2-whe-aurelian",
       "c01-06-b2-turismo-walls"
      ],
-     "note": "工事は271年に始まり、プロブス帝（在位276〜282年）のときに完成した（Turismo Roma）。"
+     "note": "工事は271年に始まり、プロブス帝（在位276〜282年）のときに完成した（Turismo Roma）。",
+     "photoQuery": {
+      "q": [
+       "Aurelian Walls Rome",
+       "Porta San Sebastiano Aurelian Walls"
+      ],
+      "hints": [
+       "aurelian",
+       "walls",
+       "rome",
+       "porta"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": [
+       "Aurelian Walls Rome 2011 1.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -13491,7 +14202,28 @@
      "links": [
       "l-b2-a"
      ],
-     "image": "s-063"
+     "image": "s-063",
+     "photoQuery": {
+      "q": [
+       "Liu Bei Tang portrait",
+       "Red Cliffs Chibi",
+       "Liu Bei"
+      ],
+      "hints": [
+       "liu bei",
+       "chibi",
+       "red cliffs",
+       "three kingdoms"
+      ],
+      "avoid": [
+       "film",
+       "game",
+       "modern"
+      ],
+      "files": [
+       "Liu Bei Tang.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -13568,7 +14300,25 @@
       "l-b2-b"
      ],
      "note": "卑弥呼の使いの年は『魏志』倭人伝の写本では238年で、239年の誤りとみるのが一般的。呉の使いの時期は3世紀前半（世界史の窓）、3世紀半ば（Wikipedia英語版）と分かれる。",
-     "image": "s-063"
+     "image": "s-063",
+     "photoQuery": {
+      "q": [
+       "Records of the Three Kingdoms Wei Zhi manuscript",
+       "Wei Zhi"
+      ],
+      "hints": [
+       "wei zhi",
+       "three kingdoms",
+       "sanguozhi"
+      ],
+      "avoid": [
+       "modern",
+       "map"
+      ],
+      "files": [
+       "Text of the Wei Zhi (魏志), 297.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -13633,7 +14383,26 @@
       "l-b2-d",
       "l-b2-e"
      ],
-     "image": "s-063"
+     "image": "s-063",
+     "photoQuery": {
+      "q": [
+       "Sima Zhao",
+       "Sima Yan Emperor Wu of Jin"
+      ],
+      "hints": [
+       "sima zhao",
+       "sima yan",
+       "jin"
+      ],
+      "avoid": [
+       "film",
+       "game",
+       "modern"
+      ],
+      "files": [
+       "SimaZhao.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -14004,7 +14773,28 @@
       "b2-j"
      ],
      "note": "即位を285年とする資料（世界史の窓）もある。",
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Diocletian aureus",
+       "Diocletian coin",
+       "Diocletian bust"
+      ],
+      "hints": [
+       "diocletian",
+       "aureus",
+       "coin",
+       "emperor"
+      ],
+      "avoid": [
+       "palace",
+       "split",
+       "drawing"
+      ],
+      "files": [
+       "Gold Aureus of Diocletian, AD 304.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -14196,7 +14986,26 @@
       "c01-06-b2-penn-longcount",
       "c01-06-b2-wm-maya"
      ],
-     "note": "260日の暦と365日の暦を組み合わせると52年でひと回りする（ペンシルベニア大学博物館）。"
+     "note": "260日の暦と365日の暦を組み合わせると52年でひと回りする（ペンシルベニア大学博物館）。",
+     "photoQuery": {
+      "q": [
+       "Tikal stela",
+       "Maya stela Tikal",
+       "Maya Long Count stela"
+      ],
+      "hints": [
+       "tikal",
+       "stela",
+       "maya",
+       "glyph"
+      ],
+      "avoid": [
+       "drawing",
+       "modern",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -14637,7 +15446,26 @@
       "c01-06-b3-wp-yongjia"
      ],
      "note": "五胡十六国の始まりは、匈奴の劉淵が漢（前趙）を建てた304年とされる。東晋の成立は317年（318年とする資料もある）。洛陽の陥落は311年（Wikipedia英語版）。",
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Western Jin celadon",
+       "Jin dynasty pottery",
+       "Western Jin figurine"
+      ],
+      "hints": [
+       "jin",
+       "western jin",
+       "celadon",
+       "figurine"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -14853,7 +15681,27 @@
      "sources": [
       "c01-06-b3-arch-mag",
       "c01-06-b3-wp-arch"
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Arch of Constantine Rome",
+       "Arch of Constantine"
+      ],
+      "hints": [
+       "arch",
+       "constantine",
+       "rome",
+       "triumphal"
+      ],
+      "avoid": [
+       "drawing",
+       "engraving",
+       "model"
+      ],
+      "files": [
+       "Arch of Constantine (Rome) 4.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -15295,7 +16143,26 @@
       "c01-06-b3-wm-nicaea",
       "c01-06-b3-wp-nicaea"
      ],
-     "image": "g-west-asia-c01-06"
+     "image": "g-west-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "First Council of Nicaea icon",
+       "Council of Nicaea fresco"
+      ],
+      "hints": [
+       "nicaea",
+       "council",
+       "icon",
+       "fresco"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Nicaea icon.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -15498,7 +16365,26 @@
       "c01-06-b3-whe-shepherd",
       "c01-06-b3-palomar-ecart"
      ],
-     "note": "World History Encyclopediaは「よき羊飼い」の壁画を225年ごろ、パロマー大学の教材は3世紀とする。"
+     "note": "World History Encyclopediaは「よき羊飼い」の壁画を225年ごろ、パロマー大学の教材は3世紀とする。",
+     "photoQuery": {
+      "q": [
+       "Good Shepherd Priscilla Catacomb",
+       "Catacomb of Priscilla fresco"
+      ],
+      "hints": [
+       "priscilla",
+       "catacomb",
+       "good shepherd",
+       "fresco"
+      ],
+      "avoid": [
+       "modern",
+       "stained glass"
+      ],
+      "files": [
+       "The Good Shepherd, Priscilla Catacomb,from the 1903 book Die Malereien der Katakomben Roms (Tafeln) by Wilpert, Joseph.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -15943,7 +16829,28 @@
       "c01-06-b3-ebsco-tikal"
      ],
      "note": "到着はWikipedia英語版が378年1月、EBSCOが378年1月31日とし、EBSCOは前の王チャク・トク・イチャークの死を1月15日とする。征服か平和な交流かは議論が続く（Wikipedia英語版）。",
-     "image": "g-americas-c01-06"
+     "image": "g-americas-c01-06",
+     "photoQuery": {
+      "q": [
+       "Tikal temple",
+       "Tikal Temple I",
+       "Tikal ruins"
+      ],
+      "hints": [
+       "tikal",
+       "temple",
+       "maya",
+       "peten"
+      ],
+      "avoid": [
+       "drawing",
+       "model",
+       "map"
+      ],
+      "files": [
+       "Tikal1882.jpeg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -16171,7 +17078,27 @@
       "c01-06-b3-im-wang",
       "c01-06-b3-wp-wangxizhi"
      ],
-     "note": "本物は唐の太宗の陵に納められたと伝わる。宋の時代から、王羲之の作であることを疑う意見もある（Wikipedia英語版）。"
+     "note": "本物は唐の太宗の陵に納められたと伝わる。宋の時代から、王羲之の作であることを疑う意見もある（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "Lantingji Xu",
+       "Lanting Preface Shenlong copy",
+       "Wang Xizhi"
+      ],
+      "hints": [
+       "lanting",
+       "lantingji",
+       "wang xizhi",
+       "preface"
+      ],
+      "avoid": [
+       "modern",
+       "rubbing modern"
+      ],
+      "files": [
+       "LantingXu.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -16650,7 +17577,27 @@
       "b3-l"
      ],
      "note": "ハドリアノープルは今のトルコのエディルネ。ウァレンスの遺体は見つからなかった（両資料）。",
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Valens solidus",
+       "Valens coin"
+      ],
+      "hints": [
+       "valens",
+       "solidus",
+       "coin",
+       "emperor"
+      ],
+      "avoid": [
+       "drawing",
+       "painting",
+       "map"
+      ],
+      "files": [
+       "Gold Solidus of Valens (364–78) MET tem043524o.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -16863,7 +17810,26 @@
       "c01-06-b3-sh-admonitions",
       "c01-06-b3-wp-admonitions"
      ],
-     "note": "大英博物館の絵巻の年代は、8世紀の写しとする説明（Smarthistory）や、5〜8世紀とする説明（Wikipedia英語版）があり、顧愷之の作とすることにも疑問がある。"
+     "note": "大英博物館の絵巻の年代は、8世紀の写しとする説明（Smarthistory）や、5〜8世紀とする説明（Wikipedia英語版）があり、顧愷之の作とすることにも疑問がある。",
+     "photoQuery": {
+      "q": [
+       "Admonitions Scroll British Museum",
+       "Admonitions of the Instructress Gu Kaizhi"
+      ],
+      "hints": [
+       "admonitions",
+       "gu kaizhi",
+       "scroll",
+       "instructress"
+      ],
+      "avoid": [
+       "modern",
+       "replica"
+      ],
+      "files": [
+       "Admonitions Scroll Scene 5.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -17299,7 +18265,26 @@
       "c01-06-b3-wm-milan"
      ],
      "note": "世界史の窓は、380年の勅令で国教化が定められ、392年の異教禁止で唯一の国教になったとし、教科書では392年を国教化の年とするのが一般的と説明する。EBSCOは380年のテッサロニカ勅令をニケーア派キリスト教を国の宗教とした勅令とする。392年の法を出した場所は確かめていない（地図は東の都に印）。",
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Missorium of Theodosius",
+       "Theodosius I"
+      ],
+      "hints": [
+       "missorium",
+       "theodosius",
+       "silver"
+      ],
+      "avoid": [
+       "drawing",
+       "painting",
+       "map"
+      ],
+      "files": [
+       "Missorium of Theodosius I (detail).png"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -17542,7 +18527,28 @@
       "c01-06-b3-wm-gupta",
       "c01-06-b3-ebsco-kalidasa"
      ],
-     "note": "カーリダーサの生きた年代ははっきりせず、EBSCOは340〜400年ごろとする。主人公の名が題名になっていることはEBSCOのあらすじによる。"
+     "note": "カーリダーサの生きた年代ははっきりせず、EBSCOは340〜400年ごろとする。主人公の名が題名になっていることはEBSCOのあらすじによる。",
+     "photoQuery": {
+      "q": [
+       "Shakuntala manuscript Kalidasa",
+       "Shakuntala palm-leaf manuscript",
+       "Kalidasa Shakuntala"
+      ],
+      "hints": [
+       "shakuntala",
+       "kalidasa",
+       "palm-leaf",
+       "manuscript"
+      ],
+      "avoid": [
+       "modern",
+       "film",
+       "raja ravi varma"
+      ],
+      "files": [
+       "Palm-leaf manuscript cover illustrated with scenes from Kalidasa’s Shakuntala play, Kathmandu Valley, Nepal, circa 12th century.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -17604,7 +18610,26 @@
       "c01-06-b3-wp-pillar",
       "c01-06-r2-odisha-pillar"
      ],
-     "note": "造られた時期は400年ごろ（IUPAC）、5世紀前半（Wikipedia英語版）。銘文の王はチャンドラグプタ2世とされる（Wikipedia英語版）。 確かめ直し（2026-12-22）：Odisha Review（州政府の月刊誌）は、地下約1.12メートルを含めて約7.67メートル、6トン超、リンによる薄い守りの膜とし、おおむね一致（台本の「約7メートル」は資料による長さの違いの範囲）。"
+     "note": "造られた時期は400年ごろ（IUPAC）、5世紀前半（Wikipedia英語版）。銘文の王はチャンドラグプタ2世とされる（Wikipedia英語版）。 確かめ直し（2026-12-22）：Odisha Review（州政府の月刊誌）は、地下約1.12メートルを含めて約7.67メートル、6トン超、リンによる薄い守りの膜とし、おおむね一致（台本の「約7メートル」は資料による長さの違いの範囲）。",
+     "photoQuery": {
+      "q": [
+       "Iron pillar of Delhi",
+       "Delhi iron pillar Qutb"
+      ],
+      "hints": [
+       "iron",
+       "pillar",
+       "delhi",
+       "qutb"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Iron Pillar, Delhi, May 2008.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -18043,7 +19068,27 @@
       "b3-k",
       "b3-l"
      ],
-     "image": "s-070"
+     "image": "s-070",
+     "photoQuery": {
+      "q": [
+       "Hunnic cauldron",
+       "Hunnic gold diadem",
+       "Hun bronze cauldron"
+      ],
+      "hints": [
+       "hun",
+       "hunnic",
+       "cauldron",
+       "diadem"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting",
+       "film"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -18095,7 +19140,26 @@
       "c01-06-b3-whe-adrianople",
       "b3-l"
      ],
-     "image": "s-070"
+     "image": "s-070",
+     "photoQuery": {
+      "q": [
+       "Valens solidus",
+       "Valens coin Metropolitan Museum"
+      ],
+      "hints": [
+       "valens",
+       "solidus",
+       "coin"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Solidus of Valens (364–378) MET sf67-265-22s1.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -18141,7 +19205,25 @@
       "b3-n",
       "b3-m"
      ],
-     "image": "s-070"
+     "image": "s-070",
+     "photoQuery": {
+      "q": [
+       "Missorium of Theodosius",
+       "Theodosius I solidus"
+      ],
+      "hints": [
+       "missorium",
+       "theodosius",
+       "solidus"
+      ],
+      "avoid": [
+       "map",
+       "drawing"
+      ],
+      "files": [
+       "Missorium van Theodosius I, GD000328.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -18524,7 +19606,28 @@
       "b3-n",
       "c01-06-b3-wm-constantinople"
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Honorius solidus",
+       "Honorius coin Ravenna",
+       "Consular diptych of Probus Honorius"
+      ],
+      "hints": [
+       "honorius",
+       "solidus",
+       "ravenna",
+       "coin"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting"
+      ],
+      "files": [
+       "Gold Solidus of Honorius, Ravenna, AD 422.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -18729,7 +19832,26 @@
       "c01-06-b3-ebsco-cityofgod",
       "c01-06-b3-wp-cityofgod"
      ],
-     "note": "執筆は413〜427年（EBSCO）、完成した作品の公表は426年（Wikipedia英語版）。"
+     "note": "執筆は413〜427年（EBSCO）、完成した作品の公表は426年（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "De Civitate Dei manuscript",
+       "City of God Augustine manuscript"
+      ],
+      "hints": [
+       "civitate",
+       "dei",
+       "augustine",
+       "city of god"
+      ],
+      "avoid": [
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "Augustine, De Civitate Dei - New York Public Library, Spencer Collection MS 30, 1470, Opening of text, with historiated initial.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -19176,7 +20298,28 @@
       "b3-o",
       "b3-m"
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Romulus Augustulus solidus",
+       "Romulus Augustulus coin",
+       "Odoacer coin"
+      ],
+      "hints": [
+       "romulus",
+       "augustulus",
+       "solidus",
+       "odoacer"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Gold Solidus of Romulus Augustulus.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -19367,7 +20510,24 @@
       "c01-06-b3-wm-yungang",
       "c01-06-b3-unesco-yungang"
      ],
-     "note": "世界史の窓は造営開始を460年とし、UNESCOは5世紀半ばから6世紀初めとする。"
+     "note": "世界史の窓は造営開始を460年とし、UNESCOは5世紀半ばから6世紀初めとする。",
+     "photoQuery": {
+      "q": [
+       "Yungang Grottoes",
+       "Yungang Grottoes Buddha Cave 20"
+      ],
+      "hints": [
+       "yungang",
+       "grottoes",
+       "buddha",
+       "datong"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19819,7 +20979,26 @@
       "b3-a"
      ],
      "note": "遷都の計画は493年に決まり、494年に正式に移った。493年とする資料もある。",
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Northern Wei Buddha",
+       "Northern Wei Emperor Xiaowen procession relief",
+       "Northern Wei Luoyang"
+      ],
+      "hints": [
+       "northern wei",
+       "xiaowen",
+       "luoyang",
+       "wei"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -20028,7 +21207,26 @@
       "c01-06-b3-wm-yungang",
       "c01-06-b3-unesco-longmen"
      ],
-     "note": "UNESCOは5世紀に始まり北魏の終わりから唐にかけて造られたとし、世界史の窓は洛陽遷都の後に造営されたとする。"
+     "note": "UNESCOは5世紀に始まり北魏の終わりから唐にかけて造られたとし、世界史の窓は洛陽遷都の後に造営されたとする。",
+     "photoQuery": {
+      "q": [
+       "Longmen Grottoes",
+       "Longmen Grottoes Fengxian Temple"
+      ],
+      "hints": [
+       "longmen",
+       "grottoes",
+       "luoyang",
+       "buddha"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Longmen Grottoes 20240810 077.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -20502,7 +21700,27 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Justinian I solidus",
+       "Justinian mosaic San Vitale Ravenna"
+      ],
+      "hints": [
+       "justinian",
+       "solidus",
+       "san vitale",
+       "ravenna"
+      ],
+      "avoid": [
+       "drawing",
+       "painting",
+       "map"
+      ],
+      "files": [
+       "Gold Solidus of Justinian I (527–65) MET DP100644.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -20697,7 +21915,26 @@
        "yomi": "おちこんだ ときの、こころの ともに どうぞ。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Consolation of Philosophy manuscript",
+       "Boethius Consolation of Philosophy"
+      ],
+      "hints": [
+       "boethius",
+       "consolation",
+       "philosophy",
+       "philosophiae"
+      ],
+      "avoid": [
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "Boethius-philosophia-bsb-cod-lat-2599-f106v-c1200.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -20759,7 +21996,25 @@
        "yomi": "のちには うみを こえて、にほんの きぞくたちも ねっしんに まなぶ ことに なる いっさつです。",
        "n": 31
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Wen Xuan manuscript",
+       "Wen Xuan Dunhuang",
+       "Wenxuan anthology"
+      ],
+      "hints": [
+       "wen xuan",
+       "wenxuan",
+       "anthology",
+       "xiao tong"
+      ],
+      "avoid": [
+       "modern",
+       "djvu"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21224,7 +22479,28 @@
        "n": 15
       }
      ],
-     "image": "g-africa-c01-06"
+     "image": "g-africa-c01-06",
+     "photoQuery": {
+      "q": [
+       "Gelimer coin Vandal",
+       "Vandal coin Carthage",
+       "Belisarius mosaic San Vitale"
+      ],
+      "hints": [
+       "vandal",
+       "gelimer",
+       "carthage",
+       "belisarius"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "AR 50 Denarii - Vandals - Gelimer - Carthage.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -21439,7 +22715,26 @@
        "yomi": "しらべるなら、まずは これ！",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Corpus Juris Civilis manuscript",
+       "Digest Justinian Littera Florentina",
+       "Codex Justinianus manuscript"
+      ],
+      "hints": [
+       "corpus",
+       "juris",
+       "digest",
+       "justinian",
+       "florentina"
+      ],
+      "avoid": [
+       "modern",
+       "printed"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -21868,7 +23163,28 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Hagia Sophia",
+       "Hagia Sophia Istanbul interior"
+      ],
+      "hints": [
+       "hagia",
+       "sophia",
+       "constantinople",
+       "istanbul"
+      ],
+      "avoid": [
+       "kyiv",
+       "novgorod",
+       "drawing",
+       "model"
+      ],
+      "files": [
+       "Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -22075,7 +23391,28 @@
        "yomi": "その ひょうじょう、ぜひ まぢかで。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Christ Pantocrator Sinai icon",
+       "Saint Catherine's Monastery Sinai icon"
+      ],
+      "hints": [
+       "pantocrator",
+       "sinai",
+       "icon",
+       "christ",
+       "encaustic"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "mosaic"
+      ],
+      "files": [
+       "Christ Icon Sinai 6th century.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -22506,7 +23843,24 @@
        "n": 12
       }
      ],
-     "image": "s-077"
+     "image": "s-077",
+     "photoQuery": {
+      "q": [
+       "Pelusium",
+       "Tell el-Farama"
+      ],
+      "hints": [
+       "pelusium",
+       "farama",
+       "egypt"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -22554,7 +23908,26 @@
        "n": 15
       }
      ],
-     "image": "s-077"
+     "image": "s-077",
+     "photoQuery": {
+      "q": [
+       "Justinian I solidus",
+       "Justinian mosaic San Vitale"
+      ],
+      "hints": [
+       "justinian",
+       "solidus",
+       "coin"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Gold Solidus of Justinian I (527–65) MET tem99357406r.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -22590,7 +23963,27 @@
        "n": 17
       }
      ],
-     "image": "s-077"
+     "image": "s-077",
+     "photoQuery": {
+      "q": [
+       "Yersinia pestis micrograph",
+       "Yersinia pestis CDC"
+      ],
+      "hints": [
+       "yersinia",
+       "pestis",
+       "bacteria",
+       "plague"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "rat"
+      ],
+      "files": [
+       "Yersinia pestis Bacteria.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -22635,7 +24028,8 @@
        "n": 20
       }
      ],
-     "image": "s-077"
+     "image": "s-077",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -23020,7 +24414,26 @@
        "n": 15
       }
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Byzantine silk textile",
+       "Byzantine silk Metropolitan Museum",
+       "silkworm cocoon"
+      ],
+      "hints": [
+       "byzantine",
+       "silk",
+       "textile",
+       "samite"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -23204,7 +24617,28 @@
        "yomi": "らゔぇんなに きたら、ぜひ みあげてください。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "San Vitale Justinian mosaic",
+       "Basilica of San Vitale mosaic Theodora"
+      ],
+      "hints": [
+       "san vitale",
+       "justinian",
+       "theodora",
+       "mosaic",
+       "ravenna"
+      ],
+      "avoid": [
+       "drawing",
+       "copy",
+       "replica"
+      ],
+      "files": [
+       "Meister von San Vitale in Ravenna 003.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -23669,7 +25103,28 @@
        "n": 15
       }
      ],
-     "image": "g-central-asia-c01-06"
+     "image": "g-central-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Hephthalite coin",
+       "Hephthalites coins",
+       "Gokturk"
+      ],
+      "hints": [
+       "hephthalite",
+       "hephthalites",
+       "coin",
+       "turk"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Hephthalites coins.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -23857,7 +25312,27 @@
        "yomi": "たびの とちゅうに、ぜひ ばーみやんの たにへ。",
        "n": 27
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Buddhas of Bamiyan",
+       "Bamiyan Buddha 1963",
+       "Bamiyan Buddha before destruction"
+      ],
+      "hints": [
+       "bamiyan",
+       "buddha",
+       "afghanistan"
+      ],
+      "avoid": [
+       "destroyed",
+       "after",
+       "3d",
+       "projection",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24305,7 +25780,26 @@
        "n": 14
       }
      ],
-     "image": "g-europe-c01-06"
+     "image": "g-europe-c01-06",
+     "photoQuery": {
+      "q": [
+       "Lombard Agilulf plaque",
+       "Lombard crown Iron Crown",
+       "Lombard gold cross"
+      ],
+      "hints": [
+       "lombard",
+       "longobard",
+       "agilulf",
+       "pavia"
+      ],
+      "avoid": [
+       "map",
+       "painting",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24498,7 +25992,28 @@
        "yomi": "みる ひとの こころを つかむ いちまい、いかがですか。",
        "n": 29
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Sasanian silver plate king hunting",
+       "Sasanian hunting plate Metropolitan Museum"
+      ],
+      "hints": [
+       "sasanian",
+       "plate",
+       "hunting",
+       "king",
+       "silver"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "replica"
+      ],
+      "files": [
+       "Plate with king hunting rams MET DT921.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -24560,7 +26075,26 @@
        "yomi": "のちに とうの みやこ、ちょうあんとして うけつがれていく まち。あなたも すんで みませんか。",
        "n": 33
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Daxing Chang'an Sui",
+       "Small Wild Goose Pagoda",
+       "Sui dynasty Chang'an"
+      ],
+      "hints": [
+       "daxing",
+       "chang'an",
+       "sui",
+       "xi'an"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25003,7 +26537,27 @@
        "n": 15
       }
      ],
-     "image": "g-east-asia-c01-06"
+     "image": "g-east-asia-c01-06",
+     "photoQuery": {
+      "q": [
+       "Emperor Wen of Sui portrait",
+       "Sui Wendi"
+      ],
+      "hints": [
+       "wendi",
+       "sui",
+       "emperor wen",
+       "yang jian"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "Sui Wendi Tang.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -25204,7 +26758,26 @@
        "yomi": "のちに ぺるしあへ つたわり、ちぇすの もとに なっていく あそび。さあ、いっきょく どうぞ！",
        "n": 28
       }
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Chaturanga",
+       "Chaturanga ancient chess",
+       "Lewis chessmen"
+      ],
+      "hints": [
+       "chaturanga",
+       "chess",
+       "ancient",
+       "india"
+      ],
+      "avoid": [
+       "modern",
+       "replica",
+       "digital"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",

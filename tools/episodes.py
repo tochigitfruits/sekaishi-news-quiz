@@ -240,7 +240,7 @@ def export_yomi():
 def assign_images():
     """絵の割り当て：通常のニュースは「地域×時代」の汎用の絵、速報は b-回、特集は s-回。data/images.json を作る"""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from images_generic import G, STYLE
+    from images_generic import G, STYLE, MODERN
     spp = os.path.join(D, 'images-special.json')
     SP = load(spp)['items'] if os.path.exists(spp) else {}
     T = table(); used = {}
@@ -269,7 +269,7 @@ def assign_images():
     for (region, key), (feat, label, desc) in G.items():
         iid = f'g-{region}-{key}'
         items[iid] = {'kind': 'generic', 'label': label, 'feature': feat, 'file': f'images/{iid}-{feat}.webp',
-                      'prompt': f'{desc} {STYLE}', 'episodes': sorted(set(used.get(iid, [])))}
+                      'prompt': f'{desc} {STYLE}' + (f' {MODERN}' if key in ('c19', 'c20') else ''), 'episodes': sorted(set(used.get(iid, [])))}
     for no, row in sorted(T.items()):
         for pre, kind in (('s', 'special'), ('b', 'bulletin')):
             iid = f'{pre}-{no:03d}'
@@ -278,7 +278,7 @@ def assign_images():
             feat = sp.get('feature') or f'{kind}-{no:03d}'
             lab = sp.get('label') or (f'特集「{row["special"]}」' if kind == 'special' else f'第{no}回の速報')
             items[iid] = {'kind': kind, 'label': lab, 'feature': feat, 'file': f'images/{iid}-{feat}.webp',
-                          'prompt': (sp['prompt'] + ' ' + STYLE) if sp.get('prompt') else '', 'episodes': [no]}
+                          'prompt': (sp['prompt'] + ' ' + STYLE + (' ' + MODERN if no >= 234 else '')) if sp.get('prompt') else '', 'episodes': [no]}
     save({'note': '絵が届いたら images/ に file の名前で置く。ない絵は地図だけで放送する。', 'items': items}, os.path.join(D, 'images.json'))
     print('images:', sum(1 for i in items.values() if i['kind'] == 'generic'), '汎用 /', sum(1 for i in items.values() if i['kind'] == 'special'), '特集 /', sum(1 for i in items.values() if i['kind'] == 'bulletin'), '速報')
 

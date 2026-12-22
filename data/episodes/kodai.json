@@ -2887,7 +2887,27 @@
       "kodai-natgeo-pharaoh"
      ],
      "note": "統一の年代は資料で幅がある（WHEは前3150年ごろ、ナショナルジオグラフィックは前3100年ごろ）。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Narmer Palette",
+       "Narmer Palette Egyptian Museum Cairo"
+      ],
+      "hints": [
+       "narmer",
+       "palette",
+       "egypt",
+       "cairo"
+      ],
+      "avoid": [
+       "replica",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "Narmer Palette smiting side.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -3076,6 +3096,28 @@
       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Precuneiform_Limestone_Tablet%2C_Uruk_III%2C_Late_4th_Mill._BC.jpg/960px-Precuneiform_Limestone_Tablet%2C_Uruk_III%2C_Late_4th_Mill._BC.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:Precuneiform_Limestone_Tablet,_Uruk_III,_Late_4th_Mill._BC.jpg",
       "checked": "2026-12-22"
+     },
+     "photoQuery": {
+      "q": [
+       "Uruk proto-cuneiform tablet",
+       "Uruk III tablet",
+       "proto-cuneiform tablet Metropolitan Museum"
+      ],
+      "hints": [
+       "uruk",
+       "proto-cuneiform",
+       "precuneiform",
+       "tablet",
+       "clay"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Precuneiform Limestone Tablet, Uruk III, Late 4th Mill. BC.jpg"
+      ]
      }
     },
     {
@@ -3530,7 +3572,27 @@
       "a1-h"
      ],
      "note": "都市の最盛期の始まりは資料で前28世紀〜前24世紀と幅がある（世界史の窓はモエンジョ=ダーロを前2300〜前1800年ごろとする）。",
-     "image": "g-south-asia-kodai"
+     "image": "g-south-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Mohenjo-daro Great Bath",
+       "Mohenjo-daro ruins",
+       "Mohenjo-daro street"
+      ],
+      "hints": [
+       "mohenjo",
+       "daro",
+       "bath",
+       "indus",
+       "ruins"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "reconstruction"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -3717,7 +3779,26 @@
       "kodai-bm-ur-standard",
       "kodai-whe-ur-standard"
      ],
-     "note": "年代は大英博物館が前2550〜前2400年ごろ、World History Encyclopedia が前2600〜前2400年ごろとする。大英博物館所蔵。"
+     "note": "年代は大英博物館が前2550〜前2400年ごろ、World History Encyclopedia が前2600〜前2400年ごろとする。大英博物館所蔵。",
+     "photoQuery": {
+      "q": [
+       "Standard of Ur British Museum",
+       "Standard of Ur"
+      ],
+      "hints": [
+       "standard",
+       "ur",
+       "sumer",
+       "mosaic",
+       "lapis"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -4163,7 +4244,26 @@
       "a1-d"
      ],
      "note": "大きな水槽を船着き場とする説（発掘を進めたインド考古局の見方）と、貯水池・かんがい用の池とする説がある。最盛期は前2400〜前1900年ごろ（Wikipedia英語版）、harappa.com は前3千年紀とする。",
-     "image": "g-south-asia-kodai"
+     "image": "g-south-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Lothal dockyard",
+       "Lothal",
+       "Lothal archaeological site"
+      ],
+      "hints": [
+       "lothal",
+       "dock",
+       "harappan",
+       "gujarat"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "model"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -4378,7 +4478,28 @@
       "kodai-wp-dancing-girl",
       "kodai-smarthistory-dancing-girl"
      ],
-     "note": "年代は資料で分かれる（Smarthistory は前2700〜前2100年ごろ・前2500年ごろ、Wikipedia英語版は前2300〜前1750年ごろ）。インド国立博物館（ニューデリー）所蔵。"
+     "note": "年代は資料で分かれる（Smarthistory は前2700〜前2100年ごろ・前2500年ごろ、Wikipedia英語版は前2300〜前1750年ごろ）。インド国立博物館（ニューデリー）所蔵。",
+     "photoQuery": {
+      "q": [
+       "Dancing Girl Mohenjo-daro",
+       "Dancing Girl bronze National Museum New Delhi"
+      ],
+      "hints": [
+       "dancing",
+       "girl",
+       "mohenjo",
+       "bronze"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "dance",
+       "modern"
+      ],
+      "files": [
+       "Dancing girl of Mohenjo-daro.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -4832,7 +4953,27 @@
       "a1-e"
      ],
      "note": "法典を前2112年ごろとする資料（EBSCO）と、前2100〜前2050年ごろとする資料（World History Encyclopedia）がある。息子シュルギの代にまとめられたとする見方もある。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Code of Ur-Nammu tablet",
+       "Ur-Nammu Istanbul Archaeology Museum"
+      ],
+      "hints": [
+       "ur-nammu",
+       "nammu",
+       "code",
+       "tablet",
+       "istanbul"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Ur Nammu code Istanbul.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -5048,7 +5189,27 @@
       "kodai-met-gilgamesh",
       "kodai-whe-gilgamesh"
      ],
-     "note": "シュメール語のギルガメシュの物語は、ウル第3王朝の王宮で歌われていた（メトロポリタン美術館）。シュルギ王がギルガメシュを兄弟と称したことは両資料にある。叙事詩としてまとまるのはのちの時代。"
+     "note": "シュメール語のギルガメシュの物語は、ウル第3王朝の王宮で歌われていた（メトロポリタン美術館）。シュルギ王がギルガメシュを兄弟と称したことは両資料にある。叙事詩としてまとまるのはのちの時代。",
+     "photoQuery": {
+      "q": [
+       "Gilgamesh tablet",
+       "Sumerian Gilgamesh tablet",
+       "Epic of Gilgamesh tablet British Museum"
+      ],
+      "hints": [
+       "gilgamesh",
+       "tablet",
+       "cuneiform",
+       "sumerian"
+      ],
+      "avoid": [
+       "drawing",
+       "book",
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -5491,7 +5652,27 @@
       "a1-f"
      ],
      "note": "在位は前1792〜前1750年ごろとされる（中年代による）。統一の完成を前1759年までとする資料（世界史の窓）、法典を前1772年ごろとする資料（World History Encyclopedia）がある。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Code of Hammurabi stele Louvre",
+       "Hammurabi stele"
+      ],
+      "hints": [
+       "hammurabi",
+       "stele",
+       "code",
+       "louvre"
+      ],
+      "avoid": [
+       "replica",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "Een twee en een half hoge stele met de Codex Hammurabi uit 1785 v, SFA002026041.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -5707,7 +5888,28 @@
       "kodai-louvre-hammurabi",
       "kodai-culture-hammurabi"
      ],
-     "note": "前12世紀にエラムの王がスーサへ運び、1901〜1902年にフランスの調査隊がスーサで発見した（ルーヴル美術館は1902年とする）。"
+     "note": "前12世紀にエラムの王がスーサへ運び、1901〜1902年にフランスの調査隊がスーサで発見した（ルーヴル美術館は1902年とする）。",
+     "photoQuery": {
+      "q": [
+       "Code of Hammurabi stele Louvre",
+       "Hammurabi stele top"
+      ],
+      "hints": [
+       "hammurabi",
+       "stele",
+       "code",
+       "basalt",
+       "louvre"
+      ],
+      "avoid": [
+       "replica",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "Milkau Oberer Teil der Stele mit dem Text von Hammurapis Gesetzescode 369-2.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -6158,7 +6360,27 @@
       "a1-q"
      ],
      "note": "侵入の時期は前18世紀中ごろ（世界史の窓）、支配を前1782年ごろからとする資料（World History Encyclopedia）など幅がある。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Hyksos scarab Khyan",
+       "Hyksos scarab Metropolitan Museum",
+       "Tell el-Dab'a Avaris"
+      ],
+      "hints": [
+       "hyksos",
+       "khyan",
+       "scarab",
+       "avaris"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Scarab with the Name of the Hyksos King Khayan MET D 457 bottom.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -6363,7 +6585,28 @@
       "kodai-wp-erlitou",
       "kodai-met-jue"
      ],
-     "note": "ブルックリン美術館は、爵を中国で現存する最も古い青銅器の形とし、祖先への儀式で穀物の酒を飲む器と説明する。二里頭の第3期に透かし飾りのある青銅の爵が現れる（Wikipedia英語版）。"
+     "note": "ブルックリン美術館は、爵を中国で現存する最も古い青銅器の形とし、祖先への儀式で穀物の酒を飲む器と説明する。二里頭の第3期に透かし飾りのある青銅の爵が現れる（Wikipedia英語版）。",
+     "photoQuery": {
+      "q": [
+       "Erlitou bronze jue",
+       "bronze jue wine vessel Xia",
+       "jue ritual vessel Erlitou"
+      ],
+      "hints": [
+       "jue",
+       "erlitou",
+       "bronze",
+       "wine",
+       "vessel"
+      ],
+      "avoid": [
+       "replica",
+       "drawing"
+      ],
+      "files": [
+       "Xia Bronze Jue Wine Vessel.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -6800,7 +7043,28 @@
       "kodai-wm-uruk"
      ],
      "note": "ウルクの古い文字の粘土板は前3200年ごろ（世界史の窓）、前3100〜前2900年ごろ（メトロポリタン美術館）とされる。",
-     "image": "s-007"
+     "image": "s-007",
+     "photoQuery": {
+      "q": [
+       "Uruk administrative tablet",
+       "proto-cuneiform tablet Metropolitan Museum",
+       "cuneiform administrative account barley"
+      ],
+      "hints": [
+       "uruk",
+       "tablet",
+       "cuneiform",
+       "account",
+       "barley"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Cuneiform tablet- administrative account with entries concerning malt and barley groats MET DP293251.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -6859,7 +7123,29 @@
       "kodai-whe-hieroglyphs"
      ],
      "note": "アビドスのU-j墓の札をナショナルジオグラフィックは前3200年ごろ、World History Encyclopedia は前3100年ごろとする。最初の札を本当の文字とみるかには議論がある。くずした書き方はヒエラティック（神官文字）。",
-     "image": "s-007"
+     "image": "s-007",
+     "photoQuery": {
+      "q": [
+       "Abydos tomb U-j label",
+       "early hieroglyph ivory label",
+       "Naqada label Abydos"
+      ],
+      "hints": [
+       "abydos",
+       "label",
+       "ivory",
+       "hieroglyph",
+       "u-j"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "modern"
+      ],
+      "files": [
+       "Ivory label incised with an early hieroglyph that may be the image of a bundle of arrows MET 01.4.162 primary face.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -6913,7 +7199,29 @@
       "a1-g",
       "a1-h"
      ],
-     "image": "s-007"
+     "image": "s-007",
+     "photoQuery": {
+      "q": [
+       "Indus seal unicorn Mohenjo-daro",
+       "Indus script seal",
+       "Harappan seal"
+      ],
+      "hints": [
+       "seal",
+       "unicorn",
+       "indus",
+       "mohenjo",
+       "harappa"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Unicorn with object. Mohenjo-daro.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -6968,7 +7276,29 @@
       "a1-o"
      ],
      "note": "甲骨文字が多く見つかった殷墟（安陽）は殷の後期の都。殷の成立は伝承の年代で前1600年ごろ、前16世紀中ごろとも書かれる。",
-     "image": "s-007"
+     "image": "s-007",
+     "photoQuery": {
+      "q": [
+       "Shang oracle bone",
+       "oracle bone inscription",
+       "oracle bone turtle plastron"
+      ],
+      "hints": [
+       "oracle",
+       "bone",
+       "shang",
+       "inscription",
+       "plastron"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "rubbing"
+      ],
+      "files": [
+       "Shang Ox Bone Oracle Bone 01.jpg"
+      ]
+     }
     },
     {
      "kind": "review",
@@ -7336,7 +7666,29 @@
       "a1-o"
      ],
      "note": "成立は伝承による年代で、前16世紀中ごろとも書かれる。甲骨文字が多く出た殷墟（安陽）は後期の都。",
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Shang oracle bone",
+       "Yinxu",
+       "Shang dynasty bronze"
+      ],
+      "hints": [
+       "shang",
+       "oracle",
+       "bone",
+       "yinxu",
+       "anyang"
+      ],
+      "avoid": [
+       "replica",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Shang Ox Scapula Oracle Bones 1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -7550,7 +7902,29 @@
       "kodai-esa-nebra",
       "kodai-wp-nebra"
      ],
-     "note": "年代は前1800〜前1600年ごろ（Wikipedia英語版）、約3600年前（欧州宇宙機関）。鉄器時代とする異論が出たが、反論されている（Wikipedia英語版）。2013年に「世界の記憶」に登録。"
+     "note": "年代は前1800〜前1600年ごろ（Wikipedia英語版）、約3600年前（欧州宇宙機関）。鉄器時代とする異論が出たが、反論されている（Wikipedia英語版）。2013年に「世界の記憶」に登録。",
+     "photoQuery": {
+      "q": [
+       "Nebra sky disc",
+       "Nebra sky disk Halle"
+      ],
+      "hints": [
+       "nebra",
+       "sky",
+       "disc",
+       "disk",
+       "himmelsscheibe"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "stamp",
+       "drawing"
+      ],
+      "files": [
+       "1600 Himmelsscheibe von Nebra sky disk anagoria.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -8003,7 +8377,27 @@
       "kodai-ebsco-nubia"
      ],
      "note": "第18王朝の創始を前1552年、ヒクソスの都の占領を前1542年とする資料（世界史の窓）と、追放を前1570年ごろとする資料（World History Encyclopedia）がある。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Ahmose I head Metropolitan Museum",
+       "Ahmose I statue",
+       "Ahmose I"
+      ],
+      "hints": [
+       "ahmose",
+       "pharaoh",
+       "egypt",
+       "head"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Head of Ahmose I MET DP140854.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -8216,7 +8610,29 @@
       "kodai-getty-botd",
       "kodai-natgeo-botd"
      ],
-     "note": "新王国（前1550年ごろから）にパピルスの巻物に書かれるようになった（ゲッティ美術館）。新王国のころには王族以外も使えるようになった（ナショナルジオグラフィック）。"
+     "note": "新王国（前1550年ごろから）にパピルスの巻物に書かれるようになった（ゲッティ美術館）。新王国のころには王族以外も使えるようになった（ナショナルジオグラフィック）。",
+     "photoQuery": {
+      "q": [
+       "Book of the Dead papyrus",
+       "Papyrus of Ani",
+       "Book of the Dead weighing of the heart"
+      ],
+      "hints": [
+       "book",
+       "dead",
+       "papyrus",
+       "ani",
+       "weighing"
+      ],
+      "avoid": [
+       "drawing",
+       "modern",
+       "replica"
+      ],
+      "files": [
+       "Papyrus fragments from the Book of the Dead of the Scribe Roy MET 21.2.21a EGDP014612.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -8683,7 +9099,28 @@
       "a2-b"
      ],
      "note": "即位を前1364年ごろとする資料（世界史の窓）と、在位を前1353〜前1336年ごろとする資料（World History Encyclopedia）がある。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Akhenaten Nefertiti and their children",
+       "Akhenaten stele Aten",
+       "Amarna relief Akhenaten"
+      ],
+      "hints": [
+       "akhenaten",
+       "aten",
+       "amarna",
+       "nefertiti"
+      ],
+      "avoid": [
+       "drawing",
+       "replica",
+       "modern"
+      ],
+      "files": [
+       "Akhenaten, Nefertiti and their children.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -8886,7 +9323,28 @@
       "kodai-sh-nefertiti",
       "kodai-kb-nefertiti"
      ],
-     "note": "1912年にアマルナのトトメスの工房跡で見つかり、いまはベルリンの新博物館にある。年代は前1340年ごろ（Smarthistory）。"
+     "note": "1912年にアマルナのトトメスの工房跡で見つかり、いまはベルリンの新博物館にある。年代は前1340年ごろ（Smarthistory）。",
+     "photoQuery": {
+      "q": [
+       "Nefertiti Bust Neues Museum",
+       "Nefertiti bust Berlin"
+      ],
+      "hints": [
+       "nefertiti",
+       "bust",
+       "berlin",
+       "neues"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "Nefertiti Bust Neues Museum Berlin.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -9345,7 +9803,29 @@
       "a2-d"
      ],
      "note": "前1286年ごろとする書き方もある（世界史の窓）。平和条約の年も前1269年ごろ、前1258年など資料によって違う。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Battle of Kadesh relief",
+       "Kadesh relief Abu Simbel",
+       "Ramesses II Kadesh relief"
+      ],
+      "hints": [
+       "kadesh",
+       "qadesh",
+       "relief",
+       "ramesses",
+       "ramses"
+      ],
+      "avoid": [
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Relief Kadesh Breasted.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -9538,7 +10018,27 @@
       "kodai-whe-abusimbel",
       "kodai-kb-abusimbel"
      ],
-     "note": "造営は前1264〜前1244年ごろ、または前1244〜前1224年ごろ（World History Encyclopedia）、前1250年ごろ（マイペディア）。1960年代、アスワン=ハイ=ダムの建設に伴って移築された。"
+     "note": "造営は前1264〜前1244年ごろ、または前1244〜前1224年ごろ（World History Encyclopedia）、前1250年ごろ（マイペディア）。1960年代、アスワン=ハイ=ダムの建設に伴って移築された。",
+     "photoQuery": {
+      "q": [
+       "Abu Simbel temple",
+       "Abu Simbel Great Temple Ramesses II"
+      ],
+      "hints": [
+       "abu",
+       "simbel",
+       "temple",
+       "ramesses",
+       "ramses"
+      ],
+      "avoid": [
+       "model",
+       "drawing",
+       "map",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -9594,7 +10094,27 @@
       "kodai-wp-tutmask",
       "kodai-sh-tutmask"
      ],
-     "note": "前1323年ごろの作。1922年に王家の谷で見つかった王墓の、いちばん内側の棺の中にあった。"
+     "note": "前1323年ごろの作。1922年に王家の谷で見つかった王墓の、いちばん内側の棺の中にあった。",
+     "photoQuery": {
+      "q": [
+       "Mask of Tutankhamun",
+       "Tutankhamun golden mask Cairo"
+      ],
+      "hints": [
+       "tutankhamun",
+       "mask",
+       "gold",
+       "cairo"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "exhibition"
+      ],
+      "files": [
+       "CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -10028,7 +10548,27 @@
       "a2-f"
      ],
      "note": "原因ははっきりしない。かつてのドーリア人による破壊説は否定的に見られ、「海の民」の侵入とする説などがある。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Lion Gate Mycenae",
+       "Mycenae"
+      ],
+      "hints": [
+       "mycenae",
+       "lion",
+       "gate",
+       "citadel"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "reconstruction"
+      ],
+      "files": [
+       "The Lion Gate on 26 March 2019.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -10228,7 +10768,27 @@
       "kodai-wp-houmuwu",
       "kodai-xinhua-houmuwu"
      ],
-     "note": "1939年に安陽市の武官村で見つかり、いまは中国国家博物館にある。銘文の読み方は2011年に「司母戊」から「后母戊」に改められた。"
+     "note": "1939年に安陽市の武官村で見つかり、いまは中国国家博物館にある。銘文の読み方は2011年に「司母戊」から「后母戊」に改められた。",
+     "photoQuery": {
+      "q": [
+       "Houmuwu ding",
+       "Simuwu ding",
+       "Houmuwu ding National Museum of China"
+      ],
+      "hints": [
+       "houmuwu",
+       "simuwu",
+       "ding",
+       "bronze",
+       "shang"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -10668,7 +11228,28 @@
       "kodai-wp-delta"
      ],
      "note": "ラメス3世の治世8年の戦い。前1179〜前1175年ごろ（Wikipedia英語版）、前12世紀初め（世界史の窓）とされる。番組表の「前1177年ごろ」は幅の中の一つ。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Medinet Habu temple Ramesses III",
+       "Medinet Habu Sea Peoples relief"
+      ],
+      "hints": [
+       "medinet",
+       "habu",
+       "ramesses",
+       "sea",
+       "peoples"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "modern"
+      ],
+      "files": [
+       "Theban region, Medinet Habu, Funerary temple of Ramesses III, photo 21 of 36 - Archivio fotografico Museo Egizio, Turin E00496.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -10868,7 +11449,28 @@
      "sources": [
       "kodai-wm-seapeoples",
       "kodai-wp-delta"
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Medinet Habu Sea Peoples relief",
+       "Medinet Habu naval battle relief",
+       "Medinet Habu relief"
+      ],
+      "hints": [
+       "medinet",
+       "habu",
+       "relief",
+       "sea",
+       "peoples",
+       "naval"
+      ],
+      "avoid": [
+       "drawing",
+       "abzeichnung",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -11287,7 +11889,29 @@
       "kodai-wm-hittite",
       "kodai-natgeo-hittite"
      ],
-     "image": "s-014"
+     "image": "s-014",
+     "photoQuery": {
+      "q": [
+       "Hattusa Lion Gate",
+       "Hattusa",
+       "Lion Gate Mycenae"
+      ],
+      "hints": [
+       "hattusa",
+       "hattusha",
+       "lion",
+       "gate",
+       "mycenae"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "replica"
+      ],
+      "files": [
+       "Hattuşaş. Leeuwenpoort, GD006246.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -11340,7 +11964,27 @@
       "kodai-wm-seapeoples",
       "kodai-wp-delta"
      ],
-     "image": "s-014"
+     "image": "s-014",
+     "photoQuery": {
+      "q": [
+       "Medinet Habu Sea Peoples relief",
+       "Sea Peoples Medinet Habu"
+      ],
+      "hints": [
+       "medinet",
+       "habu",
+       "sea",
+       "peoples",
+       "ramesses"
+      ],
+      "avoid": [
+       "map",
+       "modern"
+      ],
+      "files": [
+       "Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -11397,7 +12041,8 @@
       "a2-e"
      ],
      "note": "世界史の窓は海の民の攻撃を滅亡の主な原因とし、ナショナルジオグラフィックは干ばつ・飢饉・内紛などが重なったとみる研究を紹介している。",
-     "image": "s-014"
+     "image": "s-014",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -11782,7 +12427,26 @@
       "kodai-wp-bimbisara"
      ],
      "note": "移動の始まりを前1200年ごろとする資料もある（Wikipedia英語版）。",
-     "image": "g-south-asia-kodai"
+     "image": "g-south-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Painted Grey Ware",
+       "Painted Grey Ware pottery"
+      ],
+      "hints": [
+       "painted",
+       "grey",
+       "ware",
+       "pottery",
+       "vedic"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -11985,7 +12649,28 @@
       "kodai-kb-kaimurasaki",
       "kodai-wm-phoenicia"
      ],
-     "note": "アクキガイ科の巻貝の分泌液を使う。貝1万個から色素がわずか1.5グラム（日本大百科全書）とされる。"
+     "note": "アクキガイ科の巻貝の分泌液を使う。貝1万個から色素がわずか1.5グラム（日本大百科全書）とされる。",
+     "photoQuery": {
+      "q": [
+       "Bolinus brandaris shell",
+       "Murex shells Tyrian purple",
+       "Tyre archaeological site"
+      ],
+      "hints": [
+       "murex",
+       "bolinus",
+       "purple",
+       "tyrian",
+       "tyre"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern",
+       "dye bath"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -12409,7 +13094,30 @@
       "a2-o"
      ],
      "note": "前776年は勝者の記録が始まる年で、競技会がこの年に始まったかどうかははっきりしない。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Olympia stadium entrance",
+       "Ancient Olympia stadium",
+       "Olympia Greece"
+      ],
+      "hints": [
+       "olympia",
+       "stadium",
+       "stadion",
+       "ancient"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern",
+       "london",
+       "tokyo"
+      ],
+      "files": [
+       "OLYMPIA ENTRANCE TO STADION.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -12628,7 +13336,28 @@
       "kodai-wm-homer",
       "kodai-kb-homer"
      ],
-     "note": "成立は前8世紀ごろ（前750〜前700年ごろ）とされる。二つの作品の作者が別とする見方や、文字に写されたのは前6世紀とする見方もある。"
+     "note": "成立は前8世紀ごろ（前750〜前700年ごろ）とされる。二つの作品の作者が別とする見方や、文字に写されたのは前6世紀とする見方もある。",
+     "photoQuery": {
+      "q": [
+       "Iliad papyrus",
+       "Homer Iliad papyrus",
+       "Venetus A Iliad"
+      ],
+      "hints": [
+       "iliad",
+       "homer",
+       "papyrus",
+       "odyssey"
+      ],
+      "avoid": [
+       "modern",
+       "painting",
+       "film"
+      ],
+      "files": [
+       "Homer, Iliad, Papyrus Hawara 24-28.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -12687,7 +13416,25 @@
       "kodai-kb-shikyo",
       "kodai-r-wp-shijing"
      ],
-     "note": "歌の時代は前11〜前6世紀ごろ（日本国語大辞典・日本大百科全書）など辞典で幅がある。孔子が編んだという伝承は確かではないとされる。"
+     "note": "歌の時代は前11〜前6世紀ごろ（日本国語大辞典・日本大百科全書）など辞典で幅がある。孔子が編んだという伝承は確かではないとされる。",
+     "photoQuery": {
+      "q": [
+       "Shijing manuscript",
+       "Classic of Poetry Song dynasty edition",
+       "Shijing"
+      ],
+      "hints": [
+       "shijing",
+       "poetry",
+       "odes",
+       "classic"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -13146,7 +13893,26 @@
       "a2-t"
      ],
      "note": "前671年にエサルハドンがメンフィスを攻め落とし、前663年にアッシュル=バニパルの軍がテーベを攻めた。征服の年をどちらで書くかは資料によって違う。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Esarhaddon victory stele Zincirli",
+       "Esarhaddon stele Pergamon Museum"
+      ],
+      "hints": [
+       "esarhaddon",
+       "stele",
+       "zincirli",
+       "taharqa"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Basalt Victory Stele of King Esarhaddon of Assyria over Taharqa, Sam'al Zincirli, 671 BC (28420170480).jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -13350,7 +14116,28 @@
       "kodai-wp-lionhunt",
       "kodai-sh-assyrian"
      ],
-     "note": "浮彫は前645〜前635年ごろ、ニネヴェの北宮殿のもので、いまは大英博物館にある。番組表の「傷ついた雌ライオン」はこの連作の一場面だが、その細部は1資料でしか確かめられなかったため、連作全体を取り上げた。"
+     "note": "浮彫は前645〜前635年ごろ、ニネヴェの北宮殿のもので、いまは大英博物館にある。番組表の「傷ついた雌ライオン」はこの連作の一場面だが、その細部は1資料でしか確かめられなかったため、連作全体を取り上げた。",
+     "photoQuery": {
+      "q": [
+       "Lion hunt of Ashurbanipal British Museum",
+       "Ashurbanipal lion hunt relief",
+       "Dying lioness Nineveh"
+      ],
+      "hints": [
+       "ashurbanipal",
+       "lion",
+       "hunt",
+       "nineveh",
+       "relief"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Alabaster Bas-relief of Lion hunt; Ashurbanipal thrusts spear into a leaping lion. Elamite attendant assists him. From the North Palace at Nineveh, Iraq, 7th C. BC.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -13809,7 +14596,28 @@
       "a2-s",
       "a2-t"
      ],
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Nergal Gate Nineveh",
+       "Nineveh ruins",
+       "Nineveh walls"
+      ],
+      "hints": [
+       "nineveh",
+       "nergal",
+       "gate",
+       "mosul"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "destroyed"
+      ],
+      "files": [
+       "Nergal gate in Nineveh.JPG"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -14003,7 +14811,29 @@
       "kodai-kb-kuroe",
       "kodai-r-whe-blackfigure"
      ],
-     "note": "前700年ごろコリントスで始まり、前7世紀末からアテネでも使われた（ブリタニカ国際大百科事典）とする一方、前6世紀にアッティカで生まれたとする辞典（世界大百科事典旧版）もある。アテネで最も栄えたのは前6世紀。World History Encyclopedia は前700年ごろコリントスで始まり、前625年ごろまでにアッティカで主な様式になったとする。"
+     "note": "前700年ごろコリントスで始まり、前7世紀末からアテネでも使われた（ブリタニカ国際大百科事典）とする一方、前6世紀にアッティカで生まれたとする辞典（世界大百科事典旧版）もある。アテネで最も栄えたのは前6世紀。World History Encyclopedia は前700年ごろコリントスで始まり、前625年ごろまでにアッティカで主な様式になったとする。",
+     "photoQuery": {
+      "q": [
+       "black-figure amphora Metropolitan Museum",
+       "Corinthian black-figure",
+       "black-figure pottery"
+      ],
+      "hints": [
+       "black-figure",
+       "amphora",
+       "corinthian",
+       "attic",
+       "vase"
+      ],
+      "avoid": [
+       "red-figure",
+       "replica",
+       "drawing"
+      ],
+      "files": [
+       "Terracotta neck-amphora (jar) MET GR1063.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -14433,7 +15263,28 @@
       "a3-b"
      ],
      "note": "前587年とする書き方もある。前597年にも一度イェルサレムが攻め落とされ、住民が連れ去られている。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Babylonian Chronicle Nebuchadnezzar British Museum",
+       "Nebuchadnezzar Chronicle tablet",
+       "Jerusalem Chronicle"
+      ],
+      "hints": [
+       "chronicle",
+       "nebuchadnezzar",
+       "babylonian",
+       "tablet"
+      ],
+      "avoid": [
+       "painting",
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "ABC 05 Early Years of Nebuchadnezzar chronicle.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -14625,7 +15476,28 @@
       "kodai-whe-ishtar",
       "kodai-sh-neobabylonian"
      ],
-     "note": "ベルリンのペルガモン博物館の復元は、もとの二重の門のうち前の小さい部分。青い色をラピスラズリとする説明には議論がある。"
+     "note": "ベルリンのペルガモン博物館の復元は、もとの二重の門のうち前の小さい部分。青い色をラピスラズリとする説明には議論がある。",
+     "photoQuery": {
+      "q": [
+       "Ishtar Gate Pergamon Museum",
+       "Ishtar Gate Berlin"
+      ],
+      "hints": [
+       "ishtar",
+       "gate",
+       "babylon",
+       "pergamon"
+      ],
+      "avoid": [
+       "replica",
+       "iraq replica",
+       "model",
+       "drawing"
+      ],
+      "files": [
+       "Ishtar Gate in the Pergamon Museum -.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -15083,7 +15955,26 @@
       "a3-d"
      ],
      "note": "金貨・銀貨をクロイソス王（在位は前560〜前547年ごろ、または前561〜前546年）の時代とするのが通説。WHEは、この改革を前王アリュアッテスの晩年とする見方もあると書く。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Croeseid coin",
+       "Lydian coin Croesus",
+       "Lydian electrum coin"
+      ],
+      "hints": [
+       "croeseid",
+       "croesus",
+       "lydia",
+       "lydian",
+       "coin"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -15273,7 +16164,28 @@
       "kodai-wp-nykouros",
       "kodai-ebsco-kouros"
      ],
-     "note": "メトロポリタン美術館の「ニューヨークのクーロス」は前590〜前580年ごろ、アッティカで作られ、墓の目印だったとされる。"
+     "note": "メトロポリタン美術館の「ニューヨークのクーロス」は前590〜前580年ごろ、アッティカで作られ、墓の目印だったとされる。",
+     "photoQuery": {
+      "q": [
+       "New York Kouros Metropolitan Museum",
+       "Kouros",
+       "Anavysos Kouros"
+      ],
+      "hints": [
+       "kouros",
+       "marble",
+       "archaic",
+       "youth"
+      ],
+      "avoid": [
+       "replica",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "New York Kouros MET 32.11.1.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -15701,7 +16613,26 @@
        "n": 12
       }
      ],
-     "image": "s-021"
+     "image": "s-021",
+     "photoQuery": {
+      "q": [
+       "Tomb of Cyrus Pasargadae",
+       "Pasargadae"
+      ],
+      "hints": [
+       "cyrus",
+       "tomb",
+       "pasargadae"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "modern"
+      ],
+      "files": [
+       "Gezelschap poserend op de graftombe van Cyrus II de Grote in Pasargadae Graftombe Cyrus, keizer van Perzië, bij Morghab, provincie Fars, waarvan Perzië is afgeleid, ± 550 v.C. gestorven (titel op object), RP-F-F01048-BD.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -15759,7 +16690,28 @@
        "n": 15
       }
      ],
-     "image": "s-021"
+     "image": "s-021",
+     "photoQuery": {
+      "q": [
+       "Croesus on the pyre amphora Louvre",
+       "Croesus pyre Myson"
+      ],
+      "hints": [
+       "croesus",
+       "pyre",
+       "amphora",
+       "myson",
+       "louvre"
+      ],
+      "avoid": [
+       "drawing",
+       "painting",
+       "modern"
+      ],
+      "files": [
+       "Amphore avec décors de Crésus sur son bûcher et de l'enlèvement d'Antiope - Myson - Musée du Louvre AGER LP 1266 ; N 3407 ; G 197.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -15813,7 +16765,28 @@
        "n": 18
       }
      ],
-     "image": "s-021"
+     "image": "s-021",
+     "photoQuery": {
+      "q": [
+       "Pnyx Athens",
+       "Ancient Agora of Athens",
+       "Acropolis Athens"
+      ],
+      "hints": [
+       "pnyx",
+       "athens",
+       "agora",
+       "polis"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "The Pnyx plateau on August 17, 2020.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -15881,7 +16854,8 @@
        "n": 21
       }
      ],
-     "image": "s-021"
+     "image": "s-021",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -16281,7 +17255,27 @@
       "a3-d"
      ],
      "note": "世界史の窓とEBSCOは、新バビロニアの滅亡・捕囚の解放を前538年と書く。バビロン入城を前539年、帰国の許可を前538年とする説明が多い。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Cyrus Cylinder British Museum",
+       "Cyrus Cylinder",
+       "Ishtar Gate Babylon"
+      ],
+      "hints": [
+       "cyrus",
+       "cylinder",
+       "babylon"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "drawing"
+      ],
+      "files": [
+       "Cyrus Cylinder, Babylon, Iraq, mid 500s BC, cuneiform on clay - British Museum - DSC01316.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -16486,7 +17480,26 @@
       "kodai-whe-cyrus-cylinder",
       "kodai-bm-cyrus-cylinder"
      ],
-     "note": "番組表の「円筒印章」は、印章ではなく文章を記した円筒（キュロス・シリンダー）なので「円筒碑文」とした。新しい王を良く見せるための宣伝の文とみる研究者が多い。"
+     "note": "番組表の「円筒印章」は、印章ではなく文章を記した円筒（キュロス・シリンダー）なので「円筒碑文」とした。新しい王を良く見せるための宣伝の文とみる研究者が多い。",
+     "photoQuery": {
+      "q": [
+       "Cyrus Cylinder British Museum",
+       "Cyrus Cylinder"
+      ],
+      "hints": [
+       "cyrus",
+       "cylinder",
+       "babylon",
+       "cuneiform"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "drawing",
+       "un"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -16946,7 +17959,29 @@
       "a3-d"
      ],
      "note": "WHEの年表は、都をパサルガダエからペルセポリスへ移したのを前515年ごろとする。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Frieze of Archers Susa Louvre",
+       "Darius I Behistun inscription",
+       "Susa archers frieze"
+      ],
+      "hints": [
+       "archers",
+       "susa",
+       "darius",
+       "frieze",
+       "behistun"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "replica"
+      ],
+      "files": [
+       "Frise des archers - Musée du Louvre Antiquités orientales AOD 488.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -17167,7 +18202,27 @@
       "kodai-ox-apadana",
       "kodai-livius-apadana"
      ],
-     "note": "どの民族かの見分けには不確かなものもある（オックスフォード大学の解説）。制作は前6世紀末〜前5世紀初めとされる（Livius）。"
+     "note": "どの民族かの見分けには不確かなものもある（オックスフォード大学の解説）。制作は前6世紀末〜前5世紀初めとされる（Livius）。",
+     "photoQuery": {
+      "q": [
+       "Apadana Persepolis relief",
+       "Apadana staircase tribute bearers",
+       "Persepolis Apadana"
+      ],
+      "hints": [
+       "apadana",
+       "persepolis",
+       "relief",
+       "tribute",
+       "staircase"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -17593,7 +18648,28 @@
       "kodai-wp-cleisthenes"
      ],
      "note": "陶片追放をクレイステネスが定めたかは確実ではない（英語版Wikipediaは「導入した可能性がある」とし、最初に行われたのは前487年）。改革の年を前507年とする書き方もある。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "ostracon Themistocles",
+       "ostraka Ancient Agora Museum",
+       "ostracism ostracon"
+      ],
+      "hints": [
+       "ostracon",
+       "ostraka",
+       "ostrakon",
+       "themistocles",
+       "agora"
+      ],
+      "avoid": [
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "AGMA Ostrakon Thémistocle 1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -17801,7 +18877,28 @@
       "kodai-met-redfigure",
       "kodai-whe-redfigure"
      ],
-     "note": "考え出したのは陶工アンドキデスの工房（またはアンドキデスの画家）とされる。前5世紀初めには黒像式にほぼ取って代わった（WHE）。"
+     "note": "考え出したのは陶工アンドキデスの工房（またはアンドキデスの画家）とされる。前5世紀初めには黒像式にほぼ取って代わった（WHE）。",
+     "photoQuery": {
+      "q": [
+       "red-figure amphora Metropolitan Museum",
+       "Attic red-figure vase",
+       "red-figure pottery Euthymides"
+      ],
+      "hints": [
+       "red-figure",
+       "amphora",
+       "attic",
+       "vase"
+      ],
+      "avoid": [
+       "black-figure",
+       "replica",
+       "drawing"
+      ],
+      "files": [
+       "Terracotta amphora (jar) MET DT272.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -18278,7 +19375,30 @@
       "a3-d"
      ],
      "note": "イオニアの反乱はWHEの年表で前499〜前493年。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Tumulus of Marathon",
+       "Marathon Soros",
+       "Marathon battlefield tomb"
+      ],
+      "hints": [
+       "marathon",
+       "tumulus",
+       "soros",
+       "tomb"
+      ],
+      "avoid": [
+       "race",
+       "runner",
+       "map",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "The tumulus (tomb) of the Athenians at Marathon.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -18506,7 +19626,29 @@
       "kodai-whe-artofwar",
       "kodai-wp-artofwar"
      ],
-     "note": "成立は前5世紀とする見方と、もっと後の戦国時代とする見方がある。銀雀山で見つかった竹簡により、前5世紀にさかのぼるとする説明が増えた（WHE）。孫武は斉の生まれで、呉で将軍として仕えたと伝えられる。"
+     "note": "成立は前5世紀とする見方と、もっと後の戦国時代とする見方がある。銀雀山で見つかった竹簡により、前5世紀にさかのぼるとする説明が増えた（WHE）。孫武は斉の生まれで、呉で将軍として仕えたと伝えられる。",
+     "photoQuery": {
+      "q": [
+       "Art of War bamboo slips",
+       "Yinqueshan Han Slips Art of War",
+       "Sunzi bamboo"
+      ],
+      "hints": [
+       "art of war",
+       "sunzi",
+       "bamboo",
+       "slips",
+       "yinqueshan"
+      ],
+      "avoid": [
+       "modern",
+       "book cover",
+       "drawing"
+      ],
+      "files": [
+       "Bamboo Slips of Art of War (9873605914).jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -18980,7 +20122,27 @@
       "a3-e",
       "a3-d"
      ],
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Salamis strait",
+       "Themistocles bust Ostia",
+       "trireme Olympias"
+      ],
+      "hints": [
+       "salamis",
+       "themistocles",
+       "trireme",
+       "strait"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19162,7 +20324,26 @@
       "kodai-ebsco-persians",
       "kodai-wp-persians"
      ],
-     "note": "上演はこの回の年代（前480年ごろ）より後の前472年。英語版Wikipediaは、現存するギリシア悲劇で最も古い作品とする（1資料のため台本では言わない）。"
+     "note": "上演はこの回の年代（前480年ごろ）より後の前472年。英語版Wikipediaは、現存するギリシア悲劇で最も古い作品とする（1資料のため台本では言わない）。",
+     "photoQuery": {
+      "q": [
+       "Aeschylus bust",
+       "Theatre of Dionysus Athens",
+       "Aeschylus Capitoline"
+      ],
+      "hints": [
+       "aeschylus",
+       "bust",
+       "theatre",
+       "dionysus"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "performance"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -19603,7 +20784,24 @@
       "a3-e",
       "a3-j"
      ],
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Thucydides bust",
+       "Thucydides herm Royal Ontario Museum"
+      ],
+      "hints": [
+       "thucydides",
+       "bust",
+       "herm"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -19798,7 +20996,29 @@
       "kodai-whe-parthenon",
       "kodai-ebsco-parthenon"
      ],
-     "note": "建設はペリクレスが進め、デロス同盟の資金が使われた。アテナ像は高さ約12メートル。"
+     "note": "建設はペリクレスが進め、デロス同盟の資金が使われた。アテナ像は高さ約12メートル。",
+     "photoQuery": {
+      "q": [
+       "Parthenon Athens",
+       "Parthenon Acropolis"
+      ],
+      "hints": [
+       "parthenon",
+       "acropolis",
+       "athens",
+       "temple"
+      ],
+      "avoid": [
+       "nashville",
+       "replica",
+       "model",
+       "drawing",
+       "marbles"
+      ],
+      "files": [
+       "Acropolis Parthenon Athens Greece.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -19859,7 +21079,28 @@
       "kodai-wm-herodotus",
       "kodai-wp-histories"
      ],
-     "note": "『歴史』の成立は前430年ごろ（英語版Wikipedia）。「歴史の父」はローマのキケロのことば（世界史の窓）。"
+     "note": "『歴史』の成立は前430年ごろ（英語版Wikipedia）。「歴史の父」はローマのキケロのことば（世界史の窓）。",
+     "photoQuery": {
+      "q": [
+       "Herodotus papyrus Oxyrhynchus",
+       "Herodotus Histories papyrus",
+       "Herodotus bust"
+      ],
+      "hints": [
+       "herodotus",
+       "papyrus",
+       "oxyrhynchus",
+       "histories"
+      ],
+      "avoid": [
+       "drawing",
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "POxy v0017 n2099 a 01 hires.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -20266,7 +21507,27 @@
        "n": 11
       }
      ],
-     "image": "s-028"
+     "image": "s-028",
+     "photoQuery": {
+      "q": [
+       "Confucius Tang dynasty",
+       "Confucius portrait",
+       "Analects manuscript"
+      ],
+      "hints": [
+       "confucius",
+       "analects",
+       "kongzi"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "temple"
+      ],
+      "files": [
+       "Confucius Tang Dynasty.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -20323,7 +21584,27 @@
        "n": 14
       }
      ],
-     "image": "s-028"
+     "image": "s-028",
+     "photoQuery": {
+      "q": [
+       "Mahabodhi Temple Bodh Gaya",
+       "Dhamek Stupa Sarnath"
+      ],
+      "hints": [
+       "mahabodhi",
+       "bodh",
+       "gaya",
+       "sarnath",
+       "stupa"
+      ],
+      "avoid": [
+       "modern",
+       "thailand",
+       "japan",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -20370,7 +21651,28 @@
        "n": 16
       }
      ],
-     "image": "s-028"
+     "image": "s-028",
+     "photoQuery": {
+      "q": [
+       "Herodotus bust Metropolitan Museum",
+       "Pythagoras bust Capitoline",
+       "Herodotus bust"
+      ],
+      "hints": [
+       "herodotus",
+       "pythagoras",
+       "bust",
+       "marble"
+      ],
+      "avoid": [
+       "drawing",
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "Herodotos Met 91.8.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -20424,7 +21726,8 @@
        "n": 18
       }
      ],
-     "image": "s-028"
+     "image": "s-028",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -20799,7 +22102,28 @@
       "a4-b"
      ],
      "note": "前359年は商鞅が登用され改革が始まった年。改革の実施を前356年・前350年の2回とする説明もある（Wikipedia英語版）。咸陽への遷都は前350年。",
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Shang Yang measure bronze",
+       "Shang Yang square sheng",
+       "Qin bronze measure Shang Yang"
+      ],
+      "hints": [
+       "shang yang",
+       "measure",
+       "bronze",
+       "qin"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "drawing"
+      ],
+      "files": [
+       "Bronze Shang Yang Measure (9910503875).jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -20986,7 +22310,29 @@
      "sources": [
       "kodai-a4-wm-plato",
       "kodai-a4-history-plato"
-     ]
+     ],
+     "photoQuery": {
+      "q": [
+       "Plato Republic papyrus Oxyrhynchus",
+       "Plato Republic manuscript",
+       "Plato bust"
+      ],
+      "hints": [
+       "plato",
+       "republic",
+       "papyrus",
+       "oxyrhynchus",
+       "politeia"
+      ],
+      "avoid": [
+       "modern",
+       "painting",
+       "drawing"
+      ],
+      "files": [
+       "P. Oxy. LII 3679.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -21420,7 +22766,26 @@
       "kodai-a4-scmp-jixia"
      ],
      "note": "宣王（在位前319〜前301年ごろ）が開いたとする説、その祖父の代に始まり宣王が立て直したとする説がある（Wikipedia英語版）。番組の日付（前340年ごろ）より少し後に最も栄えた。",
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Linzi ancient city",
+       "Qi state bronze",
+       "Linzi Zibo"
+      ],
+      "hints": [
+       "linzi",
+       "qi",
+       "zibo",
+       "jixia"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -21642,7 +23007,30 @@
       "kodai-a4-whe-mausoleum",
       "kodai-a4-natgeo-mausoleum"
      ],
-     "note": "マウソロスは前353年ごろに死去。妻のアルテミシアが工事を続けた。完成は前350年ごろとみられる。高さは古代の記録で約45m（140フィート）。"
+     "note": "マウソロスは前353年ごろに死去。妻のアルテミシアが工事を続けた。完成は前350年ごろとみられる。高さは古代の記録で約45m（140フィート）。",
+     "photoQuery": {
+      "q": [
+       "Mausoleum at Halicarnassus British Museum",
+       "Mausoleum of Halicarnassus frieze",
+       "Mausolus statue British Museum"
+      ],
+      "hints": [
+       "mausoleum",
+       "halicarnassus",
+       "mausolus",
+       "frieze",
+       "bodrum"
+      ],
+      "avoid": [
+       "drawing",
+       "reconstruction",
+       "model",
+       "engraving"
+      ],
+      "files": [
+       "Amazon Frieze BM GR 1865.7-23.1 n01.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -22113,7 +23501,27 @@
       "kodai-a4-whe-alexander"
      ],
      "note": "ダレイオス3世は自分の総督（家臣）に殺された（EBSCO）。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Gate of All Nations Persepolis",
+       "Persepolis ruins"
+      ],
+      "hints": [
+       "persepolis",
+       "gate",
+       "nations",
+       "xerxes"
+      ],
+      "avoid": [
+       "drawing",
+       "map",
+       "reconstruction"
+      ],
+      "files": [
+       "(10) -Gate of all Nations, Persepolis, Fars- MET DP203034.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -22324,7 +23732,28 @@
       "kodai-a4-smarthistory-mosaic",
       "kodai-a4-whe-mosaic"
      ],
-     "note": "ポンペイの「ファウヌスの家」の床を飾ったモザイク。前100年ごろ（WHE）、前2世紀（Smarthistory）。今はナポリ国立考古学博物館にある。描かれた戦いをガウガメラの戦いとみる説もある（Smarthistory）。"
+     "note": "ポンペイの「ファウヌスの家」の床を飾ったモザイク。前100年ごろ（WHE）、前2世紀（Smarthistory）。今はナポリ国立考古学博物館にある。描かれた戦いをガウガメラの戦いとみる説もある（Smarthistory）。",
+     "photoQuery": {
+      "q": [
+       "Alexander Mosaic Naples",
+       "Alexander Mosaic House of the Faun"
+      ],
+      "hints": [
+       "alexander",
+       "mosaic",
+       "issus",
+       "faun",
+       "naples"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "drawing"
+      ],
+      "files": [
+       "The Alexander Mosaic depicting the Battle of Issus between Alexander the Great & Darius III of Persia, from the House of the Faun in Pompeii, Naples Archaeological Museum .jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -22771,7 +24200,29 @@
       "kodai-a4-whe-alexander"
      ],
      "note": "亡くなった年齢は33歳（EBSCO）、32歳（World History Encyclopedia）とされる。",
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Alexander the Great bust Istanbul Archaeology Museum",
+       "Alexander the Great bust",
+       "Alexander the Great coin"
+      ],
+      "hints": [
+       "alexander",
+       "great",
+       "bust",
+       "marble"
+      ],
+      "avoid": [
+       "painting",
+       "film",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Alexander the Great IAM inv1138T n1.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -22978,7 +24429,28 @@
       "kodai-a4-whe-sevenwonders",
       "kodai-a4-wp-pharos"
      ],
-     "note": "プトレマイオス1世のときに建設が始まり、プトレマイオス2世のときに完成（前280年ごろ）。高さは約134m（WHE）、103〜118m（Wikipedia英語版）と推定が分かれる。"
+     "note": "プトレマイオス1世のときに建設が始まり、プトレマイオス2世のときに完成（前280年ごろ）。高さは約134m（WHE）、103〜118m（Wikipedia英語版）と推定が分かれる。",
+     "photoQuery": {
+      "q": [
+       "Lighthouse of Alexandria coin",
+       "Pharos of Alexandria coin",
+       "Qaitbay Citadel Alexandria"
+      ],
+      "hints": [
+       "pharos",
+       "alexandria",
+       "lighthouse",
+       "qaitbay"
+      ],
+      "avoid": [
+       "reconstruction",
+       "drawing",
+       "model",
+       "engraving",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -23412,7 +24884,28 @@
       "kodai-r-wp-punic1"
      ],
      "note": "きっかけを、カルタゴと対立したシラクサがローマに助けを求めたこととする説明（世界史の窓）と、メッシナの傭兵集団マメルティニがカルタゴとローマに助けを求めたこととする説明（WHE）がある。ローマは海戦の経験が乏しく、自前の艦隊を造ったのは前260年（Wikipedia英語版）。開戦の前264年の時点ではまだ造っていないため、確かめ直しで「このあと造る」に改めた。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Carthage coin First Punic War",
+       "Punic coin Carthage",
+       "Carthaginian shekel"
+      ],
+      "hints": [
+       "carthage",
+       "punic",
+       "coin",
+       "shekel"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting"
+      ],
+      "files": [
+       "Carthage.Coin.1st.PunicWar.Revers.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -23599,7 +25092,28 @@
       "a4-i",
       "kodai-a4-india-emblem"
      ],
-     "note": "インドの国章はサールナートの獅子柱頭をもとにする（インド政府）。法輪はインドの国旗の中央にも描かれる（世界史の窓）。"
+     "note": "インドの国章はサールナートの獅子柱頭をもとにする（インド政府）。法輪はインドの国旗の中央にも描かれる（世界史の窓）。",
+     "photoQuery": {
+      "q": [
+       "Lion Capital of Ashoka",
+       "Lion Capital Sarnath Museum"
+      ],
+      "hints": [
+       "lion",
+       "capital",
+       "ashoka",
+       "sarnath"
+      ],
+      "avoid": [
+       "emblem",
+       "replica",
+       "drawing",
+       "stamp"
+      ],
+      "files": [
+       "Lion Capital of Ashoka 3.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -23655,7 +25169,26 @@
       "kodai-a4-kb-soji",
       "kodai-r-wp-chuci"
      ],
-     "note": "前漢の劉向が16巻に編み、後漢の王逸が注を付けた17巻本が伝わる。どこまでが屈原の作かには議論がある（改訂新版 世界大百科事典）。"
+     "note": "前漢の劉向が16巻に編み、後漢の王逸が注を付けた17巻本が伝わる。どこまでが屈原の作かには議論がある（改訂新版 世界大百科事典）。",
+     "photoQuery": {
+      "q": [
+       "Chu Ci manuscript",
+       "Qu Yuan",
+       "Chu silk manuscript"
+      ],
+      "hints": [
+       "chu",
+       "ci",
+       "qu yuan",
+       "silk"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "festival"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -24071,7 +25604,28 @@
       "a4-j",
       "a4-k"
      ],
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Qin standard weight measure",
+       "Qin bronze weight",
+       "Qin dynasty measure"
+      ],
+      "hints": [
+       "qin",
+       "standard",
+       "measure",
+       "weight",
+       "bronze"
+      ],
+      "avoid": [
+       "terracotta",
+       "warriors",
+       "map",
+       "drawing"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -24294,7 +25848,29 @@
       "kodai-a4-unesco-qin",
       "kodai-a4-whe-terracotta"
      ],
-     "note": "1974年に井戸を掘っていた農民が見つけた。数は約6000体（UNESCO日本語の説明）、7000〜8000体（WHE）とされる。"
+     "note": "1974年に井戸を掘っていた農民が見つけた。数は約6000体（UNESCO日本語の説明）、7000〜8000体（WHE）とされる。",
+     "photoQuery": {
+      "q": [
+       "Terracotta Army Xian",
+       "Terracotta Army"
+      ],
+      "hints": [
+       "terracotta",
+       "army",
+       "warriors",
+       "xian",
+       "qin"
+      ],
+      "avoid": [
+       "replica",
+       "exhibition",
+       "copy",
+       "drawing"
+      ],
+      "files": [
+       "Xian guerreros terracota detalle.JPG"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -24760,7 +26336,27 @@
       "a4-f"
      ],
      "note": "アレクサンドリアの建設は前331年（WHE）、前332〜前331年（EBSCO）。",
-     "image": "s-035"
+     "image": "s-035",
+     "photoQuery": {
+      "q": [
+       "Alexander Mosaic Naples",
+       "Alexander the Great coin tetradrachm"
+      ],
+      "hints": [
+       "alexander",
+       "mosaic",
+       "issus",
+       "tetradrachm"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "painting"
+      ],
+      "files": [
+       "Alexander (Battle of Issus) Mosaic.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -24822,7 +26418,27 @@
       "a4-e"
      ],
      "note": "後継者たちの争い（ディアドコイ戦争）は前322〜前275年（WHE）。",
-     "image": "s-035"
+     "image": "s-035",
+     "photoQuery": {
+      "q": [
+       "Tetradrachm of Seleucus I",
+       "Ptolemy I coin",
+       "Seleucus I coin Metropolitan Museum"
+      ],
+      "hints": [
+       "seleucus",
+       "ptolemy",
+       "tetradrachm",
+       "coin"
+      ],
+      "avoid": [
+       "drawing",
+       "map"
+      ],
+      "files": [
+       "Tetradrachm of Seleucus I MET DP109171.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -24877,7 +26493,28 @@
       "kodai-a4-wp-pharos"
      ],
      "note": "エラトステネスはプトレマイオス3世に招かれて図書館の長になった（WHE）。図書館は学芸の女神をまつるムセイオンの中にあった（MacTutor）。",
-     "image": "s-035"
+     "image": "s-035",
+     "photoQuery": {
+      "q": [
+       "Serapeum of Alexandria Pompey's Pillar",
+       "Pompey's Pillar Alexandria",
+       "Kom el-Dikka"
+      ],
+      "hints": [
+       "alexandria",
+       "serapeum",
+       "pompey",
+       "pillar"
+      ],
+      "avoid": [
+       "library",
+       "bibliotheca",
+       "reconstruction",
+       "drawing",
+       "modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "review",
@@ -25260,7 +26897,27 @@
       "a4-l",
       "a4-m"
      ],
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Cannae battlefield",
+       "Cannae archaeological site",
+       "Hannibal bust"
+      ],
+      "hints": [
+       "cannae",
+       "canne",
+       "battlefield",
+       "hannibal"
+      ],
+      "avoid": [
+       "map",
+       "diagram",
+       "drawing",
+       "painting"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -25466,7 +27123,27 @@
       "kodai-a4-whe-sevenwonders",
       "kodai-a4-natgeo-colossus"
      ],
-     "note": "前305〜前304年のデメトリオスの包囲を退けた記念に造られ、前280年ごろ完成。前226年（WHE）、前226年か前225年（National Geographic）の地震で倒れた。"
+     "note": "前305〜前304年のデメトリオスの包囲を退けた記念に造られ、前280年ごろ完成。前226年（WHE）、前226年か前225年（National Geographic）の地震で倒れた。",
+     "photoQuery": {
+      "q": [
+       "Colossus of Rhodes coin Helios",
+       "Rhodes Helios coin",
+       "Rhodes Mandraki harbour"
+      ],
+      "hints": [
+       "rhodes",
+       "helios",
+       "colossus",
+       "coin"
+      ],
+      "avoid": [
+       "drawing",
+       "engraving",
+       "reconstruction",
+       "statue modern"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -25892,7 +27569,28 @@
       "kodai-r-wm-choan"
      ],
      "note": "都ははじめ洛陽に置かれ、まもなく長安に改められた（Wikipedia英語版）。世界史の窓は前200年2月に長安へ遷都したとする。元の「翌年（前201年）から長安」は資料と合わないため改めた。",
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Emperor Gaozu of Han",
+       "Liu Bang portrait",
+       "Han Gaozu"
+      ],
+      "hints": [
+       "gaozu",
+       "liu bang",
+       "han",
+       "emperor"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "film"
+      ],
+      "files": [
+       "Emperor gao of han c01s06i01.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -26097,7 +27795,27 @@
       "kodai-a4-kb-hanryo",
       "kodai-r-wp-banliang"
      ],
-     "note": "始皇帝が統一のときに発行したとする辞典（日本大百科全書・ブリタニカなど）と、統一時に発行した記録はないとする辞典（山川世界史小辞典など）がある。戦国時代の秦から作られていた。"
+     "note": "始皇帝が統一のときに発行したとする辞典（日本大百科全書・ブリタニカなど）と、統一時に発行した記録はないとする辞典（山川世界史小辞典など）がある。戦国時代の秦から作られていた。",
+     "photoQuery": {
+      "q": [
+       "Ban Liang coin",
+       "Qin Ban Liang",
+       "Banliang coin"
+      ],
+      "hints": [
+       "ban liang",
+       "banliang",
+       "qin",
+       "coin"
+      ],
+      "avoid": [
+       "drawing",
+       "replica"
+      ],
+      "files": [
+       "026 S-83 Qin Ban Liang, 221-208 BC, 30mm.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -26551,7 +28269,29 @@
       "a5-b",
       "kodai-r-wp-gaozu"
      ],
-     "image": "g-central-asia-kodai"
+     "image": "g-central-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Xiongnu belt plaque",
+       "Xiongnu gold plaque",
+       "Ordos bronze plaque"
+      ],
+      "hints": [
+       "xiongnu",
+       "plaque",
+       "belt",
+       "ordos",
+       "steppe"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Belt plaque in the shape of a kneeling horse, 3rd-1st century BCE, North China.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -26756,7 +28496,28 @@
       "kodai-a5-sh-nike",
       "kodai-a5-wp-nike"
      ],
-     "note": "発見は1863年（両資料）。作者ははっきりしていない。"
+     "note": "発見は1863年（両資料）。作者ははっきりしていない。",
+     "photoQuery": {
+      "q": [
+       "Winged Victory of Samothrace Louvre",
+       "Nike of Samothrace"
+      ],
+      "hints": [
+       "samothrace",
+       "victory",
+       "nike",
+       "louvre"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "cast",
+       "drawing"
+      ],
+      "files": [
+       "Victoire de Samothrace - Musee du Louvre - 20190812.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -27192,7 +28953,27 @@
       "a5-c",
       "a5-d"
      ],
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Carthage Punic ports",
+       "Carthage Byrsa Punic quarter",
+       "Carthage ruins"
+      ],
+      "hints": [
+       "carthage",
+       "punic",
+       "byrsa",
+       "ruins"
+      ],
+      "avoid": [
+       "map",
+       "painting",
+       "drawing",
+       "antonine"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "local",
@@ -27420,7 +29201,25 @@
       "kodai-a5-wp-pergamon",
       "kodai-a5-ebsco-pergamon"
      ],
-     "note": "建設年代は前2世紀前半（EBSCOは前180〜前175年ごろ、Wikipediaは説が分かれるとする）。浮き彫りの長さは113〜122メートルとされる。"
+     "note": "建設年代は前2世紀前半（EBSCOは前180〜前175年ごろ、Wikipediaは説が分かれるとする）。浮き彫りの長さは113〜122メートルとされる。",
+     "photoQuery": {
+      "q": [
+       "Pergamon Altar",
+       "Pergamon Altar Gigantomachy frieze"
+      ],
+      "hints": [
+       "pergamon",
+       "altar",
+       "frieze",
+       "gigantomachy"
+      ],
+      "avoid": [
+       "model",
+       "drawing",
+       "map"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -27881,7 +29680,28 @@
       "a5-f",
       "a5-b"
      ],
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Emperor Wu of Han portrait",
+       "Han Wudi",
+       "Mausoleum of Emperor Wu Maoling"
+      ],
+      "hints": [
+       "emperor wu",
+       "wudi",
+       "han",
+       "maoling"
+      ],
+      "avoid": [
+       "modern",
+       "statue",
+       "film"
+      ],
+      "files": [
+       "漢武帝.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -28089,7 +29909,28 @@
       "kodai-a5-louvre-venus",
       "kodai-a5-wp-venus"
      ],
-     "note": "制作年はWikipediaで前160〜前110年ごろが有力とされ、説が分かれる。ルーヴル美術館の解説はアフロディテ像とみる。"
+     "note": "制作年はWikipediaで前160〜前110年ごろが有力とされ、説が分かれる。ルーヴル美術館の解説はアフロディテ像とみる。",
+     "photoQuery": {
+      "q": [
+       "Venus de Milo Louvre",
+       "Venus de Milo"
+      ],
+      "hints": [
+       "venus",
+       "milo",
+       "louvre",
+       "aphrodite"
+      ],
+      "avoid": [
+       "replica",
+       "copy",
+       "cast",
+       "painting"
+      ],
+      "files": [
+       "Venus de Milo Louvre Ma399 n4.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -28536,7 +30377,28 @@
       "kodai-a5-kb-daigesshi"
      ],
      "note": "派遣は前139年ごろから前126年まで（コトバンク年表）。大月氏が匈奴と戦う気がなく同盟が成らなかったことは世界史の窓・既存の確認済みの出来事による。",
-     "image": "g-central-asia-kodai"
+     "image": "g-central-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Zhang Qian",
+       "Mogao Cave 323 Zhang Qian mural",
+       "Zhang Qian leaving Emperor Wu"
+      ],
+      "hints": [
+       "zhang qian",
+       "mogao",
+       "dunhuang",
+       "mural"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "map"
+      ],
+      "files": [
+       "Zhang Qian.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -28730,7 +30592,27 @@
       "kodai-a5-wm-daien",
       "kodai-a5-kb-kanketsuba"
      ],
-     "note": "武帝は前104年に李広利を大宛へ送り、2度目の遠征で汗血馬を得た（帰還は前102年〈世界史の窓〉、前101年〈ニッポニカ〉と分かれる）。"
+     "note": "武帝は前104年に李広利を大宛へ送り、2度目の遠征で汗血馬を得た（帰還は前102年〈世界史の窓〉、前101年〈ニッポニカ〉と分かれる）。",
+     "photoQuery": {
+      "q": [
+       "Han dynasty bronze horse",
+       "Flying Horse of Gansu",
+       "Akhal-Teke horse"
+      ],
+      "hints": [
+       "horse",
+       "han",
+       "bronze",
+       "ferghana",
+       "akhal"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "race"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -29154,7 +31036,28 @@
       "kodai-r-wp-yuezhi"
      ],
      "note": "移動の年代は前3世紀末から前2世紀にかけてで、段階ごとに幅がある。",
-     "image": "s-042"
+     "image": "s-042",
+     "photoQuery": {
+      "q": [
+       "Noin-Ula carpet Yuezhi",
+       "Noin-Ula textile",
+       "Yuezhi"
+      ],
+      "hints": [
+       "noin-ula",
+       "yuezhi",
+       "carpet",
+       "textile"
+      ],
+      "avoid": [
+       "map",
+       "drawing",
+       "modern"
+      ],
+      "files": [
+       "Noin-Ula carpet, Yuezhi fighting a SogdianNoin-Ula carpet, Yuezhi fighting a Sogdian.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -29220,7 +31123,26 @@
       "a5-f",
       "a5-a"
      ],
-     "image": "s-042"
+     "image": "s-042",
+     "photoQuery": {
+      "q": [
+       "Zhang Qian Mogao Cave mural",
+       "Zhang Qian travels"
+      ],
+      "hints": [
+       "zhang qian",
+       "mogao",
+       "mural",
+       "travels"
+      ],
+      "avoid": [
+       "statue",
+       "modern"
+      ],
+      "files": [
+       "ZhangQianTravels.jpg"
+      ]
+     }
     },
     {
      "kind": "special",
@@ -29275,7 +31197,27 @@
       "kodai-a5-wm-daien",
       "kodai-a5-kb-kanketsuba"
      ],
-     "image": "s-042"
+     "image": "s-042",
+     "photoQuery": {
+      "q": [
+       "Flying Horse of Gansu",
+       "Han dynasty bronze horse",
+       "Han horse figurine"
+      ],
+      "hints": [
+       "horse",
+       "han",
+       "bronze",
+       "gansu",
+       "ferghana"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "race"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "special",
@@ -29327,7 +31269,8 @@
       "kodai-r-cobb-india"
      ],
      "note": "Wikipedia英語版は前130年ごろのプトレマイオス朝から交易が始まり、アウグストゥスの時代以降に盛んになったとする。Cobbの論文（2015年）も、前2世紀後半に季節風を使ったインドへの航海が始まったとする伝え（エウドクソスの航海）を紹介し、ローマ時代に規模が大きくなったとする。発見の話そのものを疑う研究者もいる。",
-     "image": "s-042"
+     "image": "s-042",
+     "photoQuery": null
     },
     {
      "kind": "review",
@@ -29709,7 +31652,29 @@
       "kodai-a5-wm-crassus"
      ],
      "note": "カプアの養成所とトラキア出身はコトバンク（山川・マイペディア）で確認。反乱軍の最大の人数は約7万（マイペディア）、9万（山川）と分かれるため、数は言わなかった。",
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "gladiator fresco Pompeii",
+       "gladiator mosaic",
+       "Capua amphitheatre"
+      ],
+      "hints": [
+       "gladiator",
+       "capua",
+       "amphitheatre",
+       "pompeii"
+      ],
+      "avoid": [
+       "film",
+       "modern",
+       "statue modern",
+       "blood"
+      ],
+      "files": [
+       "Fighters on horseback from fresco in Pompeii in the vestibule of the \"House of the Sacerdos Amandus\" (I 7.7).webp"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -29898,7 +31863,25 @@
       "kodai-a5-wm-shiki",
       "kodai-a5-whe-simaqian"
      ],
-     "note": "完成は前94年ごろ（WHE）。世界史の窓は、李陵をかばって刑を受けた後に完成させたとする。"
+     "note": "完成は前94年ごろ（WHE）。世界史の窓は、李陵をかばって刑を受けた後に完成させたとする。",
+     "photoQuery": {
+      "q": [
+       "Shiji manuscript",
+       "Records of the Grand Historian Song edition",
+       "Sima Qian"
+      ],
+      "hints": [
+       "shiji",
+       "sima qian",
+       "historian",
+       "records"
+      ],
+      "avoid": [
+       "modern",
+       "statue"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "cm",
@@ -29959,7 +31942,27 @@
       "kodai-a5-wp-roman-concrete",
       "kodai-a5-smithsonian-concrete"
      ],
-     "note": "Smithsonianは前2世紀初めには大きな工事に使われていたとし、Wikipediaは前150年ごろに広く使われるようになったとする。"
+     "note": "Smithsonianは前2世紀初めには大きな工事に使われていたとし、Wikipediaは前150年ごろに広く使われるようになったとする。",
+     "photoQuery": {
+      "q": [
+       "Roman concrete opus caementicium",
+       "Pantheon Rome dome",
+       "opus caementicium Via Appia"
+      ],
+      "hints": [
+       "opus",
+       "caementicium",
+       "concrete",
+       "roman"
+      ],
+      "avoid": [
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "OpusCaementiciumViaAppiaAntica.jpg"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -30410,7 +32413,28 @@
       "a5-l",
       "a5-m"
      ],
-     "image": "g-europe-kodai"
+     "image": "g-europe-kodai",
+     "photoQuery": {
+      "q": [
+       "Eid Mar denarius Brutus",
+       "Brutus denarius",
+       "Curia Julia Rome"
+      ],
+      "hints": [
+       "brutus",
+       "denarius",
+       "eid mar",
+       "caesar"
+      ],
+      "avoid": [
+       "painting",
+       "film",
+       "drawing"
+      ],
+      "files": [
+       "Röm. Republik- M. Iunius Brutus und L. Plaetorius Cestianus - Münzkabinett, Berlin - 5475441.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -30626,7 +32650,26 @@
       "kodai-a5-wm-julius",
       "kodai-a5-wp-julian"
      ],
-     "note": "前46年に定められ、前45年1月1日から使われた（両資料）。1582年にグレゴリウス暦に改められた。"
+     "note": "前46年に定められ、前45年1月1日から使われた（両資料）。1582年にグレゴリウス暦に改められた。",
+     "photoQuery": {
+      "q": [
+       "Fasti Antiates",
+       "Roman calendar inscription",
+       "Fasti Praenestini"
+      ],
+      "hints": [
+       "fasti",
+       "calendar",
+       "julian",
+       "roman"
+      ],
+      "avoid": [
+       "modern",
+       "drawing",
+       "gregorian"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",
@@ -31061,7 +33104,27 @@
       "a5-a"
      ],
      "note": "前33年はコトバンク（世界大百科事典、漢の時代の年表）とWikipedia英語版による。",
-     "image": "g-east-asia-kodai"
+     "image": "g-east-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Wang Zhaojun",
+       "Wang Zhaojun painting"
+      ],
+      "hints": [
+       "wang zhaojun",
+       "zhaojun",
+       "han",
+       "beauty"
+      ],
+      "avoid": [
+       "statue",
+       "modern",
+       "film"
+      ],
+      "files": [
+       "古今百美圖之王昭君（One hundred beauties Wang Zhaojun）.png"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -31291,7 +33354,29 @@
       "kodai-a5-met-glass",
       "kodai-a5-wp-glassblowing"
      ],
-     "note": "始まりを、メトロポリタン美術館は前1世紀前半のシリア・パレスチナ地域、Wikipediaは前1世紀中ごろのフェニキア・シリアの職人とする。"
+     "note": "始まりを、メトロポリタン美術館は前1世紀前半のシリア・パレスチナ地域、Wikipediaは前1世紀中ごろのフェニキア・シリアの職人とする。",
+     "photoQuery": {
+      "q": [
+       "Roman free-blown glass bottle",
+       "Roman blown glass",
+       "ancient glass flask Eastern Mediterranean"
+      ],
+      "hints": [
+       "blown",
+       "glass",
+       "roman",
+       "flask",
+       "bottle"
+      ],
+      "avoid": [
+       "modern",
+       "glassblower",
+       "drawing"
+      ],
+      "files": [
+       "Perfume Bottle, Eastern Mediterranean, 100 BC - 200 AD, free-blown glass, rolled and flared rim - Huntington Museum of Art - DSC04829.JPG"
+      ]
+     }
     },
     {
      "kind": "link",
@@ -31749,7 +33834,29 @@
       "a5-n",
       "a5-m"
      ],
-     "image": "g-west-asia-kodai"
+     "image": "g-west-asia-kodai",
+     "photoQuery": {
+      "q": [
+       "Cleopatra Caesarion Dendera relief",
+       "Dendera Temple Cleopatra",
+       "Cleopatra VII coin"
+      ],
+      "hints": [
+       "cleopatra",
+       "caesarion",
+       "dendera",
+       "ptolemaic"
+      ],
+      "avoid": [
+       "painting",
+       "film",
+       "modern",
+       "drawing"
+      ],
+      "files": [
+       "Denderah3 Cleopatra Cesarion.jpg"
+      ]
+     }
     },
     {
      "kind": "local",
@@ -31940,7 +34047,27 @@
       "kodai-a5-whe-virgil",
       "kodai-a5-pbs-virgil"
      ],
-     "note": "ウェルギリウスは前19年に没し、作品は最終の手直しの前だった（両資料）。WHEは前30〜前19年ごろの執筆とする。"
+     "note": "ウェルギリウスは前19年に没し、作品は最終の手直しの前だった（両資料）。WHEは前30〜前19年ごろの執筆とする。",
+     "photoQuery": {
+      "q": [
+       "Vergilius Vaticanus",
+       "Vergilius Romanus",
+       "Aeneid manuscript"
+      ],
+      "hints": [
+       "vergilius",
+       "virgil",
+       "aeneid",
+       "vaticanus"
+      ],
+      "avoid": [
+       "modern",
+       "painting"
+      ],
+      "files": [
+       "Vergilius Vaticanus - BAV Lat.3225 - f60v - troian emissaries before latinus.jpg"
+      ]
+     }
     },
     {
      "kind": "cm",
@@ -31996,7 +34123,25 @@
       "kodai-a5-whe-arapacis",
       "kodai-a5-mit-arapacis"
      ],
-     "note": "建設の決定は前13年、奉献は前9年1月30日（両資料）。アウグストゥスの称号（前27年）より後の出来事として紹介した。"
+     "note": "建設の決定は前13年、奉献は前9年1月30日（両資料）。アウグストゥスの称号（前27年）より後の出来事として紹介した。",
+     "photoQuery": {
+      "q": [
+       "Ara Pacis Rome",
+       "Ara Pacis Augustae"
+      ],
+      "hints": [
+       "ara",
+       "pacis",
+       "augustae",
+       "altar"
+      ],
+      "avoid": [
+       "museum building",
+       "drawing",
+       "replica"
+      ],
+      "files": []
+     }
     },
     {
      "kind": "link",

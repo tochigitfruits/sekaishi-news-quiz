@@ -175,7 +175,6 @@ details.src summary{cursor:pointer;min-height:40px;display:flex;align-items:cent
 .src-list li{margin-top:2px}
 
 /* 速報テロップ */
-  opacity:0;animation:fadeIn 300ms 380ms forwards}
 @keyframes fadeIn{to{opacity:1}}
 
 .bulletin{border:2px solid var(--c-red);background:var(--c-surface)}
@@ -417,7 +416,6 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .tvp-screen .tv-lower.big{font-size:16px;line-height:1.35}
 .tvp-screen .tv-lower.big .tv-label{padding:5px 10px}
 .tv-tick{position:absolute;left:0;right:0;bottom:0;height:20px;background:var(--c-navy);color:#fff;font-size:11.5px;font-weight:700;overflow:hidden;white-space:nowrap;line-height:20px}
-.tv-tick span{display:inline-block;padding-left:100%;animation:tick 14s linear infinite}
 @keyframes tick{to{transform:translateX(-100%)}}
 .tv-news{position:absolute;left:0;right:0;top:0;height:22px;background:var(--c-red);color:#fff;font-weight:700;font-size:13px;letter-spacing:.35em;text-align:center;line-height:22px;z-index:3;animation:newsBlink 1.6s ease-in-out infinite}
 @keyframes newsBlink{50%{background:#8c1d17}}
@@ -443,7 +441,7 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .sl-guest .sl-t{border-left:3px solid #c7d3cb;padding-left:8px}
 .seg-credit{font-size:11px;color:var(--c-muted);margin:4px 0 0}
 .seg-play{margin-left:8px;font-size:11px;font-weight:400;color:var(--c-muted)}
-@media (prefers-reduced-motion: reduce){.tv-tick span{animation:none;padding-left:8px}.tv-news{animation:none}.tv-img{transition:none}}
+@media (prefers-reduced-motion: reduce){.tv-news{animation:none}.tv-img{transition:none}}
 .tv-spk[hidden],.tv-sil[hidden],.tv-news[hidden],.tv-img[hidden],.tv-card[hidden]{display:none!important}
 /* ---- 0.6.2 画面のカードを枠の中に収める ---- */
 .tvp-screen .tv-card{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;inset:12% 9% 25%;min-height:0}
@@ -463,3 +461,242 @@ html.reduce-motion .tvp-map .ar.red,html.reduce-motion .tvp-map .tv-arrow{animat
 .tv-card .tc-bt{display:grid;grid-template-columns:3.2em 1fr;column-gap:6px;width:100%;text-align:left;line-height:1.25}
 .tv-card .tc-bt em{grid-row:span 3;font-style:normal;font-weight:700;align-self:center;text-align:center;background:rgba(255,255,255,.15);border-radius:4px}
 .tv-card .tc-bt b{font-size:.9em}.tv-card .tc-bt small{font-size:.68em;opacity:.9}.tv-card .tc-bt .tc-why{opacity:.7}
+
+/* ==== 0.7.0 テレビの枠・大きな文字・スタジオ・年代の表示・3点のテロップ・横向きの全画面 ==== */
+/* ふつうのテレビ受像機の枠（濃いグレーのベゼル、角の丸み、下にスタンド） */
+.tvp-set{flex:0 0 auto;position:relative;width:min(calc(100% - 16px), 66dvh);margin:8px auto 20px;
+  padding:clamp(7px,2.2vw,14px) clamp(7px,2.2vw,14px) clamp(14px,3.8vw,22px);
+  background:linear-gradient(180deg,#34383d 0%,#1d2024 55%,#141619 100%);border-radius:clamp(10px,3vw,18px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 -2px 0 rgba(0,0,0,.55),0 6px 16px rgba(0,0,0,.28)}
+.tvp-set::before{content:'';position:absolute;right:clamp(14px,4vw,26px);bottom:clamp(5px,1.4vw,8px);width:5px;height:5px;border-radius:50%;background:#e2554a;box-shadow:0 0 5px rgba(226,85,74,.9)}
+.tvp-set::after{content:'';position:absolute;left:50%;bottom:-11px;width:30%;height:10px;transform:translateX(-50%);
+  background:linear-gradient(#2a2d31,#0f1113);border-radius:0 0 10px 10px / 0 0 7px 7px}
+.tvp-screen{flex:none;min-height:0;width:100%;aspect-ratio:4/3;border-bottom:0;border-radius:clamp(4px,1.2vw,8px);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.5);container-type:size;--top-off:0px;--pad:6px;--pad:clamp(4px,1.6cqw,12px);
+  --bar-h:22px;--bar-h:clamp(18px,6cqw,34px)}
+@media (min-width:600px){
+  .tvp-set{width:min(calc(100% - 24px), calc(50dvh * 16 / 9))}
+  .tvp-screen{aspect-ratio:16/9}
+}
+.tvp-screen.is-bul{--top-off:var(--bar-h)}
+
+/* スタジオ */
+.tv-studio{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .5s ease;pointer-events:none}
+.tv-studio.on{opacity:1}
+.tv-studio svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.studio .st-t{fill:#fff;font-weight:800;text-anchor:middle;font-family:var(--font)}
+.studio .st-s{font-weight:700;text-anchor:middle;letter-spacing:.12em;font-family:var(--font)}
+.studio .st-logo{fill:#fff;font-weight:700;letter-spacing:.1em;font-family:var(--font)}
+.tv-img{z-index:1}
+.tv-img-v,.tv-scene{position:absolute;inset:0}
+.tv-img-v img{width:100%;height:100%;object-fit:cover;display:block}
+.tv-scene svg{width:100%;height:100%;display:block}
+
+/* 左上：年代（朝の番組の時刻表示のように）と地名 */
+.tv-tl{position:absolute;left:var(--pad);top:calc(var(--top-off) + var(--pad));z-index:8;display:flex;flex-direction:column;align-items:flex-start;gap:3px;max-width:60%;pointer-events:none}
+.tv-clock{max-width:100%;background:rgba(8,22,28,.9);color:#fff;border-radius:5px;border-left:4px solid #f2b632;padding:1px 8px 2px 7px;
+  font-size:13px;font-size:clamp(12px,3.9cqw,22px);font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.ck-w{display:block;position:relative;overflow:hidden;height:1.95em;perspective:200px}
+.ck-v{display:block;white-space:nowrap;line-height:1.2;padding-top:.12em;letter-spacing:.02em}
+.ck-v b{font-size:1.75em;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0;margin:0 .03em;
+  font-family:"Helvetica Neue",Arial,var(--font)}
+.ck-v.in{animation:ckIn .55s cubic-bezier(.2,.8,.2,1) both}
+.ck-v.out{position:absolute;left:0;top:0;animation:ckOut .5s ease-in both}
+@keyframes ckIn{from{transform:translateY(85%) rotateX(-75deg);opacity:0}}
+@keyframes ckOut{to{transform:translateY(-85%) rotateX(75deg);opacity:0}}
+.tv-place{display:flex;align-items:center;gap:2px;max-width:100%;background:rgba(255,255,255,.95);color:var(--c-text);border-radius:3px;
+  padding:0 8px 0 4px;font-size:12px;font-size:clamp(11px,3.4cqw,18px);font-weight:700;line-height:1.55;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.tv-place svg{width:1.1em;height:1.1em;flex:none;color:var(--c-red)}
+.tv-place span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tv-place[hidden]{display:none}
+
+/* 右上：固定の見出し（コーナー名）と、写真・絵の表示 */
+.tv-tr{position:absolute;right:var(--pad);top:calc(var(--top-off) + var(--pad));z-index:8;display:flex;flex-direction:column;align-items:flex-end;gap:3px;max-width:38%;pointer-events:none}
+.tvp-screen .tv-seg{position:static;left:auto;right:auto;top:auto;max-width:100%;background:var(--c-navy);color:#fff;border-radius:3px;border-right:4px solid var(--c-red);
+  padding:1px 9px;font-size:12px;font-size:clamp(11px,3.6cqw,20px);font-weight:700;line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.tv-imgtag{font-size:11px;font-size:clamp(10px,2.9cqw,15px);font-weight:700;background:rgba(0,0,0,.62);color:#fff;padding:0 7px;border-radius:2px;line-height:1.55}
+.tv-imgcr{font-size:9.5px;font-size:clamp(9px,2.3cqw,12px);background:rgba(0,0,0,.52);color:#fff;padding:0 5px;border-radius:2px;line-height:1.4;text-align:right}
+.tv-imgtag[hidden],.tv-imgcr[hidden]{display:none}
+.tvp-screen .tv-img-l{display:none}
+
+/* 下：話す人の名前・2段のテロップ・字幕・次のニュースの帯（縦に積むので重ならない） */
+.tv-bot{position:absolute;left:0;right:0;bottom:0;z-index:8;display:flex;flex-direction:column;align-items:stretch;pointer-events:none}
+.tvp-screen .tv-spk{position:static;align-self:flex-start;margin:0 var(--pad) 4px;max-width:70%}
+.tvp-screen .tv-spk b{font-size:13px;font-size:clamp(12px,3.6cqw,19px)}
+.tvp-screen .tv-spk small{font-size:10px;font-size:clamp(9.5px,2.6cqw,13px)}
+.tvp-screen .tv-lower{position:static;left:auto;right:auto;bottom:auto;margin:0 var(--pad) calc(var(--pad) * .8);display:flex;flex-direction:column;align-items:flex-start;
+  box-shadow:none;line-height:1.3;font-size:13px;font-size:clamp(12px,3.4cqw,20px)}
+.tvp-screen .tv-lower.off{display:none}
+.tvp-screen .tv-lower .tv-tag{display:inline-block;font-size:.82em;padding:.15em .7em;line-height:1.35;border-radius:2px 2px 0 0;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.tvp-screen .tv-lower .tv-tag[hidden]{display:none}
+.tvp-screen .tv-lower .tv-label{align-self:stretch;flex:none;font-size:1.18em;padding:.22em .55em .26em;line-height:1.3;border-left:5px solid var(--c-navy);box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.tvp-screen .tv-lower.big{font-size:14px;font-size:clamp(13px,4.1cqw,24px);line-height:1.3}
+.tvp-screen .tv-lower.big .tv-label{font-size:1.2em;padding:.22em .55em .26em}
+.tvp-screen .tv-lower.news .tv-label{border-left-color:var(--c-red)}
+.tv-sub{display:none}
+.tvp-screen .tv-tick{position:static;display:flex;height:auto;line-height:1.75;font-size:12px;font-size:clamp(11px,3.3cqw,17px)}
+.tv-tick .tv-bug{position:static;flex:none;border-radius:0;padding:0 .6em;font-size:1em;background:var(--c-red);gap:.35em;letter-spacing:.06em}
+.tv-tick .tv-bug-mark{background:#fff;width:.55em;height:.55em}
+.tv-tick-w{flex:1;min-width:0;overflow:hidden;white-space:nowrap}
+.tv-tick-w span{display:inline-block;padding-left:100%;animation:tick 16s linear infinite}
+
+/* 速報の帯・速報の文字 */
+.tvp-screen .tv-news{height:var(--bar-h);line-height:var(--bar-h);font-size:13px;font-size:calc(var(--bar-h) * .58);z-index:9}
+.tvp-screen .tv-flash{z-index:9}
+.tvp-screen .tv-flash span{font-size:21px;font-size:clamp(18px,6.5cqw,40px)}
+.tvp-screen .tv-sil{z-index:3;bottom:24%;height:52%}
+
+/* 画面の中のカード：左上・右上の表示の下から、帯の上まで（年代の表示はいつも前に出る） */
+.tvp-screen .tv-card{z-index:5;inset:25% 4% 13%;padding:6px 10px;gap:3px;font-size:14px;font-size:clamp(13px,4.1cqw,21px)}
+.tvp-screen.is-bul .tv-card{top:calc(25% + var(--bar-h))}
+.tvp-screen .tv-card .tc-k{font-size:.78em;padding:0 .7em;line-height:1.6}
+.tvp-screen .tv-card b{font-size:1.3em;line-height:1.3}
+.tvp-screen .tv-card span{font-size:1em}
+.tvp-screen .tv-card small{font-size:.86em;line-height:1.4}
+.tvp-screen .tv-card.lineup{inset:25% 5% 13%}
+.tvp-screen .tv-card.lineup ol{font-size:1.05em;line-height:1.45;margin:2px 0 0}
+.tvp-screen .tv-card.photo img,.tvp-screen .tv-card.photo .tv-scene{flex:1 1 0;min-height:0;width:100%}
+.tvp-screen .tv-card.photo .tv-scene{position:relative;inset:auto}
+.tvp-screen .tv-card.photo b{font-size:1.08em}
+.tvp-screen .tv-card .tc-sub{font-size:.92em;font-weight:700;color:#8a5a00}
+.tvp-screen .tv-card .tc-cr{font-size:.66em}
+.tvp-screen .tv-card.fortune .tc-f b{font-size:1.1em}
+.tvp-screen .tv-card.fortune .tc-f small{font-size:.8em}
+.tvp-screen .tv-card .tc-play{font-size:.66em}
+/* 血液型の運勢は2列×2段で大きく */
+.tvp-screen .tv-card.fortune.bt{inset:22% 3% 12%;padding:5px 7px}
+.tv-card .tc-btg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:100%;flex:1 1 auto;min-height:0}
+.tvp-screen .tv-card .tc-btg .tc-bt{display:flex;flex-direction:column;gap:0;text-align:left;background:rgba(217,164,65,.12);border-radius:4px;padding:2px 5px;overflow:hidden;line-height:1.25}
+.tvp-screen .tv-card .tc-btg .tc-bt em{font-size:.8em;background:#d9a441;color:#fff;align-self:flex-start;padding:0 .5em;border-radius:3px}
+.tvp-screen .tv-card .tc-btg .tc-bt b{font-size:.92em;line-height:1.25}
+.tvp-screen .tv-card .tc-btg .tc-bt small{font-size:.76em;line-height:1.3}
+@container (max-width: 520px){.tvp-screen .tv-card .tc-btg .tc-why{display:none}}
+
+/* エンディングの「取材協力」（下から上へ流れる） */
+.tv-roll{position:absolute;right:4%;top:18%;bottom:30%;width:52%;z-index:4;overflow:hidden;color:#fff;
+  background:rgba(6,18,24,.55);border-radius:6px;font-size:11px;font-size:clamp(10.5px,2.9cqw,16px);line-height:1.5;
+  -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.tv-roll[hidden]{display:none}
+.tv-roll-in{position:absolute;left:0;right:0;top:100%;padding:0 10px;text-align:center;animation:roll var(--roll-d,20s) linear infinite}
+.tv-roll-h{display:block;font-size:1.2em;letter-spacing:.3em;margin-bottom:.4em;color:#f2b632}
+.tv-roll ul{list-style:none;margin:0;padding:0}
+.tv-roll li{margin:0 0 .45em}
+.tv-roll-f{margin:.8em 0 0;font-weight:700;letter-spacing:.15em}
+@keyframes roll{from{top:100%;transform:translateY(0)}to{top:0;transform:translateY(-100%)}}
+
+@media (prefers-reduced-motion: reduce){
+  .ck-v.in,.ck-v.out{animation:none}.tv-studio{transition:none}
+  .tv-roll{overflow-y:auto;-webkit-mask-image:none;mask-image:none}.tv-roll-in{position:static;animation:none;padding-top:6px}
+  .tv-tick-w span{animation:none;padding-left:8px}
+}
+html.reduce-motion .ck-v.in,html.reduce-motion .ck-v.out,html.reduce-motion .tv-roll-in{animation:none}
+html.reduce-motion .tv-roll{overflow-y:auto;-webkit-mask-image:none;mask-image:none}
+html.reduce-motion .tv-roll-in{position:static;padding-top:6px}
+html.reduce-motion .tv-tick-w span{animation:none;padding-left:8px}
+
+/* 横向き：テレビ画面だけを画面いっぱいにし、原稿を字幕で出す（操作の帯は右の縦の列に） */
+@media (orientation: landscape) and (max-height: 540px){
+  body.tv-mode .tvp-set{position:fixed;z-index:40;top:0;bottom:0;left:0;right:calc(64px + env(safe-area-inset-right, 0px));width:auto;margin:0;
+    padding:0 0 0 env(safe-area-inset-left, 0px);border-radius:0;background:#000;box-shadow:none}
+  body.tv-mode .tvp-set::before,body.tv-mode .tvp-set::after{display:none}
+  body.tv-mode .tvp-screen{aspect-ratio:auto;width:100%;height:100%;border-radius:0;box-shadow:none}
+  body.tv-mode .tv-sub{display:block;margin:0 var(--pad) calc(var(--pad) * .7);padding:.2em .6em;align-self:center;max-width:94%;
+    background:rgba(0,0,0,.72);color:#fff;border-radius:4px;text-align:center;font-weight:700;line-height:1.45;
+    font-size:15px;font-size:clamp(14px,2.4cqw,22px)}
+  body.tv-mode .tv-sub:empty{display:none}
+  body.tv-mode .tv-clock{font-size:clamp(12px,4.8cqh,22px)}
+  body.tv-mode .tv-place,body.tv-mode .tvp-screen .tv-seg{font-size:clamp(11px,4.2cqh,18px)}
+  body.tv-mode .tvp-screen .tv-lower{font-size:clamp(12px,4.4cqh,19px)}
+  body.tv-mode .tvp-screen .tv-lower.big{font-size:clamp(13px,5cqh,22px)}
+  body.tv-mode .tvp-screen .tv-tick{font-size:clamp(11px,3.9cqh,16px)}
+  body.tv-mode .tvp-screen .tv-card{font-size:clamp(13px,4.8cqh,21px)}
+  body.tv-mode .tvp-screen .tv-card{bottom:26%}
+  body.tv-mode .tv-roll{bottom:40%}
+  body.tv-mode .tvp-ctrl{left:auto;top:0;right:0;bottom:0;width:calc(64px + env(safe-area-inset-right, 0px));z-index:41;flex-direction:column;justify-content:center;
+    gap:6px;padding:6px env(safe-area-inset-right, 0px) 6px 0}
+  body.tv-mode .tvp-ctrl .cb-rate select{font-size:13px;padding:0 2px}
+  body.tv-mode .tvp-ctrl .cb-pos{text-align:center;min-width:0;font-size:11px}
+  body.tv-mode .tvp-ctrl .cb span{display:none}
+}
+
+/* ==== 0.7.1 画面の中のクイズ（4色のボタン）と記念品の棚 ==== */
+.tv-quiz{position:absolute;z-index:7;inset:calc(var(--top-off) + 17%) 4% 6%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35em;
+  padding:.5em .9em;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(18,40,78,.97),rgba(10,24,52,.97));border:2px solid #f2b632;border-radius:8px;
+  box-shadow:0 6px 20px rgba(0,0,0,.35);font-size:14px;font-size:clamp(13px,4.3cqw,26px);overflow:hidden}
+.tv-quiz[hidden]{display:none}
+.tv-quiz .tq-k{font-size:.72em;font-weight:700;letter-spacing:.08em;background:var(--c-red);padding:.05em .8em;border-radius:3px}
+.tv-quiz .tq-p{margin:0;font-weight:800;line-height:1.38;font-size:1.08em;max-width:100%;overflow-wrap:anywhere}
+.tv-quiz.done .tq-p{font-size:.82em;opacity:.85}
+.tv-quiz .tq-r{margin:0;display:flex;flex-direction:column;align-items:center;gap:.1em;line-height:1.35}
+.tv-quiz .tq-r[hidden]{display:none}
+.tq-ox{display:inline-flex;align-items:center;gap:.3em;font-size:1.25em;padding:0 .6em;border-radius:4px}
+.tq-ox span{font-size:1.3em;line-height:1}
+.tq-ox.ok{color:#9ff0b2}.tq-ox.ng{color:#ffb4ad}
+.tq-ans{font-weight:700;font-size:.86em}
+.tq-ex{font-size:.74em;opacity:.92;max-width:100%}
+.tq-gift{margin-top:.2em;font-size:.78em;font-weight:700;padding:.05em .7em;border-radius:3px;background:#fff;color:#3b2f0c}
+.tvp-screen.is-quiz .tv-card,.tvp-screen.is-quiz .tv-studio,.tvp-screen.is-quiz .tv-sil,.tvp-screen.is-quiz .tv-spk,.tvp-screen.is-quiz .tv-lower,.tvp-screen.is-quiz .tv-sub{display:none!important}
+@container (max-height: 230px){.tv-quiz{inset:calc(var(--top-off) + 15%) 2% 13%;gap:.15em;padding:.3em .6em}.tv-quiz .tq-ex{display:none}}
+
+/* 4色のボタン（縦のときはテレビの下に大きく、横の全画面では画面の中に） */
+.tvq-pad{flex:0 0 auto;width:min(calc(100% - 16px), 720px);margin:-8px auto 8px;display:grid;gap:6px}
+.tvq-pad[hidden]{display:none}
+.tq-c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.tq-b{display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 10px 6px 6px;border:0;border-radius:10px;font:inherit;font-weight:800;font-size:16px;line-height:1.3;text-align:left;
+  color:#fff;cursor:pointer;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.18);transition:transform var(--dur),opacity var(--dur)}
+.tq-b i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;font-style:normal;font-size:15px;font-weight:900}
+.tq-b span{min-width:0;overflow-wrap:anywhere}
+.tq-b:active{transform:translateY(2px)}
+.tq-blue{background:#1d5bd6}.tq-blue i{color:#1d5bd6}
+.tq-red{background:#d2302a}.tq-red i{color:#d2302a}
+.tq-green{background:#1b8a3c}.tq-green i{color:#1b8a3c}
+.tq-yellow{background:#f3c623;color:#2b2100}.tq-yellow i{color:#8a6a00;background:#fff}
+.tq-b:disabled{cursor:default}
+.tq-b.is-dim{opacity:.35}
+.tq-b.is-correct{outline:4px solid #fff;outline-offset:-4px;box-shadow:0 0 0 3px #1e6b34,0 2px 8px rgba(0,0,0,.3)}
+.tq-b.is-correct span::before{content:'○ ';font-weight:900}
+.tq-b.is-wrong span::before{content:'× ';font-weight:900}
+.tq-a{display:flex;justify-content:flex-end;gap:8px}
+.tq-skip,.tq-next{min-height:40px;padding:0 16px;border-radius:20px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.tq-skip{background:var(--c-surface);border:1px solid var(--c-line);color:var(--c-text)}
+.tq-next{background:var(--c-navy);border:1px solid var(--c-navy);color:#fff}
+.tq-skip[hidden],.tq-next[hidden]{display:none}
+@media (prefers-reduced-motion: reduce){.tq-b{transition:none}.tq-b:active{transform:none}}
+html.reduce-motion .tq-b{transition:none}
+
+@media (orientation: landscape) and (max-height: 540px){
+  body.tv-mode .tvq-pad{position:fixed;z-index:42;left:env(safe-area-inset-left, 0px);right:calc(64px + env(safe-area-inset-right, 0px));bottom:0;width:auto;margin:0;
+    padding:6px 8px 8px;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.55) 30%)}
+  body.tv-mode .tq-c{grid-template-columns:repeat(4,minmax(0,1fr))}
+  body.tv-mode .tq-b{min-height:48px;font-size:clamp(13px,2.1vw,17px);padding:4px 8px 4px 5px;gap:6px}
+  body.tv-mode .tq-b i{width:26px;height:26px;font-size:13px}
+  body.tv-mode .tq-a{flex-direction:column;justify-content:center}
+  body.tv-mode .tq-skip,body.tv-mode .tq-next{min-height:44px;padding:0 12px;font-size:13px}
+  body.tv-mode .tvp-screen.is-quiz .tv-bot{display:none}
+  body.tv-mode .tv-quiz{inset:calc(var(--top-off) + 15%) 6% 84px;font-size:clamp(13px,5cqh,26px)}
+}
+
+/* 放送の終わりの記念品 */
+.tvp-gift{display:flex;align-items:center;gap:10px;margin:0 0 var(--sp-3);padding:8px 10px;border-radius:var(--r-md);background:#fffaf0;border:2px solid #d9a441}
+.tvp-gift.sv-silver{border-color:#9aa6b0;background:#f5f7f9}.tvp-gift.sv-bronze{border-color:#b8773f;background:#fcf3ea}
+.tvp-gift .medal{width:40px;height:52px;flex:none}
+.tvp-gift p{margin:0;display:flex;flex-direction:column;gap:2px}
+.tvp-gift small{color:var(--c-muted)}
+.tvp-gift a{font-weight:700;font-size:var(--fs-s)}
+
+/* 記念品の棚 */
+.shelf-sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-weight:700}
+.shelf-sum > span{display:inline-flex;align-items:center;gap:4px}
+.shelf-sum .medal{width:22px;height:29px}
+.shelf-era{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-md);padding:0 10px}
+.shelf-era summary{display:flex;justify-content:space-between;align-items:center;min-height:var(--tap);font-weight:700;cursor:pointer}
+.shelf-era summary small{color:var(--c-muted);font-weight:500}
+.shelf{list-style:none;margin:0 0 10px;padding:8px 0 0;border-top:6px solid #b98d5a;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.sv > a,.sv > div{display:flex;flex-direction:column;align-items:center;gap:2px;height:100%;padding:6px 4px;border-radius:6px;text-align:center;text-decoration:none;color:var(--c-text);background:#f6f2e9}
+.sv .medal{width:32px;height:42px}
+.sv-no{font-size:11px;color:var(--c-muted)}
+.sv-item{font-size:12px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.sv-none{font-weight:500;color:#8a968d}
+.sv-tag{font-size:11px;font-weight:800;padding:0 8px;border-radius:3px;color:#fff}
+.sv-gold .sv-tag{background:#b88a0e}.sv-silver .sv-tag{background:#6c7882}.sv-bronze .sv-tag{background:#9a5a24}
+.sv-empty > a,.sv-empty > div{background:transparent;border:1px dashed var(--c-line)}
