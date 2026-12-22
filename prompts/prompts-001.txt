@@ -1,102 +1,6 @@
 # 絵のプロンプト（優先：汎用の絵 → 特集 → 速報）。できた絵は「ファイル名」で images/ に置いてください。
 # 名前を付けずに渡しても、「見分ける特徴」で当てはめます。絵には文字・実在の人物の顔を入れません。
 
-## g-central-asia-kodai　古代の中央アジア・草原
-ファイル名：g-central-asia-kodai-steppe-horses-kurgan.webp
-使う回：第4〜44回のうち8回
-見分ける特徴：steppe-horses-kurgan
-Vast grassy steppe with grazing horses and felt tents; a round burial mound (kurgan) on the horizon with a single eagle overhead. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-east-asia-c01-06　1〜6世紀の中国
-ファイル名：g-east-asia-c01-06-han-watchtower-silk.webp
-使う回：第47〜81回のうち19回
-見分ける特徴：han-watchtower-silk
-A Chinese walled city with wooden watchtowers on a rainy plain, mulberry trees and a cart road; bolts of silk on a cart in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-east-asia-c07-12　7〜12世紀の中国
-ファイル名：g-east-asia-c07-12-chang-an-gate-lanterns.webp
-使う回：第82〜124回のうち29回
-見分ける特徴：chang-an-gate-lanterns
-A broad avenue in a grand chessboard-planned capital with a large wooden gate tower; red paper lanterns and a camel caravan in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-east-asia-c13-15　13〜15世紀の中国
-ファイル名：g-east-asia-c13-15-junk-ships-harbor.webp
-使う回：第128〜166回のうち22回
-見分ける特徴：junk-ships-harbor
-A busy harbor with large Chinese junk ships with battened sails; blue-and-white porcelain jars on the pier in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-east-asia-c16-18　16〜18世紀の中国
-ファイル名：g-east-asia-c16-18-forbidden-roofs-tea.webp
-使う回：第171〜226回のうち26回
-見分ける特徴：forbidden-roofs-tea
-Golden-tiled palace roofs of a great walled capital; chests of tea leaves and porcelain plates in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-east-asia-c19　19世紀の中国
-ファイル名：g-east-asia-c19-treaty-port-steamers.webp
-使う回：第239〜286回のうち25回
-見分ける特徴：treaty-port-steamers
-A treaty port with Chinese junks and Western steamships side by side, stone buildings on the bund; tea chests on the quay. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## g-east-asia-c20　20世紀以降の東アジア
-ファイル名：g-east-asia-c20-megacity-bicycles.webp
-使う回：第290〜363回のうち28回
-見分ける特徴：megacity-bicycles
-A dense Asian city with high-rise buildings and a river; rows of bicycles parked in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## g-east-asia-kodai　古代の中国
-ファイル名：g-east-asia-kodai-bronze-cauldron-millet.webp
-使う回：第1〜45回のうち23回
-見分ける特徴：bronze-cauldron-millet
-A rammed-earth walled town on the Yellow River loess plain with millet fields; a large three-legged bronze cauldron on a stone platform in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-europe-c01-06　1〜6世紀のヨーロッパ
-ファイル名：g-europe-c01-06-roman-aqueduct-road.webp
-使う回：第48〜80回のうち23回
-見分ける特徴：roman-aqueduct-road
-A Roman stone aqueduct crossing a valley with a paved road and milestones; a laurel wreath hanging on a fence post in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-europe-c07-12　7〜12世紀のヨーロッパ
-ファイル名：g-europe-c07-12-castle-monastery-bell.webp
-使う回：第86〜125回のうち25回
-見分ける特徴：castle-monastery-bell
-A stone monastery and a small castle on a wooded hill above farm fields; a bronze bell hanging in an open wooden frame in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-europe-c13-15　13〜15世紀のヨーロッパ
-ファイル名：g-europe-c13-15-gothic-cathedral-market.webp
-使う回：第127〜170回のうち29回
-見分ける特徴：gothic-cathedral-market
-A Gothic cathedral with flying buttresses above a busy market square; a cog ship sail visible on a river behind and wool bales in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-europe-c16-18　16〜18世紀のヨーロッパ
-ファイル名：g-europe-c16-18-galleon-port-clock.webp
-使う回：第172〜233回のうち41回
-見分ける特徴：galleon-port-clock
-A European harbor town with tall-masted galleons and brick warehouses; a brass globe and a pocket watch on a desk by a window in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-europe-c19　19世紀のヨーロッパ
-ファイル名：g-europe-c19-factory-chimneys-rail.webp
-使う回：第234〜283回のうち33回
-見分ける特徴：factory-chimneys-rail
-An industrial city with brick factory chimneys and a steam locomotive crossing an iron bridge; a top hat on a bench in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## g-europe-c20　20世紀以降のヨーロッパ
-ファイル名：g-europe-c20-city-tram-radio.webp
-使う回：第288〜365回のうち55回
-見分ける特徴：city-tram-radio
-A modern European city square with trams and concrete buildings; a vintage radio set on a cafe table in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
-
-## g-europe-kodai　古代のヨーロッパ・地中海
-ファイル名：g-europe-kodai-marble-temple-olive.webp
-使う回：第1〜46回のうち26回
-見分ける特徴：marble-temple-olive
-A hilltop marble temple with columns above a Mediterranean harbor with oared galleys; an olive tree with a clay amphora leaning on its trunk in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
-## g-japan-c01-06　1〜6世紀の日本
-ファイル名：g-japan-c01-06-keyhole-mound-haniwa.webp
-使う回：第47〜81回のうち30回
-見分ける特徴：keyhole-mound-haniwa
-A large keyhole-shaped burial mound covered with trees beside a moat; clay haniwa cylinders lined up on its slope. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
-
 ## g-japan-c07-12　7〜12世紀の日本
 ファイル名：g-japan-c07-12-heian-palace-cherry.webp
 使う回：第82〜125回のうち38回
@@ -120,4 +24,100 @@ A white multi-story castle keep above a town of tiled roofs and a canal with boa
 使う回：第234〜286回のうち46回
 見分ける特徴：brick-street-gaslight
 A street of brick buildings with gas lamps and rickshaws in a Japanese city; a steam train passing on an embankment by the sea. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-japan-c20　20世紀以降の日本
+ファイル名：g-japan-c20-bullet-train-tower.webp
+使う回：第288〜365回のうち67回
+見分ける特徴：bullet-train-tower
+A high-speed train passing rice fields with a tall city tower in the distance; a transistor radio on a veranda in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-japan-kodai　古代の日本（縄文・弥生）
+ファイル名：g-japan-kodai-pit-dwellings-chestnut.webp
+使う回：第1〜46回のうち40回
+見分ける特徴：pit-dwellings-chestnut
+Thatched pit dwellings in a forest clearing with chestnut trees; a flame-shaped clay pot on a straw mat in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-south-asia-c01-06　1〜6世紀の南アジア
+ファイル名：g-south-asia-c01-06-stupa-gateway-elephant.webp
+使う回：第48〜81回のうち7回
+見分ける特徴：stupa-gateway-elephant
+A domed Buddhist stupa with carved stone gateways in a green landscape; a decorated elephant walking slowly in the distance and lotus flowers in a pond. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-south-asia-c07-12　7〜12世紀の南アジア
+ファイル名：g-south-asia-c07-12-rock-temple-carved.webp
+使う回：第82〜125回のうち6回
+見分ける特徴：rock-temple-carved
+A Hindu temple carved from rock with tall towers in a dry landscape; a peacock on the temple steps in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-south-asia-c13-15　13〜15世紀の南アジア
+ファイル名：g-south-asia-c13-15-sultanate-tower-fort.webp
+使う回：第127〜170回のうち5回
+見分ける特徴：sultanate-tower-fort
+A tall fluted red sandstone tower and fort walls on the plains; a horse with a colorful saddle cloth in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-south-asia-c16-18　16〜18世紀の南アジア
+ファイル名：g-south-asia-c16-18-marble-tomb-garden.webp
+使う回：第176〜233回のうち17回
+見分ける特徴：marble-tomb-garden
+A white marble domed mausoleum reflected in a long garden pool; bolts of printed cotton cloth in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-south-asia-c19　19世紀の南アジア
+ファイル名：g-south-asia-c19-railway-station-cotton.webp
+使う回：第235〜286回のうち11回
+見分ける特徴：railway-station-cotton
+A grand railway station with Gothic arches in a tropical city; bales of raw cotton stacked on the platform. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-south-asia-c20　20世紀以降の南アジア
+ファイル名：g-south-asia-c20-spinning-wheel-crowd.webp
+使う回：第288〜365回のうち11回
+見分ける特徴：spinning-wheel-crowd
+A busy South Asian city street with buses and colorful markets; a wooden spinning wheel in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-south-asia-kodai　古代の南アジア
+ファイル名：g-south-asia-kodai-brick-bath-steps.webp
+使う回：第2〜45回のうち16回
+見分ける特徴：brick-bath-steps
+A planned city of baked brick on a river plain with a stepped water tank; a humped zebu ox resting beside the steps. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-southeast-asia-c01-06　1〜6世紀の東南アジア
+ファイル名：g-southeast-asia-c01-06-port-canoes-spice.webp
+使う回：第47〜79回のうち5回
+見分ける特徴：port-canoes-spice
+A river-mouth port with outrigger boats and thatched warehouses; baskets of black pepper in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-southeast-asia-c07-12　7〜12世紀の東南アジア
+ファイル名：g-southeast-asia-c07-12-stone-stupa-terraces.webp
+使う回：第89〜124回のうち7回
+見分ける特徴：stone-stupa-terraces
+A terraced stone temple with bell-shaped stupas among green volcanoes and mist; a water buffalo in a rice field in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-southeast-asia-c13-15　13〜15世紀の東南アジア
+ファイル名：g-southeast-asia-c13-15-strait-port-spices.webp
+使う回：第143〜164回のうち7回
+見分ける特徴：strait-port-spices
+A port on a narrow strait with many trading ships and wooden warehouses; sacks of cloves and nutmeg in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-southeast-asia-c16-18　16〜18世紀の東南アジア
+ファイル名：g-southeast-asia-c16-18-trading-post-ships.webp
+使う回：第172〜233回のうち17回
+見分ける特徴：trading-post-ships
+A fortified European trading post on a tropical bay with sailing ships and palm trees; sacks of pepper and a cannon on the beach. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
+
+## g-southeast-asia-c19　19世紀の東南アジア
+ファイル名：g-southeast-asia-c19-rubber-plantation-river.webp
+使う回：第234〜286回のうち11回
+見分ける特徴：rubber-plantation-river
+A colonial river town with a steamboat and plantation rows of young trees; a rattan basket of coffee beans in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-southeast-asia-c20　20世紀以降の東南アジア
+ファイル名：g-southeast-asia-c20-container-port-palms.webp
+使う回：第291〜360回のうち14回
+見分ける特徴：container-port-palms
+A container port with cranes and ships under tropical skies; palm trees and a motor scooter in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person. Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.
+
+## g-southeast-asia-kodai　古代の東南アジア
+ファイル名：g-southeast-asia-kodai-bronze-drum-rice.webp
+使う回：第4〜32回のうち3回
+見分ける特徴：bronze-drum-rice
+A river village of stilt houses among green rice paddies; a large bronze drum with sun pattern on a wooden stand in the foreground. Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.
 
