@@ -813,3 +813,6 @@ html.reduce-motion .tv-card .tc-rk li.on{transform:none}
 .tvp-screen.is-quiz .tv-cast{display:none!important}
 html.reduce-motion .tv-cast .cs-i{transition:none}
 @media (prefers-reduced-motion: reduce){.tv-cast .cs-i{transition:none}}
+/* カードを出す場面（ラインナップ・提供・相場・運勢）は、カードを左に寄せ、右に小さな枠のキャスター */
+.tvp-screen.cast-pip.has-card .tv-card{right:31%;left:3%}
+.tvp-screen.cast-pip.has-card .tv-cast[data-mode="pip"]{width:26%;right:2.5%}

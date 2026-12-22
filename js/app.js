@@ -1502,7 +1502,7 @@ async function viewEpisode(no) {
     if (s.kind === 'fortune' && s.fortune) { const f = s.fortune; return ['tv-card fortune', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b><small>${esc(f.itemWhy || '')}</small></span><span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b><small>${esc(f.placeWhy || '')}</small></span>`]; }
     return null;
   };
-  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; syncLower(); };
+  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; tvs.classList.toggle('has-card', !card.hidden); syncLower(); };
   let lastKind = '', segCard = null;
   const showSeg = (si) => {
     if (si === curSeg) {
