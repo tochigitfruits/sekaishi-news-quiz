@@ -353,40 +353,51 @@ def assign_images():
     save({'note': '絵が届いたら images/ に file の名前で置く。ない絵は地図だけで放送する。', 'items': items}, os.path.join(D, 'images.json'))
     print('images:', sum(1 for i in items.values() if i['kind'] == 'generic'), '汎用 /', sum(1 for i in items.values() if i['kind'] == 'special'), '特集 /', sum(1 for i in items.values() if i['kind'] == 'bulletin'), '速報')
 
-def export_prompts():
+def export_prompts(reset=False):
     """まだ絵のない絵のプロンプトを、16枚で1セットにして書き出す。
-    prompts/set-N.txt：Geminiにそのまま貼る、絵の説明文だけ（ファイル名・保存先・番号は書かない）。
+    prompts/set-N.txt：Geminiにそのまま貼る、絵の説明文だけ（ファイル名・保存先・番号は書かない）。残っている分だけを書く。
     data/prompt-sets.json：セットの中の順番と、どの絵（どの回）かの対応。届いた絵はこの順番で当てはめ、絵の中身でも確かめる。
-    prompts.html がこの対応表を読んで、1枚ずつコピーできる画面を出す。"""
+    一度決めたセットと順番は変えない（作りかけのセットがずれないように）。置いた絵は done にし、新しいプロンプトは後ろのセットに足す。
+    並べ直すときだけ prompts --reset を使う。prompts.html がこの対応表を読んで、1枚ずつコピーできる画面を出す。"""
     ip = os.path.join(D, 'images.json')
     if not os.path.exists(ip): return
     items = load(ip)['items']
     order = {'generic': 0, 'special': 1, 'bulletin': 2}
-    # 届いた絵（images/ にファイルがあるもの）と、プロンプトのないものは除く
-    lst = sorted(((k, v) for k, v in items.items() if v.get('prompt') and not os.path.exists(os.path.join(ROOT, v['file']))), key=lambda kv: (order[kv[1]['kind']], kv[0]))
+    has = lambda v: os.path.exists(os.path.join(ROOT, v['file']))
+    sp = os.path.join(D, 'prompt-sets.json')
+    old = [] if reset or not os.path.exists(sp) else load(sp).get('sets', [])
+    row = lambda o, iid, it: {'order': o, 'id': iid, 'label': it['label'], 'feature': it['feature'], 'file': it['file'], 'episodes': it['episodes'], 'prompt': it['prompt'], 'done': has(it)}
+    sets, seen = [], set()
+    for st in old:
+        rows = [row(r['order'], r['id'], items[r['id']]) for r in st['items'] if r['id'] in items and items[r['id']].get('prompt')]
+        seen |= {r['id'] for r in rows}
+        if rows: sets.append({'set': st['set'], 'items': rows})
+    # セットに入っていない、まだ絵のないもの
+    lst = sorted(((k, v) for k, v in items.items() if k not in seen and v.get('prompt') and not has(v)), key=lambda kv: (order[kv[1]['kind']], kv[0]))
+    N = 16; nxt = max([st['set'] for st in sets], default=0) + 1
+    for i in range(0, len(lst), N):
+        sets.append({'set': nxt, 'items': [row(j, iid, it) for j, (iid, it) in enumerate(lst[i:i + N], 1)]}); nxt += 1
     d = os.path.join(ROOT, 'prompts'); os.makedirs(d, exist_ok=True)
     for f in glob.glob(os.path.join(d, 'prompts-*.txt')) + glob.glob(os.path.join(d, 'set-*.txt')): os.remove(f)
-    N = 16; sets = []
-    for i in range(0, len(lst), N):
-        no = i // N + 1; rows = []
-        for j, (iid, it) in enumerate(lst[i:i + N], 1):
-            rows.append({'order': j, 'id': iid, 'label': it['label'], 'feature': it['feature'], 'file': it['file'], 'episodes': it['episodes'], 'prompt': it['prompt']})
-        with open(os.path.join(d, f'set-{no}.txt'), 'w', encoding='utf-8') as f:
-            f.write('\n\n'.join(r['prompt'] for r in rows) + '\n')
-        sets.append({'set': no, 'count': len(rows), 'items': rows})
-    save({'note': '絵のプロンプトのセット（16枚で1セット）。届いた絵は、セットの中の順番（order）で当てはめ、絵の中身でも確かめる。tools/episodes.py prompts が作る。',
-          'total': len(lst), 'sets': sets}, os.path.join(D, 'prompt-sets.json'))
+    for st in sets:
+        st['count'] = len(st['items']); st['left'] = sum(not r['done'] for r in st['items'])
+        if st['left']:
+            with open(os.path.join(d, f'set-{st["set"]}.txt'), 'w', encoding='utf-8') as f:
+                f.write('\n\n'.join(r['prompt'] for r in st['items'] if not r['done']) + '\n')
+    left = sum(st['left'] for st in sets)
+    save({'note': '絵のプロンプトのセット（16枚で1セット）。届いた絵は、セットの中の順番（order）で、残っている絵に当てはめ、絵の中身でも確かめる。done は置き済み。tools/episodes.py prompts が作る。',
+          'total': left, 'sets': sets}, sp)
     with open(os.path.join(d, 'README.md'), 'w', encoding='utf-8') as f:
-        f.write('# 絵のプロンプトのセット\n\nset-N.txt は、Geminiにそのまま貼る絵の説明文だけを並べたもの（16枚で1セット）。\n'
+        f.write('# 絵のプロンプトのセット\n\nset-N.txt は、Geminiにそのまま貼る絵の説明文だけを並べたもの（16枚で1セット、まだ絵のない分だけ）。\n'
                 '1枚ずつコピーするときは prompts.html（公開先の prompts.html）を使う。\n'
-                '届いた絵は、セットの中の順番で次の絵に当てはめ、絵の中身でも確かめてから置く。\n\n')
+                '届いた絵は、セットの中の順番で残っている絵に当てはめ、絵の中身でも確かめてから置く。セットと順番は、絵を置いても変えない。\n\n')
         for st in sets:
-            f.write(f'## セット{st["set"]}（{st["count"]}枚）\n\n| 順番 | 絵 | 使う回 |\n|---|---|---|\n')
+            f.write(f'## セット{st["set"]}（{st["count"]}枚、残り{st["left"]}枚）\n\n| 順番 | 絵 | 使う回 | 置き済み |\n|---|---|---|---|\n')
             for r in st['items']:
                 e = r['episodes']; use = f'第{e[0]}〜{e[-1]}回のうち{len(e)}回' if len(e) > 1 else (f'第{e[0]}回' if e else '-')
-                f.write(f'| {r["order"]} | {r["label"]}（{r["id"]}） | {use} |\n')
+                f.write(f'| {r["order"]} | {r["label"]}（{r["id"]}） | {use} | {"済" if r["done"] else ""} |\n')
             f.write('\n')
-    print('prompts:', len(lst), '枚 /', len(sets), 'セット →', d)
+    print('prompts: 残り', left, '枚 /', len(sets), 'セット →', d)
 
 def _old_export_prompts():
     items = load(os.path.join(D, 'episodes', 'prompts-base.json'))['prompts']
@@ -464,4 +475,4 @@ if __name__ == '__main__':
         if bad: print('ERROR', bad, '件'); sys.exit(1) if cmd == 'check' else None
     if cmd in ('index', 'all'): build_index()
     if cmd in ('yomi', 'all'): export_yomi()
-    if cmd in ('prompts', 'all', 'images'): export_prompts()
+    if cmd in ('prompts', 'all', 'images'): export_prompts(reset='--reset' in sys.argv)

@@ -2,9 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.10.6';
+import { makeCaster, castOf } from './caster.js?v=0.10.7';
 
-const APP_VERSION = '0.10.6';
+const APP_VERSION = '0.10.7';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');

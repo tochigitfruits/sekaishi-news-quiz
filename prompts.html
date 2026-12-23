@@ -25,6 +25,10 @@
   .cp.ok{background:var(--acc);color:#fff}
   .p{font-size:.84rem;white-space:pre-wrap;word-break:break-word;margin:0;user-select:all;-webkit-user-select:all}
   .note{font-size:.82rem;color:var(--muted)}
+  .card.done{background:#eef1ee;padding:8px 12px}
+  .card.done .row{margin:0}
+  .card.done .n{background:#d5ddd8;color:var(--muted)}
+  .tag{flex:none;font-size:.8rem;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:2px 10px;background:#fff}
 </style>
 </head>
 <body>
@@ -35,65 +39,35 @@
 <main>
   <div class="tabs" id="tabs" role="group" aria-label="セットを選ぶ"></div>
   <div id="out"></div>
-  <p class="note">番号と見出しは、並べ順を示すためのものです。「コピー」で写るのは絵の説明文だけです。「まとめてコピー」は、Geminiが1枚ずつ別々に出すための進め方つきで写ります。できた絵は、このセットの順番のまま、16枚ずつ渡してください。</p>
+  <p class="note">番号と見出しは、並べ順を示すためのものです。「コピー」で写るのは絵の説明文だけです。できた絵は、このセットの順番のまま渡してください。「置き済み」の絵は飛ばして、残っている絵だけを番号の順に渡してください。</p>
 </main>
 <script>
 (async () => {
   const d = await fetch('data/prompt-sets.json?v=' + Date.now()).then(r => r.json());
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  document.getElementById('sum').textContent = `まだ絵のない ${d.total}枚を、${d.sets.length}セットに分けています。`;
+  document.getElementById('sum').textContent = `まだ絵のないのは ${d.total}枚です。セットと番号は、絵を置いても変わりません。`;
+  const left = st => st.items.filter(r => !r.done);
   const tabs = document.getElementById('tabs'), out = document.getElementById('out');
   const copy = async (t, b) => {
     try { await navigator.clipboard.writeText(t); }
     catch { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
     const o = b.textContent; b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1500);
   };
-  // まとめてコピー：Geminiが1枚ずつ別々に出すように、進め方・時代の決まり・共通の画風を先頭に付け、各画像には時代と場面だけを書く
-  const IDX = await fetch('data/episodes/index.json?v=' + Date.now()).then(r => r.json()).then(j => Object.fromEntries(j.episodes.map(e => [e.no, e]))).catch(() => ({}));
-  const ERA = { 'kodai': '古代（紀元前1世紀より前）', 'c01-06': '1〜6世紀', 'c07-12': '7〜12世紀', 'c13-15': '13〜15世紀', 'c16-18': '16〜18世紀', 'c19': '19世紀', 'c20': '20世紀' };
-  const when = r => {
-    if (r.id.startsWith('g-')) { const k = Object.keys(ERA).find(k => r.id.endsWith('-' + k)); return k ? ERA[k] : ''; }
-    const no = (r.episodes && r.episodes[0]) || +(r.id.match(/-(\d+)/) || [])[1];
-    return IDX[no] ? IDX[no].dateLabel.replace('西暦', '').replace('の世界', '') : '';
-  };
-  const SPLIT = ' Photorealistic documentary re-enactment still';
-  const STYLE = "A still frame from a big-budget historical film, shot on location with complete period sets. Photorealistic, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, wide 16:9 landscape composition.";
-  const RULES = [
-"TIME RULE (most important): each image shows the world exactly as it looked in the period written after 「時代：」 for that image. Buildings, walls, ships, tools and clothing are in use and in good repair, as when they were new or lived in. Never show them as weathered ruins, an archaeological site, a museum display or a tourist spot. If a scene says something is burned, abandoned or destroyed, show fresh damage from that moment, not centuries of decay.",
-"Famous monuments and cities appear in their original, complete form as reconstructed by historians: full walls and roofs, original facing stone, paint, statues, gilding and awnings, with people of that time using them. For example, an amphitheatre is shown whole and in use, not as the broken shell that survives today.",
-"Nothing from a later age may appear: no tourists, no modern clothing, no cars, no paved roads, no power lines, no street lamps, no signs, no fences or railings, no aircraft, no plastic, no modern buildings or cities in the distance.",
-"For 19th and 20th century images, vehicles, clothing, buildings and technology must match the stated period and nothing newer. Show them in full color like a film's period scene, not as an old black-and-white or sepia photograph.",
-"No text, no letters, no logos, no flags with writing. People only as small distant figures or seen from behind, with no recognizable faces, not resembling any real person."
-];
-  const wrap = st => {
-    const n = st.count;
-    const head = [
-      `これから${n}枚の画像を作ってください。`, '',
-      '【進め方】',
-      `・下の「画像1」〜「画像${n}」は、それぞれ別の画像です。1つの説明につき1枚、合計${n}枚を、番号の順に1枚ずつ生成してください。`,
-      '・複数の説明を1枚にまとめないでください。一覧表、コラージュ、説明用のページ、文章での解説は作らないでください。画像だけを出してください。',
-      '・1回の返事で全部出せないときは、出せるところまで出して止まり、私が「続き」と言ったら次の番号から続けてください。',
-      '・確認の質問はせず、すぐに画像1から始めてください。', '',
-      '【いちばん大事な決まり】', "・どの画像も、「時代：」に書いた当時のようすを描いてください。建物や道具は、当時使われていたままの新しい状態です。今も残る遺跡や、朽ちた姿、観光地のようすにはしないでください。有名な建物は、完成した当時の姿を復元した形で描いてください（例：円形闘技場なら、外壁がすべてそろい、人でにぎわっている姿）。", "・その時代より後のもの（現代の服の人、観光客、車、舗装道路、電線、看板、柵、現代の建物など）は、1つも入れないでください。", '',
-      '【全部の画像に共通の画風と決まり（英語）】', STYLE, ...RULES, ''
-    ];
-    const body = st.items.map(r => {
-      const i = r.prompt.indexOf(SPLIT);
-      return `【画像${r.order}】時代：${when(r)}\n${(i > 0 ? r.prompt.slice(0, i) : r.prompt).trim()}\n`;
-    });
-    return head.concat(body).join('\n');
-  };
   const show = k => {
     const st = d.sets[k];
-    out.innerHTML = `<button type="button" class="all" id="cpAll">セット${st.set}の${st.count}枚をまとめてコピー</button>` +
-      st.items.map((r, i) => `<section class="card"><div class="row"><span class="n">${r.order}</span><span class="lab">${esc(r.label)}</span><button type="button" class="cp" data-i="${i}">コピー</button></div><p class="p">${esc(r.prompt)}</p></section>`).join('');
+    const L = left(st);
+    out.innerHTML = (L.length ? `<button type="button" class="all" id="cpAll">セット${st.set}の残り${L.length}枚をまとめてコピー</button>` : '<p class="note">このセットは全部置き済みです。</p>') +
+      st.items.map((r, i) => r.done
+        ? `<section class="card done"><div class="row"><span class="n">${r.order}</span><span class="lab">${esc(r.label)}</span><span class="tag">置き済み</span></div></section>`
+        : `<section class="card"><div class="row"><span class="n">${r.order}</span><span class="lab">${esc(r.label)}</span><button type="button" class="cp" data-i="${i}">コピー</button></div><p class="p">${esc(r.prompt)}</p></section>`).join('');
     out.querySelectorAll('.cp').forEach(b => b.addEventListener('click', () => copy(st.items[+b.dataset.i].prompt, b)));
-    document.getElementById('cpAll').addEventListener('click', e => copy(wrap(st), e.currentTarget));
+    const all = document.getElementById('cpAll');
+    if (all) all.addEventListener('click', e => copy(L.map(r => r.prompt).join('\n\n'), e.currentTarget));
     tabs.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === k)));
   };
-  tabs.innerHTML = d.sets.map((st, i) => `<button type="button" data-k="${i}">セット${st.set}（${st.count}枚）</button>`).join('');
+  tabs.innerHTML = d.sets.map((st, i) => `<button type="button" data-k="${i}">セット${st.set}（${left(st).length ? '残り' + left(st).length + '枚' : '済'}）</button>`).join('');
   tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => show(+b.dataset.k)));
-  show(0);
+  show(Math.max(0, d.sets.findIndex(st => left(st).length)));
 })();
 </script>
 </body>
