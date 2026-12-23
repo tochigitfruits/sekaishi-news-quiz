@@ -1549,7 +1549,7 @@ async function viewEpisode(no) {
     for (let i = 0; i < 40 && card.scrollHeight > card.clientHeight + 1 && fs > 9; i++) { fs -= 0.5; ol.style.fontSize = fs + 'px'; }
   };
   if (typeof ResizeObserver === 'function') new ResizeObserver(() => fitCard()).observe(card);
-  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; tvs.classList.toggle('has-card', !card.hidden); syncLower(); requestAnimationFrame(fitCard); };
+  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; tvs.classList.toggle('has-card', !card.hidden); syncLower(); (typeof requestAnimationFrame === 'function' ? requestAnimationFrame : setTimeout)(fitCard); };
   let lastKind = '', segCard = null;
   const showSeg = (si) => {
     if (si === curSeg) {
