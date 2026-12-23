@@ -2,9 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.10.5';
+import { makeCaster, castOf } from './caster.js?v=0.10.6';
 
-const APP_VERSION = '0.10.5';
+const APP_VERSION = '0.10.6';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1540,7 +1540,16 @@ async function viewEpisode(no) {
     if (s.kind === 'fortune' && s.fortune) { const f = s.fortune; return ['tv-card fortune', `<span class="tc-k">きょうの運勢</span><small class="tc-play">遊びのコーナーです</small><span class="tc-f"><em>ラッキーアイテム</em><b>${esc(f.item)}</b><small>${esc(f.itemWhy || '')}</small></span><span class="tc-f"><em>ラッキープレイス</em><b>${esc(f.place)}</b><small>${esc(f.placeWhy || '')}</small></span>`]; }
     return null;
   };
-  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; tvs.classList.toggle('has-card', !card.hidden); syncLower(); };
+  // ラインナップは項目の数や長さで高さが変わるので、パネルに収まるまで文字を小さくする（キャスターの小窓で幅が変わったときもやり直す）
+  const fitCard = () => {
+    if (card.hidden || !card.classList.contains('lineup')) return;
+    const ol = card.querySelector('ol'); if (!ol) return;
+    ol.style.fontSize = '';
+    let fs = parseFloat(getComputedStyle(ol).fontSize) || 14;
+    for (let i = 0; i < 40 && card.scrollHeight > card.clientHeight + 1 && fs > 9; i++) { fs -= 0.5; ol.style.fontSize = fs + 'px'; }
+  };
+  if (typeof ResizeObserver === 'function') new ResizeObserver(() => fitCard()).observe(card);
+  const setCard = ch => { if (ch) { card.hidden = false; card.className = ch[0]; card.innerHTML = ch[1]; } else card.hidden = true; tvs.classList.toggle('has-card', !card.hidden); syncLower(); requestAnimationFrame(fitCard); };
   let lastKind = '', segCard = null;
   const showSeg = (si) => {
     if (si === curSeg) {
