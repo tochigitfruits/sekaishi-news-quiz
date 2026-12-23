@@ -11,6 +11,7 @@ DONE = {
             'greek-temple', 'pyramid', 'western-town', 'harbor', 'rice-village', 'oasis', 'market', 'steamship', 'sailing-ship', 'medal', 'street-voice'],
   '0.10.1': ['globe', 'japan-castle', 'torii', 'iron-tower', 'pagoda', 'edo-town', 'kofun', 'colosseum', 'galley', 'hindu-temple',
              'stupa', 'maya-pyramid', 'stone-circle', 'reed-boat', 'airplane', 'cannon', 'compass', 'steam-train', 'tent-camp', 'jomon-village'],
+  '0.10.2': ['studio'],
 }
 KEPT = {}
 SVG = 'SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）'
@@ -24,7 +25,7 @@ rows.append(dict(id='medal', name='記念品のメダル（金・銀・銅・空
 rows.append(dict(id='street-voice', name='街の声の人影（1人目・2人目）', where='ニュースの街の声（架空のインタビュー）', size='テレビ画面の高さの約52〜58%',
                  freq='728行・317回', order=2, gemini=False, method='SVG（人影。顔は描かない。左上からの縁の光）'))
 rows.append(dict(id='studio', name='スタジオ（机・モニター・壁）', where='写真風のキャスターが出ないとき（キャスターの絵が無いとき）', size='テレビ画面いっぱい（16:9）',
-                 freq='キャスター8人と男性1人の絵がそろったので、いまはほぼ出ない', order=90, gemini=False, method='未定（出る回数が少ないので後回し）'))
+                 freq='キャスター8人と男性1人の絵がそろったので、いまはほぼ出ない', order=90, gemini=False, method='SVG（壁の板・縁が光るモニター・机のつや。人影は街の声と同じ形）'))
 for k, v in inv.items():
     rows.append(dict(id=k, name=names.get(k, k), where='ニュースの区切りの絵（写真・生成の絵が無いとき）', size='テレビ画面の中 16:9（横 約360〜960px）',
                      freq=f"予定なし {v['permanent']}か所／絵が来るまで {v['until_picture']}か所", permanent=v['permanent'], until=v['until_picture'],
