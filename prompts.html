@@ -48,10 +48,23 @@
     catch { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
     const o = b.textContent; b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1500);
   };
-  // まとめてコピー：Geminiが16枚を1枚ずつ別々に出すように、進め方と共通の画風を先頭に付け、各画像には場面だけを書く
+  // まとめてコピー：Geminiが1枚ずつ別々に出すように、進め方・時代の決まり・共通の画風を先頭に付け、各画像には時代と場面だけを書く
+  const IDX = await fetch('data/episodes/index.json?v=' + Date.now()).then(r => r.json()).then(j => Object.fromEntries(j.episodes.map(e => [e.no, e]))).catch(() => ({}));
+  const ERA = { 'kodai': '古代（紀元前1世紀より前）', 'c01-06': '1〜6世紀', 'c07-12': '7〜12世紀', 'c13-15': '13〜15世紀', 'c16-18': '16〜18世紀', 'c19': '19世紀', 'c20': '20世紀' };
+  const when = r => {
+    if (r.id.startsWith('g-')) { const k = Object.keys(ERA).find(k => r.id.endsWith('-' + k)); return k ? ERA[k] : ''; }
+    const no = (r.episodes && r.episodes[0]) || +(r.id.match(/-(\d+)/) || [])[1];
+    return IDX[no] ? IDX[no].dateLabel.replace('西暦', '').replace('の世界', '') : '';
+  };
   const SPLIT = ' Photorealistic documentary re-enactment still';
-  const STYLE = 'Photorealistic documentary re-enactment still for a history news program, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, period-accurate clothing and architecture, wide 16:9 landscape composition, no text, no letters, no logos, no flags with writing, people only as small distant figures or seen from behind with no recognizable faces, not resembling any real person.';
-  const MOD = 'Full-color modern digital photograph look, clearly a present-day re-enactment or location shot, not imitating an archival or vintage photograph, no black-and-white, no sepia.';
+  const STYLE = "A still frame from a big-budget historical film, shot on location with complete period sets. Photorealistic, 35mm lens look, natural daylight with soft haze, muted natural color grade, fine film grain, realistic materials, wide 16:9 landscape composition.";
+  const RULES = [
+"TIME RULE (most important): each image shows the world exactly as it looked in the period written after 「時代：」 for that image. Buildings, walls, ships, tools and clothing are in use and in good repair, as when they were new or lived in. Never show them as weathered ruins, an archaeological site, a museum display or a tourist spot. If a scene says something is burned, abandoned or destroyed, show fresh damage from that moment, not centuries of decay.",
+"Famous monuments and cities appear in their original, complete form as reconstructed by historians: full walls and roofs, original facing stone, paint, statues, gilding and awnings, with people of that time using them. For example, an amphitheatre is shown whole and in use, not as the broken shell that survives today.",
+"Nothing from a later age may appear: no tourists, no modern clothing, no cars, no paved roads, no power lines, no street lamps, no signs, no fences or railings, no aircraft, no plastic, no modern buildings or cities in the distance.",
+"For 19th and 20th century images, vehicles, clothing, buildings and technology must match the stated period and nothing newer. Show them in full color like a film's period scene, not as an old black-and-white or sepia photograph.",
+"No text, no letters, no logos, no flags with writing. People only as small distant figures or seen from behind, with no recognizable faces, not resembling any real person."
+];
   const wrap = st => {
     const n = st.count;
     const head = [
@@ -61,13 +74,12 @@
       '・複数の説明を1枚にまとめないでください。一覧表、コラージュ、説明用のページ、文章での解説は作らないでください。画像だけを出してください。',
       '・1回の返事で全部出せないときは、出せるところまで出して止まり、私が「続き」と言ったら次の番号から続けてください。',
       '・確認の質問はせず、すぐに画像1から始めてください。', '',
-      '【全部の画像に共通の画風】', STYLE, '',
-      '【「現代」と書いた画像だけに追加する画風】', MOD, ''
+      '【いちばん大事な決まり】', "・どの画像も、「時代：」に書いた当時のようすを描いてください。建物や道具は、当時使われていたままの新しい状態です。今も残る遺跡や、朽ちた姿、観光地のようすにはしないでください。有名な建物は、完成した当時の姿を復元した形で描いてください（例：円形闘技場なら、外壁がすべてそろい、人でにぎわっている姿）。", "・その時代より後のもの（現代の服の人、観光客、車、舗装道路、電線、看板、柵、現代の建物など）は、1つも入れないでください。", '',
+      '【全部の画像に共通の画風と決まり（英語）】', STYLE, ...RULES, ''
     ];
     const body = st.items.map(r => {
       const i = r.prompt.indexOf(SPLIT);
-      const scene = (i > 0 ? r.prompt.slice(0, i) : r.prompt).trim();
-      return `【画像${r.order}】${r.prompt.includes('Full-color modern digital photograph look') ? '（現代）' : ''}\n${scene}\n`;
+      return `【画像${r.order}】時代：${when(r)}\n${(i > 0 ? r.prompt.slice(0, i) : r.prompt).trim()}\n`;
     });
     return head.concat(body).join('\n');
   };
