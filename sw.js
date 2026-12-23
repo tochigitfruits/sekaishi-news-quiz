@@ -1,11 +1,11 @@
 // オフラインでも遊べるようにするサービスワーカー
 // 通信できるときは常に最新を取り、つながらないときだけ保存分を使う
-const CACHE = 'snq-0.10.3';
+const CACHE = 'snq-0.10.4';
 const SHELL = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'js/studio.js', 'js/caster.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.svg', 'icons/favicon-32.png', 'favicon.ico',
   'data/sources.json', 'data/regions.json', 'data/events.json', 'data/links.json', 'data/land.json',
-  'data/stages/index.json', 'data/borders.json', 'data/images.json', 'data/casters.json',
+  'data/stages/index.json', 'data/borders.json', 'data/images.json', 'data/images-seg.json', 'data/casters.json',
   'data/episodes/index.json', 'data/episodes/shapes-common.json',
   'data/episodes/kodai.json', 'data/episodes/c01-06.json', 'data/episodes/c07-12.json', 'data/episodes/c13-15.json',
   'data/episodes/c16-18.json', 'data/episodes/c19.json', 'data/episodes/c20.json'

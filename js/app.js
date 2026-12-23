@@ -2,9 +2,9 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.10.3';
+import { makeCaster, castOf } from './caster.js?v=0.10.4';
 
-const APP_VERSION = '0.10.3';
+const APP_VERSION = '0.10.4';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
@@ -1267,6 +1267,8 @@ async function viewEpisode(no) {
     });
   });
   const IMG = (TV.images ||= await fetch('data/images.json').then(r => r.json()).then(j => j.items || {}).catch(() => ({})));
+  // 区切りごとの絵（data/images-seg.json）。写真の次、汎用の絵より先に使う
+  const SEGIMG = (TV.segImages ||= await fetch(`data/images-seg.json?v=${APP_VERSION}`).then(r => r.json()).then(j => j.items || {}).catch(() => ({})));
   // 写真（data/photos.json）と場面の絵（data/scenes.json ＋ js/scenes.js）。どちらも無くても動く
   const loadItems = path => fetch(path).then(r => r.ok ? r.json() : {}).then(j => (j && j.items) || {}).catch(() => ({}));
   const PH = (TV.photos ||= await loadItems('data/photos.json'));
@@ -1425,6 +1427,8 @@ async function viewEpisode(no) {
     const p = PH[`${no}-${si}`];
     if (p && p.file) cands.push({ ...p, type: 'photo', src: p.file });
     if (s.photo && s.photo.src) cands.push({ ...s.photo, type: 'photo' });
+    const own = SEGIMG[`${no}-${si}`];
+    if (own && own.file) cands.push({ type: 'image', src: own.file });
     const reg = s.image && IMG[s.image];
     if (reg && reg.file) cands.push({ type: 'image', src: reg.file });
     for (const c of cands) if (await tryImg(c.src)) return c;

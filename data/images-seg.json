@@ -1,0 +1,35 @@
+{
+ "note": "ニュースの区切りごとの絵（はるさんがGeminiで作った絵）。キーは「回-segments の位置」。写真（photos.json）が無いときは、地域×時代の汎用の絵より先に使う。",
+ "items": {
+  "359-3": {
+   "file": "images/n-359-3-euro-exchange-counter.webp",
+   "label": "ユーロの紙幣と硬貨が登場",
+   "feature": "euro-exchange-counter"
+  },
+  "360-2": {
+   "file": "images/n-360-2-iraq-tank-column.webp",
+   "label": "イラク戦争が始まる",
+   "feature": "iraq-tank-column"
+  },
+  "360-4": {
+   "file": "images/n-360-4-tsunami-coast-debris.webp",
+   "label": "インド洋に大津波",
+   "feature": "tsunami-coast-debris"
+  },
+  "361-3": {
+   "file": "images/n-361-3-wall-street-crowd.webp",
+   "label": "リーマン・ブラザーズが破綻",
+   "feature": "wall-street-crowd"
+  },
+  "362-4": {
+   "file": "images/n-362-4-cairo-square-crowd.webp",
+   "label": "チュニジアから「アラブの春」",
+   "feature": "cairo-square-crowd"
+  },
+  "362-8": {
+   "file": "images/n-362-8-tohoku-harbor-debris.webp",
+   "label": "東日本大震災",
+   "feature": "tohoku-harbor-debris"
+  }
+ }
+}
