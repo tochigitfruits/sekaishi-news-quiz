@@ -172,9 +172,9 @@
    "until": 1,
    "order": 10,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -187,9 +187,9 @@
    "until": 0,
    "order": 10,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -203,8 +203,8 @@
    "order": 10,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -217,9 +217,9 @@
    "until": 0,
    "order": 10,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -695,9 +695,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -710,9 +710,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -725,9 +725,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -740,9 +740,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -756,8 +756,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -770,9 +770,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -785,9 +785,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -800,9 +800,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -815,9 +815,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -830,9 +830,9 @@
    "until": 0,
    "order": 95,
    "gemini": false,
-   "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "method": "SVG（立体を透視で組み、左上から光を当てる）",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -846,8 +846,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -861,8 +861,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -876,8 +876,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -891,8 +891,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -906,8 +906,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   },
   {
@@ -921,8 +921,8 @@
    "order": 95,
    "gemini": false,
    "method": "SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）",
-   "state": "未着手",
-   "version": "",
+   "state": "描き直し済み",
+   "version": "0.10.1",
    "target": "対象"
   }
  ]

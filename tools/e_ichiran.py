@@ -9,11 +9,13 @@ inv = json.load(open(sys.argv[1])); names = json.load(open(sys.argv[2]))
 DONE = {
   '0.10.0': ['hall-meeting', 'parliament', 'skyscraper', 'factory', 'port-modern', 'bridge', 'mosque', 'cathedral', 'china-gate', 'wall-stone',
             'greek-temple', 'pyramid', 'western-town', 'harbor', 'rice-village', 'oasis', 'market', 'steamship', 'sailing-ship', 'medal', 'street-voice'],
+  '0.10.1': ['globe', 'japan-castle', 'torii', 'iron-tower', 'pagoda', 'edo-town', 'kofun', 'colosseum', 'galley', 'hindu-temple',
+             'stupa', 'maya-pyramid', 'stone-circle', 'reed-boat', 'airplane', 'cannon', 'compass', 'steam-train', 'tent-camp', 'jomon-village'],
 }
 KEPT = {}
 SVG = 'SVG（面の色・グラデーション・模様の繰り返し・ぼかしを重ねる）'
 SVG3D = 'SVG（立体を透視で組み、左上から光を当てる）'
-METHOD = {k: SVG3D for k in ['hall-meeting', 'parliament', 'skyscraper', 'factory', 'port-modern', 'bridge', 'market', 'western-town', 'cathedral', 'china-gate', 'greek-temple', 'pyramid']}
+METHOD = {k: SVG3D for k in ['japan-castle', 'pagoda', 'iron-tower', 'colosseum', 'hindu-temple', 'stupa', 'maya-pyramid', 'stone-circle', 'kofun', 'airplane', 'steam-train', 'globe', 'hall-meeting', 'parliament', 'skyscraper', 'factory', 'port-modern', 'bridge', 'market', 'western-town', 'cathedral', 'china-gate', 'greek-temple', 'pyramid']}
 ver = {i: v for v, ids in DONE.items() for i in ids}
 rows = []
 # 場面の絵以外

@@ -6,6 +6,9 @@ import { rnd, q, R, P, C, E, L, G, rep, lg, op, SKY, GR, FARC, DUNEC, ridge, pea
 import { HD as HDA } from './scenes-hd-a.js';
 import { HD as HDB } from './scenes-hd-b.js';
 import { HD as HDC } from './scenes-hd-c.js';
+import { HD as HDD } from './scenes-hd-d.js';
+import { HD as HDE } from './scenes-hd-e.js';
+import { HD as HDF } from './scenes-hd-f.js';
 
 /* ---------- 場面 ---------- */
 const S = {};
@@ -428,7 +431,7 @@ def('windmill', '風車', { far: 'hills', ground: 'field', hz: 640, seed: 50 }, 
 // 描き込みを増やした場面で上書きする。光は左上からにそろえるため、右から光を当てて描いた場面は左右を反転する（mirror）
 const MIRROR = new Set(['western-town', 'mosque', 'hall-meeting', 'bridge']);
 const flip = draw => u => { const b = draw(u); const w = x => `<g transform="matrix(-1 0 0 1 1600 0)">${x}</g>`; return Array.isArray(b) ? [w(b[0]), w(b[1] || '')] : w(b); };
-for (const [id, v] of Object.entries({ ...HDA, ...HDB, ...HDC })) S[id] = MIRROR.has(id) ? { ...v, draw: flip(v.draw) } : v;
+for (const [id, v] of Object.entries({ ...HDA, ...HDB, ...HDC, ...HDD, ...HDE, ...HDF })) S[id] = MIRROR.has(id) ? { ...v, draw: flip(v.draw) } : v;
 
 /* ---------- 公開する関数 ---------- */
 export const SCENES = Object.fromEntries(Object.entries(S).map(([id, s]) => [id, s.name]));
