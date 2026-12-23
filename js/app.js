@@ -2,14 +2,35 @@
 // ビルド不要。データは data/ 以下のJSON。記録は端末内（localStorage）に保存する。
 
 import { studioSvg } from './studio.js';
-import { makeCaster, castOf } from './caster.js?v=0.10.7';
+import { makeCaster, castOf } from './caster.js?v=0.10.8';
 
-const APP_VERSION = '0.10.7';
+const APP_VERSION = '0.10.8';
 const STORE_KEY = 'snq-v1';
 const $app = document.getElementById('app');
 const $clock = document.getElementById('bandClock');
 const $back = document.getElementById('bandBack');
 const $telop = document.getElementById('telopLayer');
+// 放送の再生中は、端末の画面が自動で暗くならないようにする（対応していない端末では何もしない）
+const wake = {
+  want: false, lock: null, busy: false,
+  async set(on) {
+    this.want = on;
+    if (this.busy) return;
+    this.busy = true;
+    try {
+      if (this.want && !this.lock && 'wakeLock' in navigator && document.visibilityState === 'visible') {
+        const l = await navigator.wakeLock.request('screen');
+        l.addEventListener('release', () => { if (this.lock === l) this.lock = null; });
+        this.lock = l;
+      }
+      if (!this.want && this.lock) { const l = this.lock; this.lock = null; await l.release(); }
+    } catch { this.lock = null; }
+    this.busy = false;
+  }
+};
+// 画面に戻ってきたとき、再生中なら取り直す（裏に回ると端末が自動で解除するため）
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && wake.want) wake.set(true); });
+
 
 /* ---------- 記録 ---------- */
 const store = {
@@ -1807,7 +1828,7 @@ async function viewEpisode(no) {
       this.playing = true; this.icon(); this.say(this.i);
     },
     pause() { this.playing = false; clearTimeout(qTimer); this.stopOut(); sound.bgmStop(0.4); this.icon(); },
-    stop() { this.playing = false; clearTimeout(qTimer); this.stopOut(); sound.bgmStop(0.2); document.body.classList.remove('tv-mode'); },
+    stop() { this.playing = false; wake.set(false); clearTimeout(qTimer); this.stopOut(); sound.bgmStop(0.2); document.body.classList.remove('tv-mode'); },
     back10() {
       if (this.audio && this.audio.currentTime >= 10) { this.audio.currentTime -= 10; return; }
       let acc = this.audio ? this.audio.currentTime : (this.playing ? (performance.now() - this.startedAt) / 1000 : 0), j = this.i;
@@ -1815,7 +1836,7 @@ async function viewEpisode(no) {
       if (this.playing) this.say(j);
       else { this.stopOut(); if (qShown) hideQ(); this.i = j; this.ended = false; mark(j); }
     },
-    icon() { document.getElementById('cPlayIcon').setAttribute('d', this.playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); document.getElementById('cPlay').setAttribute('aria-label', this.playing ? '一時停止' : '再生'); }
+    icon() { wake.set(this.playing); document.getElementById('cPlayIcon').setAttribute('d', this.playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z'); document.getElementById('cPlay').setAttribute('aria-label', this.playing ? '一時停止' : '再生'); }
   };
   // 音声ファイルが置かれているかを最初に一度だけ確かめる（なければ端末の読み上げだけを使う）
   if (set.voiceMode === 'auto') fetch(`audio/${pad3(no)}-001.mp3`, { method: 'HEAD', cache: 'no-store' }).then(r => { player.noAudio = !r.ok; }).catch(() => { player.noAudio = true; });
