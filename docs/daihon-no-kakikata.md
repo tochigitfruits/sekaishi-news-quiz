@@ -167,6 +167,7 @@ opening → special（2本以上）→ review（今週の振り返り）→ quiz
 - 絵は生成しません。`python3 tools/episodes.py images`（`all` に含む）が割り当て、`data/images.json` と `prompts/prompts-NNN.txt`（20枚ずつ）を作ります。
 - 割り当て：通常のニュースは「地域×時代」の汎用の絵（63枚、`tools/images_generic.py`）、速報の区切りは `b-回`、特集の区切りは `s-回`。特集・速報のプロンプトは `data/images-special.json` に書く。
 - 絵のファイルは `images/<ID>-<見分ける特徴>.webp`。ファイルがなければ地図だけで放送します。
+- まだ絵のないプロンプトは、`python3 tools/episodes.py prompts` で16枚1セットに分けて書き出す（prompts/set-N.txt は説明文だけ、対応表は data/prompt-sets.json と prompts/README.md、1枚ずつコピーする画面は prompts.html）。届いた絵はセットの中の順番で当てはめ、絵の中身でも確かめる。
 - 絵には「イメージ」と表示します。プロンプトには文字・ロゴ・実在の人物の顔を入れない。
 
 ## 8. CM

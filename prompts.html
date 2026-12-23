@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>絵のプロンプト | クイズ！世界史ニュース速報</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--ink:#1d2a24;--muted:#5d6b64;--line:#d5ddd8;--bg:#f6f7f4;--acc:#1e4a38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+  header{padding:14px 14px 6px;max-width:760px;margin:auto}
+  h1{font-size:1.15rem;margin:0 0 4px}
+  .sum{color:var(--muted);font-size:.88rem;margin:0}
+  main{max-width:760px;margin:auto;padding:6px 14px 40px}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:2}
+  .tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:inherit;font-size:.92rem}
+  .tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .all{display:block;width:100%;border:0;border-radius:10px;background:var(--acc);color:#fff;font:inherit;font-weight:700;padding:12px;margin:0 0 12px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+  .row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .n{flex:none;width:2em;height:2em;border-radius:50%;background:#e3efe7;color:var(--acc);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+  .lab{flex:1;font-size:.86rem;color:var(--muted);line-height:1.35}
+  .cp{flex:none;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-size:.88rem;font-weight:700}
+  .cp.ok{background:var(--acc);color:#fff}
+  .p{font-size:.84rem;white-space:pre-wrap;word-break:break-word;margin:0;user-select:all;-webkit-user-select:all}
+  .note{font-size:.82rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>絵のプロンプト（16枚で1セット）</h1>
+  <p class="sum" id="sum">読み込み中…</p>
+</header>
+<main>
+  <div class="tabs" id="tabs" role="group" aria-label="セットを選ぶ"></div>
+  <div id="out"></div>
+  <p class="note">番号と見出しは、並べ順を示すためのものです。「コピー」で写るのは絵の説明文だけです。できた絵は、このセットの順番のまま、16枚ずつ渡してください。</p>
+</main>
+<script>
+(async () => {
+  const d = await fetch('data/prompt-sets.json?v=' + Date.now()).then(r => r.json());
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  document.getElementById('sum').textContent = `まだ絵のない ${d.total}枚を、${d.sets.length}セットに分けています。`;
+  const tabs = document.getElementById('tabs'), out = document.getElementById('out');
+  const copy = async (t, b) => {
+    try { await navigator.clipboard.writeText(t); }
+    catch { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+    const o = b.textContent; b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1500);
+  };
+  const show = k => {
+    const st = d.sets[k];
+    out.innerHTML = `<button type="button" class="all" id="cpAll">セット${st.set}の${st.count}枚をまとめてコピー</button>` +
+      st.items.map((r, i) => `<section class="card"><div class="row"><span class="n">${r.order}</span><span class="lab">${esc(r.label)}</span><button type="button" class="cp" data-i="${i}">コピー</button></div><p class="p">${esc(r.prompt)}</p></section>`).join('');
+    out.querySelectorAll('.cp').forEach(b => b.addEventListener('click', () => copy(st.items[+b.dataset.i].prompt, b)));
+    document.getElementById('cpAll').addEventListener('click', e => copy(st.items.map(r => r.prompt).join('\n\n'), e.currentTarget));
+    tabs.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(i === k)));
+  };
+  tabs.innerHTML = d.sets.map((st, i) => `<button type="button" data-k="${i}">セット${st.set}（${st.count}枚）</button>`).join('');
+  tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => show(+b.dataset.k)));
+  show(0);
+})();
+</script>
+</body>
+</html>
