@@ -30,6 +30,11 @@
    "file": "images/n-362-8-tohoku-harbor-debris.webp",
    "label": "東日本大震災",
    "feature": "tohoku-harbor-debris"
+  },
+  "363-4": {
+   "file": "images/n-363-4-un-general-assembly.webp",
+   "label": "国連がSDGsを採択",
+   "feature": "un-general-assembly"
   }
  }
 }
