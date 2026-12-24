@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clipchampの読み上げ原稿 | クイズ！世界史ニュース速報</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--ink:#1d2a24;--muted:#5d6b64;--line:#d5ddd8;--bg:#f6f7f4;--acc:#1e4a38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+  header,main{max-width:820px;margin:auto;padding:12px 14px}
+  h1{font-size:1.15rem;margin:4px 0}
+  h2{font-size:1rem;margin:18px 0 6px}
+  .sum{color:var(--muted);font-size:.88rem;margin:0}
+  details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:10px 0}
+  summary{font-weight:700;cursor:pointer}
+  ol{padding-left:1.4em;margin:6px 0} li{margin:2px 0}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+  select,button,input{font:inherit}
+  select{padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:#fff}
+  .seg button{border:0;background:none;padding:6px 12px}
+  .seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+  .voices{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center}
+  .voices input{width:100%;padding:5px 8px;border:1px solid var(--line);border-radius:6px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px}
+  .card.done{opacity:.6}
+  .top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .code{font-weight:800;font-size:1.05rem;letter-spacing:.02em;background:#e3efe7;color:var(--acc);border-radius:6px;padding:1px 8px}
+  .who{font-weight:700}
+  .meta{color:var(--muted);font-size:.85rem}
+  .vo{font-size:.85rem;color:var(--acc)}
+  .btns{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+  .cp{border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:8px;padding:5px 12px;font-weight:700}
+  .cp.ok{background:var(--acc);color:#fff}
+  .tag{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:1px 10px;color:var(--muted)}
+  pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:.84rem;margin:8px 0 0;max-height:9.5em;overflow:auto;background:#fafbf9;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+  .note{font-size:.84rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Clipchampの読み上げ原稿</h1>
+  <p class="sum" id="sum">読み込み中…</p>
+</header>
+<main>
+  <details>
+    <summary>作り方（1つの原稿につき1つの音声ファイル）</summary>
+    <ol>
+      <li>Clipchampで新しい動画を作り、左のメニューの「レコード」から「作成」タブ、「テキスト読み上げ」を開きます。</li>
+      <li>言語は「日本語」にし、下の「声の割り当て」に書いた声・ピッチ・ペースを選びます（同じキャスターは毎回同じ設定にします）。</li>
+      <li>原稿の「コピー」を押して、テキストの欄に貼り付けます。1行が1文です。行はつなげず、そのまま貼ってください。</li>
+      <li>読み上げをタイムラインに置きます。1つの動画には1つの原稿だけを置き、音楽や効果音は入れません。</li>
+      <li>「エクスポート」から「オーディオのみ」を選んで保存します。</li>
+      <li>保存したファイルの名前を、原稿の番号（例：W01-F-1）に変えます。</li>
+      <li>ファイルは Google ドライブの「世界史ニュース音声」というフォルダに入れてください。私がそこから取り込み、1文ずつに切ってアプリに置きます。</li>
+    </ol>
+    <p class="note">「長すぎる」と出たときは「前半」「後半」で2回に分けて作り、名前の最後に a・b を付けてください（例：W01-F-1a、W01-F-1b）。音声のないところは、これまでどおり端末の読み上げで流れます。</p>
+  </details>
+  <details>
+    <summary>声の割り当て（この端末に保存されます）</summary>
+    <p class="note">キャスターは架空の人物です。実在の人に似た声は選ばないでください。日本語の声が8人分ないときは、同じ声でピッチやペースを変えて分けます。</p>
+    <div class="voices" id="voices"></div>
+  </details>
+  <div class="bar">
+    <select id="wk" aria-label="週を選ぶ"></select>
+    <span class="seg" role="group" aria-label="原稿の文字">
+      <button type="button" data-t="text" aria-pressed="true">読みがな</button>
+      <button type="button" data-t="kanji" aria-pressed="false">漢字まじり</button>
+    </span>
+    <label class="note"><input type="checkbox" id="hideDone"> 済みを隠す</label>
+  </div>
+  <div id="out"></div>
+  <p class="note">「読みがな」は、人名や地名の読みを確かめた文です。聞いて不自然なときだけ「漢字まじり」を使ってください（読み間違いが出ることがあります）。1週は7回分です。女性キャスター以外の声は、回の順に何回分かをまとめています。</p>
+</main>
+<script>
+(async () => {
+  const d = await fetch('data/clipchamp.json?v=' + Date.now()).then(r => r.json());
+  const C = d.chunks, esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const KEY = 'snq-clipchamp';
+  const st = Object.assign({ t: 'text', wk: 1, voices: {}, done: {} }, JSON.parse(localStorage.getItem(KEY) || '{}'));
+  const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+  const groupOf = c => c.role === 'F' ? 'F' + c.caster.replace('caster-f', '') : c.role;
+  const GN = { M: '男性キャスター', REP: '中継の記者', G1: '街の声（1人目）', G2: '街の声（2人目）', CM: 'CMの声' };
+  for (let i = 1; i <= 8; i++) GN['F' + i] = '女性キャスター' + i;
+  const groups = ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'M', 'REP', 'G1', 'G2', 'CM'];
+  const left = C.filter(c => !c.done).length;
+  document.getElementById('sum').textContent = `全365回の声を、${C.length}本の原稿に分けています（1本はおよそ5分）。まだ音声のない原稿は${left}本です。`;
+  // 声の割り当て
+  const V = document.getElementById('voices');
+  V.innerHTML = groups.map(g => `<label for="v-${g}">${GN[g]}</label><input id="v-${g}" data-g="${g}" placeholder="例：声の名前・ピッチ「中」・ペース1.0" value="${esc(st.voices[g] || '')}">`).join('');
+  V.querySelectorAll('input').forEach(i => i.addEventListener('change', () => { st.voices[i.dataset.g] = i.value.trim(); save(); show(); }));
+  // 週
+  const W = [...new Set(C.map(c => c.week))];
+  const sel = document.getElementById('wk');
+  sel.innerHTML = W.map(w => { const r = C.filter(c => c.week === w && c.role === 'F'); const a = (w - 1) * 7 + 1; return `<option value="${w}">${w}週目（第${a}〜${Math.min(365, a + 6)}回）</option>`; }).join('');
+  sel.value = st.wk; sel.addEventListener('change', () => { st.wk = +sel.value; save(); show(); });
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { st.t = b.dataset.t; save(); show(); }));
+  const hd = document.getElementById('hideDone'); hd.checked = !!st.hide; hd.addEventListener('change', () => { st.hide = hd.checked; save(); show(); });
+  const copy = async (t, b) => {
+    try { await navigator.clipboard.writeText(t); }
+    catch { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+    const o = b.textContent; b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1500);
+  };
+  const out = document.getElementById('out');
+  const show = () => {
+    document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.t === st.t)));
+    const list = C.filter(c => c.week === st.wk).filter(c => !(st.hide && (c.done || st.done[c.code])));
+    out.innerHTML = list.length ? list.map(c => {
+      const g = groupOf(c), done = c.done || st.done[c.code], txt = c[st.t] || c.text, half = Math.ceil(txt.split('\n').length / 2);
+      return `<section class="card${done ? ' done' : ''}" data-code="${c.code}"><div class="top"><span class="code">${c.code}</span><span class="who">${GN[g]}</span>
+        <span class="meta">第${c.from}${c.to !== c.from ? '〜' + c.to : ''}回・${c.lines.length}文・${c.chars}字</span>
+        ${c.done ? '<span class="tag">アプリに置き済み</span>' : `<label class="note"><input type="checkbox" class="mk"${st.done[c.code] ? ' checked' : ''}> 作った</label>`}
+        <span class="btns"><button type="button" class="cp" data-k="all">コピー</button><button type="button" class="cp" data-k="a">前半</button><button type="button" class="cp" data-k="b">後半</button></span></div>
+        <div class="vo">${st.voices[g] ? '声：' + esc(st.voices[g]) : '声はまだ決めていません（上の「声の割り当て」）'}</div>
+        <pre>${esc(txt)}</pre></section>`;
+    }).join('') : '<p class="note">この週の原稿はありません。</p>';
+    out.querySelectorAll('.card').forEach(el => {
+      const c = C.find(x => x.code === el.dataset.code), txt = c[st.t] || c.text, L = txt.split('\n'), h = Math.ceil(L.length / 2);
+      el.querySelectorAll('.cp').forEach(b => b.addEventListener('click', () => copy(b.dataset.k === 'a' ? L.slice(0, h).join('\n') : b.dataset.k === 'b' ? L.slice(h).join('\n') : txt, b)));
+      const mk = el.querySelector('.mk'); if (mk) mk.addEventListener('change', () => { st.done[c.code] = mk.checked; save(); show(); });
+    });
+  };
+  show();
+})();
+</script>
+</body>
+</html>

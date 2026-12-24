@@ -476,3 +476,5 @@ if __name__ == '__main__':
     if cmd in ('index', 'all'): build_index()
     if cmd in ('yomi', 'all'): export_yomi()
     if cmd in ('prompts', 'all', 'images'): export_prompts(reset='--reset' in sys.argv)
+    if cmd in ('clipchamp', 'all'):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import clipchamp; clipchamp.main()

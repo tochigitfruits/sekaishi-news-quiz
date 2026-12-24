@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>キャスターのアニメ画風の案 | クイズ！世界史ニュース速報</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--ink:#1d2a24;--muted:#5d6b64;--line:#d5ddd8;--bg:#f6f7f4;--acc:#1e4a38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+  header,main{max-width:820px;margin:auto;padding:12px 14px}
+  h1{font-size:1.15rem;margin:4px 0}
+  .sum{color:var(--muted);font-size:.88rem;margin:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+  .top{display:flex;gap:10px;align-items:center}
+  .n{flex:none;width:2em;height:2em;border-radius:50%;background:#e3efe7;color:var(--acc);font-weight:800;display:flex;align-items:center;justify-content:center}
+  h2{font-size:1rem;margin:0;flex:1}
+  .cp{flex:none;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-weight:700}
+  .cp.ok{background:var(--acc);color:#fff}
+  .ja{margin:6px 0;font-size:.92rem}
+  .p{font-size:.82rem;white-space:pre-wrap;word-break:break-word;margin:6px 0 0;background:#fafbf9;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+  .note{font-size:.84rem;color:var(--muted)}
+  .who{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+  .who button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 12px;font:inherit;font-size:.9rem}
+  .who button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+</style>
+</head>
+<body>
+<header>
+  <h1>キャスターのアニメ画風の案（5パターン）</h1>
+  <p class="sum">どれもVTuber風の、ある程度リアルなアニメ絵の案です。同じ人物・同じ構図で画風だけを変えているので、Geminiで1枚ずつ作って見比べてください。</p>
+</header>
+<main>
+  <div class="who" role="group" aria-label="見比べる人物">
+    <button type="button" data-w="f" aria-pressed="true">女性キャスターで試す</button>
+    <button type="button" data-w="m" aria-pressed="false">男性キャスターで試す</button>
+  </div>
+  <div id="out"></div>
+  <p class="note">構図は今のキャスターの絵と同じです（左寄りに机の前で座り、右側は文字や絵を出すための何もない壁）。気に入った画風が決まったら、その画風で9人分（男性1人、女性8人）と、口の形の違う絵（閉じた口・半開き・開き・まばたき）のプロンプトを作ります。</p>
+</main>
+<script>
+const WHO = {
+  f: "an original fictional female news anchor in her late 20s, chin-length dark brown bob hair, a beige tailored jacket over a cream blouse, gentle calm smile with lips closed",
+  m: "an original fictional male news anchor in his early 30s, short neat black hair, a navy suit, white shirt and dark green tie, calm confident smile with lips closed"
+};
+const SCENE = "seated at a light wooden news desk in a bright TV news studio with soft mint-green and white panels, chest-up, facing the camera directly, both hands resting on a few papers on the desk. The anchor is placed left of center, about one quarter from the left edge, and the right half of the frame is an empty plain studio wall panel. Wide 16:9 landscape image.";
+const RULES = "Original character only, not resembling any existing anime character, VTuber or real person. No text, no letters, no logos, no watermark. Not chibi, not super-deformed, no exaggerated comedic expression, not flat vector art, not a simple mascot style.";
+const STYLES = [
+  { name: "Live2D VTuber 風", ja: "配信でよく見る、動くVTuberの立ち絵の画風。くっきりした線と、なめらかなグラデーションの塗り。目は少し大きめでつやがあり、髪に光の筋が入ります。いちばん「VTuberらしい」案です。",
+    en: "Art style: high-quality Live2D VTuber model illustration, clean crisp anime line art, soft cel shading with smooth gradients, glossy eyes with detailed highlights, slightly larger eyes but natural face proportions, shiny hair with highlight streaks, polished and professional." },
+  { name: "2.5D セミリアル", ja: "アニメの顔立ちのまま、肌や服の陰影をリアル寄りにした画風。頭身は実際の人に近く、目の大きさも控えめ。今の写真風の絵からいちばん自然に置き換えられる案です。",
+    en: "Art style: semi-realistic anime illustration (2.5D), realistic body and face proportions with anime-styled eyes that are only slightly enlarged, detailed soft skin shading, realistic fabric texture and folds, soft studio lighting with gentle depth, refined and elegant." },
+  { name: "アニメ映画の一場面", ja: "劇場アニメの1コマのような画風。細い線、光と影がはっきりした照明、背景のスタジオも細かく描き込みます。人物はやや落ち着いた、大人っぽい雰囲気になります。",
+    en: "Art style: a still frame from a high-budget theatrical anime film, thin delicate line art, cinematic lighting with clear light and shadow, richly detailed studio background, natural proportions, mature and calm character design." },
+  { name: "厚塗りイラスト", ja: "筆で塗り重ねたような、やわらかく立体感のある画風。線は目立たず、光の当たり方がリアル。少し絵画寄りで、上品で落ち着いた印象です。",
+    en: "Art style: semi-realistic anime illustration in a thick-paint (atsunuri) style, soft visible brushwork, subtle line art, realistic warm studio lighting and volume, anime facial features with natural proportions, painterly but clean." },
+  { name: "3D トゥーン VTuber", ja: "3DのVTuberのアバターのような画風。立体のモデルをアニメ調の塗りで描いたもので、輪郭に細い光が入ります。動かしたときの見え方に近い案です。",
+    en: "Art style: 3D toon-shaded VTuber avatar render, cel-shaded 3D model with anime facial features, soft rim light along the outline, clean smooth surfaces, natural proportions, polished like a professional 3D VTuber debut image." }
+];
+let who = 'f';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const prompt = s => `${s.en} Subject: ${WHO[who]}, ${SCENE} ${RULES}`;
+const copy = async (t, b) => {
+  try { await navigator.clipboard.writeText(t); }
+  catch { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  const o = b.textContent; b.textContent = 'コピーしました'; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1500);
+};
+const show = () => {
+  document.querySelectorAll('.who button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.w === who)));
+  const out = document.getElementById('out');
+  out.innerHTML = STYLES.map((s, i) => `<section class="card"><div class="top"><span class="n">${i + 1}</span><h2>${esc(s.name)}</h2><button type="button" class="cp" data-i="${i}">コピー</button></div><p class="ja">${esc(s.ja)}</p><p class="p">${esc(prompt(s))}</p></section>`).join('');
+  out.querySelectorAll('.cp').forEach(b => b.addEventListener('click', () => copy(prompt(STYLES[+b.dataset.i]), b)));
+};
+document.querySelectorAll('.who button').forEach(b => b.addEventListener('click', () => { who = b.dataset.w; show(); }));
+show();
+</script>
+</body>
+</html>
